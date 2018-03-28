@@ -2,14 +2,14 @@
 # Copyright (C) 2012 Free Software Foundation, Inc.
 # This file is distributed under the same license as the sed package.
 #
-# Johnny A. Solbu <johnny@solbu.net>, 2012 - 2017
+# Johnny A. Solbu <johnny@solbu.net>, 2012 - 2018
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: sed 4.2.2.177\n"
+"Project-Id-Version: sed 4.4.104\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2016-12-05 15:25-0800\n"
-"PO-Revision-Date: 2017-05-23 22:52+0200\n"
+"POT-Creation-Date: 2018-03-23 14:01-0700\n"
+"PO-Revision-Date: 2018-03-26 15:16+0200\n"
 "Last-Translator: Johnny A. Solbu <johnny@solbu.net>\n"
 "Language-Team: Norwegian Bokmaal <i18n-nb@lister.ping.uio.no>\n"
 "Language: nb_NO\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 1.8.7.1\n"
 
-#: lib/closeout.c:112
+#: lib/closeout.c:122
 msgid "write error"
 msgstr "skrivefeil"
 
@@ -29,107 +29,80 @@ msgstr "skrivefeil"
 msgid "preserving permissions for %s"
 msgstr "bevare tillatelser for %s"
 
-#: lib/dfa.c:961 lib/dfa.c:964 lib/dfa.c:983 lib/dfa.c:993 lib/dfa.c:1006
-#: lib/dfa.c:1034 lib/dfa.c:1043 lib/dfa.c:1046 lib/dfa.c:1051 lib/dfa.c:1073
-#: lib/dfa.c:1076
+#: lib/dfa.c:958
 msgid "unbalanced ["
 msgstr "ubalansert ["
 
-#: lib/dfa.c:1019
+#: lib/dfa.c:1079
 msgid "invalid character class"
 msgstr "ugyldig tegnklassenavn"
 
-#: lib/dfa.c:1142
+#: lib/dfa.c:1205
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "tegnklassesyntaksen er [[:space:]], ikke [:space:]"
 
-#: lib/dfa.c:1211
+#: lib/dfa.c:1272
 msgid "unfinished \\ escape"
 msgstr "uferdig \\ escape"
 
-#: lib/dfa.c:1372
+#: lib/dfa.c:1433
 msgid "invalid content of \\{\\}"
 msgstr "ugyldig innhold av \\{\\}"
 
-#: lib/dfa.c:1375
+#: lib/dfa.c:1436
 msgid "regular expression too big"
 msgstr "regulært uttrykk for stort"
 
-#: lib/dfa.c:1789
+#: lib/dfa.c:1850
 msgid "unbalanced ("
 msgstr "ubalansert ("
 
-#: lib/dfa.c:1916
+#: lib/dfa.c:1968
 msgid "no syntax specified"
 msgstr "ingen syntax spesifisert"
 
-#: lib/dfa.c:1924
+#: lib/dfa.c:1976
 msgid "unbalanced )"
 msgstr "ubalansert )"
 
-#: lib/error.c:191
+#: lib/error.c:195
 msgid "Unknown system error"
 msgstr "Ukjent systemfeil"
 
-#: lib/getopt.c:575 lib/getopt.c:604
+#: lib/getopt.c:278
 #, c-format
-msgid "%s: option '%s' is ambiguous; possibilities:"
-msgstr "%s: valget «%s» er tvetydig: muligheter:"
+msgid "%s: option '%s%s' is ambiguous\n"
+msgstr "%s: valget «%s%s» er tvetydig\n"
 
-#: lib/getopt.c:619
+#: lib/getopt.c:284
 #, c-format
-msgid "%s: option '%s' is ambiguous\n"
-msgstr "%s: valget «%s» er tvetydig\n"
+msgid "%s: option '%s%s' is ambiguous; possibilities:"
+msgstr "%s: valget «%s%s» er tvetydig: muligheter:"
 
-#: lib/getopt.c:654 lib/getopt.c:658
+#: lib/getopt.c:319
 #, c-format
-msgid "%s: option '--%s' doesn't allow an argument\n"
-msgstr "%s: valget «--%s» tillater ikke argumenter\n"
+msgid "%s: unrecognized option '%s%s'\n"
+msgstr "%s: ukjent valg «%s%s»\n"
 
-#: lib/getopt.c:667 lib/getopt.c:672
+#: lib/getopt.c:345
 #, c-format
-msgid "%s: option '%c%s' doesn't allow an argument\n"
-msgstr "%s: valget «%c%s» tillater ikke argumenter\n"
+msgid "%s: option '%s%s' doesn't allow an argument\n"
+msgstr "%s: valget «%s%s» tillater ikke argumenter\n"
 
-#: lib/getopt.c:715 lib/getopt.c:734
+#: lib/getopt.c:360
 #, c-format
-msgid "%s: option '--%s' requires an argument\n"
-msgstr "%s: valget «--%s» krever et argument\n"
+msgid "%s: option '%s%s' requires an argument\n"
+msgstr "%s: valget «%s%s» krever et argument\n"
 
-#: lib/getopt.c:772 lib/getopt.c:775
-#, c-format
-msgid "%s: unrecognized option '--%s'\n"
-msgstr "%s: ukjent valg «--%s»\n"
-
-#: lib/getopt.c:783 lib/getopt.c:786
-#, c-format
-msgid "%s: unrecognized option '%c%s'\n"
-msgstr "%s: ukjent valg «%c%s»\n"
-
-#: lib/getopt.c:835 lib/getopt.c:838
+#: lib/getopt.c:621
 #, c-format
 msgid "%s: invalid option -- '%c'\n"
 msgstr "%s: ugyldig valg -- «%c»\n"
 
-#: lib/getopt.c:891 lib/getopt.c:908 lib/getopt.c:1118 lib/getopt.c:1136
+#: lib/getopt.c:636 lib/getopt.c:682
 #, c-format
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: valget krever et argument -- «%c»\n"
-
-#: lib/getopt.c:964 lib/getopt.c:980
-#, c-format
-msgid "%s: option '-W %s' is ambiguous\n"
-msgstr "%s: valget «-W %s» er tvetydig\n"
-
-#: lib/getopt.c:1004 lib/getopt.c:1022
-#, c-format
-msgid "%s: option '-W %s' doesn't allow an argument\n"
-msgstr "%s: valget «-W %s» tillater ikke argumenter\n"
-
-#: lib/getopt.c:1043 lib/getopt.c:1061
-#, c-format
-msgid "%s: option '-W %s' requires an argument\n"
-msgstr "%s: valget «-W %s» krever et argument\n"
 
 #: lib/obstack.c:338 lib/obstack.c:340 lib/xalloc-die.c:34
 msgid "memory exhausted"
@@ -154,13 +127,13 @@ msgstr "minnet oppbrukt"
 #. for your locale.
 #.
 #. If you don't know what to put here, please see
-#. <http://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
+#. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:352
+#: lib/quotearg.c:362
 msgid "`"
 msgstr "«"
 
-#: lib/quotearg.c:353
+#: lib/quotearg.c:363
 msgid "'"
 msgstr "»"
 
@@ -232,7 +205,7 @@ msgstr "Regulært uttrykk for stort"
 msgid "Unmatched ) or \\)"
 msgstr "Ubalansert ) eller \\)"
 
-#: lib/regcomp.c:687
+#: lib/regcomp.c:689
 msgid "No previous regular expression"
 msgstr "Intet foregående regulært uttrykk"
 
@@ -261,16 +234,15 @@ msgstr "©"
 #: lib/version-etc.c:86
 msgid ""
 "\n"
-"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.\n"
+"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\n"
 "This is free software: you are free to change and redistribute it.\n"
 "There is NO WARRANTY, to the extent permitted by law.\n"
 "\n"
 msgstr ""
 "\n"
-"Copyright © %s Free Software Foundation, Inc.\n"
-"Lisens GPLv3+: GNU GPL versjon 3 eller senere <http://gnu.org/licenses/gpl.html>\n"
-"Dette er fri programvare: du er fri til å endre og redistribuere det.\n"
-"Det er INGEN GARANTI, i den grad loven tillater.\n"
+"Lisens GPLv3+: GNU GPL versjon 3 eller senere <https://gnu.org/licenses/gpl.html>\n"
+"Dette er Fri programvare: du står fritt til å endre og redistribuere det.\n"
+"Det er INGEN GARANTI, i den grad loven tillater det.\n"
 "\n"
 
 #. TRANSLATORS: %s denotes an author name.
@@ -407,12 +379,12 @@ msgstr "%s hjemmeside: <%s>\n"
 
 #: lib/version-etc.c:253
 #, c-format
-msgid "%s home page: <http://www.gnu.org/software/%s/>\n"
-msgstr "%s hjemmeside: <http://www.gnu.org/software/%s/>\n"
+msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
+msgstr "%s hjemmeside: <https://www.gnu.org/software/%s/>\n"
 
 #: lib/version-etc.c:256
-msgid "General help using GNU software: <http://www.gnu.org/gethelp/>\n"
-msgstr "Generelt hjelp med GNU-programvare:. <http://www.gnu.org/gethelp/>.\n"
+msgid "General help using GNU software: <https://www.gnu.org/gethelp/>\n"
+msgstr "Generelt hjelp med GNU-programvare:. <https://www.gnu.org/gethelp/>.\n"
 
 #: sed/compile.c:146
 msgid "multiple `!'s"
@@ -537,70 +509,74 @@ msgstr "%s: fil %s linje %lu: %s\n"
 msgid "%s: -e expression #%lu, char %lu: %s\n"
 msgstr "%s: -e uttrykk #%lu, tegn %lu: %s\n"
 
-#: sed/compile.c:1639
+#: sed/compile.c:1644
 #, c-format
 msgid "can't find label for jump to `%s'"
 msgstr "kan ikke finne etiketten for hopp til «%s»"
 
-#: sed/execute.c:264 sed/execute.c:281
+#: sed/execute.c:254 sed/execute.c:271
 #, c-format
 msgid "case conversion produced an invalid character"
 msgstr "konvertering av bokstavstørrelse ga et ugyldig tegn"
 
-#: sed/execute.c:575
+#: sed/execute.c:565
 #, c-format
 msgid "%s: can't read %s: %s\n"
 msgstr "%s: kan ikke lese %s: %s\n"
 
-#: sed/execute.c:600
+#: sed/execute.c:590
 #, c-format
 msgid "couldn't edit %s: is a terminal"
 msgstr "Kan ikke redigere %s: er en terminal"
 
-#: sed/execute.c:605
+#: sed/execute.c:595
 #, c-format
 msgid "couldn't edit %s: not a regular file"
 msgstr "Kan ikke redigere %s: ikke en vanlig fil "
 
-#: sed/execute.c:616
+#: sed/execute.c:606
 #, c-format
 msgid "%s: warning: failed to set default file creation context to %s: %s"
 msgstr "%s: advarsel: klarte ikke å sette standard filopprettelseskontekst til %s: %s"
 
-#: sed/execute.c:624
+#: sed/execute.c:614
 #, c-format
 msgid "%s: warning: failed to get security context of %s: %s"
 msgstr "%s: advarsel: Klarte ikke å få sikkerhetskontekst med %s: %s"
 
-#: sed/execute.c:643 sed/utils.c:178
+#: sed/execute.c:633 sed/utils.c:178
 #, c-format
 msgid "couldn't open temporary file %s: %s"
 msgstr "Kunne ikke åpne midlertidig fil %s: %s"
 
-#: sed/execute.c:1158 sed/execute.c:1368
+#: sed/execute.c:1148 sed/execute.c:1358
 msgid "error in subprocess"
 msgstr "Feil i underprosessen"
 
-#: sed/execute.c:1160
+#: sed/execute.c:1150
 msgid "option `e' not supported"
 msgstr "«e»-valget støttes ikke"
 
-#: sed/execute.c:1349
+#: sed/execute.c:1339
 msgid "`e' command not supported"
 msgstr "«e»-kommandoen støttes ikke"
 
-#: sed/execute.c:1675
+#: sed/execute.c:1665
 msgid "no input files"
 msgstr "ingen inndatafiler"
 
-#: sed/regexp.c:38
+#: sed/regexp.c:39
 msgid "no previous regular expression"
 msgstr "Intet foregående regulært uttrykk"
 
-#: sed/regexp.c:142
+#: sed/regexp.c:141
 #, c-format
 msgid "invalid reference \\%d on `s' command's RHS"
 msgstr "ugyldig referanse \\%d på «s»-kommandoens RHS"
+
+#: sed/regexp.c:259
+msgid "regex input buffer length larger than INT_MAX"
+msgstr "regex inngangsbufferlengde lengre enn INT_MAX"
 
 #: sed/sed.c:35
 msgid "Jay Fenlason"
@@ -621,11 +597,11 @@ msgstr "Paolo Bonzini"
 #: sed/sed.c:113
 #, c-format
 msgid ""
-"GNU sed home page: <http://www.gnu.org/software/sed/>.\n"
-"General help using GNU software: <http://www.gnu.org/gethelp/>.\n"
+"GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
+"General help using GNU software: <https://www.gnu.org/gethelp/>.\n"
 msgstr ""
-"GNU sed hjemmeside:. <http://www.gnu.org/software/sed/>\n"
-"Generelt hjelp med GNU-programvare:. <http://www.gnu.org/gethelp/>.\n"
+"GNU sed hjemmeside:. <https://www.gnu.org/software/sed/>\n"
+"Generelt hjelp med GNU-programvare:. <https://www.gnu.org/gethelp/>.\n"
 
 #: sed/sed.c:120
 #, c-format
@@ -747,10 +723,10 @@ msgstr ""
 #, c-format
 msgid ""
 "      --sandbox\n"
-"                 operate in sandbox mode.\n"
+"                 operate in sandbox mode (disable e/r/w commands).\n"
 msgstr ""
 "      --sandbox\n"
-"                 operere I sandkassemodus.\n"
+"                 operere I sandkassemodus (deaktiver e/r/w-kommandoer).\n"
 
 #: sed/sed.c:172
 #, c-format
@@ -840,6 +816,21 @@ msgstr "kan ikke lese status på %s: %s"
 #, c-format
 msgid "cannot rename %s: %s"
 msgstr "Kan ikke omdøpe %s: %s"
+
+#~ msgid "%s: option '--%s' doesn't allow an argument\n"
+#~ msgstr "%s: valget «--%s» tillater ikke argumenter\n"
+
+#~ msgid "%s: unrecognized option '--%s'\n"
+#~ msgstr "%s: ukjent valg «--%s»\n"
+
+#~ msgid "%s: option '-W %s' is ambiguous\n"
+#~ msgstr "%s: valget «-W %s» er tvetydig\n"
+
+#~ msgid "%s: option '-W %s' doesn't allow an argument\n"
+#~ msgstr "%s: valget «-W %s» tillater ikke argumenter\n"
+
+#~ msgid "%s: option '-W %s' requires an argument\n"
+#~ msgstr "%s: valget «-W %s» krever et argument\n"
 
 #~ msgid "cannot specify modifiers on empty regexp"
 #~ msgstr "kan ikke angi modifikatorer på tomt regulært uttrykk"

@@ -3,14 +3,14 @@
 # Copyright © 2016 Free Software Foundation, Inc.
 # This file is distributed under the same license as the sed package.
 # Clytie Siddall <clytie@riverland.net.au>, 2005-2010.
-# Trần Ngọc Quân <vnwildman@gmail.com>, 2012-2014, 2016.
+# Trần Ngọc Quân <vnwildman@gmail.com>, 2012-2014, 2016, 2018.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: sed 4.2.2.177\n"
+"Project-Id-Version: sed 4.4.104\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2016-12-05 15:25-0800\n"
-"PO-Revision-Date: 2016-12-09 13:31+0700\n"
+"POT-Creation-Date: 2018-03-23 14:01-0700\n"
+"PO-Revision-Date: 2018-03-25 08:52+0700\n"
 "Last-Translator: Trần Ngọc Quân <vnwildman@gmail.com>\n"
 "Language-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\n"
 "Language: vi\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Gtranslator 2.91.7\n"
 
-#: lib/closeout.c:112
+#: lib/closeout.c:122
 msgid "write error"
 msgstr "lỗi ghi"
 
@@ -30,107 +30,80 @@ msgstr "lỗi ghi"
 msgid "preserving permissions for %s"
 msgstr "giữ nguyên quyền hạn cho %s"
 
-#: lib/dfa.c:961 lib/dfa.c:964 lib/dfa.c:983 lib/dfa.c:993 lib/dfa.c:1006
-#: lib/dfa.c:1034 lib/dfa.c:1043 lib/dfa.c:1046 lib/dfa.c:1051 lib/dfa.c:1073
-#: lib/dfa.c:1076
+#: lib/dfa.c:958
 msgid "unbalanced ["
 msgstr "thiếu dấu ngoặc vuông mở ["
 
-#: lib/dfa.c:1019
+#: lib/dfa.c:1079
 msgid "invalid character class"
 msgstr "sai lớp ký tự"
 
-#: lib/dfa.c:1142
+#: lib/dfa.c:1205
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "cú pháp lớp ký tự là [[:space:]], không phải [:space:]"
 
-#: lib/dfa.c:1211
+#: lib/dfa.c:1272
 msgid "unfinished \\ escape"
 msgstr "chưa kết thúc thoát chuỗi \\"
 
-#: lib/dfa.c:1372
+#: lib/dfa.c:1433
 msgid "invalid content of \\{\\}"
 msgstr "nội dung của “\\{\\}” không hợp lệ"
 
-#: lib/dfa.c:1375
+#: lib/dfa.c:1436
 msgid "regular expression too big"
 msgstr "biểu thức chính quy quá lớn"
 
-#: lib/dfa.c:1789
+#: lib/dfa.c:1850
 msgid "unbalanced ("
 msgstr "thiếu dấu ngoặc đơn mở ("
 
-#: lib/dfa.c:1916
+#: lib/dfa.c:1968
 msgid "no syntax specified"
 msgstr "chưa đưa ra cú pháp"
 
-#: lib/dfa.c:1924
+#: lib/dfa.c:1976
 msgid "unbalanced )"
 msgstr "thiếu dấu ngoặc đơn đóng )"
 
-#: lib/error.c:191
+#: lib/error.c:195
 msgid "Unknown system error"
 msgstr "Gặp lỗi hệ thống chưa biết"
 
-#: lib/getopt.c:575 lib/getopt.c:604
+#: lib/getopt.c:278
 #, c-format
-msgid "%s: option '%s' is ambiguous; possibilities:"
-msgstr "%s: tùy chọn “%s” chưa rõ ràng; khả năng là:"
+msgid "%s: option '%s%s' is ambiguous\n"
+msgstr "%s: tùy chọn “%s%s” chưa rõ ràng\n"
 
-#: lib/getopt.c:619
+#: lib/getopt.c:284
 #, c-format
-msgid "%s: option '%s' is ambiguous\n"
-msgstr "%s: tùy chọn “%s” chưa rõ ràng\n"
+msgid "%s: option '%s%s' is ambiguous; possibilities:"
+msgstr "%s: tùy chọn “%s%s” chưa rõ ràng; khả năng là:"
 
-#: lib/getopt.c:654 lib/getopt.c:658
+#: lib/getopt.c:319
 #, c-format
-msgid "%s: option '--%s' doesn't allow an argument\n"
-msgstr "%s: tùy chọn “--%s” không cho phép đối số\n"
+msgid "%s: unrecognized option '%s%s'\n"
+msgstr "%s: không nhận ra tùy chọn “%s%s”\n"
 
-#: lib/getopt.c:667 lib/getopt.c:672
+#: lib/getopt.c:345
 #, c-format
-msgid "%s: option '%c%s' doesn't allow an argument\n"
-msgstr "%s: tùy chọn \"%c%s\" không cho phép đối số\n"
+msgid "%s: option '%s%s' doesn't allow an argument\n"
+msgstr "%s: tùy chọn “%s%s” không không cho phép một đối số\n"
 
-#: lib/getopt.c:715 lib/getopt.c:734
+#: lib/getopt.c:360
 #, c-format
-msgid "%s: option '--%s' requires an argument\n"
-msgstr "%s: tùy chọn “%s” yêu cầu một đối số\n"
+msgid "%s: option '%s%s' requires an argument\n"
+msgstr "%s: tùy chọn “%s%s” cần một đối số\n"
 
-#: lib/getopt.c:772 lib/getopt.c:775
-#, c-format
-msgid "%s: unrecognized option '--%s'\n"
-msgstr "%s: không nhận ra tùy chọn “--%s”\n"
-
-#: lib/getopt.c:783 lib/getopt.c:786
-#, c-format
-msgid "%s: unrecognized option '%c%s'\n"
-msgstr "%s: không nhận ra tùy chọn “%c%s”\n"
-
-#: lib/getopt.c:835 lib/getopt.c:838
+#: lib/getopt.c:621
 #, c-format
 msgid "%s: invalid option -- '%c'\n"
 msgstr "%s: tùy chọn không hợp lệ  -- “%c”\n"
 
-#: lib/getopt.c:891 lib/getopt.c:908 lib/getopt.c:1118 lib/getopt.c:1136
+#: lib/getopt.c:636 lib/getopt.c:682
 #, c-format
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: tùy chọn yêu cầu một đối số -- “%c”\n"
-
-#: lib/getopt.c:964 lib/getopt.c:980
-#, c-format
-msgid "%s: option '-W %s' is ambiguous\n"
-msgstr "%s: tùy chọn “-W %s” chưa rõ ràng\n"
-
-#: lib/getopt.c:1004 lib/getopt.c:1022
-#, c-format
-msgid "%s: option '-W %s' doesn't allow an argument\n"
-msgstr "%s: tùy chọn “-W %s” không nhận một đối số\n"
-
-#: lib/getopt.c:1043 lib/getopt.c:1061
-#, c-format
-msgid "%s: option '-W %s' requires an argument\n"
-msgstr "%s: tùy chọn “-W %s” yêu cầu một đối số\n"
 
 #: lib/obstack.c:338 lib/obstack.c:340 lib/xalloc-die.c:34
 msgid "memory exhausted"
@@ -155,13 +128,13 @@ msgstr "hết bộ nhớ"
 #. for your locale.
 #.
 #. If you don't know what to put here, please see
-#. <http://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
+#. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:352
+#: lib/quotearg.c:362
 msgid "`"
 msgstr "“"
 
-#: lib/quotearg.c:353
+#: lib/quotearg.c:363
 msgid "'"
 msgstr "”"
 
@@ -233,7 +206,7 @@ msgstr "Biểu thức chính quy quá lớn"
 msgid "Unmatched ) or \\)"
 msgstr "Có dấu ngoặc đơn đóng “)” hay “\\)” lẻ đôi"
 
-#: lib/regcomp.c:687
+#: lib/regcomp.c:689
 msgid "No previous regular expression"
 msgstr "Không có biểu thức chính quy đi trước"
 
@@ -262,14 +235,14 @@ msgstr "©"
 #: lib/version-etc.c:86
 msgid ""
 "\n"
-"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.\n"
+"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\n"
 "This is free software: you are free to change and redistribute it.\n"
 "There is NO WARRANTY, to the extent permitted by law.\n"
 "\n"
 msgstr ""
 "\n"
-"GPLv3+: Giấy Phép Công Cộng GNU, phiên bản 3 hay mới hơn <http://gnu.org/licenses/gpl.html>\n"
-"Đây là phần mềm tự do: bạn có quyền thay đổi và phát hành lại nó.\n"
+"Giấy phép GPL pb3+: Giấy phép Công cộng GNU phiên bản 3 hay sau <https://gnu.org/licenses/gpl.html>.\n"
+"Đây là phần mềm tự do: bạn có quyền sửa đổi và phát hành lại nó.\n"
 "KHÔNG CÓ BẢO HÀNH GÌ CẢ, với điều kiện được pháp luật cho phép.\n"
 "\n"
 
@@ -407,12 +380,12 @@ msgstr "Trang chủ %s: <%s>\n"
 
 #: lib/version-etc.c:253
 #, c-format
-msgid "%s home page: <http://www.gnu.org/software/%s/>\n"
-msgstr "Trang chủ %s: <http://www.gnu.org/software/%s/>\n"
+msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
+msgstr "Trang chủ %s: <https://www.gnu.org/software/%s/>\n"
 
 #: lib/version-etc.c:256
-msgid "General help using GNU software: <http://www.gnu.org/gethelp/>\n"
-msgstr "Trợ giúp chung về cách sử dụng phần mềm GNU: <http://www.gnu.org/gethelp/>\n"
+msgid "General help using GNU software: <https://www.gnu.org/gethelp/>\n"
+msgstr "Trợ giúp chung về cách sử dụng phần mềm GNU: <https://www.gnu.org/gethelp/>\n"
 
 #: sed/compile.c:146
 msgid "multiple `!'s"
@@ -537,70 +510,74 @@ msgstr "%s: tập tin %s dòng %lu: %s\n"
 msgid "%s: -e expression #%lu, char %lu: %s\n"
 msgstr "%s: -e biểu thức #%lu, ký tự %lu: %s\n"
 
-#: sed/compile.c:1639
+#: sed/compile.c:1644
 #, c-format
 msgid "can't find label for jump to `%s'"
 msgstr "không tìm thấy nhãn để nhảy tới “%s”"
 
-#: sed/execute.c:264 sed/execute.c:281
+#: sed/execute.c:254 sed/execute.c:271
 #, c-format
 msgid "case conversion produced an invalid character"
 msgstr "chuyển đổi HOA/thường sinh ra một ký tự không hợp lệ"
 
-#: sed/execute.c:575
+#: sed/execute.c:565
 #, c-format
 msgid "%s: can't read %s: %s\n"
 msgstr "%s: không thể đọc %s: %s\n"
 
-#: sed/execute.c:600
+#: sed/execute.c:590
 #, c-format
 msgid "couldn't edit %s: is a terminal"
 msgstr "không thể chỉnh sửa %s: là thiết bị cuối"
 
-#: sed/execute.c:605
+#: sed/execute.c:595
 #, c-format
 msgid "couldn't edit %s: not a regular file"
 msgstr "không thể chỉnh sửa %s: không phải là tập tin thường"
 
-#: sed/execute.c:616
+#: sed/execute.c:606
 #, c-format
 msgid "%s: warning: failed to set default file creation context to %s: %s"
 msgstr "%s: cảnh báo: gặp lỗi khi đặt ngữ cảnh tạo tập tin mặc định thành %s: %s"
 
-#: sed/execute.c:624
+#: sed/execute.c:614
 #, c-format
 msgid "%s: warning: failed to get security context of %s: %s"
 msgstr "%s: cảnh báo: không lấy được ngữ cảnh bảo mật của %s: %s"
 
-#: sed/execute.c:643 sed/utils.c:178
+#: sed/execute.c:633 sed/utils.c:178
 #, c-format
 msgid "couldn't open temporary file %s: %s"
 msgstr "không thể mở tập tin tạm thời %s: %s"
 
-#: sed/execute.c:1158 sed/execute.c:1368
+#: sed/execute.c:1148 sed/execute.c:1358
 msgid "error in subprocess"
 msgstr "gặp lỗi trong tiến trình con"
 
-#: sed/execute.c:1160
+#: sed/execute.c:1150
 msgid "option `e' not supported"
 msgstr "không hỗ trợ tùy chọn “e”"
 
-#: sed/execute.c:1349
+#: sed/execute.c:1339
 msgid "`e' command not supported"
 msgstr "không hỗ trợ lệnh “e”"
 
-#: sed/execute.c:1675
+#: sed/execute.c:1665
 msgid "no input files"
 msgstr "không có tập tin đầu vào"
 
-#: sed/regexp.c:38
+#: sed/regexp.c:39
 msgid "no previous regular expression"
 msgstr "không có biểu thức chính quy nằm trước"
 
-#: sed/regexp.c:142
+#: sed/regexp.c:141
 #, c-format
 msgid "invalid reference \\%d on `s' command's RHS"
 msgstr "tham chiếu không hợp lệ “\\%d” bên phải lệnh “s”"
+
+#: sed/regexp.c:259
+msgid "regex input buffer length larger than INT_MAX"
+msgstr "chiều dài bộ đện đầu vào regex lớn hơn INT_MAX"
 
 #: sed/sed.c:35
 msgid "Jay Fenlason"
@@ -621,11 +598,11 @@ msgstr "Paolo Bonzini"
 #: sed/sed.c:113
 #, c-format
 msgid ""
-"GNU sed home page: <http://www.gnu.org/software/sed/>.\n"
-"General help using GNU software: <http://www.gnu.org/gethelp/>.\n"
+"GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
+"General help using GNU software: <https://www.gnu.org/gethelp/>.\n"
 msgstr ""
-"Trang chủ của sed GNU: <http://www.gnu.org/software/sed/>.\n"
-"Trợ giúp dùng chung cho các phần mềm tại GNU: <http://www.gnu.org/gethelp/>.\n"
+"Trang chủ của sed GNU: <https://www.gnu.org/software/sed/>.\n"
+"Trợ giúp dùng chung cho các phần mềm tại GNU: <https://www.gnu.org/gethelp/>.\n"
 
 #: sed/sed.c:120
 #, c-format
@@ -751,10 +728,10 @@ msgstr ""
 #, c-format
 msgid ""
 "      --sandbox\n"
-"                 operate in sandbox mode.\n"
+"                 operate in sandbox mode (disable e/r/w commands).\n"
 msgstr ""
 "      --sandbox\n"
-"                 thực hiện trong chế độ sandbox.\n"
+"                 thực hiện trong chế độ sandbox (tắt lệnh e/r/w).\n"
 
 #: sed/sed.c:172
 #, c-format
@@ -843,6 +820,21 @@ msgstr "không thể lấy thống kê %s: %s"
 #, c-format
 msgid "cannot rename %s: %s"
 msgstr "không thể đổi tên %s: %s"
+
+#~ msgid "%s: option '--%s' doesn't allow an argument\n"
+#~ msgstr "%s: tùy chọn “--%s” không cho phép đối số\n"
+
+#~ msgid "%s: unrecognized option '--%s'\n"
+#~ msgstr "%s: không nhận ra tùy chọn “--%s”\n"
+
+#~ msgid "%s: option '-W %s' is ambiguous\n"
+#~ msgstr "%s: tùy chọn “-W %s” chưa rõ ràng\n"
+
+#~ msgid "%s: option '-W %s' doesn't allow an argument\n"
+#~ msgstr "%s: tùy chọn “-W %s” không nhận một đối số\n"
+
+#~ msgid "%s: option '-W %s' requires an argument\n"
+#~ msgstr "%s: tùy chọn “-W %s” yêu cầu một đối số\n"
 
 #~ msgid "cannot specify modifiers on empty regexp"
 #~ msgstr "không thể ghi rõ cờ sửa đổi với biểu thức chính quy trống"

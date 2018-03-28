@@ -1,13 +1,14 @@
 # Irish translations for sed
 # Copyright (C) 2003, 2004 Free Software Foundation, Inc.
 # This file is distributed under the same license as the sed package.
-# Kevin Patrick Scannell <kscanne@gmail.com>, 2003, 2004, 2006, 2008, 2017.
+# Kevin Patrick Scannell <kscanne@gmail.com>, 2003, 2004, 2006, 2008, 2017,
+# 2018.
 msgid ""
 msgstr ""
-"Project-Id-Version: sed 4.2.2.177\n"
+"Project-Id-Version: sed 4.4.104\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2016-12-05 15:25-0800\n"
-"PO-Revision-Date: 2017-01-10 11:04-0500\n"
+"POT-Creation-Date: 2018-03-23 14:01-0700\n"
+"PO-Revision-Date: 2018-03-24 11:04-0500\n"
 "Last-Translator: Kevin Scannell <kscanne@gmail.com>\n"
 "Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
 "Language: ga\n"
@@ -17,7 +18,7 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=5; plural=n==1 ? 0 : n==2 ? 1 : (n>2 && n<7) ? 2 :(n>6 && n<11) ? 3 : 4;\n"
 
-#: lib/closeout.c:112
+#: lib/closeout.c:122
 msgid "write error"
 msgstr "earráid scríofa"
 
@@ -26,107 +27,80 @@ msgstr "earráid scríofa"
 msgid "preserving permissions for %s"
 msgstr "ceadanna %s á gcaomhnú"
 
-#: lib/dfa.c:961 lib/dfa.c:964 lib/dfa.c:983 lib/dfa.c:993 lib/dfa.c:1006
-#: lib/dfa.c:1034 lib/dfa.c:1043 lib/dfa.c:1046 lib/dfa.c:1051 lib/dfa.c:1073
-#: lib/dfa.c:1076
+#: lib/dfa.c:958
 msgid "unbalanced ["
 msgstr "[ corr"
 
-#: lib/dfa.c:1019
+#: lib/dfa.c:1079
 msgid "invalid character class"
 msgstr "aicme charachtair neamhbhailí"
 
-#: lib/dfa.c:1142
+#: lib/dfa.c:1205
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "is é [[:space:]] an chomhréir cheart ar aicme charactair, in áit [:space:]"
 
-#: lib/dfa.c:1211
+#: lib/dfa.c:1272
 msgid "unfinished \\ escape"
 msgstr "éálúchán \\ gan críochnú"
 
-#: lib/dfa.c:1372
+#: lib/dfa.c:1433
 msgid "invalid content of \\{\\}"
 msgstr "ábhar neamhbhailí idir \\{\\}"
 
-#: lib/dfa.c:1375
+#: lib/dfa.c:1436
 msgid "regular expression too big"
 msgstr "slonn ionadaíochta rómhór"
 
-#: lib/dfa.c:1789
+#: lib/dfa.c:1850
 msgid "unbalanced ("
 msgstr "( corr"
 
-#: lib/dfa.c:1916
+#: lib/dfa.c:1968
 msgid "no syntax specified"
 msgstr "níor sonraíodh aon chomhréir"
 
-#: lib/dfa.c:1924
+#: lib/dfa.c:1976
 msgid "unbalanced )"
 msgstr ") corr"
 
-#: lib/error.c:191
+#: lib/error.c:195
 msgid "Unknown system error"
 msgstr "Earráid chórais anaithnid"
 
-#: lib/getopt.c:575 lib/getopt.c:604
+#: lib/getopt.c:278
 #, c-format
-msgid "%s: option '%s' is ambiguous; possibilities:"
-msgstr "%s: Tá an rogha '%s' débhríoch; féidearthachtaí:"
+msgid "%s: option '%s%s' is ambiguous\n"
+msgstr "%s: Tá an rogha '%s%s' débhríoch\n"
 
-#: lib/getopt.c:619
+#: lib/getopt.c:284
 #, c-format
-msgid "%s: option '%s' is ambiguous\n"
-msgstr "%s: Tá an rogha '%s' débhríoch\n"
+msgid "%s: option '%s%s' is ambiguous; possibilities:"
+msgstr "%s: Tá an rogha '%s%s' débhríoch; féidearthachtaí:"
 
-#: lib/getopt.c:654 lib/getopt.c:658
+#: lib/getopt.c:319
 #, c-format
-msgid "%s: option '--%s' doesn't allow an argument\n"
-msgstr "%s: ní cheadaítear argóint i ndiaidh na rogha '--%s'\n"
+msgid "%s: unrecognized option '%s%s'\n"
+msgstr "%s: rogha anaithnid '%s%s'\n"
 
-#: lib/getopt.c:667 lib/getopt.c:672
+#: lib/getopt.c:345
 #, c-format
-msgid "%s: option '%c%s' doesn't allow an argument\n"
-msgstr "%s: ní cheadaítear argóint i ndiaidh na rogha '%c%s'\n"
+msgid "%s: option '%s%s' doesn't allow an argument\n"
+msgstr "%s: ní cheadaítear argóint i ndiaidh na rogha '%s%s'\n"
 
-#: lib/getopt.c:715 lib/getopt.c:734
+#: lib/getopt.c:360
 #, c-format
-msgid "%s: option '--%s' requires an argument\n"
-msgstr "%s: tá argóint de dhíth i ndiaidh na rogha '--%s'\n"
+msgid "%s: option '%s%s' requires an argument\n"
+msgstr "%s: tá argóint de dhíth i ndiaidh na rogha '%s%s'\n"
 
-#: lib/getopt.c:772 lib/getopt.c:775
-#, c-format
-msgid "%s: unrecognized option '--%s'\n"
-msgstr "%s: rogha anaithnid '--%s'\n"
-
-#: lib/getopt.c:783 lib/getopt.c:786
-#, c-format
-msgid "%s: unrecognized option '%c%s'\n"
-msgstr "%s: rogha anaithnid '%c%s'\n"
-
-#: lib/getopt.c:835 lib/getopt.c:838
+#: lib/getopt.c:621
 #, c-format
 msgid "%s: invalid option -- '%c'\n"
 msgstr "%s: rogha neamhbhailí -- '%c'\n"
 
-#: lib/getopt.c:891 lib/getopt.c:908 lib/getopt.c:1118 lib/getopt.c:1136
+#: lib/getopt.c:636 lib/getopt.c:682
 #, c-format
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: tá argóint de dhíth i ndiaidh na rogha -- '%c'\n"
-
-#: lib/getopt.c:964 lib/getopt.c:980
-#, c-format
-msgid "%s: option '-W %s' is ambiguous\n"
-msgstr "%s: tá an rogha '-W %s' débhríoch\n"
-
-#: lib/getopt.c:1004 lib/getopt.c:1022
-#, c-format
-msgid "%s: option '-W %s' doesn't allow an argument\n"
-msgstr "%s: ní cheadaítear argóint i ndiaidh na rogha '-W %s'\n"
-
-#: lib/getopt.c:1043 lib/getopt.c:1061
-#, c-format
-msgid "%s: option '-W %s' requires an argument\n"
-msgstr "%s: tá argóint de dhíth i ndiaidh na rogha '-W `%s'\n"
 
 #: lib/obstack.c:338 lib/obstack.c:340 lib/xalloc-die.c:34
 msgid "memory exhausted"
@@ -151,13 +125,13 @@ msgstr "cuimhne ídithe"
 #. for your locale.
 #.
 #. If you don't know what to put here, please see
-#. <http://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
+#. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:352
+#: lib/quotearg.c:362
 msgid "`"
 msgstr "`"
 
-#: lib/quotearg.c:353
+#: lib/quotearg.c:363
 msgid "'"
 msgstr "'"
 
@@ -230,7 +204,7 @@ msgstr "Slonn ionadaíochta rómhór"
 msgid "Unmatched ) or \\)"
 msgstr ") nó \\) corr"
 
-#: lib/regcomp.c:687
+#: lib/regcomp.c:689
 msgid "No previous regular expression"
 msgstr "Níl aon slonn ionadaíochta roimhe seo"
 
@@ -259,13 +233,13 @@ msgstr "©"
 #: lib/version-etc.c:86
 msgid ""
 "\n"
-"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.\n"
+"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\n"
 "This is free software: you are free to change and redistribute it.\n"
 "There is NO WARRANTY, to the extent permitted by law.\n"
 "\n"
 msgstr ""
 "\n"
-"Ceadúnas GPLv3+: GNU GPL leagan 3 nó níos déanaí <http://gnu.org/licenses/gpl.html>.\n"
+"Ceadúnas GPLv3+: GNU GPL leagan 3 nó níos déanaí <https://gnu.org/licenses/gpl.html>.\n"
 "Is saorbhogearra é seo: ceadaítear duit é a athrú agus a athdháileadh.\n"
 "Níl baránta AR BITH ann, an oiread atá ceadaithe de réir dlí.\n"
 "\n"
@@ -403,12 +377,12 @@ msgstr "Leathanach baile %s: <%s>\n"
 
 #: lib/version-etc.c:253
 #, c-format
-msgid "%s home page: <http://www.gnu.org/software/%s/>\n"
-msgstr "Leathanach baile %s: <http://www.gnu.org/software/%s/>\n"
+msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
+msgstr "Leathanach baile %s: <https://www.gnu.org/software/%s/>\n"
 
 #: lib/version-etc.c:256
-msgid "General help using GNU software: <http://www.gnu.org/gethelp/>\n"
-msgstr "Cabhair ghinearálta le bogearraí GNU: <http://www.gnu.org/gethelp/>\n"
+msgid "General help using GNU software: <https://www.gnu.org/gethelp/>\n"
+msgstr "Cabhair ghinearálta le bogearraí GNU: <https://www.gnu.org/gethelp/>\n"
 
 #: sed/compile.c:146
 msgid "multiple `!'s"
@@ -533,72 +507,76 @@ msgstr "%s: comhad %s líne %lu: %s\n"
 msgid "%s: -e expression #%lu, char %lu: %s\n"
 msgstr "%s: -e slonn #%lu, char %lu: %s\n"
 
-#: sed/compile.c:1639
+#: sed/compile.c:1644
 #, c-format
 msgid "can't find label for jump to `%s'"
 msgstr "níl aon fháil ar an lipéad `%s' don léim"
 
-#: sed/execute.c:264 sed/execute.c:281
+#: sed/execute.c:254 sed/execute.c:271
 #, c-format
 msgid "case conversion produced an invalid character"
 msgstr "tháinig carachtar neamhbhailí ó thiontú cáis"
 
-#: sed/execute.c:575
+#: sed/execute.c:565
 #, c-format
 msgid "%s: can't read %s: %s\n"
 msgstr "%s: ní féidir %s a léamh: %s\n"
 
 # Irish is nice this way, no initial mutation on 'rud'! -- KPS
 # Include all three b/c I'm using template version of "Plural-Forms"
-#: sed/execute.c:600
+#: sed/execute.c:590
 #, c-format
 msgid "couldn't edit %s: is a terminal"
 msgstr "níorbh fhéidir %s a chur in eagar; is teirminéal é"
 
-#: sed/execute.c:605
+#: sed/execute.c:595
 #, c-format
 msgid "couldn't edit %s: not a regular file"
 msgstr "níorbh fhéidir %s a chur in eagar: ní gnáthchomhad é"
 
-#: sed/execute.c:616
+#: sed/execute.c:606
 #, c-format
 msgid "%s: warning: failed to set default file creation context to %s: %s"
 msgstr "%s: rabhadh: níorbh fhéidir an comhthéacs réamhshocraithe cruthaithe comhad a shocrú mar %s: %s"
 
-#: sed/execute.c:624
+#: sed/execute.c:614
 #, c-format
 msgid "%s: warning: failed to get security context of %s: %s"
 msgstr "%s: rabhadh: níorbh fhéidir comhthéacs slándála de %s a fháil: %s"
 
-#: sed/execute.c:643 sed/utils.c:178
+#: sed/execute.c:633 sed/utils.c:178
 #, c-format
 msgid "couldn't open temporary file %s: %s"
 msgstr "níorbh fhéidir an comhad sealadach %s a oscailt: %s"
 
-#: sed/execute.c:1158 sed/execute.c:1368
+#: sed/execute.c:1148 sed/execute.c:1358
 msgid "error in subprocess"
 msgstr "earráid i bhfo-phróiseas"
 
-#: sed/execute.c:1160
+#: sed/execute.c:1150
 msgid "option `e' not supported"
 msgstr "níl an rogha `e' ar fáil"
 
-#: sed/execute.c:1349
+#: sed/execute.c:1339
 msgid "`e' command not supported"
 msgstr "níl an t-ordú `e' ar fáil"
 
-#: sed/execute.c:1675
+#: sed/execute.c:1665
 msgid "no input files"
 msgstr "gan inchomhad"
 
-#: sed/regexp.c:38
+#: sed/regexp.c:39
 msgid "no previous regular expression"
 msgstr "níl aon slonn ionadaíochta roimhe seo"
 
-#: sed/regexp.c:142
+#: sed/regexp.c:141
 #, c-format
 msgid "invalid reference \\%d on `s' command's RHS"
 msgstr "tagairt neamhbhailí \\%d ar dheis ordú `s'"
+
+#: sed/regexp.c:259
+msgid "regex input buffer length larger than INT_MAX"
+msgstr "fad an mhaoláin ionchurtha níos mó ná INT_MAX"
 
 #: sed/sed.c:35
 msgid "Jay Fenlason"
@@ -619,11 +597,11 @@ msgstr "Paolo Bonzini"
 #: sed/sed.c:113
 #, c-format
 msgid ""
-"GNU sed home page: <http://www.gnu.org/software/sed/>.\n"
-"General help using GNU software: <http://www.gnu.org/gethelp/>.\n"
+"GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
+"General help using GNU software: <https://www.gnu.org/gethelp/>.\n"
 msgstr ""
-"Leathanach baile GNU sed: <http://www.gnu.org/software/sed/>.\n"
-"Cabhair ghinearálta le bogearraí GNU: <http://www.gnu.org/gethelp/>.\n"
+"Leathanach baile GNU sed: <https://www.gnu.org/software/sed/>.\n"
+"Cabhair ghinearálta le bogearraí GNU: <https://www.gnu.org/gethelp/>.\n"
 
 #: sed/sed.c:120
 #, c-format
@@ -747,10 +725,10 @@ msgstr ""
 #, c-format
 msgid ""
 "      --sandbox\n"
-"                 operate in sandbox mode.\n"
+"                 operate in sandbox mode (disable e/r/w commands).\n"
 msgstr ""
 "      --sandbox\n"
-"                 oibríonn sed i mbosca gainimh.\n"
+"                 úsáid sed i mbosca gainimh (díchumasaigh orduithe e/r/w).\n"
 
 #: sed/sed.c:172
 #, c-format
@@ -843,6 +821,21 @@ msgstr "ní féidir %s a 'stat': %s"
 #, c-format
 msgid "cannot rename %s: %s"
 msgstr "ní féidir %s a athainmniú: %s"
+
+#~ msgid "%s: option '--%s' doesn't allow an argument\n"
+#~ msgstr "%s: ní cheadaítear argóint i ndiaidh na rogha '--%s'\n"
+
+#~ msgid "%s: unrecognized option '--%s'\n"
+#~ msgstr "%s: rogha anaithnid '--%s'\n"
+
+#~ msgid "%s: option '-W %s' is ambiguous\n"
+#~ msgstr "%s: tá an rogha '-W %s' débhríoch\n"
+
+#~ msgid "%s: option '-W %s' doesn't allow an argument\n"
+#~ msgstr "%s: ní cheadaítear argóint i ndiaidh na rogha '-W %s'\n"
+
+#~ msgid "%s: option '-W %s' requires an argument\n"
+#~ msgstr "%s: tá argóint de dhíth i ndiaidh na rogha '-W `%s'\n"
 
 #~ msgid "cannot specify modifiers on empty regexp"
 #~ msgstr "ní féidir mionathraitheoirí a shonrú le slonn bán"
