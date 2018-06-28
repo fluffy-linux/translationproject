@@ -1,41 +1,41 @@
 # Brazilian Portuguese translation for gdbm.
-# Copyright (C) 2016 Free Software Foundation, Inc.
+# Copyright (C) 2018 Free Software Foundation, Inc.
 # This file is distributed under the same license as the gdbm package.
-# Rafael Fontenelle <rafaelff@gnome.org>, 2013, 2016.
+# Rafael Fontenelle <rafaelff@gnome.org>, 2013, 2016, 2018.
 msgid ""
 msgstr ""
-"Project-Id-Version: gdbm 1.12.90\n"
+"Project-Id-Version: gdbm 1.15\n"
 "Report-Msgid-Bugs-To: bug-gdbm@gnu.org\n"
-"POT-Creation-Date: 2016-08-08 15:45+0300\n"
-"PO-Revision-Date: 2016-08-09 13:55-0200\n"
+"POT-Creation-Date: 2018-06-15 23:14+0300\n"
+"PO-Revision-Date: 2018-06-22 11:41-0200\n"
 "Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
 "Language-Team: Brazilian Portuguese <ldpbr-translation@lists.sourceforge.net>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Virtaal 0.7.1\n"
+"X-Generator: Virtaal 1.0.0-beta1\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
 
-#: src/bucket.c:67 src/bucket.c:205
+#: src/bucket.c:90 src/bucket.c:249
 msgid "couldn't init cache"
 msgstr "não foi possível inicializar o cache"
 
-#: src/bucket.c:104 src/bucket.c:399 src/falloc.c:197 src/falloc.c:315
-#: src/findkey.c:74 src/gdbmstore.c:159 src/update.c:38 src/update.c:104
+#: src/bucket.c:119 src/bucket.c:442 src/falloc.c:199 src/falloc.c:328
+#: src/findkey.c:112 src/gdbmstore.c:169 src/update.c:37 src/update.c:101
 msgid "lseek error"
 msgstr "erro no lseek"
 
-#: src/bucket.c:255
+#: src/bucket.c:299
 msgid "directory overflow"
 msgstr "estouro de diretório"
 
-#: src/bucket.c:267 src/falloc.c:285 src/findkey.c:63
+#: src/bucket.c:310 src/falloc.c:299 src/findkey.c:85 src/findkey.c:101
 msgid "malloc error"
 msgstr "erro no malloc"
 
-#: src/falloc.c:187
+#: src/falloc.c:189
 msgid "malloc failed"
 msgstr "falha no malloc"
 
@@ -139,12 +139,12 @@ msgstr "nome de grupo inválido: %s"
 msgid "no such UID: %lu"
 msgstr "UID inexistente: %lu"
 
-#: src/gdbm_load.c:267 src/gdbmtool.c:103 src/gdbmtool.c:1015
+#: src/gdbm_load.c:267 src/gdbmtool.c:115 src/gdbmtool.c:1043
 #, c-format
 msgid "gdbm_setopt failed: %s"
 msgstr "gdbm_setopt falhou: %s"
 
-#: src/gdbm_load.c:281 src/gdbm_load.c:299 src/gdbmtool.c:998
+#: src/gdbm_load.c:281 src/gdbm_load.c:299 src/gdbmtool.c:1026
 #, c-format
 msgid "error restoring metadata: %s (%s)"
 msgstr "erro ao restaurar metadados: %s (%s)"
@@ -158,133 +158,154 @@ msgstr "não foi possível carregar de %s"
 msgid "gdbm_setopt failed"
 msgstr "gdbm_setopt falhou"
 
-#: src/gdbmerrno.c:96
+#: src/gdbmerrno.c:103
 msgid "No error"
 msgstr "Nenhum erro"
 
-#: src/gdbmerrno.c:97
+#: src/gdbmerrno.c:104
 msgid "Malloc error"
 msgstr "Erro no malloc"
 
-#: src/gdbmerrno.c:98
+#: src/gdbmerrno.c:105
 msgid "Block size error"
 msgstr "Erro no tamanho do bloco"
 
-#: src/gdbmerrno.c:99
+#: src/gdbmerrno.c:106
 msgid "File open error"
 msgstr "Erro ao abrir arquivo"
 
-#: src/gdbmerrno.c:100
+#: src/gdbmerrno.c:107
 msgid "File write error"
 msgstr "Erro ao gravar arquivo"
 
-#: src/gdbmerrno.c:101
+#: src/gdbmerrno.c:108
 msgid "File seek error"
 msgstr "Erro ao buscar arquivo"
 
-#: src/gdbmerrno.c:102
+#: src/gdbmerrno.c:109
 msgid "File read error"
 msgstr "Erro ao ler arquivo"
 
-#: src/gdbmerrno.c:103
+#: src/gdbmerrno.c:110
 msgid "Bad magic number"
 msgstr "Número mágico inválido"
 
-#: src/gdbmerrno.c:104
+#: src/gdbmerrno.c:111
 msgid "Empty database"
 msgstr "Banco de dados vazio"
 
-#: src/gdbmerrno.c:105
+#: src/gdbmerrno.c:112
 msgid "Can't be reader"
 msgstr "Não foi possível ser leitor"
 
-#: src/gdbmerrno.c:106
+#: src/gdbmerrno.c:113
 msgid "Can't be writer"
 msgstr "Não foi possível ser gravador"
 
-#: src/gdbmerrno.c:107
+#: src/gdbmerrno.c:114
 msgid "Reader can't delete"
 msgstr "Leitor não pode excluir"
 
-#: src/gdbmerrno.c:108
+#: src/gdbmerrno.c:115
 msgid "Reader can't store"
 msgstr "Leitor não pode armazenar"
 
-#: src/gdbmerrno.c:109
+#: src/gdbmerrno.c:116
 msgid "Reader can't reorganize"
 msgstr "Leitor não pode reorganizar"
 
-#: src/gdbmerrno.c:110
+#: src/gdbmerrno.c:117
 msgid "Should not happen: unused error code"
 msgstr "Não deveria acontecer: código de erro não usado"
 
-#: src/gdbmerrno.c:111 src/gdbmtool.c:441
+#: src/gdbmerrno.c:118 src/gdbmtool.c:448
 msgid "Item not found"
 msgstr "Item não localizado"
 
-#: src/gdbmerrno.c:112
+#: src/gdbmerrno.c:119
 msgid "Reorganize failed"
 msgstr "Reorganização falhou"
 
-#: src/gdbmerrno.c:113
+#: src/gdbmerrno.c:120
 msgid "Cannot replace"
 msgstr "Não foi possível substituir"
 
-#: src/gdbmerrno.c:114
+#: src/gdbmerrno.c:121
 msgid "Illegal data"
 msgstr "Dados ilegais"
 
-#: src/gdbmerrno.c:115
+#: src/gdbmerrno.c:122
 msgid "Option already set"
 msgstr "Opção já definida"
 
-#: src/gdbmerrno.c:116
+#: src/gdbmerrno.c:123
 msgid "Illegal option"
 msgstr "Opção ilegal"
 
-#: src/gdbmerrno.c:117
+#: src/gdbmerrno.c:124
 msgid "Byte-swapped file"
 msgstr "Arquivo com bytes trocados"
 
-#: src/gdbmerrno.c:118
-msgid "Wrong file offset"
-msgstr "Posição de arquivo incorreta"
+#: src/gdbmerrno.c:125
+msgid "File header assumes wrong off_t size"
+msgstr "O cabeçalho do arquivo assume o tamanho de off_t errado"
 
-#: src/gdbmerrno.c:119
+#: src/gdbmerrno.c:126
 msgid "Bad file flags"
 msgstr "Opções de arquivo incorretas"
 
-#: src/gdbmerrno.c:120
+#: src/gdbmerrno.c:127
 msgid "Cannot stat file"
 msgstr "Não foi possível obter estado do arquivo"
 
-#: src/gdbmerrno.c:121
+#: src/gdbmerrno.c:128
 msgid "Unexpected end of file"
 msgstr "Fim de arquivo inesperado"
 
-#: src/gdbmerrno.c:122
+#: src/gdbmerrno.c:129
 msgid "Database name not given"
 msgstr "Nome do banco de dados não fornecido"
 
-#: src/gdbmerrno.c:123
+#: src/gdbmerrno.c:130
 msgid "Failed to restore file owner"
 msgstr "Falha ao restaurar o dono do arquivo"
 
-#: src/gdbmerrno.c:124
+#: src/gdbmerrno.c:131
 msgid "Failed to restore file mode"
 msgstr "Falha ao restaurar o modo do arquivo"
 
-#: src/gdbmerrno.c:125
+#: src/gdbmerrno.c:132
 msgid "Database needs recovery"
 msgstr "Banco de dados precisa de recuperação"
 
-#: src/gdbmerrno.c:126
+#: src/gdbmerrno.c:133
 msgid "Failed to create backup copy"
 msgstr "Falha ao criar uma cópia de segurança"
 
-#: src/gdbmerrno.c:127
+#: src/gdbmerrno.c:134
 msgid "Bucket directory overflow"
 msgstr "Estouro do diretório do bucket"
+
+#: src/gdbmerrno.c:135
+msgid "Malformed bucket header"
+msgstr "Cabeçalho de bucket malformado"
+
+#: src/gdbmerrno.c:136
+msgid "Malformed database file header"
+msgstr "Cabeçalho de arquivo de banco de dados malformado"
+
+#: src/gdbmerrno.c:137
+msgid "Malformed avail_block"
+msgstr "avail_block malformado"
+
+#: src/gdbmerrno.c:138
+msgid "Malformed hash table"
+msgstr "Tabela de hash malformada"
+
+# resultado do comando: bucket
+#: src/gdbmerrno.c:139
+msgid "Invalid directory entry"
+msgstr "Entrada de diretório inválida"
 
 #: src/parseopt.c:49
 msgid "give this help list"
@@ -298,7 +319,7 @@ msgstr "mostra a versão do programa"
 msgid "give a short usage message"
 msgstr "mostra uma curta mensagem sobre o uso"
 
-#: src/parseopt.c:348 src/parseopt.c:432
+#: src/parseopt.c:348 src/parseopt.c:431
 msgid "Usage:"
 msgstr "Uso:"
 
@@ -306,7 +327,7 @@ msgstr "Uso:"
 msgid "OPTION"
 msgstr "OPÇÃO"
 
-#: src/parseopt.c:365
+#: src/parseopt.c:364
 msgid "Mandatory or optional arguments to long options are also mandatory or optional for any corresponding short options."
 msgstr "Argumentos obrigatórios e opcionais para opções longas também são obrigatórios ou opcionais para qualquer opções curtas correspondentes."
 
@@ -314,12 +335,12 @@ msgstr "Argumentos obrigatórios e opcionais para opções longas também são o
 #. for this package.  Please add _another line_ saying
 #. "Report translation bugs to <...>\n" with the address for translation
 #. bugs (typically your translation team's web or email address).
-#: src/parseopt.c:376
+#: src/parseopt.c:375
 #, c-format
 msgid "Report bugs to %s.\n"
 msgstr "Relate erros para %s.\n"
 
-#: src/parseopt.c:379
+#: src/parseopt.c:378
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "Site do %s: <%s>\n"
@@ -327,27 +348,27 @@ msgstr "Site do %s: <%s>\n"
 #. TRANSLATORS: Translate "(C)" to the copyright symbol
 #. (C-in-a-circle), if this symbol is available in the user's
 #. locale.  Otherwise, do not translate "(C)"; leave it as-is.
-#: src/parseopt.c:542
+#: src/parseopt.c:541
 msgid "(C)"
 msgstr "(C)"
 
-#: src/gdbmtool.c:84
+#: src/gdbmtool.c:96
 #, c-format
 msgid "database %s already exists; overwrite"
 msgstr "o banco de dados %s já existe; sobrescrever"
 
-#: src/gdbmtool.c:96
+#: src/gdbmtool.c:108
 #, c-format
 msgid "cannot open database %s: %s"
 msgstr "não foi possível abrir o banco de dados %s: %s"
 
-#: src/gdbmtool.c:120
+#: src/gdbmtool.c:132
 #, c-format
 msgid "warning: using default database file %s"
 msgstr "aviso: usando arquivo de banco de dados padrão %s"
 
 # resultado do comando: bucket
-#: src/gdbmtool.c:162
+#: src/gdbmtool.c:181
 #, c-format
 msgid ""
 "bits = %d\n"
@@ -359,13 +380,13 @@ msgstr ""
 "Tabela de hash:\n"
 
 # resultado do comando: bucket
-#: src/gdbmtool.c:165
+#: src/gdbmtool.c:184
 #, c-format
 msgid "    #    hash value     key size    data size     data adr home  key start\n"
 msgstr "    #    valor hash   tam. chave   tam. dados  endr. dados home  início chave\n"
 
 # resultado do comando: bucket
-#: src/gdbmtool.c:183
+#: src/gdbmtool.c:202
 #, c-format
 msgid ""
 "\n"
@@ -374,13 +395,13 @@ msgstr ""
 "\n"
 "Quantidade disponível = %1d\n"
 
-#: src/gdbmtool.c:184
+#: src/gdbmtool.c:203
 #, c-format
 msgid "Address           size\n"
 msgstr "Endereço          tamanho\n"
 
 # resultado do comando: avail
-#: src/gdbmtool.c:247
+#: src/gdbmtool.c:275
 #, c-format
 msgid ""
 "\n"
@@ -393,7 +414,7 @@ msgstr ""
 "tam.  = %d\n"
 "qtde  = %d\n"
 
-#: src/gdbmtool.c:281
+#: src/gdbmtool.c:301
 #, c-format
 msgid ""
 "\n"
@@ -406,126 +427,140 @@ msgstr ""
 "tam.  = %d\n"
 "qtde  = %d\n"
 
+#: src/gdbmtool.c:306
+msgid "invalid avail_block"
+msgstr "avail_block inválido"
+
 # resultado do comando: cache
-#: src/gdbmtool.c:302
+#: src/gdbmtool.c:321
 #, c-format
 msgid ""
 "Bucket Cache (size %zu):\n"
-"  Index:  Address  Changed  Data_Hash \n"
+"  Index:         Address  Changed  Data_Hash \n"
 msgstr ""
 "Cache do bucket (tamanho %zu):\n"
-" Índice: Endereço Alterado Hash_dados \n"
+" Índice:         Endereço Alterado Hash_dados \n"
 
 # resultado do comando: cache
-#: src/gdbmtool.c:310
+#: src/gdbmtool.c:329
 msgid "True"
 msgstr "Verdadeiro"
 
 # resultado do comando: cache
-#: src/gdbmtool.c:310
+#: src/gdbmtool.c:329
 msgid "False"
 msgstr "Falso"
 
 # resultado do comando: cache
-#: src/gdbmtool.c:315
+#: src/gdbmtool.c:334
 #, c-format
 msgid "Bucket cache has not been initialized.\n"
 msgstr "Cache de bucket não foi inicializado.\n"
 
-#: src/gdbmtool.c:380
+#: src/gdbmtool.c:392
 msgid "nothing to close"
 msgstr "nada para fechar"
 
-#: src/gdbmtool.c:424
+#: src/gdbmtool.c:431
 msgid "count buffer overflow"
 msgstr "estouro do buffer de quantidade"
 
-#: src/gdbmtool.c:427
+#: src/gdbmtool.c:434
 #, c-format
 msgid "There is %s item in the database.\n"
 msgid_plural "There are %s items in the database.\n"
 msgstr[0] "Há %s item no banco de dados.\n"
 msgstr[1] "Há %s itens no banco de dados.\n"
 
-#: src/gdbmtool.c:443
+#: src/gdbmtool.c:450
 #, c-format
 msgid "Can't delete: %s"
 msgstr "Não foi possível excluir: %s"
 
-#: src/gdbmtool.c:459 src/gdbmtool.c:526
+#: src/gdbmtool.c:466 src/gdbmtool.c:533
 msgid "No such item found."
 msgstr "Item não encontrado."
 
-#: src/gdbmtool.c:461
+#: src/gdbmtool.c:468
 #, c-format
 msgid "Can't fetch data: %s"
 msgstr "Não foi possível obter os dados: %s"
 
-#: src/gdbmtool.c:471
-msgid "Item not inserted."
-msgstr "Item não inserido."
+#: src/gdbmtool.c:478
+#, c-format
+msgid "Item not inserted: %s."
+msgstr "Item não inserido: %s."
 
-#: src/gdbmtool.c:494
+#: src/gdbmtool.c:501
 #, c-format
 msgid "No such item found.\n"
 msgstr "Item não encontrado.\n"
 
-#: src/gdbmtool.c:496 src/gdbmtool.c:531
+#: src/gdbmtool.c:503 src/gdbmtool.c:538
 #, c-format
 msgid "Can't find key: %s"
 msgstr "Não foi possível localizar a chave: %s"
 
-#: src/gdbmtool.c:539
+#: src/gdbmtool.c:546
 msgid "Reorganization failed."
 msgstr "Reorganização falhou."
 
-#: src/gdbmtool.c:541
-#, c-format
+#: src/gdbmtool.c:548
 msgid "Reorganization succeeded."
 msgstr "Reorganização obteve sucesso."
 
-#: src/gdbmtool.c:583 src/gdbmtool.c:593 src/gdbmtool.c:603 src/gdbmtool.c:697
-#: src/gdbmtool.c:706
+#: src/gdbmtool.c:595 src/gdbmtool.c:605 src/gdbmtool.c:615 src/gdbmtool.c:722
+#: src/gdbmtool.c:731
 #, c-format
 msgid "not a number (stopped near %s)\n"
 msgstr "não é um número (parou próximo a %s)\n"
 
-#: src/gdbmtool.c:610 src/gdbmtool.c:938 src/gdbmtool.c:970
+#: src/gdbmtool.c:622 src/gdbmtool.c:966 src/gdbmtool.c:998
 #, c-format
 msgid "unrecognized argument: %s"
 msgstr "argumento desconhecido: %s"
 
-#: src/gdbmtool.c:619
+#: src/gdbmtool.c:631
 #, c-format
 msgid "Recovery succeeded.\n"
 msgstr "Recuperação obteve sucesso.\n"
 
-#: src/gdbmtool.c:623
+#: src/gdbmtool.c:635
+#, c-format
+msgid "Keys recovered: %lu, failed: %lu, duplicate: %lu\n"
+msgstr "Chave recuperada: %lu, falha: %lu, duplicada(s): %lu\n"
+
+#: src/gdbmtool.c:640
+#, c-format
+msgid "Buckets recovered: %lu, failed: %lu\n"
+msgstr "Buckets recuperados: %lu, falha: %lu\n"
+
+#: src/gdbmtool.c:648
 #, c-format
 msgid "Original database preserved in file %s"
 msgstr "Banco de dados original preservado no arquivo %s"
 
-#: src/gdbmtool.c:631
+#: src/gdbmtool.c:656
 #, c-format
 msgid "Recovery failed: %s"
 msgstr "Recuperação falhou: %s"
 
-#: src/gdbmtool.c:675
+#: src/gdbmtool.c:700
 #, c-format
 msgid "no current bucket\n"
 msgstr "nenhum bucket atual\n"
 
-#: src/gdbmtool.c:679
+#: src/gdbmtool.c:704
 #, c-format
 msgid "Bucket #%s"
 msgstr "Bucket #%s"
 
-#: src/gdbmtool.c:682
+#: src/gdbmtool.c:707
 msgid "Current bucket"
 msgstr "Bucket atual"
 
 # resultado do comando: bucket
-#: src/gdbmtool.c:683
+#: src/gdbmtool.c:708
 #, c-format
 msgid ""
 "\n"
@@ -535,21 +570,21 @@ msgstr ""
 " registro do diretório atual = %d.\n"
 
 # resultado do comando: bucket
-#: src/gdbmtool.c:685
+#: src/gdbmtool.c:710
 #, c-format
 msgid " current bucket address  = %lu.\n"
 msgstr " endereço do bucket atual  = %lu.\n"
 
-#: src/gdbmtool.c:728
+#: src/gdbmtool.c:753
 msgid "Not a bucket."
 msgstr "Não é um bucket."
 
-#: src/gdbmtool.c:771
+#: src/gdbmtool.c:800
 #, c-format
 msgid "Hash table directory.\n"
 msgstr "Diretório de tabela de hash.\n"
 
-#: src/gdbmtool.c:772
+#: src/gdbmtool.c:801
 #, c-format
 msgid ""
 "  Size =  %d.  Bits = %d,  Buckets = %zu.\n"
@@ -558,7 +593,7 @@ msgstr ""
 "  Tamanho = %d. Bits = %d, Buckets = %zu.\n"
 "\n"
 
-#: src/gdbmtool.c:797
+#: src/gdbmtool.c:826
 #, c-format
 msgid ""
 "\n"
@@ -569,372 +604,381 @@ msgstr ""
 "Cabeçalho de arquivo: \n"
 "\n"
 
-#: src/gdbmtool.c:798
+#: src/gdbmtool.c:827
 #, c-format
 msgid "  table        = %lu\n"
 msgstr "  tabela       = %lu\n"
 
-#: src/gdbmtool.c:800
+#: src/gdbmtool.c:829
 #, c-format
 msgid "  table size   = %d\n"
 msgstr "  tam. tabela  = %d\n"
 
-#: src/gdbmtool.c:801
+#: src/gdbmtool.c:830
 #, c-format
 msgid "  table bits   = %d\n"
 msgstr "  bits tabela  = %d\n"
 
-#: src/gdbmtool.c:802
+#: src/gdbmtool.c:831
 #, c-format
 msgid "  block size   = %d\n"
 msgstr "  tam. bloco   = %d\n"
 
-#: src/gdbmtool.c:803
+#: src/gdbmtool.c:832
 #, c-format
 msgid "  bucket elems = %d\n"
 msgstr "  elems bucket = %d\n"
 
-#: src/gdbmtool.c:804
+#: src/gdbmtool.c:833
 #, c-format
 msgid "  bucket size  = %d\n"
 msgstr "  tam. bucket  = %d\n"
 
-#: src/gdbmtool.c:805
+#: src/gdbmtool.c:834
 #, c-format
 msgid "  header magic = %x\n"
 msgstr "  mágica cabeç = %x\n"
 
-#: src/gdbmtool.c:806
+#: src/gdbmtool.c:835
 #, c-format
 msgid "  next block   = %lu\n"
 msgstr "  bloco segui. = %lu\n"
 
-#: src/gdbmtool.c:808
+#: src/gdbmtool.c:837
 #, c-format
 msgid "  avail size   = %d\n"
 msgstr "  tam. dispo.  = %d\n"
 
-#: src/gdbmtool.c:809
+#: src/gdbmtool.c:838
 #, c-format
 msgid "  avail count  = %d\n"
 msgstr "  quant. dispo = %d\n"
 
-#: src/gdbmtool.c:810
+#: src/gdbmtool.c:839
 #, c-format
 msgid "  avail nx blk = %lu\n"
 msgstr "  bloco nx disp= %lu\n"
 
-#: src/gdbmtool.c:823
+#: src/gdbmtool.c:852
 #, c-format
 msgid "hash value = %x, bucket #%u, slot %u"
 msgstr "valor hash = %x, bucket #%u, slot %u"
 
-#: src/gdbmtool.c:829
+#: src/gdbmtool.c:858
 #, c-format
 msgid "hash value = %x"
 msgstr "valor hash = %x"
 
-#: src/gdbmtool.c:893
-msgid "cannot fetch data; the key was:"
-msgstr "não foi possível obter dados; a chave era:"
+#: src/gdbmtool.c:922
+#, c-format
+msgid "%s; the key was:"
+msgstr "%s; a chave era:"
 
-#: src/gdbmtool.c:947
+#: src/gdbmtool.c:975
 #, c-format
 msgid "error dumping database: %s"
 msgstr "erro ao despejar o banco de dados: %s"
 
-#: src/gdbmtool.c:1007
+#: src/gdbmtool.c:1035
 #, c-format
 msgid "cannot load from %s: %s"
 msgstr "não foi possível carregar de %s: %s"
 
-#: src/gdbmtool.c:1023
+#: src/gdbmtool.c:1051
 #, c-format
 msgid "Database file: %s\n"
 msgstr "Arquivo de banco de dados: %s\n"
 
-#: src/gdbmtool.c:1025
+#: src/gdbmtool.c:1053
 msgid "No database name"
 msgstr "Nenhum nome de banco de dados"
 
-#: src/gdbmtool.c:1027
+#: src/gdbmtool.c:1055
 msgid "Database is open"
 msgstr "Banco de dados está aberto"
 
-#: src/gdbmtool.c:1029
+#: src/gdbmtool.c:1057
 msgid "Database is not open"
 msgstr "Banco de dados não está aberto"
 
-#: src/gdbmtool.c:1083
+#: src/gdbmtool.c:1111
 #, c-format
 msgid "unknown debug flag: %s"
 msgstr "opção de depuração desconhecido: %s"
 
-#: src/gdbmtool.c:1086
+#: src/gdbmtool.c:1114
 #, c-format
 msgid "invalid type of argument %d"
 msgstr "tipo de argumento inválido %d"
 
-#: src/gdbmtool.c:1091
+#: src/gdbmtool.c:1119
 #, c-format
 msgid "Debug flags:"
 msgstr "Opções de depuração:"
 
-#: src/gdbmtool.c:1097
+#: src/gdbmtool.c:1125
 msgid "none"
 msgstr "nenhum"
 
-#: src/gdbmtool.c:1101
+#: src/gdbmtool.c:1129
 msgid "compiled without debug support"
 msgstr "compilado sem suporte a depuração"
 
-#: src/gdbmtool.c:1155
+#: src/gdbmtool.c:1184
 msgid "count (number of entries)"
 msgstr "quantidade (número de entradas)"
 
-#: src/gdbmtool.c:1158 src/gdbmtool.c:1173 src/gdbmtool.c:1201
-#: src/gdbmtool.c:1263
+#: src/gdbmtool.c:1187 src/gdbmtool.c:1202 src/gdbmtool.c:1230
+#: src/gdbmtool.c:1293
 msgid "KEY"
 msgstr "CHAVE"
 
-#: src/gdbmtool.c:1161
+#: src/gdbmtool.c:1190
 msgid "delete a record"
 msgstr "exclui um registro"
 
-#: src/gdbmtool.c:1164 src/gdbmtool.c:1179 src/gdbmtool.c:1498
+#: src/gdbmtool.c:1193 src/gdbmtool.c:1208 src/gdbmtool.c:1532
 msgid "FILE"
 msgstr "ARQUIVO"
 
-#: src/gdbmtool.c:1170
+#: src/gdbmtool.c:1199
 msgid "export"
 msgstr "exporta"
 
-#: src/gdbmtool.c:1176
+#: src/gdbmtool.c:1205
 msgid "fetch record"
 msgstr "obtém registro"
 
-#: src/gdbmtool.c:1185
+#: src/gdbmtool.c:1214
 msgid "import"
 msgstr "importa"
 
-#: src/gdbmtool.c:1191
+#: src/gdbmtool.c:1220
 msgid "list"
 msgstr "lista"
 
-#: src/gdbmtool.c:1194
+#: src/gdbmtool.c:1223
 msgid "[KEY]"
 msgstr "[CHAVE]"
 
-#: src/gdbmtool.c:1198
+#: src/gdbmtool.c:1227
 msgid "nextkey"
 msgstr "próxima-chave"
 
-#: src/gdbmtool.c:1202
+#: src/gdbmtool.c:1231
 msgid "DATA"
 msgstr "DADOS"
 
-#: src/gdbmtool.c:1206
+#: src/gdbmtool.c:1235
 msgid "store"
 msgstr "armazena"
 
-#: src/gdbmtool.c:1212
+#: src/gdbmtool.c:1241
 msgid "firstkey"
 msgstr "primeira-chave"
 
-#: src/gdbmtool.c:1218
+#: src/gdbmtool.c:1247
 msgid "reorganize"
 msgstr "reorganiza"
 
-#: src/gdbmtool.c:1229
+#: src/gdbmtool.c:1259
 msgid "recover the database"
 msgstr "recupera o banco de dados"
 
-#: src/gdbmtool.c:1235
+#: src/gdbmtool.c:1265
 msgid "print avail list"
 msgstr "mostra lista disponível"
 
-#: src/gdbmtool.c:1238
+#: src/gdbmtool.c:1268
 msgid "NUMBER"
 msgstr "NÚMERO"
 
-#: src/gdbmtool.c:1242
+#: src/gdbmtool.c:1272
 msgid "print a bucket"
 msgstr "mostra um bucket"
 
-#: src/gdbmtool.c:1248
+#: src/gdbmtool.c:1278
 msgid "print current bucket"
 msgstr "mostra bucket atual"
 
-#: src/gdbmtool.c:1254
+#: src/gdbmtool.c:1284
 msgid "print hash directory"
 msgstr "mostra diretório hash"
 
-#: src/gdbmtool.c:1260
+#: src/gdbmtool.c:1290
 msgid "print database file header"
 msgstr "mostra cabeçalho de arquivo de banco de dados"
 
-#: src/gdbmtool.c:1267
+#: src/gdbmtool.c:1297
 msgid "hash value of key"
 msgstr "valor de hash da chave"
 
-#: src/gdbmtool.c:1273
+#: src/gdbmtool.c:1303
 msgid "print the bucket cache"
 msgstr "mostra o cache de bucket"
 
-#: src/gdbmtool.c:1279
+#: src/gdbmtool.c:1309
 msgid "print current program status"
 msgstr "mostra o estado atual do programa"
 
-#: src/gdbmtool.c:1285
+#: src/gdbmtool.c:1315
 msgid "print version of gdbm"
 msgstr "mostra a versão do gdbm"
 
-#: src/gdbmtool.c:1291
+#: src/gdbmtool.c:1321
 msgid "print this help list"
 msgstr "mostra esta lista de ajuda"
 
-#: src/gdbmtool.c:1297
+#: src/gdbmtool.c:1327
 msgid "quit the program"
 msgstr "sai do programa"
 
-#: src/gdbmtool.c:1303
+#: src/gdbmtool.c:1333
 msgid "set or list variables"
 msgstr "define ou lista variáveis"
 
-#: src/gdbmtool.c:1309
+#: src/gdbmtool.c:1339
 msgid "unset variables"
 msgstr "retira definição de variáveis"
 
-#: src/gdbmtool.c:1317
+#: src/gdbmtool.c:1347
 msgid "define datum structure"
 msgstr "define a estrutura em detalhes"
 
-#: src/gdbmtool.c:1324
+#: src/gdbmtool.c:1354
 msgid "source command script"
 msgstr "script fonte de programa"
 
-#: src/gdbmtool.c:1330
+#: src/gdbmtool.c:1360
 msgid "close the database"
 msgstr "fecha o banco de dados"
 
-#: src/gdbmtool.c:1336
+#: src/gdbmtool.c:1366
 msgid "open new database"
 msgstr "abre um novo banco de dados"
 
-#: src/gdbmtool.c:1340
+#: src/gdbmtool.c:1370
 msgid "[FROM]"
 msgstr "[DE]"
 
-#: src/gdbmtool.c:1341
+#: src/gdbmtool.c:1371
 msgid "[COUNT]"
 msgstr "[QTDE]"
 
-#: src/gdbmtool.c:1345
+#: src/gdbmtool.c:1375
 msgid "show input history"
 msgstr "mostra histórico de entrada"
 
-#: src/gdbmtool.c:1352
+#: src/gdbmtool.c:1382
 msgid "query/set debug level"
 msgstr "consulta/define o nível de depuração"
 
-#: src/gdbmtool.c:1483
+#: src/gdbmtool.c:1512
 msgid "Invalid command. Try ? for help."
 msgstr "Comando inválido; Tente ? para ajuda."
 
-#: src/gdbmtool.c:1484
+#: src/gdbmtool.c:1513
 msgid "Unknown command"
 msgstr "Comando desconhecido"
 
-#: src/gdbmtool.c:1492
+#: src/gdbmtool.c:1521
 msgid "examine and/or modify a GDBM database"
 msgstr "examina a/ou modifica um banco de dados GDBM"
 
-#: src/gdbmtool.c:1493
-msgid "DBFILE"
-msgstr "ARQUIVO-BD"
+#: src/gdbmtool.c:1522
+msgid "DBFILE [COMMAND [ARG ...]]"
+msgstr "ARQUIVOBD [COMANDO [ARG ...]]"
 
-#: src/gdbmtool.c:1496 src/gdbmtool.c:1497
+#: src/gdbmtool.c:1530 src/gdbmtool.c:1531
 msgid "SIZE"
 msgstr "TAMANHO"
 
-#: src/gdbmtool.c:1496
+#: src/gdbmtool.c:1530
 msgid "set block size"
 msgstr "define o tamanho de bloco"
 
-#: src/gdbmtool.c:1497
+#: src/gdbmtool.c:1531
 msgid "set cache size"
 msgstr "define o tamanho do cache"
 
-#: src/gdbmtool.c:1498
+#: src/gdbmtool.c:1532
 msgid "read commands from FILE"
 msgstr "lê comandos de ARQUIVO"
 
-#: src/gdbmtool.c:1500
+#: src/gdbmtool.c:1534
 msgid "disable file locking"
 msgstr "desabilita trava do arquivo"
 
-#: src/gdbmtool.c:1501
+#: src/gdbmtool.c:1535
 msgid "do not use mmap"
 msgstr "não usa mmap"
 
-#: src/gdbmtool.c:1502
+#: src/gdbmtool.c:1536
 msgid "create database"
 msgstr "cria um banco de dados"
 
-#: src/gdbmtool.c:1503
+#: src/gdbmtool.c:1537
 msgid "do not read .gdbmtoolrc file"
 msgstr "não lê do arquivo .gdbmtoolrc"
 
-#: src/gdbmtool.c:1504
+#: src/gdbmtool.c:1538
 msgid "open database in read-only mode"
 msgstr "abre o banco de dados no modo somente leitura"
 
-#: src/gdbmtool.c:1505
+#: src/gdbmtool.c:1539
 msgid "synchronize to disk after each write"
 msgstr "sincroniza o disco após cada gravação"
 
-#: src/gdbmtool.c:1506
+#: src/gdbmtool.c:1540
 msgid "don't print initial banner"
 msgstr "não mostra o banner inicial"
 
-#: src/gdbmtool.c:1776
+#: src/gdbmtool.c:1542
+msgid "enable lexical analyzer traces"
+msgstr "habilita rastros do analisador léxico"
+
+#: src/gdbmtool.c:1543
+msgid "enable grammar traces"
+msgstr "habilita rastros de gramática"
+
+#: src/gdbmtool.c:1814
 #, c-format
 msgid "cannot coerce %s to %s"
 msgstr "não foi possível coagir %s para %s"
 
-#: src/gdbmtool.c:1851
+#: src/gdbmtool.c:1889
 #, c-format
 msgid "%s: not enough arguments"
 msgstr "%s: número insuficiente de argumentos"
 
-#: src/gdbmtool.c:1858
+#: src/gdbmtool.c:1896
 msgid "unexpected eof"
 msgstr "fim de arquivo inesperado"
 
-#: src/gdbmtool.c:1881
+#: src/gdbmtool.c:1919
 #, c-format
 msgid "%s: too many arguments"
 msgstr "%s: número excessivo de argumentos"
 
-#: src/gdbmtool.c:1909
+#: src/gdbmtool.c:1947
 #, c-format
 msgid "cannot run pager `%s': %s"
 msgstr "não foi possível executar o paginador \"%s\": %s"
 
-#: src/gdbmtool.c:1957
+#: src/gdbmtool.c:1996
 msgid "cannot find home directory"
 msgstr "não foi possível localizar a pasta pessoal"
 
-#: src/gdbmtool.c:2073
+#: src/gdbmtool.c:2124
 #, c-format
 msgid "unknown option; try `%s -h' for more info"
 msgstr "opção desconhecida; tente \"%s h\" para mais informações"
 
-#: src/gdbmtool.c:2083
-msgid "too many arguments"
-msgstr "número excessivo de argumentos"
+#: src/gdbmtool.c:2148
+msgid "--file and and command cannot be used together"
+msgstr "--file e um comando não podem ser usados juntos"
 
-#: src/gdbmtool.c:2100
+#: src/gdbmtool.c:2170
 #, c-format
 msgid ""
 "\n"
@@ -945,66 +989,51 @@ msgstr ""
 "Bem-vindo à ferramenta do gdbm. Tente ? para ajuda.\n"
 "\n"
 
-#: src/gram.y:217
+#: src/gram.y:221
 #, c-format
 msgid "expected \"key\" or \"content\", but found \"%s\""
 msgstr "esperava \"key\" ou \"content\", mas encontrou \"%s\""
 
-#: src/gram.y:288 src/gram.y:309 src/gram.y:341
+#: src/gram.y:292 src/gram.y:313 src/gram.y:345
 #, c-format
 msgid "no such variable: %s"
 msgstr "variável inexistente: %s"
 
-#: src/gram.y:292
+#: src/gram.y:296
 #, c-format
 msgid "%s is not a boolean variable"
 msgstr "%s não é uma variável booleana"
 
-#: src/gram.y:296 src/gram.y:321
+#: src/gram.y:300 src/gram.y:325
 #, c-format
 msgid "unexpected error setting %s: %d"
 msgstr "erro inesperado ao definir %s: %d"
 
-#: src/gram.y:313
+#: src/gram.y:317
 #, c-format
 msgid "%s: bad variable type"
 msgstr "%s: tipo de variável incorreta"
 
-#: src/gram.y:317
+#: src/gram.y:321
 #, c-format
 msgid "%s: value %s is not allowed"
 msgstr "%s: valor %s não é permitido"
 
-#: src/gram.y:345
+#: src/gram.y:349
 #, c-format
 msgid "%s: variable cannot be unset"
 msgstr "%s: variável não pode ter retirada a definição"
 
-#: src/lex.l:148
-#, c-format
-msgid "cannot open `%s': %s"
-msgstr "não foi possível abrir \"%s\": %s"
-
-#: src/lex.l:153
-#, c-format
-msgid "%s is not a regular file"
-msgstr "%s não é um arquivo normal"
-
-#: src/lex.l:160
+#: src/lex.l:96
 msgid "recursive sourcing"
 msgstr "carregamento recursivo"
 
-#: src/lex.l:162
+#: src/lex.l:98
 #, c-format
 msgid "%s already sourced here"
 msgstr "%s já carregado aqui"
 
-#: src/lex.l:169
-#, c-format
-msgid "cannot open %s for reading: %s"
-msgstr "não foi possível abrir %s para leitura: %s"
-
-#: src/lex.l:226 src/lex.l:236
+#: src/lex.l:204 src/lex.l:214
 msgid "invalid #line statement"
 msgstr "declaração de #line inválida"
 
@@ -1017,14 +1046,35 @@ msgstr "(dados insuficientes)"
 msgid "mixing tagged and untagged values is not allowed"
 msgstr "a mistura de valores marcados e não marcados não é permitida"
 
-#: src/datconv.c:345
+#: src/datconv.c:362
 msgid "cannot convert"
 msgstr "não foi possível converter"
 
-#: src/datconv.c:356
+#: src/datconv.c:373
 #, c-format
 msgid "cannot convert value #%d: %s"
 msgstr "não foi possível converter o valor #%d: %s"
+
+#~ msgid "Wrong file offset"
+#~ msgstr "Posição de arquivo incorreta"
+
+#~ msgid "cannot fetch data; the key was:"
+#~ msgstr "não foi possível obter dados; a chave era:"
+
+#~ msgid "DBFILE"
+#~ msgstr "ARQUIVO-BD"
+
+#~ msgid "too many arguments"
+#~ msgstr "número excessivo de argumentos"
+
+#~ msgid "cannot open `%s': %s"
+#~ msgstr "não foi possível abrir \"%s\": %s"
+
+#~ msgid "%s is not a regular file"
+#~ msgstr "%s não é um arquivo normal"
+
+#~ msgid "cannot open %s for reading: %s"
+#~ msgstr "não foi possível abrir %s para leitura: %s"
 
 #~ msgid "Unknown update"
 #~ msgstr "Atualização desconhecido"
