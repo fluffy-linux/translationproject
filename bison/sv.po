@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the bison package.
 # Göran Uddeborg <goeran@uddeborg.se>, 2001-2006, 2008, 2010, 2011, 2012, 2013, 2015, 2018.
 #
-# $Revision: 1.96 $
+# $Revision: 1.98 $
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.0.5\n"
+"Project-Id-Version: bison 3.1\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2018-05-27 11:55+0200\n"
-"PO-Revision-Date: 2018-05-28 14:11+0200\n"
+"POT-Creation-Date: 2018-08-27 21:53+0200\n"
+"PO-Revision-Date: 2018-08-29 22:12+0200\n"
 "Last-Translator: Göran Uddeborg <goeran@uddeborg.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -46,7 +46,7 @@ msgstr "ogiltigt direktiv: %s, använd %s"
 msgid "only one %s allowed per rule"
 msgstr "endast en %s tillåts per regel"
 
-#: src/complain.c:402 src/reader.c:140 src/symtab.c:253 src/symtab.c:266
+#: src/complain.c:402 src/reader.c:140 src/symtab.c:289 src/symtab.c:302
 #, c-format
 msgid "previous declaration"
 msgstr "föregående deklaration"
@@ -66,49 +66,49 @@ msgstr "    Konflikt mellan regel %d och element %s löstes som reducera"
 msgid "    Conflict between rule %d and token %s resolved as an error"
 msgstr "    Konflikt mellan regel %d och element %s löstes som ett fel"
 
-#: src/conflicts.c:530
+#: src/conflicts.c:522
 #, c-format
 msgid "State %d "
 msgstr "Tillstånd %d "
 
-#: src/conflicts.c:533
+#: src/conflicts.c:525
 #, c-format
 msgid "conflicts: %d shift/reduce, %d reduce/reduce\n"
 msgstr "konflikter: %d skifta/reducera, %d reducera/reducera\n"
 
-#: src/conflicts.c:536
+#: src/conflicts.c:528
 #, c-format
 msgid "conflicts: %d shift/reduce\n"
 msgstr "konflikter: %d skifta/reducera\n"
 
-#: src/conflicts.c:538
+#: src/conflicts.c:530
 #, c-format
 msgid "conflicts: %d reduce/reduce\n"
 msgstr "konflikter: %d reducera/reducera\n"
 
-#: src/conflicts.c:569
+#: src/conflicts.c:561
 #, c-format
 msgid "%%expect-rr applies only to GLR parsers"
 msgstr "%%expect-rr gäller endast GLR-parsrar"
 
-#: src/conflicts.c:586
+#: src/conflicts.c:578
 #, c-format
 msgid "shift/reduce conflicts: %d found, %d expected"
 msgstr "skifta/reducerakonflikter: %d funna, %d förväntade"
 
-#: src/conflicts.c:591
+#: src/conflicts.c:583
 #, c-format
 msgid "%d shift/reduce conflict"
 msgid_plural "%d shift/reduce conflicts"
 msgstr[0] "%d skifta/reducerakonflikt"
 msgstr[1] "%d skifta/reducerakonflikter"
 
-#: src/conflicts.c:608
+#: src/conflicts.c:600
 #, c-format
 msgid "reduce/reduce conflicts: %d found, %d expected"
 msgstr "reducera/reducerakonflikter: %d funna, %d förväntade"
 
-#: src/conflicts.c:613
+#: src/conflicts.c:605
 #, c-format
 msgid "%d reduce/reduce conflict"
 msgid_plural "%d reduce/reduce conflicts"
@@ -448,68 +448,63 @@ msgstr "ogiltigt värde för %%define-variabeln %s: %s"
 msgid "accepted value: %s"
 msgstr "accepterat värde: %s"
 
-#: src/parse-gram.y:811
+#: src/parse-gram.y:807
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "identifierare saknas i parameterdeklaration"
 
-#: src/print.c:47
-#, c-format
-msgid " type %d is %s\n"
-msgstr " typ %d är %s\n"
-
-#: src/print.c:167
+#: src/print.c:159
 #, c-format
 msgid "shift, and go to state %d\n"
 msgstr "skifta, och gå till tillstånd %d\n"
 
-#: src/print.c:169
+#: src/print.c:161
 #, c-format
 msgid "go to state %d\n"
 msgstr "gå till tillstånd %d\n"
 
-#: src/print.c:206
+#: src/print.c:198
 msgid "error (nonassociative)\n"
 msgstr "fel (ickeassociativ)\n"
 
-#: src/print.c:229
+#: src/print.c:221
 #, c-format
 msgid "reduce using rule %d (%s)"
 msgstr "reducera med regel %d (%s)"
 
-#: src/print.c:231
+#: src/print.c:224
 #, c-format
 msgid "accept"
 msgstr "acceptera"
 
-#: src/print.c:267 src/print.c:341
+#: src/print.c:260 src/print.c:334
 msgid "$default"
 msgstr "$standard"
 
-#: src/print.c:377 src/print_graph.c:62
+#: src/print.c:370 src/print_graph.c:62
 #, c-format
 msgid "State %d"
 msgstr "Tillstånd %d"
 
-#: src/print.c:413
+#: src/print.c:402
 msgid "Terminals, with rules where they appear"
 msgstr "Terminaler, med regler där de förekommer"
 
-#: src/print.c:440
+#: src/print.c:442
 msgid "Nonterminals, with rules where they appear"
 msgstr "Icketerminaler, med regler där de förekommer"
 
-#: src/print.c:469
+#: src/print.c:475
 #, c-format
 msgid " on left:"
 msgstr " till vänster:"
 
-#: src/print.c:486
+#: src/print.c:492
 #, c-format
 msgid " on right:"
 msgstr " till höger:"
 
-#: src/print.c:514
+#: src/print.c:518
 msgid "Rules useless in parser due to conflicts"
 msgstr "Oanvändbara regler i parser på grund av konflikter"
 
@@ -528,102 +523,112 @@ msgstr "resultattypskonflikt vid sammanslagningsfunktion %s: <%s> != <%s>"
 msgid "duplicated symbol name for %s ignored"
 msgstr "duplicerat symbolnamn för %s ignorerat"
 
-#: src/reader.c:250
+#: src/reader.c:248
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "regel given för %s, som är ett element"
 
-#: src/reader.c:306
+#: src/reader.c:304
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "typkonflikt för standardåtgärd: <%s> <%s>"
 
-#: src/reader.c:312
+#: src/reader.c:310
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "tom regel för typad icketerminal, och ingen åtgärd"
 
-#: src/reader.c:329
+#: src/reader.c:326
 #, c-format
 msgid "unused value: $%d"
 msgstr "oanvänt värde: $%d"
 
-#: src/reader.c:331
+#: src/reader.c:328
 #, c-format
 msgid "unset value: $$"
 msgstr "ej satt värde: $$"
 
-#: src/reader.c:340
+#: src/reader.c:337
 #, c-format
 msgid "%%empty on non-empty rule"
 msgstr "%%empty på en icketom regel"
 
-#: src/reader.c:346
+#: src/reader.c:343
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "tom regel utan %%empty"
 
-#: src/reader.c:355
+#: src/reader.c:353
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "elementet för %%prec är inte definierat: %s"
 
-#: src/reader.c:473 src/reader.c:495
+#: src/reader.c:358
+#, c-format
+msgid "only midrule actions can be typed: %s"
+msgstr "endast mitt-i-regeln-åtgärder kan skrivas: %s"
+
+#: src/reader.c:480 src/reader.c:502
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s påverkar endast GLR-parsrar"
 
-#: src/reader.c:476
+#: src/reader.c:483
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "%s måste följas av ett positivt tal"
 
-#: src/reader.c:602
+#: src/reader.c:538
+#, c-format
+msgid "POSIX Yacc does not support typed midrule actions"
+msgstr "POSIX Yacc stödjer inte typade mitt-i-regeln-åtgärder"
+
+#: src/reader.c:621
 #, c-format
 msgid "rule is too long"
 msgstr "regeln är för lång"
 
-#: src/reader.c:718
+#: src/reader.c:751
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "inga regler i ingrammatiken"
 
-#: src/reduce.c:241
+#: src/reduce.c:237
 msgid "rule useless in grammar"
 msgstr "oanvändbar regel i grammatiken"
 
-#: src/reduce.c:303
+#: src/reduce.c:300
 #, c-format
 msgid "nonterminal useless in grammar: %s"
 msgstr "oanvändbar icketerminal i grammatiken: %s"
 
-#: src/reduce.c:351
+#: src/reduce.c:349
 msgid "Nonterminals useless in grammar"
 msgstr "Oanvändbara icketerminaler i grammatiken"
 
-#: src/reduce.c:364
+#: src/reduce.c:362
 msgid "Terminals unused in grammar"
 msgstr "Oanvända terminaler i grammatiken"
 
-#: src/reduce.c:373
+#: src/reduce.c:371
 msgid "Rules useless in grammar"
 msgstr "Oanvändbara regler i grammatiken"
 
-#: src/reduce.c:386
+#: src/reduce.c:384
 #, c-format
 msgid "%d nonterminal useless in grammar"
 msgid_plural "%d nonterminals useless in grammar"
 msgstr[0] "%d oanvändbar icketerminal i grammatiken"
 msgstr[1] "%d oanvändbara icketerminaler i grammatiken"
 
-#: src/reduce.c:391
+#: src/reduce.c:389
 #, c-format
 msgid "%d rule useless in grammar"
 msgid_plural "%d rules useless in grammar"
 msgstr[0] "%d oanvändbar regel i grammatiken"
 msgstr[1] "%d oanvändbara regler i grammatiken"
 
-#: src/reduce.c:420
+#: src/reduce.c:416
 #, c-format
 msgid "start symbol %s does not derive any sentence"
 msgstr "startsymbolen %s genererar inga meningar"
@@ -633,82 +638,82 @@ msgstr "startsymbolen %s genererar inga meningar"
 msgid "stray '%s'"
 msgstr "vilsekommet ”%s”"
 
-#: src/scan-code.l:339
+#: src/scan-code.l:337
 #, c-format
 msgid "refers to: %c%s at %s"
 msgstr "refererar till: %c%s vid %s"
 
-#: src/scan-code.l:362
+#: src/scan-code.l:361
 #, c-format
 msgid "possibly meant: %c"
 msgstr "möjligen avsett: %c"
 
-#: src/scan-code.l:371
+#: src/scan-code.l:370
 #, c-format
 msgid ", hiding %c"
 msgstr ", döljer %c"
 
-#: src/scan-code.l:379
+#: src/scan-code.l:378
 #, c-format
 msgid " at %s"
 msgstr " vid %s"
 
-#: src/scan-code.l:383
+#: src/scan-code.l:382
 #, c-format
 msgid ", cannot be accessed from mid-rule action at $%d"
 msgstr ", kan inte nås från åtgärd mitt i regeln vid $%d"
 
-#: src/scan-code.l:440 src/scan-gram.l:855
+#: src/scan-code.l:430 src/scan-gram.l:855
 #, c-format
 msgid "integer out of range: %s"
 msgstr "heltal utanför intervall: %s"
 
-#: src/scan-code.l:530
+#: src/scan-code.l:526
 #, c-format
 msgid "invalid reference: %s"
 msgstr "ogiltig referens: %s"
 
-#: src/scan-code.l:538
+#: src/scan-code.l:534
 #, c-format
 msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
 msgstr "syntaxfel efter ”%c”, siffra, bokstav, ”_”, ”[” eller ”$” förväntades"
 
-#: src/scan-code.l:544
+#: src/scan-code.l:540
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
 msgstr "symbol inte funnen i produktion före $%d: %.*s"
 
-#: src/scan-code.l:549
+#: src/scan-code.l:545
 #, c-format
 msgid "symbol not found in production: %.*s"
 msgstr "symbol inte funnen i produktion: %.*s"
 
-#: src/scan-code.l:564
+#: src/scan-code.l:560
 #, c-format
 msgid "misleading reference: %s"
 msgstr "vilseledande referens: %s"
 
-#: src/scan-code.l:580
+#: src/scan-code.l:576
 #, c-format
 msgid "ambiguous reference: %s"
 msgstr "tvetydigt argument: %s"
 
-#: src/scan-code.l:616
+#: src/scan-code.l:612
 #, c-format
 msgid "explicit type given in untyped grammar"
 msgstr "explicit typ given i otypad grammatik"
 
-#: src/scan-code.l:675
+#: src/scan-code.l:669
 #, c-format
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ för mitt-i-regeln vid $%d av %s har ingen deklarerad typ"
 
-#: src/scan-code.l:681
+#: src/scan-code.l:675
 #, c-format
 msgid "$$ of %s has no declared type"
 msgstr "$$ för %s har ingen deklarerad typ"
 
-#: src/scan-code.l:703
+#: src/scan-code.l:697
 #, c-format
 msgid "$%s of %s has no declared type"
 msgstr "$%s för %s har ingen deklarerad typ"
@@ -800,97 +805,97 @@ msgstr "för få argument till %s-direktiv i skelettet"
 msgid "too many arguments for %s directive in skeleton"
 msgstr "för många argument till %s-direktiv i skelettet"
 
-#: src/symtab.c:75
+#: src/symtab.c:101
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "POSIX-Yacc förbjuder bindestreck i symbolnamn: %s"
 
-#: src/symtab.c:97
+#: src/symtab.c:111
 #, c-format
 msgid "too many symbols in input grammar (limit is %d)"
 msgstr "för många symboler i ingrammatiken (gränsen är %d)"
 
-#: src/symtab.c:250
+#: src/symtab.c:286
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "%s-omdeklaration för %s"
 
-#: src/symtab.c:263
+#: src/symtab.c:299
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "%s-omdeklaration för <%s>"
 
-#: src/symtab.c:392
+#: src/symtab.c:436
 #, c-format
 msgid "symbol %s redefined"
 msgstr "symbolen %s omdefinierad"
 
-#: src/symtab.c:407
+#: src/symtab.c:451
 #, c-format
 msgid "symbol %s redeclared"
 msgstr "symbolen %s omdeklarerad"
 
-#: src/symtab.c:429
+#: src/symtab.c:470
 #, c-format
 msgid "redefining user token number of %s"
 msgstr "omdefinition av elementnummer för %s"
 
-#: src/symtab.c:459
+#: src/symtab.c:501
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "symbolen %s används, men är inte definierad som ett element och har inga regler"
 
-#: src/symtab.c:497
+#: src/symtab.c:535
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "oanvändbar %s för typen <%s>"
 
-#: src/symtab.c:502
+#: src/symtab.c:540
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr "typen <%s> används, men är inte associerad med någon symbol"
 
-#: src/symtab.c:527
+#: src/symtab.c:601
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "symbolen %s används mer än en gång som en bokstavlig sträng"
 
-#: src/symtab.c:530
+#: src/symtab.c:604
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "symbolen %s har fått mer än en bokstavlig sträng"
 
-#: src/symtab.c:629
+#: src/symtab.c:646
 #, c-format
 msgid "user token number %d redeclaration for %s"
 msgstr "användarsymbol nummer %d omdeklarerad för %s"
 
-#: src/symtab.c:633
+#: src/symtab.c:650
 #, c-format
 msgid "previous declaration for %s"
 msgstr "föregående deklaration för %s"
 
-#: src/symtab.c:1014
+#: src/symtab.c:1017
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "startsymbolen %s är odefinierad"
 
-#: src/symtab.c:1018
+#: src/symtab.c:1021
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "startsymbolen %s är ett element"
 
-#: src/symtab.c:1193
+#: src/symtab.c:1192
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "oanvändbar precedens och associativitet för %s"
 
-#: src/symtab.c:1196
+#: src/symtab.c:1195
 #, c-format
 msgid "useless precedence for %s"
 msgstr "oanvändbar precedens för %s"
 
-#: src/symtab.c:1200
+#: src/symtab.c:1199
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "oanvändbar associativitet för %s, använd %%precedence"
@@ -1084,13 +1089,13 @@ msgstr "%s: flaggan behöver ett argument — ”%c”\n"
 msgid "memory exhausted"
 msgstr "minnet slut"
 
-#: lib/spawn-pipe.c:140 lib/spawn-pipe.c:143 lib/spawn-pipe.c:264
-#: lib/spawn-pipe.c:267
+#: lib/spawn-pipe.c:141 lib/spawn-pipe.c:144 lib/spawn-pipe.c:265
+#: lib/spawn-pipe.c:268
 #, c-format
 msgid "cannot create pipe"
 msgstr "kan inte skapa rör"
 
-#: lib/spawn-pipe.c:234 lib/spawn-pipe.c:348 lib/wait-process.c:282
+#: lib/spawn-pipe.c:235 lib/spawn-pipe.c:349 lib/wait-process.c:282
 #: lib/wait-process.c:356
 #, c-format
 msgid "%s subprocess failed"

@@ -1,15 +1,16 @@
 # Traditional Chinese Messages for bison.
 # Copyright (C) 2006, 07 Free Software Foundation, Inc.
 # This file is distributed under the same license as the bison package.
-# Wei-Lun Chao <bluebat@member.fsf.org>, 2006, 2007, 2013.
 #
+# Wei-Lun Chao <bluebat@member.fsf.org>, 2006, 2007, 2013.
+# pan93412 <pan93412@gmail.com>, 2018.
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.0.5\n"
+"Project-Id-Version: GNU bison 3.1\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2018-05-27 11:55+0200\n"
-"PO-Revision-Date: 2018-06-23 18:01+0800\n"
-"Last-Translator: Yi-Jyun Pan <pan93412@gmail.com>\n"
+"POT-Creation-Date: 2018-08-27 21:53+0200\n"
+"PO-Revision-Date: 2018-09-14 00:52+0800\n"
+"Last-Translator: pan93412 <pan93412@gmail.com>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@linux.org.tw>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 2.0.8\n"
+"X-Generator: Lokalize 2.0\n"
 
 #: src/complain.c:322
 msgid "fatal error"
@@ -46,7 +47,7 @@ msgstr "不宜再用的指令：%s，應使用 %s"
 msgid "only one %s allowed per rule"
 msgstr "每個規則只允許一個 %s"
 
-#: src/complain.c:402 src/reader.c:140 src/symtab.c:253 src/symtab.c:266
+#: src/complain.c:402 src/reader.c:140 src/symtab.c:289 src/symtab.c:302
 #, c-format
 msgid "previous declaration"
 msgstr "前次宣告"
@@ -66,48 +67,48 @@ msgstr "    在規則 %d 與字組 %s 之間的衝突以縮減來解決"
 msgid "    Conflict between rule %d and token %s resolved as an error"
 msgstr "    在規則 %d 與字組 %s 之間的衝突以視為錯誤來解決"
 
-#: src/conflicts.c:530
+#: src/conflicts.c:522
 #, c-format
 msgid "State %d "
 msgstr "狀態 %d "
 
-#: src/conflicts.c:533
+#: src/conflicts.c:525
 #, c-format
 msgid "conflicts: %d shift/reduce, %d reduce/reduce\n"
 msgstr "衝突：%d 項偏移/縮減，%d 項縮減/縮減\n"
 
-#: src/conflicts.c:536
+#: src/conflicts.c:528
 #, c-format
 msgid "conflicts: %d shift/reduce\n"
 msgstr "衝突：%d 項偏移/縮減\n"
 
-#: src/conflicts.c:538
+#: src/conflicts.c:530
 #, c-format
 msgid "conflicts: %d reduce/reduce\n"
 msgstr "衝突：%d 項縮減/縮減\n"
 
-#: src/conflicts.c:569
+#: src/conflicts.c:561
 #, c-format
 msgid "%%expect-rr applies only to GLR parsers"
 msgstr "%%expect-rr 只套用到 GLR 剖析器"
 
-#: src/conflicts.c:586
+#: src/conflicts.c:578
 #, c-format
 msgid "shift/reduce conflicts: %d found, %d expected"
 msgstr "偏移/縮減衝突：找到 %d 項，預期為 %d 項"
 
-#: src/conflicts.c:591
+#: src/conflicts.c:583
 #, c-format
 msgid "%d shift/reduce conflict"
 msgid_plural "%d shift/reduce conflicts"
 msgstr[0] "%d 項偏移/縮減衝突"
 
-#: src/conflicts.c:608
+#: src/conflicts.c:600
 #, c-format
 msgid "reduce/reduce conflicts: %d found, %d expected"
 msgstr "縮減/縮減衝突：找到 %d 項，預期為 %d 項"
 
-#: src/conflicts.c:613
+#: src/conflicts.c:605
 #, c-format
 msgid "%d reduce/reduce conflict"
 msgid_plural "%d reduce/reduce conflicts"
@@ -445,68 +446,63 @@ msgstr "無效的值用於 %%define 變數 %s：%s"
 msgid "accepted value: %s"
 msgstr "被接受的值：%s"
 
-#: src/parse-gram.y:811
+#: src/parse-gram.y:807
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "在參數宣告中缺少識別項"
 
-#: src/print.c:47
-#, c-format
-msgid " type %d is %s\n"
-msgstr " 類型 %d 為 %s\n"
-
-#: src/print.c:167
+#: src/print.c:159
 #, c-format
 msgid "shift, and go to state %d\n"
 msgstr "偏移，並進入狀態 %d\n"
 
-#: src/print.c:169
+#: src/print.c:161
 #, c-format
 msgid "go to state %d\n"
 msgstr "進入狀態 %d\n"
 
-#: src/print.c:206
+#: src/print.c:198
 msgid "error (nonassociative)\n"
 msgstr "錯誤 (非相聯的)\n"
 
-#: src/print.c:229
+#: src/print.c:221
 #, c-format
 msgid "reduce using rule %d (%s)"
 msgstr "使用規則 %d 以縮減 (%s)"
 
-#: src/print.c:231
+#: src/print.c:224
 #, c-format
 msgid "accept"
 msgstr "接受"
 
-#: src/print.c:267 src/print.c:341
+#: src/print.c:260 src/print.c:334
 msgid "$default"
 msgstr "$預設"
 
-#: src/print.c:377 src/print_graph.c:62
+#: src/print.c:370 src/print_graph.c:62
 #, c-format
 msgid "State %d"
 msgstr "狀態 %d"
 
-#: src/print.c:413
+#: src/print.c:402
 msgid "Terminals, with rules where they appear"
 msgstr "終結語詞，附有它們出現處的規則"
 
-#: src/print.c:440
+#: src/print.c:442
 msgid "Nonterminals, with rules where they appear"
 msgstr "非終結語詞，附有它們出現處的規則"
 
-#: src/print.c:469
+#: src/print.c:475
 #, c-format
 msgid " on left:"
 msgstr " 於左側："
 
-#: src/print.c:486
+#: src/print.c:492
 #, c-format
 msgid " on right:"
 msgstr "於右側："
 
-#: src/print.c:514
+#: src/print.c:518
 msgid "Rules useless in parser due to conflicts"
 msgstr "規則由於衝突而在剖析器中無用"
 
@@ -525,100 +521,110 @@ msgstr "結果型態抵觸發生於合併函式 %s：<%s>!=<%s>"
 msgid "duplicated symbol name for %s ignored"
 msgstr "重複的符號名稱用於 %s 被忽略"
 
-#: src/reader.c:250
+#: src/reader.c:248
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "用於 %s 這項字組的規則"
 
-#: src/reader.c:306
+#: src/reader.c:304
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "類型與預設動作相抵觸：<%s> != <%s>"
 
-#: src/reader.c:312
+#: src/reader.c:310
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "空白規則用於賦予類型的非終結語詞，以及沒有動作"
 
-#: src/reader.c:329
+#: src/reader.c:326
 #, c-format
 msgid "unused value: $%d"
 msgstr "未使用的值：$%d"
 
-#: src/reader.c:331
+#: src/reader.c:328
 #, c-format
 msgid "unset value: $$"
 msgstr "解除設定值：$$"
 
-#: src/reader.c:340
+#: src/reader.c:337
 #, c-format
 msgid "%%empty on non-empty rule"
 msgstr "%%empty 於非空的規則"
 
-#: src/reader.c:346
+#: src/reader.c:343
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "空的規則而無 %%empty"
 
-#: src/reader.c:355
+#: src/reader.c:353
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "用於 %%prec 的字組未定義：%s"
 
-#: src/reader.c:473 src/reader.c:495
+#: src/reader.c:358
+#, c-format
+msgid "only midrule actions can be typed: %s"
+msgstr "僅能輸入 midrule 動作：%s"
+
+#: src/reader.c:480 src/reader.c:502
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s 只影響 GLR 剖析器"
 
-#: src/reader.c:476
+#: src/reader.c:483
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "%s 必須在正數之後"
 
-#: src/reader.c:602
+#: src/reader.c:538
+#, c-format
+msgid "POSIX Yacc does not support typed midrule actions"
+msgstr "POSIX Yacc 不支援輸入 midrule 動作"
+
+#: src/reader.c:621
 #, c-format
 msgid "rule is too long"
 msgstr "規則太長"
 
-#: src/reader.c:718
+#: src/reader.c:751
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "在輸入文法中沒有規則"
 
-#: src/reduce.c:241
+#: src/reduce.c:237
 msgid "rule useless in grammar"
 msgstr "規則在文法中無用"
 
-#: src/reduce.c:303
+#: src/reduce.c:300
 #, c-format
 msgid "nonterminal useless in grammar: %s"
 msgstr "非終結語詞在文法中無用：%s"
 
-#: src/reduce.c:351
+#: src/reduce.c:349
 msgid "Nonterminals useless in grammar"
 msgstr "非終結語詞在文法中無用"
 
-#: src/reduce.c:364
+#: src/reduce.c:362
 msgid "Terminals unused in grammar"
 msgstr "終端機在文法中未使用"
 
-#: src/reduce.c:373
+#: src/reduce.c:371
 msgid "Rules useless in grammar"
 msgstr "規則在文法中無用"
 
-#: src/reduce.c:386
+#: src/reduce.c:384
 #, c-format
 msgid "%d nonterminal useless in grammar"
 msgid_plural "%d nonterminals useless in grammar"
 msgstr[0] "%d 非終結語詞在文法中無用"
 
-#: src/reduce.c:391
+#: src/reduce.c:389
 #, c-format
 msgid "%d rule useless in grammar"
 msgid_plural "%d rules useless in grammar"
 msgstr[0] "%d 規則在文法中無用"
 
-#: src/reduce.c:420
+#: src/reduce.c:416
 #, c-format
 msgid "start symbol %s does not derive any sentence"
 msgstr "啟始符號 %s 不衍生任何句子"
@@ -628,82 +634,82 @@ msgstr "啟始符號 %s 不衍生任何句子"
 msgid "stray '%s'"
 msgstr "零星的 %s"
 
-#: src/scan-code.l:339
+#: src/scan-code.l:337
 #, c-format
 msgid "refers to: %c%s at %s"
 msgstr "參考：%c%s 於 %s"
 
-#: src/scan-code.l:362
+#: src/scan-code.l:361
 #, c-format
 msgid "possibly meant: %c"
 msgstr "可能意指：%c"
 
-#: src/scan-code.l:371
+#: src/scan-code.l:370
 #, c-format
 msgid ", hiding %c"
 msgstr "，隱藏 %c"
 
-#: src/scan-code.l:379
+#: src/scan-code.l:378
 #, c-format
 msgid " at %s"
 msgstr " 於 %s"
 
-#: src/scan-code.l:383
+#: src/scan-code.l:382
 #, c-format
 msgid ", cannot be accessed from mid-rule action at $%d"
 msgstr "，無法從 位於 $%d 的 mid-rule 動作存取"
 
-#: src/scan-code.l:440 src/scan-gram.l:855
+#: src/scan-code.l:430 src/scan-gram.l:855
 #, c-format
 msgid "integer out of range: %s"
 msgstr "整數超過範圍：%s"
 
-#: src/scan-code.l:530
+#: src/scan-code.l:526
 #, c-format
 msgid "invalid reference: %s"
 msgstr "無效的參考：%s"
 
-#: src/scan-code.l:538
+#: src/scan-code.l:534
 #, c-format
 msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
 msgstr "語法錯誤發生於 %c 之後，預期為整數、字母、'_'、'[' 或 '$'"
 
-#: src/scan-code.l:544
+#: src/scan-code.l:540
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
 msgstr "在 $%d 之前的結果中找不到符號：%.*s"
 
-#: src/scan-code.l:549
+#: src/scan-code.l:545
 #, c-format
 msgid "symbol not found in production: %.*s"
 msgstr "在結果中找不到符號：%.*s"
 
-#: src/scan-code.l:564
+#: src/scan-code.l:560
 #, c-format
 msgid "misleading reference: %s"
 msgstr "誤導的參考：%s"
 
-#: src/scan-code.l:580
+#: src/scan-code.l:576
 #, c-format
 msgid "ambiguous reference: %s"
 msgstr "模稜兩可的參考：%s"
 
-#: src/scan-code.l:616
+#: src/scan-code.l:612
 #, c-format
 msgid "explicit type given in untyped grammar"
 msgstr "在未定型態文法中給定明確的型態"
 
-#: src/scan-code.l:675
+#: src/scan-code.l:669
 #, c-format
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ 對於在 %2$s 中 $%1$d 的中段沒有任何宣告型態"
 
-#: src/scan-code.l:681
+#: src/scan-code.l:675
 #, c-format
 msgid "$$ of %s has no declared type"
 msgstr "%s 中的 $$ 沒有任何宣告型態"
 
-#: src/scan-code.l:703
+#: src/scan-code.l:697
 #, c-format
 msgid "$%s of %s has no declared type"
 msgstr "%2$s 中的 $%1$s 沒有任何宣告型態"
@@ -793,97 +799,97 @@ msgstr "在架構中的 %s 指令引數太少"
 msgid "too many arguments for %s directive in skeleton"
 msgstr "在架構中的 %s 指令引數太多"
 
-#: src/symtab.c:75
+#: src/symtab.c:101
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "POSIX Yacc 在符號名稱中禁用橫線：%s"
 
-#: src/symtab.c:97
+#: src/symtab.c:111
 #, c-format
 msgid "too many symbols in input grammar (limit is %d)"
 msgstr "在輸入文法中太多符號 (限制為 %d)"
 
-#: src/symtab.c:250
+#: src/symtab.c:286
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "%s 重複宣告了 %s"
 
-#: src/symtab.c:263
+#: src/symtab.c:299
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "%s 重複宣告了 <%s>"
 
-#: src/symtab.c:392
+#: src/symtab.c:436
 #, c-format
 msgid "symbol %s redefined"
 msgstr "符號 %s 被重新定義"
 
-#: src/symtab.c:407
+#: src/symtab.c:451
 #, c-format
 msgid "symbol %s redeclared"
 msgstr "符號 %s 被重複宣告"
 
-#: src/symtab.c:429
+#: src/symtab.c:470
 #, c-format
 msgid "redefining user token number of %s"
 msgstr "重新定義 %s 的使用者字組數目"
 
-#: src/symtab.c:459
+#: src/symtab.c:501
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "符號 %s 已使用過，但是並未定義為字組也沒有規則"
 
-#: src/symtab.c:497
+#: src/symtab.c:535
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "%s 對於類型 <%s> 無作用"
 
-#: src/symtab.c:502
+#: src/symtab.c:540
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr "類型 <%s> 已使用過，但是並未與任何符號相關聯"
 
-#: src/symtab.c:527
+#: src/symtab.c:601
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "符號 %s 超過一次使用為實字字串"
 
-#: src/symtab.c:530
+#: src/symtab.c:604
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "符號 %s 給定了超過一個實字字串"
 
-#: src/symtab.c:629
+#: src/symtab.c:646
 #, c-format
 msgid "user token number %d redeclaration for %s"
 msgstr "使用者字組數字 %d 被重複宣告為 %s"
 
-#: src/symtab.c:633
+#: src/symtab.c:650
 #, c-format
 msgid "previous declaration for %s"
 msgstr "%s 的前一個宣告"
 
-#: src/symtab.c:1014
+#: src/symtab.c:1017
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "未定義起始符號 %s"
 
-#: src/symtab.c:1018
+#: src/symtab.c:1021
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "起始符號 %s 是一項字組"
 
-#: src/symtab.c:1193
+#: src/symtab.c:1192
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "對於 %s 無作用的優先性與順序關聯性"
 
-#: src/symtab.c:1196
+#: src/symtab.c:1195
 #, c-format
 msgid "useless precedence for %s"
 msgstr "對於 %s 無作用的優先性"
 
-#: src/symtab.c:1200
+#: src/symtab.c:1199
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "對於 %s 無作用的順序關聯性，使用 %%precedence"
@@ -1077,13 +1083,13 @@ msgstr "%s：選項需要一個引數 -- %c\n"
 msgid "memory exhausted"
 msgstr "記憶體耗盡"
 
-#: lib/spawn-pipe.c:140 lib/spawn-pipe.c:143 lib/spawn-pipe.c:264
-#: lib/spawn-pipe.c:267
+#: lib/spawn-pipe.c:141 lib/spawn-pipe.c:144 lib/spawn-pipe.c:265
+#: lib/spawn-pipe.c:268
 #, c-format
 msgid "cannot create pipe"
 msgstr "無法建立管線"
 
-#: lib/spawn-pipe.c:234 lib/spawn-pipe.c:348 lib/wait-process.c:282
+#: lib/spawn-pipe.c:235 lib/spawn-pipe.c:349 lib/wait-process.c:282
 #: lib/wait-process.c:356
 #, c-format
 msgid "%s subprocess failed"
@@ -1154,6 +1160,9 @@ msgstr "%s 子程序"
 #, c-format
 msgid "%s subprocess got fatal signal %d"
 msgstr "%s 子程序得到嚴重信號 %d"
+
+#~ msgid " type %d is %s\n"
+#~ msgstr " 類型 %d 為 %s\n"
 
 #~ msgid "invalid $ value: $%d"
 #~ msgstr "無效的 $ 值：$%d"
