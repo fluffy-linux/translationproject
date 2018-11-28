@@ -7,10 +7,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.1\n"
+"Project-Id-Version: bison 3.1.90\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2018-08-27 21:53+0200\n"
-"PO-Revision-Date: 2018-08-29 06:48+0700\n"
+"POT-Creation-Date: 2018-10-17 06:35+0200\n"
+"PO-Revision-Date: 2018-11-01 14:56+0700\n"
 "Last-Translator: Trần Ngọc Quân <vnwildman@gmail.com>\n"
 "Language-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\n"
 "Language: vi\n"
@@ -22,34 +22,34 @@ msgstr ""
 "X-Language-Team-Website: <http://translationproject.org/team/vi.html>\n"
 "X-Generator: Gtranslator 2.91.7\n"
 
-#: src/complain.c:322
+#: src/complain.c:317
 msgid "fatal error"
 msgstr "lỗi nghiêm trọng"
 
-#: src/complain.c:323
+#: src/complain.c:318
 msgid "error"
 msgstr "lỗi"
 
-#: src/complain.c:324
+#: src/complain.c:319
 msgid "warning"
 msgstr "cảnh báo"
 
-#: src/complain.c:387
+#: src/complain.c:382
 #, c-format
 msgid "deprecated directive, use %s"
 msgstr "chỉ thị không còn được dùng nữa, dùng %s"
 
-#: src/complain.c:391
+#: src/complain.c:386
 #, c-format
 msgid "deprecated directive: %s, use %s"
 msgstr "chỉ thị không còn được dùng nữa: %s, dùng %s"
 
-#: src/complain.c:400
+#: src/complain.c:395
 #, c-format
 msgid "only one %s allowed per rule"
 msgstr "chỉ cho phép một %s cho mỗi quy tắc"
 
-#: src/complain.c:402 src/reader.c:140 src/symtab.c:289 src/symtab.c:302
+#: src/complain.c:397 src/reader.c:140 src/symtab.c:289 src/symtab.c:302
 #, c-format
 msgid "previous declaration"
 msgstr "khai báo trước"
@@ -141,17 +141,17 @@ msgstr "từ chối ghi đè lên tập tin đầu vào %s"
 msgid "conflicting outputs to file %s"
 msgstr "tập tin “%s” có nhiều kết xuất xung đột với nhau"
 
-#: src/getargs.c:252
+#: src/getargs.c:253
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Hãy chạy câu lệnh “%s --help” (trợ giúp) để xem thêm thông tin.\n"
 
-#: src/getargs.c:261
+#: src/getargs.c:262
 #, c-format
 msgid "Usage: %s [OPTION]... FILE\n"
 msgstr "Cách dùng: %s [TÙY_CHỌN]… TẬP_TIN\n"
 
-#: src/getargs.c:262
+#: src/getargs.c:263
 msgid ""
 "Generate a deterministic LR or generalized LR (GLR) parser employing\n"
 "LALR(1), IELR(1), or canonical LR(1) parser tables.  IELR(1) and\n"
@@ -163,15 +163,15 @@ msgstr ""
 "canonical LR(1) chỉ là thử nghiệm.\n"
 "\n"
 
-#: src/getargs.c:269
+#: src/getargs.c:270
 msgid "Mandatory arguments to long options are mandatory for short options too.\n"
 msgstr "Mọi đối số bắt buộc phải sử dụng với tùy chọn dài cũng bắt buộc với tùy chọn ngắn.\n"
 
-#: src/getargs.c:272
+#: src/getargs.c:273
 msgid "The same is true for optional arguments.\n"
 msgstr "Cũng yêu cầu như thế đối với đối số tùy chọn.\n"
 
-#: src/getargs.c:276
+#: src/getargs.c:277
 msgid ""
 "\n"
 "Operation modes:\n"
@@ -196,7 +196,7 @@ msgstr ""
 "  -f, --feature[=TÍNH-NĂNG]  kích hoạt các TÍNH-NĂNG\n"
 "\n"
 
-#: src/getargs.c:289
+#: src/getargs.c:290
 #, c-format
 msgid ""
 "Parser:\n"
@@ -224,7 +224,7 @@ msgstr ""
 "  -l, --no-lines                   không tạo chỉ thị kiểu “#line”\n"
 "  -k, --token-table                bao gồm bảng các tên thẻ bài\n"
 
-#: src/getargs.c:307
+#: src/getargs.c:308
 msgid ""
 "Output:\n"
 "      --defines[=FILE]       also produce a header file\n"
@@ -251,7 +251,7 @@ msgstr ""
 "  -x, --xml[=TẬP_TIN]        cũng xuất một báo cáo XML về hàm tự động\n"
 "                              (giản đồ XML vẫn còn là thực nghiệm)\n"
 
-#: src/getargs.c:322
+#: src/getargs.c:323
 #, c-format
 msgid ""
 "Warning categories include:\n"
@@ -282,7 +282,7 @@ msgstr ""
 " * “none”             tắt mọi cảnh báo\n"
 " * “error[=LOẠI]”     xử lý cảnh báo dưới dạng lỗi\n"
 
-#: src/getargs.c:339
+#: src/getargs.c:340
 msgid ""
 "THINGS is a list of comma separated words that can include:\n"
 "  'state'        describe the states\n"
@@ -300,7 +300,7 @@ msgstr ""
 " * “all”         bao gồm tất cả thông tin trên\n"
 " * “none”        tắt báo cáo\n"
 
-#: src/getargs.c:350
+#: src/getargs.c:351
 msgid ""
 "FEATURE is a list of comma separated words that can include:\n"
 "  'caret'        show errors with carets\n"
@@ -314,17 +314,17 @@ msgstr ""
 " * “none”        tắt tất cả các thứ ở trên\n"
 "  "
 
-#: src/getargs.c:358
+#: src/getargs.c:359
 #, c-format
 msgid "Report bugs to <%s>.\n"
 msgstr "Hãy thông báo lỗi cho <%s>.\n"
 
-#: src/getargs.c:359
+#: src/getargs.c:360
 #, c-format
 msgid "%s home page: <%s>.\n"
 msgstr "Trang chủ %s: <%s>.\n"
 
-#: src/getargs.c:360
+#: src/getargs.c:361
 msgid "General help using GNU software: <http://www.gnu.org/gethelp/>.\n"
 msgstr "Hướng dẫn chung về phần mềm GNU: <http://www.gnu.org/gethelp/>.\n"
 
@@ -333,29 +333,29 @@ msgstr "Hướng dẫn chung về phần mềm GNU: <http://www.gnu.org/gethelp/
 #. form one of the URLs at http://translationproject.org/team/.
 #. Otherwise, replace the entire URL with your translation team's
 #. email address.
-#: src/getargs.c:373
+#: src/getargs.c:376
 msgid "Report translation bugs to <http://translationproject.org/team/>.\n"
 msgstr "Hãy thông báo lỗi dịch cho <http://translationproject.org/team/vi.html>.\n"
 
-#: src/getargs.c:375
+#: src/getargs.c:379
 msgid "For complete documentation, run: info bison.\n"
 msgstr "Để xem toàn bộ tài liệu về phần mềm này, hãy chạy lệnh: info bison.\n"
 
-#: src/getargs.c:391
+#: src/getargs.c:395
 #, c-format
 msgid "bison (GNU Bison) %s"
 msgstr "bison (GNU Bison) %s"
 
-#: src/getargs.c:393
+#: src/getargs.c:397
 msgid "Written by Robert Corbett and Richard Stallman.\n"
 msgstr "Tác giả: Robert Corbett và Richard Stallman.\n"
 
-#: src/getargs.c:397
+#: src/getargs.c:401
 #, c-format
 msgid "Copyright (C) %d Free Software Foundation, Inc.\n"
 msgstr "Bản quyền © %d Tổ chức Phần mềm Tự do.\n"
 
-#: src/getargs.c:400
+#: src/getargs.c:404
 msgid ""
 "This is free software; see the source for copying conditions.  There is NO\n"
 "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
@@ -364,31 +364,31 @@ msgstr ""
 "KHÔNG CÓ BẢO HÀNH GÌ CẢ, NGAY CẢ KHI NÓ ĐƯỢC BÁN HAY\n"
 "PHÙ HỢP CẢ VỚI MỤC ĐÍCH ĐẶC BIỆT.\n"
 
-#: src/getargs.c:422
+#: src/getargs.c:426
 #, c-format
 msgid "multiple skeleton declarations are invalid"
 msgstr "chỉ cho phép một khai báo khung sườn"
 
-#: src/getargs.c:440
+#: src/getargs.c:443
 #, c-format
 msgid "%s: invalid language"
 msgstr "%s: ngôn ngữ không hợp lệ"
 
-#: src/getargs.c:443
+#: src/getargs.c:446
 msgid "multiple language declarations are invalid"
 msgstr "chỉ cho phép khai báo một ngôn ngữ"
 
-#: src/getargs.c:724
+#: src/getargs.c:727
 #, c-format
-msgid "%s: missing operand"
-msgstr "%s: thiếu toán hạng"
+msgid "missing operand"
+msgstr "thiếu toán hạng"
 
-#: src/getargs.c:726
+#: src/getargs.c:729
 #, c-format
 msgid "extra operand %s"
 msgstr "toán hạng bổ xung %s"
 
-#: src/gram.c:185
+#: src/gram.c:178
 msgid "Grammar"
 msgstr "Ngữ pháp"
 
@@ -419,40 +419,50 @@ msgstr "tràn số thứ tự cột"
 msgid "rule useless in parser due to conflicts"
 msgstr "quy tắc vô ích trong bộ phân tích bởi vì các xung đột"
 
-#: src/muscle-tab.c:514
+#: src/muscle-tab.c:502
 #, c-format
 msgid "%%define variable %s redefined"
 msgstr "%%biến định nghĩa %s bị định nghĩa lại"
 
-#: src/muscle-tab.c:518
+#: src/muscle-tab.c:506
 #, c-format
 msgid "previous definition"
 msgstr "lời định nghĩa trước"
 
-#: src/muscle-tab.c:568 src/muscle-tab.c:669 src/muscle-tab.c:732
+#: src/muscle-tab.c:556 src/muscle-tab.c:657 src/muscle-tab.c:716
 #, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "%s: chưa định nghĩa %%define biến %s"
 
-#: src/muscle-tab.c:663
+#: src/muscle-tab.c:651
 #, c-format
 msgid "invalid value for %%define Boolean variable %s"
 msgstr "gặp giá trị sai đối với biến Bun %%define %s"
 
-#: src/muscle-tab.c:717
+#: src/muscle-tab.c:703
 #, c-format
 msgid "invalid value for %%define variable %s: %s"
 msgstr "gặp giá trị sai đối với biến %%define %s: %s"
 
-#: src/muscle-tab.c:722
+#: src/muscle-tab.c:708
 #, c-format
 msgid "accepted value: %s"
 msgstr "giá trị được chấp nhận: %s"
 
-#: src/parse-gram.y:807
+#: src/parse-gram.y:808
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "thiếu định danh trong khai báo tham số"
+
+#: src/parse-gram.y:833 src/parse-gram.y:841
+#, c-format
+msgid "invalid version requirement: %s"
+msgstr "yêu cầu phiên bản không hợp lệ: %s"
+
+#: src/parse-gram.y:855
+#, c-format
+msgid "require bison %s, but have %s"
+msgstr "yêu cầu bison %s, nhưng chỉ có %s"
 
 #: src/print.c:159
 #, c-format
@@ -482,7 +492,7 @@ msgstr "chấp nhận"
 msgid "$default"
 msgstr "$default"
 
-#: src/print.c:370 src/print_graph.c:62
+#: src/print.c:370 src/print_graph.c:61
 #, c-format
 msgid "State %d"
 msgstr "Trạng thái %d "
@@ -529,105 +539,105 @@ msgstr "tên ký hiệu bị trùng lắp cho %s bị bỏ qua"
 msgid "rule given for %s, which is a token"
 msgstr "đưa ra quy tắc cho %s, mà là thẻ bài"
 
-#: src/reader.c:304
+#: src/reader.c:305
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "kiểu xung đột ở hành động mặc định: <%s> != <%s>"
 
-#: src/reader.c:310
+#: src/reader.c:328
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "quy tắc rỗng cho “ký hiệu chưa tận cùng” có kiểu, cũng không có hành động"
 
-#: src/reader.c:326
+#: src/reader.c:344
 #, c-format
 msgid "unused value: $%d"
 msgstr "giá trị chưa dùng: $%d"
 
-#: src/reader.c:328
+#: src/reader.c:346
 #, c-format
 msgid "unset value: $$"
 msgstr "giá trị chưa đặt: $$"
 
-#: src/reader.c:337
+#: src/reader.c:355
 #, c-format
 msgid "%%empty on non-empty rule"
 msgstr "%%empty trên một quy tắc không-rỗng"
 
-#: src/reader.c:343
+#: src/reader.c:361
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "quy tắc trống rỗng không có %%empty"
 
-#: src/reader.c:353
+#: src/reader.c:371
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "chưa xác định thẻ bài cho %%prec: %s"
 
-#: src/reader.c:358
+#: src/reader.c:376
 #, c-format
 msgid "only midrule actions can be typed: %s"
 msgstr "chỉ thao tác midrule có thể được định kiểu: %s"
 
-#: src/reader.c:480 src/reader.c:502
+#: src/reader.c:498 src/reader.c:520
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s chỉ ảnh hưởng đến cơ chế phân tích kiểu GLR"
 
-#: src/reader.c:483
+#: src/reader.c:501
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "%s phải có con số dương theo sau"
 
-#: src/reader.c:538
+#: src/reader.c:556
 #, c-format
 msgid "POSIX Yacc does not support typed midrule actions"
 msgstr "POSIX Yacc không hỗ trợ thao tác midrule được định kiểu"
 
-#: src/reader.c:621
+#: src/reader.c:640
 #, c-format
 msgid "rule is too long"
 msgstr "quy tắc quá dài"
 
-#: src/reader.c:751
+#: src/reader.c:771
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "không có quy tắc trong ngữ pháp nhập vào"
 
-#: src/reduce.c:237
+#: src/reduce.c:223
 msgid "rule useless in grammar"
 msgstr "quy tắc vô ích trong ngữ pháp"
 
-#: src/reduce.c:300
+#: src/reduce.c:280
 #, c-format
 msgid "nonterminal useless in grammar: %s"
 msgstr "“ký hiệu chưa tận cùng” vô ích trong ngữ pháp: %s"
 
-#: src/reduce.c:349
+#: src/reduce.c:323
 msgid "Nonterminals useless in grammar"
 msgstr "“Ký hiệu chưa tận cùng” vô ích trong ngữ pháp"
 
-#: src/reduce.c:362
+#: src/reduce.c:335
 msgid "Terminals unused in grammar"
 msgstr "“Ký hiệu tận cùng” chưa dùng trong ngữ pháp"
 
-#: src/reduce.c:371
+#: src/reduce.c:344
 msgid "Rules useless in grammar"
 msgstr "Quy tắc vô ích trong ngữ pháp"
 
-#: src/reduce.c:384
+#: src/reduce.c:357
 #, c-format
 msgid "%d nonterminal useless in grammar"
 msgid_plural "%d nonterminals useless in grammar"
 msgstr[0] "%d “ký hiệu chưa tận cùng” vô ích trong ngữ pháp"
 
-#: src/reduce.c:389
+#: src/reduce.c:362
 #, c-format
 msgid "%d rule useless in grammar"
 msgid_plural "%d rules useless in grammar"
 msgstr[0] "%d quy tắc vô ích trong ngữ pháp"
 
-#: src/reduce.c:416
+#: src/reduce.c:389
 #, c-format
 msgid "start symbol %s does not derive any sentence"
 msgstr "ký hiệu bắt đầu %s không nhận được câu"
@@ -637,85 +647,90 @@ msgstr "ký hiệu bắt đầu %s không nhận được câu"
 msgid "stray '%s'"
 msgstr "ký hiệu “%s” lạc"
 
-#: src/scan-code.l:337
+#: src/scan-code.l:329
 #, c-format
 msgid "refers to: %c%s at %s"
 msgstr "tham chiếu đến: %c%s tại %s"
 
-#: src/scan-code.l:361
+#: src/scan-code.l:353
 #, c-format
 msgid "possibly meant: %c"
 msgstr "có lẽ có ý là: %c"
 
-#: src/scan-code.l:370
+#: src/scan-code.l:362
 #, c-format
 msgid ", hiding %c"
 msgstr ", ẩn %c"
 
-#: src/scan-code.l:378
+#: src/scan-code.l:370
 #, c-format
 msgid " at %s"
 msgstr " tại %s"
 
-#: src/scan-code.l:382
+#: src/scan-code.l:374
 #, c-format
-msgid ", cannot be accessed from mid-rule action at $%d"
+msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", không thể truy cập được từ hành động quy-tắc-trung tại $%d"
 
-#: src/scan-code.l:430 src/scan-gram.l:855
+#: src/scan-code.l:422 src/scan-gram.l:855
 #, c-format
 msgid "integer out of range: %s"
 msgstr "số nguyên nằm ngoài phạm vi: %s"
 
-#: src/scan-code.l:526
+#: src/scan-code.l:497
 #, c-format
 msgid "invalid reference: %s"
 msgstr "sai tham chiếu: %s"
 
-#: src/scan-code.l:534
+#: src/scan-code.l:505
 #, c-format
 msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
 msgstr "lỗi sai cú pháp sau “%c”. cần số nguyên, chữ, “_”. “[”. hoặc “$”"
 
-#: src/scan-code.l:540
+#: src/scan-code.l:511
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
 msgstr "ký hiệu không tìm thấy trong thủ tục trước $%d: %.*s"
 
-#: src/scan-code.l:545
+#: src/scan-code.l:516
 #, c-format
 msgid "symbol not found in production: %.*s"
 msgstr "ký hiệu không tìm thấy trong thủ tục: %.*s"
 
-#: src/scan-code.l:560
+#: src/scan-code.l:531
 #, c-format
 msgid "misleading reference: %s"
 msgstr "tham chiếu không đúng chỗ: %s"
 
-#: src/scan-code.l:576
+#: src/scan-code.l:547
 #, c-format
 msgid "ambiguous reference: %s"
 msgstr "tham chiếu chưa rõ ràng: %s"
 
-#: src/scan-code.l:612
+#: src/scan-code.l:583
 #, c-format
 msgid "explicit type given in untyped grammar"
 msgstr "đưa ra kiểu dứt khoát theo ngữ cảnh không đặt kiểu"
 
-#: src/scan-code.l:669
+#: src/scan-code.l:640
 #, c-format
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ cho quy tắc giữa ở $%d của %s không có kiểu được khai báo"
 
-#: src/scan-code.l:675
+#: src/scan-code.l:646
 #, c-format
 msgid "$$ of %s has no declared type"
 msgstr "$$ của %s không khai báo kiểu"
 
-#: src/scan-code.l:697
+#: src/scan-code.l:668
 #, c-format
 msgid "$%s of %s has no declared type"
 msgstr "$%s của %s không khai báo kiểu"
+
+#: src/scan-code.l:684
+#, c-format
+msgid "multiple occurrences of $%d with api.value.automove"
+msgstr "xuất hiện nhiều lần của $%d với api.value.automove"
 
 #: src/scan-gram.l:186
 #, c-format
@@ -787,17 +802,17 @@ msgstr "thiếu %s tại kết thúc tập tin"
 msgid "missing %s at end of line"
 msgstr "thiếu %s tại cuối dòng"
 
-#: src/scan-skel.l:139
+#: src/scan-skel.l:140
 #, c-format
 msgid "unclosed %s directive in skeleton"
 msgstr "gặp chỉ thị %s chưa đóng trong khung sườn"
 
-#: src/scan-skel.l:256
+#: src/scan-skel.l:257
 #, c-format
 msgid "too few arguments for %s directive in skeleton"
 msgstr "quá ít đối số cho chỉ thị %s trong khung sườn"
 
-#: src/scan-skel.l:263
+#: src/scan-skel.l:264
 #, c-format
 msgid "too many arguments for %s directive in skeleton"
 msgstr "quá nhiều đối số cho chỉ thị %s trong khung sườn"
@@ -971,44 +986,44 @@ msgstr "đối số chưa rõ ràng %s cho %s"
 msgid "Valid arguments are:"
 msgstr "Các đối số hợp lệ là:"
 
-#: lib/bitset_stats.c:178
+#: lib/bitset_stats.c:177
 #, c-format
 msgid "%u bitset_allocs, %u freed (%.2f%%).\n"
 msgstr "%u bitset_allocs (cấp bộ bit), %u đã giải phóng (%.2f%%).\n"
 
-#: lib/bitset_stats.c:181
+#: lib/bitset_stats.c:180
 #, c-format
 msgid "%u bitset_sets, %u cached (%.2f%%)\n"
 msgstr "%u bitset_sets (bộ bộ bit), %u đã lưu tạm (%.2f%%)\n"
 
-#: lib/bitset_stats.c:184
+#: lib/bitset_stats.c:183
 #, c-format
 msgid "%u bitset_resets, %u cached (%.2f%%)\n"
 msgstr "%u bitset_resets (đặt lại bộ bit), %u đã lưu tạm (%.2f%%)\n"
 
-#: lib/bitset_stats.c:187
+#: lib/bitset_stats.c:186
 #, c-format
 msgid "%u bitset_tests, %u cached (%.2f%%)\n"
 msgstr "%u bitset_tests (thử bộ bit), %u đã lưu tạm (%.2f%%)\n"
 
-#: lib/bitset_stats.c:191
+#: lib/bitset_stats.c:190
 #, c-format
 msgid "%u bitset_lists\n"
 msgstr "%u bitset_lists (danh sách bộ bit)\n"
 
-#: lib/bitset_stats.c:193
+#: lib/bitset_stats.c:192
 msgid "count log histogram\n"
 msgstr "biểu đồ tần xuất ghi lưu số đếm\n"
 
-#: lib/bitset_stats.c:196
+#: lib/bitset_stats.c:195
 msgid "size log histogram\n"
 msgstr "biểu đồ tần xuất ghi lưu kích cỡ\n"
 
-#: lib/bitset_stats.c:199
+#: lib/bitset_stats.c:198
 msgid "density histogram\n"
 msgstr "biểu đồ tần xuất mật độ\n"
 
-#: lib/bitset_stats.c:213
+#: lib/bitset_stats.c:210
 #, c-format
 msgid ""
 "Bitset statistics:\n"
@@ -1017,25 +1032,25 @@ msgstr ""
 "Thống kê bít:\n"
 "\n"
 
-#: lib/bitset_stats.c:216
+#: lib/bitset_stats.c:213
 #, c-format
 msgid "Accumulated runs = %u\n"
 msgstr "Lần chạy tích lũy = %u\n"
 
-#: lib/bitset_stats.c:260 lib/bitset_stats.c:265
+#: lib/bitset_stats.c:255 lib/bitset_stats.c:260
 msgid "cannot read stats file"
 msgstr "không thể đọc tập tin thống kê (stats)"
 
-#: lib/bitset_stats.c:262
+#: lib/bitset_stats.c:257
 #, c-format
 msgid "bad stats file size\n"
 msgstr "kích cỡ tập tin thống kê (stats) sai.\n"
 
-#: lib/bitset_stats.c:288 lib/bitset_stats.c:290
+#: lib/bitset_stats.c:281 lib/bitset_stats.c:283
 msgid "cannot write stats file"
 msgstr "không thể ghi tập tin thống kê (stats)"
 
-#: lib/bitset_stats.c:293
+#: lib/bitset_stats.c:286
 msgid "cannot open stats file for writing"
 msgstr "không thể mở tập tin thống kê (stats) để ghi"
 
@@ -1127,22 +1142,21 @@ msgstr "“"
 msgid "'"
 msgstr "”"
 
-#: lib/timevar.c:475
-msgid ""
-"\n"
-"Execution times (seconds)\n"
-msgstr ""
-"\n"
-"Thời gian thực hiện (giây)\n"
+#: lib/timevar.c:316
+msgid "Execution times (seconds)"
+msgstr "Thời gian thực hiện (giây)"
 
-#: lib/timevar.c:525
-msgid " TOTAL                 :"
-msgstr " TỔNG                  :"
+#: lib/timevar.c:318
+msgid "CPU user"
+msgstr "CPU người dùng"
 
-#: lib/timevar.c:561
-#, c-format
-msgid "time in %s: %ld.%06ld (%ld%%)\n"
-msgstr "thời gian theo %s: %ld.%06ld (%ld%%)\n"
+#: lib/timevar.c:318
+msgid "CPU system"
+msgstr "CPU hệ thống"
+
+#: lib/timevar.c:318
+msgid "wall clock"
+msgstr "đồng hồ thời gian thực"
 
 #: lib/w32spawn.h:49
 #, c-format
@@ -1163,6 +1177,12 @@ msgstr "tiến trình con %s"
 #, c-format
 msgid "%s subprocess got fatal signal %d"
 msgstr "tiến trình con %s đã nhận tín hiệu gặp lỗi nghiêm trọng %d"
+
+#~ msgid " TOTAL                 :"
+#~ msgstr " TỔNG                  :"
+
+#~ msgid "time in %s: %ld.%06ld (%ld%%)\n"
+#~ msgstr "thời gian theo %s: %ld.%06ld (%ld%%)\n"
 
 #~ msgid " type %d is %s\n"
 #~ msgstr " kiểu %d là %s\n"
