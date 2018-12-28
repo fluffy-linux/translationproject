@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.0.23-b00\n"
+"Project-Id-Version: grep 3.1.48\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2017-06-24 20:05-0700\n"
-"PO-Revision-Date: 2018-10-02 13:12+0100\n"
+"POT-Creation-Date: 2018-12-15 18:40-0800\n"
+"PO-Revision-Date: 2018-12-16 08:41+0000\n"
 "Last-Translator: Pedro Albuquerque <palbuquerque73@gmail.com>\n"
 "Language-Team: Portuguese <translation-team-pt@lists.sourceforge.net>\n"
 "Language: pt\n"
@@ -33,43 +33,51 @@ msgstr "argumento ambíguo %s para %s"
 msgid "Valid arguments are:"
 msgstr "Os argumentos válidos são:"
 
-#: lib/closeout.c:122 src/grep.c:1274
+#: lib/c-stack.c:208 lib/c-stack.c:301
+msgid "program error"
+msgstr "erro de programa"
+
+#: lib/c-stack.c:209 lib/c-stack.c:302
+msgid "stack overflow"
+msgstr "transporte da pilha"
+
+#: lib/closeout.c:122 src/grep.c:1277
 msgid "write error"
 msgstr "erro de escrita"
 
-#: lib/dfa.c:958
+#: lib/dfa.c:970
 msgid "unbalanced ["
 msgstr "[ sem par"
 
-#: lib/dfa.c:1079
+#: lib/dfa.c:1091
 msgid "invalid character class"
 msgstr "classe de carácter inválida"
 
-#: lib/dfa.c:1205
+#: lib/dfa.c:1217
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "a sintaxe da classe de carácter é [[:espaço:]], não [:espaço:]"
 
-#: lib/dfa.c:1272
+#: lib/dfa.c:1284
 msgid "unfinished \\ escape"
 msgstr "não terminado\\escape"
 
-#: lib/dfa.c:1433
+#: lib/dfa.c:1445
 msgid "invalid content of \\{\\}"
 msgstr "Conteúdo inválido de \\{\\}"
 
-#: lib/dfa.c:1436
+#: lib/dfa.c:1448
 msgid "regular expression too big"
 msgstr "expressão regular muito grande"
 
-#: lib/dfa.c:1850
+#: lib/dfa.c:1863
 msgid "unbalanced ("
 msgstr "( sem par"
 
-#: lib/dfa.c:1968
+#: lib/dfa.c:1981
 msgid "no syntax specified"
 msgstr "Sintaxe não especificada"
 
-#: lib/dfa.c:1976
+#: lib/dfa.c:1992
 msgid "unbalanced )"
 msgstr ") sem par"
 
@@ -113,7 +121,7 @@ msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: a opção requer um argumento -- \"%c\"\n"
 
 #: lib/obstack.c:338 lib/obstack.c:340 lib/xalloc-die.c:34
-#: src/pcresearch.c:291
+#: src/pcresearch.c:313
 msgid "memory exhausted"
 msgstr "memória esgotada"
 
@@ -151,7 +159,7 @@ msgstr "falha ao definir modo texto/binário do descritor de ficheiro"
 #. for your locale.
 #.
 #. If you don't know what to put here, please see
-#. <http://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
+#. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
 #: lib/quotearg.c:362
 msgid "`"
@@ -229,7 +237,7 @@ msgstr "Expressão regular muito grande"
 msgid "Unmatched ) or \\)"
 msgstr ") ou \\) sem par"
 
-#: lib/regcomp.c:687
+#: lib/regcomp.c:688
 msgid "No previous regular expression"
 msgstr "Sem expressão regular prévia"
 
@@ -253,13 +261,13 @@ msgstr "(©)"
 #: lib/version-etc.c:86
 msgid ""
 "\n"
-"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.\n"
+"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\n"
 "This is free software: you are free to change and redistribute it.\n"
 "There is NO WARRANTY, to the extent permitted by law.\n"
 "\n"
 msgstr ""
 "\n"
-"Licença GPLv3+: GNU GPL versão 3 ou posterior <http://gnu.org/licenses/gpl.html>\n"
+"Licença GPLv3+: GNU GPL versão 3 ou posterior <https://gnu.org/licenses/gpl.html>\n"
 "Este é um programa grátis: pode alterá-lo e redistribuí-lo.\n"
 "Não há QUALQUER GARANTIA, até ao limite da Lei.\n"
 "\n"
@@ -397,12 +405,12 @@ msgstr "Página inicial %s: <%s>\n"
 
 #: lib/version-etc.c:253
 #, c-format
-msgid "%s home page: <http://www.gnu.org/software/%s/>\n"
-msgstr "Página inicial %s: <http://www.gnu.org/software/%s/>\n"
+msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
+msgstr "Página inicial %s: <https://www.gnu.org/software/%s/>\n"
 
 #: lib/version-etc.c:256
-msgid "General help using GNU software: <http://www.gnu.org/gethelp/>\n"
-msgstr "Ajuda geral para uso de programas GNU: <http://www.gnu.org/gethelp/>\n"
+msgid "General help using GNU software: <https://www.gnu.org/gethelp/>\n"
+msgstr "Ajuda geral para uso de programas GNU: <https://www.gnu.org/gethelp/>\n"
 
 #: lib/xstrtol-error.c:63
 #, c-format
@@ -420,102 +428,104 @@ msgid "%s%s argument '%s' too large"
 msgstr "argumento \"%s\" de %s%s muito grande"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/grep.c:59
+#: src/grep.c:60
 msgid "Mike Haertel"
 msgstr "Mike Haertel"
 
-#: src/grep.c:60
-msgid "others, see <http://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>"
-msgstr "outros, veja <http://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>"
+#: src/grep.c:61
+msgid "others, see <https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>"
+msgstr "outros, veja <https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>"
 
-#: src/grep.c:585
+#: src/grep.c:586
 msgid "(standard input)"
 msgstr "(entrada padrão)"
 
-#: src/grep.c:765
+#: src/grep.c:766
 msgid "invalid context length argument"
 msgstr "argumento de tamanho de contexto inválido"
 
-#: src/grep.c:828
+#: src/grep.c:831
 msgid "input is too large to count"
 msgstr "entrada muito grande para contar"
 
-#: src/grep.c:1579
+#: src/grep.c:1582
 #, c-format
 msgid "Binary file %s matches\n"
 msgstr "ficheiro binário %s coincide\n"
 
-#: src/grep.c:1627
+#: src/grep.c:1630
 #, c-format
 msgid "warning: %s: %s"
 msgstr "aviso: %s: %s"
 
-#: src/grep.c:1628
+#: src/grep.c:1631
 msgid "recursive directory loop"
 msgstr "ciclo de pasta recursivo"
 
-#: src/grep.c:1844
+#: src/grep.c:1847
 #, c-format
 msgid "input file %s is also the output"
 msgstr "ficheiro de entrada %s também é saída"
 
-#: src/grep.c:1907 src/grep.c:1914
+#: src/grep.c:1910 src/grep.c:1917
 #, c-format
-msgid "Usage: %s [OPTION]... PATTERN [FILE]...\n"
-msgstr "Uso: %s [OPÇÃO]... PADRÃO [FICHEIRO]...\n"
+msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
+msgstr "Uso: %s [OPÇÃO]... PADRÕES [FICHEIRO]...\n"
 
-#: src/grep.c:1909
+#: src/grep.c:1912
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Tente \"%s --help\" para mais informação.\n"
 
-#: src/grep.c:1915
+#: src/grep.c:1918
 #, c-format
-msgid "Search for PATTERN in each FILE.\n"
-msgstr "Procurar por PADRÃO em cada FICHEIRO\n"
+msgid "Search for PATTERNS in each FILE.\n"
+msgstr "Procurar por PADRÕES em cada FICHEIRO\n"
 
-#: src/grep.c:1916
+#: src/grep.c:1919
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
+"PATTERNS can contain multiple patterns separated by newlines.\n"
 "\n"
 "Pattern selection and interpretation:\n"
 msgstr ""
-"Exemplo: %s -i \"olá mundo\" menu.h main.c\n"
+"Exemplo: %s -i 'hello world' menu.h main.c\n"
+"PADRÕES pode conter múltiplos padrões separados por newline.\n"
 "\n"
 "Selecção e interpretação de padrão:\n"
 
-#: src/grep.c:1920
+#: src/grep.c:1924
 #, c-format
 msgid ""
-"  -E, --extended-regexp     PATTERN is an extended regular expression\n"
-"  -F, --fixed-strings       PATTERN is a set of newline-separated strings\n"
-"  -G, --basic-regexp        PATTERN is a basic regular expression (default)\n"
-"  -P, --perl-regexp         PATTERN is a Perl regular expression\n"
+"  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
+"  -F, --fixed-strings       PATTERNS are strings\n"
+"  -G, --basic-regexp        PATTERNS are basic regular expressions\n"
+"  -P, --perl-regexp         PATTERNS are Perl regular expressions\n"
 msgstr ""
-"  -E, --extended-regexp     PADRÃO é uma expressão regular estendida\n"
-"  -F, --fixed-strings       PADRÃO é um conjunto de frases separadas por newline\n"
-"  -G, --basic-regexp        PADRÃO é uma expressão regular básica (predefinição)\n"
-"  -P, --perl-regexp         PADRÃO é uma expressão regular Perl\n"
+"  -E, --extended-regexp     PADRÕES são expressões regulares estendidas\n"
+"  -F, --fixed-strings       PADRÕES são cadeias\n"
+"  -G, --basic-regexp        PADRÕES são expressões regulares básicas\n"
+"  -P, --perl-regexp         PADRÕES são expressões regulares Perl\n"
 
-#: src/grep.c:1926
+#: src/grep.c:1930
 #, c-format
 msgid ""
-"  -e, --regexp=PATTERN      use PATTERN for matching\n"
-"  -f, --file=FILE           obtain PATTERN from FILE\n"
+"  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
+"  -f, --file=FILE           take PATTERNS from FILE\n"
 "  -i, --ignore-case         ignore case distinctions\n"
-"  -w, --word-regexp         force PATTERN to match only whole words\n"
-"  -x, --line-regexp         force PATTERN to match only whole lines\n"
+"  -w, --word-regexp         match only whole words\n"
+"  -x, --line-regexp         match only whole lines\n"
 "  -z, --null-data           a data line ends in 0 byte, not newline\n"
 msgstr ""
-"  -e, --regexp=PADRÃO       usar PADRÃO para comparação\n"
-"  -f, --file=FICHEIRO       ler PADRÃO do FICHEIRO\n"
-"  -i, --ignore-case         ignorar diferenças entre maiúsculas e minúsculas\n"
-"  -w, --word-regexp         forçar PADRÃO a comparar só palavras completas\n"
-"  -x, --line-regexp         forçar PADRÃO a comparar só linhas completas\n"
+"  -e, --regexp=PADRÕES      usa PADRÕES para comparação\n"
+"  -f, --file=FICHEIRO       lê PADRÕES do FICHEIRO\n"
+"  -i, --ignore-case         ignora diferenças entre maiúsculas e minúsculas\n"
+"  -w, --word-regexp         compara só palavras completas\n"
+"  -x, --line-regexp         compara só linhas completas\n"
 "  -z, --null-data           uma linha de dados termina com o byte 0, não com newline\n"
 
-#: src/grep.c:1933
+#: src/grep.c:1937
 #, c-format
 msgid ""
 "\n"
@@ -532,7 +542,7 @@ msgstr ""
 "  -V, --version             mostra informação de versão e sai\n"
 "      --help                mostra esta mensagem e sai\n"
 
-#: src/grep.c:1940
+#: src/grep.c:1944
 #, c-format
 msgid ""
 "\n"
@@ -555,22 +565,22 @@ msgstr ""
 "  -h, --no-filename         suprime o prefixo do nome de ficheiro na saída\n"
 "      --label=RÓTULO        usa RÓTULO como prefixo de nome de ficheiro de entrada padrão\n"
 
-#: src/grep.c:1951
+#: src/grep.c:1955
 #, c-format
 msgid ""
-"  -o, --only-matching       show only the part of a line matching PATTERN\n"
+"  -o, --only-matching       show only nonempty parts of lines that match\n"
 "  -q, --quiet, --silent     suppress all normal output\n"
 "      --binary-files=TYPE   assume that binary files are TYPE;\n"
 "                            TYPE is 'binary', 'text', or 'without-match'\n"
 "  -a, --text                equivalent to --binary-files=text\n"
 msgstr ""
-"  -o, --only-matching       mostra só a parte da linha que contém PADRÃO\n"
+"  -o, --only-matching       mostra só partes não-vazias de linhas que coincidem\n"
 "  -q, --quiet, --silent     suprime toda a saída normal\n"
 "      --binary-files=TYPE   assume que ficheiros binários são TIPO;\n"
 "                            TIPO é \"binary\", \"text\" ou \"without-match\"\n"
 "  -a, --text                equivalente a --binary-files=text\n"
 
-#: src/grep.c:1958
+#: src/grep.c:1962
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -589,20 +599,20 @@ msgstr ""
 "  -r, --recursive           como --directories=recurse\n"
 "  -R, --dereference-recursive  igual, mas segue todas as symlinks\n"
 
-#: src/grep.c:1967
+#: src/grep.c:1971
 #, c-format
 msgid ""
-"      --include=FILE_PATTERN  search only files that match FILE_PATTERN\n"
-"      --exclude=FILE_PATTERN  skip files and directories matching FILE_PATTERN\n"
+"      --include=GLOB        search only files that match GLOB (a file pattern)\n"
+"      --exclude=GLOB        skip files and directories matching GLOB\n"
 "      --exclude-from=FILE   skip files matching any file pattern from FILE\n"
-"      --exclude-dir=PATTERN  directories that match PATTERN will be skipped.\n"
+"      --exclude-dir=GLOB    skip directories that match GLOB\n"
 msgstr ""
-"      --include=PADRÃO_FICHEIRO  procura só em ficheiros que contêm PADRÃO_FICHEIRO\n"
-"      --exclude=PADRÃO_FICHEIRO  saltar ficheiros e pastas que contêm PADRÃO_FICHEIRO\n"
-"      --exclude-from=FICHEIRO   saltar ficheiros que contêm qualquer padrão de FICHEIRO\n"
-"      --exclude-dir=PADRÃO  salta pastas que contêm PADRÃO\n"
+"      --include=GLOB        procura só em ficheiros que contêm GLOB (um padrão de ficheiro)\n"
+"      --exclude=GLOB        salta ficheiros e pastas que contêm GLOB\n"
+"      --exclude-from=FICHEIRO   salta ficheiros que contêm qualquer padrão de FICHEIRO\n"
+"      --exclude-dir=PADRÃO  salta pastas que contêm GLOB\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1978
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -617,7 +627,7 @@ msgstr ""
 "  -T, --initial-tab         alinha tabulações (se necessário)\n"
 "  -Z, --null                imprime byte 0 após o nome de FICHEIRO\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1984
 #, c-format
 msgid ""
 "\n"
@@ -632,7 +642,7 @@ msgstr ""
 "  -A, --after-context=NUM   imprime NUM linhas de contexto final\n"
 "  -C, --context=NUM         imprime NUM linhas de contexto de saída\n"
 
-#: src/grep.c:1987
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -649,82 +659,82 @@ msgstr ""
 "  -U, --binary              não elimina caracteres CR em EOL (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:1994
+#: src/grep.c:1998
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
 "recursive, '-' otherwise.  With fewer than two FILEs, assume -h.\n"
-"Exit status is 0 if any line is selected, 1 otherwise;\n"
+"Exit status is 0 if any line (or file if -L) is selected, 1 otherwise;\n"
 "if any error occurs and -q is not given, the exit status is 2.\n"
 msgstr ""
 "Quando FICHEIRO é '-', lê a entrada padrão. Sem FICHEIRO, lê '.' se\n"
 "recursivo, senão lê '-'. Com menos de dois FICHEIROs, assume -h.\n"
-"O estado da saída é 0 se qualquer linha for seleccionada, senão é 1;\n"
-"se ocorrer algum erro e -q não for indicado, o estado da saída é 2.\n"
+"O estado da saída é 0 se qualquer linha (ou ficheiro se -L) for seleccionada,\n"
+"senão é 1; se ocorrer um erro e -q não for dado, o estado da saída é 2.\n"
 
-#: src/grep.c:2034
+#: src/grep.c:2038
 msgid "conflicting matchers specified"
 msgstr "especificou comparadores em conflito"
 
-#: src/grep.c:2038
+#: src/grep.c:2042
 #, c-format
 msgid "invalid matcher %s"
 msgstr "comparador %s inválido"
 
-#: src/grep.c:2458
+#: src/grep.c:2463
 #, c-format
 msgid "warning: GREP_OPTIONS is deprecated; please use an alias or script"
 msgstr "aviso: GREP_OPTIONS é obsoleto; por favor, use um aliás ou um script"
 
-#: src/grep.c:2485
+#: src/grep.c:2490
 msgid "unknown devices method"
 msgstr "método dispositivos desconhecidos"
 
-#: src/grep.c:2629
+#: src/grep.c:2634
 msgid "invalid max count"
 msgstr "número máximo inválido"
 
-#: src/grep.c:2687
+#: src/grep.c:2692
 msgid "unknown binary-files type"
 msgstr "tipo de ficheiro binário desconhecido"
 
-#: src/pcresearch.c:80
+#: src/pcresearch.c:86
 msgid "failed to allocate memory for the PCRE JIT stack"
 msgstr "falha ao alocar memória para a pilha PCRE JIT"
 
-#: src/pcresearch.c:97
+#: src/pcresearch.c:118
 msgid "support for the -P option is not compiled into this --disable-perl-regexp binary"
 msgstr "o suporte para a opção -P não foi compilado neste binário --disable-perl-regexp"
 
-#: src/pcresearch.c:119
+#: src/pcresearch.c:140
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "-P só suporta idiomas unibyte e UTF-8"
 
-#: src/pcresearch.c:125
+#: src/pcresearch.c:146
 msgid "the -P option only supports a single pattern"
 msgstr "a opção -P só suporta um padrão"
 
-#: src/pcresearch.c:167
+#: src/pcresearch.c:189
 msgid "internal error (should never happen)"
 msgstr "erro interno (nunca devia acontecer)"
 
-#: src/pcresearch.c:192
+#: src/pcresearch.c:214
 msgid "internal error"
 msgstr "erro interno"
 
-#: src/pcresearch.c:215
+#: src/pcresearch.c:237
 msgid "exceeded PCRE's line length limit"
 msgstr "excedido o limite de tamanho da linha de PCRE"
 
-#: src/pcresearch.c:295
+#: src/pcresearch.c:317
 msgid "exhausted PCRE JIT stack"
 msgstr "Pilha PCRE JIT esgotada"
 
-#: src/pcresearch.c:299
+#: src/pcresearch.c:321
 msgid "exceeded PCRE's backtracking limit"
 msgstr "excedido o limite de retrocesso de PCRE"
 
-#: src/pcresearch.c:306
+#: src/pcresearch.c:328
 #, c-format
 msgid "internal PCRE error: %d"
 msgstr "erro interno de PCRE: %d"
