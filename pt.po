@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: sed 4.4.104\n"
+"Project-Id-Version: sed 4.5.48\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2018-03-23 14:01-0700\n"
-"PO-Revision-Date: 2018-10-02 14:55+0100\n"
+"POT-Creation-Date: 2018-12-12 22:13-0800\n"
+"PO-Revision-Date: 2018-12-14 18:07+0000\n"
 "Last-Translator: Pedro Albuquerque <palbuquerque73@gmail.com>\n"
 "Language-Team: Portuguese <translation-team-pt@lists.sourceforge.net>\n"
 "Language: pt\n"
@@ -28,39 +28,39 @@ msgstr "erro de escrita"
 msgid "preserving permissions for %s"
 msgstr "preservar permissões para %s"
 
-#: lib/dfa.c:958
+#: lib/dfa.c:970
 msgid "unbalanced ["
 msgstr "[ sem par"
 
-#: lib/dfa.c:1079
+#: lib/dfa.c:1091
 msgid "invalid character class"
 msgstr "classe de carácter inválida"
 
-#: lib/dfa.c:1205
+#: lib/dfa.c:1217
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "a sintaxe da classe de carácter é [[:espaço:]], não [:espaço:]"
 
-#: lib/dfa.c:1272
+#: lib/dfa.c:1284
 msgid "unfinished \\ escape"
 msgstr "escape \\ não terminado"
 
-#: lib/dfa.c:1433
+#: lib/dfa.c:1445
 msgid "invalid content of \\{\\}"
 msgstr "Conteúdo de \\{\\} inválido"
 
-#: lib/dfa.c:1436
+#: lib/dfa.c:1448
 msgid "regular expression too big"
 msgstr "Expressão regular muito grande"
 
-#: lib/dfa.c:1850
+#: lib/dfa.c:1863
 msgid "unbalanced ("
 msgstr "( sem par"
 
-#: lib/dfa.c:1968
+#: lib/dfa.c:1981
 msgid "no syntax specified"
 msgstr "sem sintaxe especificada"
 
-#: lib/dfa.c:1976
+#: lib/dfa.c:1992
 msgid "unbalanced )"
 msgstr ") sem par"
 
@@ -204,7 +204,7 @@ msgstr "Expressão regular muito grande"
 msgid "Unmatched ) or \\)"
 msgstr ") ou \\) sem par"
 
-#: lib/regcomp.c:689
+#: lib/regcomp.c:688
 msgid "No previous regular expression"
 msgstr "Expressão regular anterior não existente"
 
@@ -432,167 +432,179 @@ msgstr "comando em falta"
 msgid "command only uses one address"
 msgstr "comando usa apenas um endereço"
 
-#: sed/compile.c:164
+#: sed/compile.c:165
 msgid "unterminated address regex"
 msgstr "regexp de endereço não terminada"
 
-#: sed/compile.c:165
+#: sed/compile.c:166
 msgid "unterminated `s' command"
 msgstr "comando \"s\" não terminado"
 
-#: sed/compile.c:166
+#: sed/compile.c:167
 msgid "unterminated `y' command"
 msgstr "comando \"y\" não terminado"
 
-#: sed/compile.c:167
+#: sed/compile.c:168
 msgid "unknown option to `s'"
 msgstr "opção desconhecida para \"s\""
 
-#: sed/compile.c:169
+#: sed/compile.c:170
 msgid "multiple `p' options to `s' command"
 msgstr "múltiplas opções \"p\" para comando \"s\""
 
-#: sed/compile.c:171
+#: sed/compile.c:172
 msgid "multiple `g' options to `s' command"
 msgstr "múltiplas opções \"g\" para comando \"s\""
 
-#: sed/compile.c:173
+#: sed/compile.c:174
 msgid "multiple number options to `s' command"
 msgstr "múltiplas opções de número para comando \"s\""
 
-#: sed/compile.c:175
+#: sed/compile.c:176
 msgid "number option to `s' command may not be zero"
 msgstr "opção de número para comando \"s\" pode não ser zero"
 
-#: sed/compile.c:177
+#: sed/compile.c:178
 msgid "strings for `y' command are different lengths"
 msgstr "cadeias para o comando \"y\" têm tamanhos diferentes"
 
-#: sed/compile.c:179
+#: sed/compile.c:180
 msgid "delimiter character is not a single-byte character"
 msgstr "carácter delimitador não é carácter de byte único"
 
-#: sed/compile.c:181
+#: sed/compile.c:182
 msgid "expected newer version of sed"
 msgstr "esperada versão mais recente do sed"
 
-#: sed/compile.c:183
+#: sed/compile.c:184
 msgid "invalid usage of line address 0"
 msgstr "uso inválido do endereço de linha 0"
 
-#: sed/compile.c:184
+#: sed/compile.c:185
 #, c-format
 msgid "unknown command: `%c'"
 msgstr "comando desconhecido: \"%c\""
 
-#: sed/compile.c:186
+#: sed/compile.c:187
 msgid "incomplete command"
 msgstr "comando incompleto"
 
-#: sed/compile.c:188
+#: sed/compile.c:189
 msgid "\":\" lacks a label"
 msgstr "\":\" precisa de uma etiqueta"
 
-#: sed/compile.c:190
+#: sed/compile.c:191
 msgid "recursive escaping after \\c not allowed"
 msgstr "escape recursivo após \\c não permitido"
 
-#: sed/compile.c:213
+#: sed/compile.c:193
+msgid "e/r/w commands disabled in sandbox mode"
+msgstr "comandos e/r/w desactivados em modo sandbox"
+
+#: sed/compile.c:215
 #, c-format
 msgid "%s: file %s line %lu: %s\n"
 msgstr "%s: ficheiro %s linha %lu: %s\n"
 
-#: sed/compile.c:216
+#: sed/compile.c:218
 #, c-format
 msgid "%s: -e expression #%lu, char %lu: %s\n"
 msgstr "%s: -e expressão #%lu, carácter %lu: %s\n"
 
-#: sed/compile.c:1644
+#: sed/compile.c:1607
 #, c-format
 msgid "can't find label for jump to `%s'"
 msgstr "etiqueta para saltar para \"%s\" não encontrada"
 
-#: sed/execute.c:254 sed/execute.c:271
+#: sed/execute.c:253 sed/execute.c:270
 #, c-format
 msgid "case conversion produced an invalid character"
 msgstr "conversão de maiúsculas produziu um carácter inválido"
 
-#: sed/execute.c:565
+#: sed/execute.c:561
 #, c-format
 msgid "%s: can't read %s: %s\n"
 msgstr "%s: impossível ler %s: %s\n"
 
-#: sed/execute.c:590
+#: sed/execute.c:587
 #, c-format
 msgid "couldn't edit %s: is a terminal"
 msgstr "impossível editar %s: é um terminal"
 
-#: sed/execute.c:595
+#: sed/execute.c:592
 #, c-format
 msgid "couldn't edit %s: not a regular file"
 msgstr "impossível editar %s: não é um ficheiro regular"
 
-#: sed/execute.c:606
+#: sed/execute.c:603
 #, c-format
 msgid "%s: warning: failed to set default file creation context to %s: %s"
 msgstr "%s: aviso: falha ao definir contexto predefinido de criação de ficheiro para %s: %s"
 
-#: sed/execute.c:614
+#: sed/execute.c:611
 #, c-format
 msgid "%s: warning: failed to get security context of %s: %s"
 msgstr "%s: aviso: falha ao obter contexto de segurança de %s: %s"
 
-#: sed/execute.c:633 sed/utils.c:178
+#: sed/execute.c:630 sed/utils.c:188
 #, c-format
 msgid "couldn't open temporary file %s: %s"
 msgstr "impossível abrir ficheiro temporário %s: %s"
 
-#: sed/execute.c:1148 sed/execute.c:1358
+#: sed/execute.c:1167 sed/execute.c:1366
 msgid "error in subprocess"
 msgstr "erro no sub-processo"
 
-#: sed/execute.c:1150
+#: sed/execute.c:1169
 msgid "option `e' not supported"
 msgstr "opção \"e\" não suportada"
 
-#: sed/execute.c:1339
+#: sed/execute.c:1347
 msgid "`e' command not supported"
 msgstr "comando \"e\" não suportado"
 
-#: sed/execute.c:1665
+#: sed/execute.c:1662
 msgid "no input files"
 msgstr "nenhum ficheiro de entrada"
 
-#: sed/regexp.c:39
+#: sed/regexp.c:40
 msgid "no previous regular expression"
 msgstr "Sem expressão regular prévia"
 
-#: sed/regexp.c:141
+#: sed/regexp.c:125
 #, c-format
 msgid "invalid reference \\%d on `s' command's RHS"
 msgstr "referência \\%d inválida no RHS do comando \"s\""
 
-#: sed/regexp.c:259
+#: sed/regexp.c:196
 msgid "regex input buffer length larger than INT_MAX"
 msgstr "tamanho do buffer de entrada de regexp maior que INT_MAX"
 
-#: sed/sed.c:35
+#: sed/sed.c:36
 msgid "Jay Fenlason"
 msgstr "Jay Fenlason"
 
-#: sed/sed.c:36
+#: sed/sed.c:37
 msgid "Tom Lord"
 msgstr "Tom Lord"
 
-#: sed/sed.c:37
+#: sed/sed.c:38
 msgid "Ken Pizzini"
 msgstr "Ken Pizzini"
 
-#: sed/sed.c:38
+#: sed/sed.c:39
 msgid "Paolo Bonzini"
 msgstr "Paolo Bonzini"
 
-#: sed/sed.c:113
+#: sed/sed.c:40
+msgid "Jim Meyering"
+msgstr "Jim Meyering"
+
+#: sed/sed.c:41
+msgid "Assaf Gordon"
+msgstr "Assaf Gordon"
+
+#: sed/sed.c:124
 #, c-format
 msgid ""
 "GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
@@ -601,20 +613,12 @@ msgstr ""
 "Página inicial do GNU sed: <https://www.gnu.org/software/sed/>.\n"
 "Ajuda geral para uso de programas GNU: <https://www.gnu.org/gethelp/>.\n"
 
-#: sed/sed.c:120
+#: sed/sed.c:130
 #, c-format
 msgid "E-mail bug reports to: <%s>.\n"
 msgstr "Enviar relatórios de erro para: <%s>.\n"
 
-#: sed/sed.c:129
-msgid ""
-"  -R, --regexp-perl\n"
-"                 use Perl 5's regular expressions syntax in the script.\n"
-msgstr ""
-"  -R, --regexp-perl\n"
-"                 usa sintaxe de expressões regulares Perl 5 no script.\n"
-
-#: sed/sed.c:134
+#: sed/sed.c:138
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... {script-only-if-no-other-script} [input-file]...\n"
@@ -623,7 +627,7 @@ msgstr ""
 "Uso: %s [OPÇÃO]... {script-só-se-não-houver-outro-script} [ficheiro-de-entrada]...\n"
 "\n"
 
-#: sed/sed.c:138
+#: sed/sed.c:142
 #, c-format
 msgid ""
 "  -n, --quiet, --silent\n"
@@ -632,7 +636,16 @@ msgstr ""
 "  -n, --quiet, --silent\n"
 "                 suprime mostra automática do espaço de padrões\n"
 
-#: sed/sed.c:140
+#: sed/sed.c:144
+#, c-format
+msgid ""
+"      --debug\n"
+"                 annotate program execution\n"
+msgstr ""
+"      --debug\n"
+"                 anota a execução do programa\n"
+
+#: sed/sed.c:146
 #, c-format
 msgid ""
 "  -e script, --expression=script\n"
@@ -641,7 +654,7 @@ msgstr ""
 "  -e script, --expression=script\n"
 "                 adiciona script aos comandos a executar\n"
 
-#: sed/sed.c:142
+#: sed/sed.c:148
 #, c-format
 msgid ""
 "  -f script-file, --file=script-file\n"
@@ -650,7 +663,7 @@ msgstr ""
 "  -f script, --file=script\n"
 "                 adiciona conteúdos de script aos comandos a executar\n"
 
-#: sed/sed.c:146
+#: sed/sed.c:152
 #, c-format
 msgid ""
 "  --follow-symlinks\n"
@@ -659,7 +672,7 @@ msgstr ""
 "  --follow-symlinks\n"
 "                 segue ligações simbólicas ao processar no local\n"
 
-#: sed/sed.c:149
+#: sed/sed.c:155
 #, c-format
 msgid ""
 "  -i[SUFFIX], --in-place[=SUFFIX]\n"
@@ -668,7 +681,7 @@ msgstr ""
 "  -i[SUFIXO], --in-place[=SUFIXO]\n"
 "                 edita ficheiros no local (segurança se SUFIXO fornecido)\n"
 
-#: sed/sed.c:153
+#: sed/sed.c:158
 #, c-format
 msgid ""
 "  -b, --binary\n"
@@ -677,7 +690,7 @@ msgstr ""
 "  -b, --binary\n"
 "                 abre ficheiros em modo binário (CR+LFs não são processados de forma especial)\n"
 
-#: sed/sed.c:157
+#: sed/sed.c:162
 #, c-format
 msgid ""
 "  -l N, --line-length=N\n"
@@ -686,7 +699,7 @@ msgstr ""
 "  -l N, --line-length=N\n"
 "                 especifica comprimento de linha desejado no comando \"l\"\n"
 
-#: sed/sed.c:159
+#: sed/sed.c:164
 #, c-format
 msgid ""
 "  --posix\n"
@@ -695,7 +708,7 @@ msgstr ""
 "  --posix\n"
 "                 desactiva todas as extensões GNU.\n"
 
-#: sed/sed.c:161
+#: sed/sed.c:166
 #, c-format
 msgid ""
 "  -E, -r, --regexp-extended\n"
@@ -705,7 +718,7 @@ msgstr ""
 "  -r, --regexp-extended\n"
 "                 usa expressões regulares estendidas no script.\n"
 
-#: sed/sed.c:167
+#: sed/sed.c:169
 #, c-format
 msgid ""
 "  -s, --separate\n"
@@ -716,7 +729,7 @@ msgstr ""
 "                 considera ficheiros como separados em vez de uma única,\n"
 "                 longa corrente contínua.\n"
 
-#: sed/sed.c:170
+#: sed/sed.c:172
 #, c-format
 msgid ""
 "      --sandbox\n"
@@ -725,7 +738,7 @@ msgstr ""
 "      --sandbox\n"
 "                 opera em modo virtual (desactiva os comandos e/r/w).\n"
 
-#: sed/sed.c:172
+#: sed/sed.c:174
 #, c-format
 msgid ""
 "  -u, --unbuffered\n"
@@ -736,7 +749,7 @@ msgstr ""
 "                 carrega quantidades mínimas de dados dos ficheiros de entrada e\n"
 "                 despejar mais frequentemente os buffers de saída\n"
 
-#: sed/sed.c:175
+#: sed/sed.c:177
 #, c-format
 msgid ""
 "  -z, --null-data\n"
@@ -745,17 +758,17 @@ msgstr ""
 "  -z, --null-data\n"
 "                 separa linhas com caracteres NUL\n"
 
-#: sed/sed.c:177
+#: sed/sed.c:179
 #, c-format
 msgid "      --help     display this help and exit\n"
 msgstr "      --help     mostra esta mensagem e sai\n"
 
-#: sed/sed.c:178
+#: sed/sed.c:180
 #, c-format
 msgid "      --version  output version information and exit\n"
 msgstr "      --version  mostra informação de versão e sai\n"
 
-#: sed/sed.c:179
+#: sed/sed.c:181
 #, c-format
 msgid ""
 "\n"
@@ -772,47 +785,67 @@ msgstr ""
 "especificados ficheiros de entrada, é lida a entrada padrão.\n"
 "\n"
 
-#: sed/utils.c:73 sed/utils.c:384
+#: sed/sed.c:373
+msgid "failed to set binary mode on STDIN"
+msgstr "falha ao definir modo binário em STDIN"
+
+#: sed/sed.c:375
+msgid "failed to set binary mode on STDOUT"
+msgstr "falha ao definir modo binário em STDOUT"
+
+#: sed/utils.c:77 sed/utils.c:395
 #, c-format
 msgid "cannot remove %s: %s"
 msgstr "impossível remover %s: %s"
 
-#: sed/utils.c:136
+#: sed/utils.c:146
 #, c-format
 msgid "couldn't open file %s: %s"
 msgstr "impossível abrir o ficheiro %s: %s"
 
-#: sed/utils.c:155
+#: sed/utils.c:165
 #, c-format
 msgid "couldn't attach to %s: %s"
 msgstr "impossível anexar a %s: %s"
 
 #: sed/utils.c:192
 #, c-format
+msgid "failed to set binary mode on '%s'"
+msgstr "falha ao definir modo binário em \"%s\""
+
+#: sed/utils.c:207
+#, c-format
 msgid "couldn't write %llu item to %s: %s"
 msgid_plural "couldn't write %llu items to %s: %s"
 msgstr[0] "impossível escrever %llu item em %s: %s"
 msgstr[1] "impossível escrever %llu itens em %s: %s"
 
-#: sed/utils.c:204 sed/utils.c:223
+#: sed/utils.c:219 sed/utils.c:238
 #, c-format
 msgid "read error on %s: %s"
 msgstr "erro de leitura em %s: %s"
 
-#: sed/utils.c:325
+#: sed/utils.c:336
 #, c-format
 msgid "couldn't follow symlink %s: %s"
 msgstr "impossível seguir a ligação simbólica %s: %s"
 
-#: sed/utils.c:359
+#: sed/utils.c:370
 #, c-format
 msgid "cannot stat %s: %s"
 msgstr "impossível obter informações de %s: %s"
 
-#: sed/utils.c:389
+#: sed/utils.c:400
 #, c-format
 msgid "cannot rename %s: %s"
 msgstr "impossível renomear %s: %s"
+
+#~ msgid ""
+#~ "  -R, --regexp-perl\n"
+#~ "                 use Perl 5's regular expressions syntax in the script.\n"
+#~ msgstr ""
+#~ "  -R, --regexp-perl\n"
+#~ "                 usa sintaxe de expressões regulares Perl 5 no script.\n"
 
 #~ msgid "cannot specify modifiers on empty regexp"
 #~ msgstr "não é possível especificar modificadores numa expressão regular vazia"

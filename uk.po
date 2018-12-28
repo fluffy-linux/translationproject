@@ -7,10 +7,10 @@
 # Yuri Chornoivan <yurchor@ukr.net>, 2012, 2016, 2018.
 msgid ""
 msgstr ""
-"Project-Id-Version: sed 4.4.104\n"
+"Project-Id-Version: sed 4.5.48\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2018-03-23 14:01-0700\n"
-"PO-Revision-Date: 2018-03-24 13:46+0200\n"
+"POT-Creation-Date: 2018-12-12 22:13-0800\n"
+"PO-Revision-Date: 2018-12-13 21:02+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <translation-team-uk@lists.sourceforge.net>\n"
 "Language: uk\n"
@@ -30,39 +30,39 @@ msgstr "помилка під час спроби запису"
 msgid "preserving permissions for %s"
 msgstr "зберігаємо права доступу для %s"
 
-#: lib/dfa.c:958
+#: lib/dfa.c:970
 msgid "unbalanced ["
 msgstr "неурівноважена ["
 
-#: lib/dfa.c:1079
+#: lib/dfa.c:1091
 msgid "invalid character class"
 msgstr "некоректний клас символів"
 
-#: lib/dfa.c:1205
+#: lib/dfa.c:1217
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "синтаксис класу символів передбачає [[:space:]], а не [:space:]"
 
-#: lib/dfa.c:1272
+#: lib/dfa.c:1284
 msgid "unfinished \\ escape"
 msgstr "незавершене екранування \\"
 
-#: lib/dfa.c:1433
+#: lib/dfa.c:1445
 msgid "invalid content of \\{\\}"
 msgstr "некоректний вміст \\{\\}"
 
-#: lib/dfa.c:1436
+#: lib/dfa.c:1448
 msgid "regular expression too big"
 msgstr "занадто об'ємний формальний вираз"
 
-#: lib/dfa.c:1850
+#: lib/dfa.c:1863
 msgid "unbalanced ("
 msgstr "неурівноважена ("
 
-#: lib/dfa.c:1968
+#: lib/dfa.c:1981
 msgid "no syntax specified"
 msgstr "не вказано синтаксису"
 
-#: lib/dfa.c:1976
+#: lib/dfa.c:1992
 msgid "unbalanced )"
 msgstr "неурівноважена )"
 
@@ -206,7 +206,7 @@ msgstr "Надто великий регулярний вираз"
 msgid "Unmatched ) or \\)"
 msgstr "Не закрито ) чи \\)"
 
-#: lib/regcomp.c:689
+#: lib/regcomp.c:688
 msgid "No previous regular expression"
 msgstr "Немає попереднього регулярного виразу"
 
@@ -433,167 +433,179 @@ msgstr "пропущено команду"
 msgid "command only uses one address"
 msgstr "у команді використовується лише одна адреса"
 
-#: sed/compile.c:164
+#: sed/compile.c:165
 msgid "unterminated address regex"
 msgstr "незавершений формальний вираз адреси"
 
-#: sed/compile.c:165
+#: sed/compile.c:166
 msgid "unterminated `s' command"
 msgstr "незавершена команда «s»"
 
-#: sed/compile.c:166
+#: sed/compile.c:167
 msgid "unterminated `y' command"
 msgstr "незавершена команда «y»"
 
-#: sed/compile.c:167
+#: sed/compile.c:168
 msgid "unknown option to `s'"
 msgstr "невідомий параметр «s»"
 
-#: sed/compile.c:169
+#: sed/compile.c:170
 msgid "multiple `p' options to `s' command"
 msgstr "забагато ключів \"p\" до команди \"s\""
 
-#: sed/compile.c:171
+#: sed/compile.c:172
 msgid "multiple `g' options to `s' command"
 msgstr "забагато ключів \"g\" до команди \"s\""
 
-#: sed/compile.c:173
+#: sed/compile.c:174
 msgid "multiple number options to `s' command"
 msgstr "забагато числових параметрів до команди \"s\""
 
-#: sed/compile.c:175
+#: sed/compile.c:176
 msgid "number option to `s' command may not be zero"
 msgstr "числовий параметр до команди \"s\" не може бути нулем"
 
-#: sed/compile.c:177
+#: sed/compile.c:178
 msgid "strings for `y' command are different lengths"
 msgstr "рядки для команди «y» мають різну довжину"
 
-#: sed/compile.c:179
+#: sed/compile.c:180
 msgid "delimiter character is not a single-byte character"
 msgstr "символ-роздільник не є однобайтовим символом"
 
-#: sed/compile.c:181
+#: sed/compile.c:182
 msgid "expected newer version of sed"
 msgstr "мало бути використано новішу версію sed"
 
-#: sed/compile.c:183
+#: sed/compile.c:184
 msgid "invalid usage of line address 0"
 msgstr "некоректне використання рядка адреси 0"
 
-#: sed/compile.c:184
+#: sed/compile.c:185
 #, c-format
 msgid "unknown command: `%c'"
 msgstr "невідома команда: «%c»"
 
-#: sed/compile.c:186
+#: sed/compile.c:187
 msgid "incomplete command"
 msgstr "неповна команда"
 
-#: sed/compile.c:188
+#: sed/compile.c:189
 msgid "\":\" lacks a label"
 msgstr "«:», не вистачає мітки"
 
-#: sed/compile.c:190
+#: sed/compile.c:191
 msgid "recursive escaping after \\c not allowed"
 msgstr "не можна використовувати рекурсивне екранування після \\c"
 
-#: sed/compile.c:213
+#: sed/compile.c:193
+msgid "e/r/w commands disabled in sandbox mode"
+msgstr "у режимі пісочниці команди e/r/w вимкнено"
+
+#: sed/compile.c:215
 #, c-format
 msgid "%s: file %s line %lu: %s\n"
 msgstr "%s: файл %s, рядок %lu: %s\n"
 
-#: sed/compile.c:216
+#: sed/compile.c:218
 #, c-format
 msgid "%s: -e expression #%lu, char %lu: %s\n"
 msgstr "%s: -e вираз #%lu, літера %lu: %s\n"
 
-#: sed/compile.c:1644
+#: sed/compile.c:1607
 #, c-format
 msgid "can't find label for jump to `%s'"
 msgstr "не вдалося знайти мітку для переходу до «%s»"
 
-#: sed/execute.c:254 sed/execute.c:271
+#: sed/execute.c:253 sed/execute.c:270
 #, c-format
 msgid "case conversion produced an invalid character"
 msgstr "перетворення регістрів літер призвело до появи некоректного символу"
 
-#: sed/execute.c:565
+#: sed/execute.c:561
 #, c-format
 msgid "%s: can't read %s: %s\n"
 msgstr "%s: неможливо прочитати %s: %s\n"
 
-#: sed/execute.c:590
+#: sed/execute.c:587
 #, c-format
 msgid "couldn't edit %s: is a terminal"
 msgstr "не вдалося змінити %s: цей об’єкт є терміналом"
 
-#: sed/execute.c:595
+#: sed/execute.c:592
 #, c-format
 msgid "couldn't edit %s: not a regular file"
 msgstr "не вдалося змінити %s: не є звичайним файлом"
 
-#: sed/execute.c:606
+#: sed/execute.c:603
 #, c-format
 msgid "%s: warning: failed to set default file creation context to %s: %s"
 msgstr "%s: попередження: не вдалося встановити типовий контекст створення файла у %s: %s"
 
-#: sed/execute.c:614
+#: sed/execute.c:611
 #, c-format
 msgid "%s: warning: failed to get security context of %s: %s"
 msgstr "%s: попередження: не вдалося отримати контекст захисту %s: %s"
 
-#: sed/execute.c:633 sed/utils.c:178
+#: sed/execute.c:630 sed/utils.c:188
 #, c-format
 msgid "couldn't open temporary file %s: %s"
 msgstr "не вдалося відкрити тимчасовий файл %s: %s"
 
-#: sed/execute.c:1148 sed/execute.c:1358
+#: sed/execute.c:1167 sed/execute.c:1366
 msgid "error in subprocess"
 msgstr "помилка у підпроцесі"
 
-#: sed/execute.c:1150
+#: sed/execute.c:1169
 msgid "option `e' not supported"
 msgstr "ключ \"e\" не підтримується"
 
-#: sed/execute.c:1339
+#: sed/execute.c:1347
 msgid "`e' command not supported"
 msgstr "команда \"e\" не підтримується"
 
-#: sed/execute.c:1665
+#: sed/execute.c:1662
 msgid "no input files"
 msgstr "немає вхідних даних"
 
-#: sed/regexp.c:39
+#: sed/regexp.c:40
 msgid "no previous regular expression"
 msgstr "немає попереднього формального виразу"
 
-#: sed/regexp.c:141
+#: sed/regexp.c:125
 #, c-format
 msgid "invalid reference \\%d on `s' command's RHS"
 msgstr "некоректне посилання \\%d праворуч від команди «s»"
 
-#: sed/regexp.c:259
+#: sed/regexp.c:196
 msgid "regex input buffer length larger than INT_MAX"
 msgstr "довжина вхідного буфера формального виразу перевищує INT_MAX"
 
-#: sed/sed.c:35
+#: sed/sed.c:36
 msgid "Jay Fenlason"
 msgstr "Jay Fenlason"
 
-#: sed/sed.c:36
+#: sed/sed.c:37
 msgid "Tom Lord"
 msgstr "Tom Lord"
 
-#: sed/sed.c:37
+#: sed/sed.c:38
 msgid "Ken Pizzini"
 msgstr "Ken Pizzini"
 
-#: sed/sed.c:38
+#: sed/sed.c:39
 msgid "Paolo Bonzini"
 msgstr "Paolo Bonzini"
 
-#: sed/sed.c:113
+#: sed/sed.c:40
+msgid "Jim Meyering"
+msgstr "Jim Meyering"
+
+#: sed/sed.c:41
+msgid "Assaf Gordon"
+msgstr "Assaf Gordon"
+
+#: sed/sed.c:124
 #, c-format
 msgid ""
 "GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
@@ -602,20 +614,12 @@ msgstr ""
 "Домашня сторінка GNU sed: <https://www.gnu.org/software/sed/>.\n"
 "Загальні довідкові матеріали щодо користування програмами GNU: <https://www.gnu.org/gethelp/>.\n"
 
-#: sed/sed.c:120
+#: sed/sed.c:130
 #, c-format
 msgid "E-mail bug reports to: <%s>.\n"
 msgstr "Про вади слід повідомляти на таку адресу: <%s>.\n"
 
-#: sed/sed.c:129
-msgid ""
-"  -R, --regexp-perl\n"
-"                 use Perl 5's regular expressions syntax in the script.\n"
-msgstr ""
-"  -R, --regexp-perl\n"
-"                 використовувати у сценаріях регулярні вирази Perl 5.\n"
-
-#: sed/sed.c:134
+#: sed/sed.c:138
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... {script-only-if-no-other-script} [input-file]...\n"
@@ -624,7 +628,7 @@ msgstr ""
 "Користування: %s [ПАРАМЕТР]... {лише-скрипт-якщо-немає-іншого-скрипту} [файл вхідних даних]...\n"
 "\n"
 
-#: sed/sed.c:138
+#: sed/sed.c:142
 #, c-format
 msgid ""
 "  -n, --quiet, --silent\n"
@@ -633,7 +637,16 @@ msgstr ""
 "  -n, --quiet, --silent\n"
 "                 не виводити автоматично пробіли шаблонів\n"
 
-#: sed/sed.c:140
+#: sed/sed.c:144
+#, c-format
+msgid ""
+"      --debug\n"
+"                 annotate program execution\n"
+msgstr ""
+"      --debug\n"
+"                 анотувати виконання програми\n"
+
+#: sed/sed.c:146
 #, c-format
 msgid ""
 "  -e script, --expression=script\n"
@@ -642,7 +655,7 @@ msgstr ""
 "  -e скрипт, --expression=скрипт\n"
 "                 додати скрипт до команд, які слід виконати\n"
 
-#: sed/sed.c:142
+#: sed/sed.c:148
 #, c-format
 msgid ""
 "  -f script-file, --file=script-file\n"
@@ -651,7 +664,7 @@ msgstr ""
 "  -f файл-скрипту, --file=файл-скрипту\n"
 "                 додати вміст файла файл-скрипту до команд, які слід виконати\n"
 
-#: sed/sed.c:146
+#: sed/sed.c:152
 #, c-format
 msgid ""
 "  --follow-symlinks\n"
@@ -660,7 +673,7 @@ msgstr ""
 "  --follow-symlinks\n"
 "                 переходити за символічними посиланням під час обробки\n"
 
-#: sed/sed.c:149
+#: sed/sed.c:155
 #, c-format
 msgid ""
 "  -i[SUFFIX], --in-place[=SUFFIX]\n"
@@ -669,7 +682,7 @@ msgstr ""
 "  -i[СУФІКС], --in-place[=СУФІКС]\n"
 "                 редагувати файл на місці (створювати резервні копії, якщо вказано суфікс назви)\n"
 
-#: sed/sed.c:153
+#: sed/sed.c:158
 #, c-format
 msgid ""
 "  -b, --binary\n"
@@ -678,7 +691,7 @@ msgstr ""
 "  -b, --binary\n"
 "                 відкривати файли у бінарному режимі (CR+LF не обробляються)\n"
 
-#: sed/sed.c:157
+#: sed/sed.c:162
 #, c-format
 msgid ""
 "  -l N, --line-length=N\n"
@@ -687,7 +700,7 @@ msgstr ""
 "  -l N, --line-length=N\n"
 "                 вказати бажану довжину рядка для перенесення для команди «l»\n"
 
-#: sed/sed.c:159
+#: sed/sed.c:164
 #, c-format
 msgid ""
 "  --posix\n"
@@ -696,7 +709,7 @@ msgstr ""
 "  --posix\n"
 "                 вимкнути всі розширення GNU.\n"
 
-#: sed/sed.c:161
+#: sed/sed.c:166
 #, c-format
 msgid ""
 "  -E, -r, --regexp-extended\n"
@@ -707,7 +720,7 @@ msgstr ""
 "                 використовувати розширені формальні вирази у скрипті\n"
 "                 (для сумісності користуйтеся -E POSIX).\n"
 
-#: sed/sed.c:167
+#: sed/sed.c:169
 #, c-format
 msgid ""
 "  -s, --separate\n"
@@ -718,7 +731,7 @@ msgstr ""
 "                 вважати файли окремими блоками даних, а не єдиним неперервним\n"
 "                 довгим потоком.\n"
 
-#: sed/sed.c:170
+#: sed/sed.c:172
 #, c-format
 msgid ""
 "      --sandbox\n"
@@ -727,7 +740,7 @@ msgstr ""
 "      --sandbox\n"
 "                 працювати у режимі пісочниці (вимкнути команди e/r/w).\n"
 
-#: sed/sed.c:172
+#: sed/sed.c:174
 #, c-format
 msgid ""
 "  -u, --unbuffered\n"
@@ -738,7 +751,7 @@ msgstr ""
 "                 завантажувати з файлів вхідних даних мінімальний об’єм даних і\n"
 "                 частіше спорожняти буфери вихідних даних\n"
 
-#: sed/sed.c:175
+#: sed/sed.c:177
 #, c-format
 msgid ""
 "  -z, --null-data\n"
@@ -747,19 +760,19 @@ msgstr ""
 "  -z, --null-data\n"
 "                 відокремити рядки символами NUL\n"
 
-#: sed/sed.c:177
+#: sed/sed.c:179
 #, c-format
 msgid "      --help     display this help and exit\n"
 msgstr "      --help     показати цю довідку та вийти\n"
 
-#: sed/sed.c:178
+#: sed/sed.c:180
 #, c-format
 msgid "      --version  output version information and exit\n"
 msgstr ""
 "      --version  показати інформацію щодо версії і вийти\n"
 "\n"
 
-#: sed/sed.c:179
+#: sed/sed.c:181
 #, c-format
 msgid ""
 "\n"
@@ -777,22 +790,35 @@ msgstr ""
 "прочитано зі стандартного джерела вхідних даних.\n"
 "\n"
 
-#: sed/utils.c:73 sed/utils.c:384
+#: sed/sed.c:373
+msgid "failed to set binary mode on STDIN"
+msgstr "не вдалося встановити двійковий режим для STDIN"
+
+#: sed/sed.c:375
+msgid "failed to set binary mode on STDOUT"
+msgstr "не вдалося встановити двійковий режим для STDOUT"
+
+#: sed/utils.c:77 sed/utils.c:395
 #, c-format
 msgid "cannot remove %s: %s"
 msgstr "не вдалося вилучити %s: %s"
 
-#: sed/utils.c:136
+#: sed/utils.c:146
 #, c-format
 msgid "couldn't open file %s: %s"
 msgstr "не вдалося відкрити файл %s: %s"
 
-#: sed/utils.c:155
+#: sed/utils.c:165
 #, c-format
 msgid "couldn't attach to %s: %s"
 msgstr "не вдалося під’єднатися до %s: %s"
 
 #: sed/utils.c:192
+#, c-format
+msgid "failed to set binary mode on '%s'"
+msgstr "не вдалося встановити двійковий режим для «%s»"
+
+#: sed/utils.c:207
 #, c-format
 msgid "couldn't write %llu item to %s: %s"
 msgid_plural "couldn't write %llu items to %s: %s"
@@ -801,25 +827,32 @@ msgstr[1] "не вдалося записати %llu елементи до %s: %
 msgstr[2] "не вдалося записати %llu елементів до %s: %s"
 msgstr[3] "не вдалося записати %llu елемент до %s: %s"
 
-#: sed/utils.c:204 sed/utils.c:223
+#: sed/utils.c:219 sed/utils.c:238
 #, c-format
 msgid "read error on %s: %s"
 msgstr "помилка читання %s: %s"
 
-#: sed/utils.c:325
+#: sed/utils.c:336
 #, c-format
 msgid "couldn't follow symlink %s: %s"
 msgstr "не вдалося перейти за символічним посиланням %s: %s"
 
-#: sed/utils.c:359
+#: sed/utils.c:370
 #, c-format
 msgid "cannot stat %s: %s"
 msgstr "не вдалося отримати статистичні дані щодо %s: %s"
 
-#: sed/utils.c:389
+#: sed/utils.c:400
 #, c-format
 msgid "cannot rename %s: %s"
 msgstr "не вдалося перейменувати %s: %s"
+
+#~ msgid ""
+#~ "  -R, --regexp-perl\n"
+#~ "                 use Perl 5's regular expressions syntax in the script.\n"
+#~ msgstr ""
+#~ "  -R, --regexp-perl\n"
+#~ "                 використовувати у сценаріях регулярні вирази Perl 5.\n"
 
 #~ msgid "%s: option '--%s' doesn't allow an argument\n"
 #~ msgstr "%s: додавання аргументів до параметра «--%s» не передбачено\n"

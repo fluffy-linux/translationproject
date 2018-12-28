@@ -7,10 +7,10 @@
 # Božidar Putanec <bozidarp@yahoo.com>, 2018.
 msgid ""
 msgstr ""
-"Project-Id-Version: sed-4.4.104\n"
+"Project-Id-Version: sed-4.5.48\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2018-03-23 14:01-0700\n"
-"PO-Revision-Date: 2018-03-29 22:34-0700\n"
+"POT-Creation-Date: 2018-12-12 22:13-0800\n"
+"PO-Revision-Date: 2018-12-13 12:52-0800\n"
 "Last-Translator: Božidar Putanec <bozidarp@yahoo.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
 "Language: hr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Poedit 2.0.6\n"
+"X-Generator: Lokalize 2.0\n"
 
 #: lib/closeout.c:122
 msgid "write error"
@@ -30,39 +30,39 @@ msgstr "greška pisanja"
 msgid "preserving permissions for %s"
 msgstr "zadržavaju se prava pristupa za %s"
 
-#: lib/dfa.c:958
+#: lib/dfa.c:970
 msgid "unbalanced ["
 msgstr "nesparena ["
 
-#: lib/dfa.c:1079
+#: lib/dfa.c:1091
 msgid "invalid character class"
 msgstr "nevaljana znakovna klasa"
 
-#: lib/dfa.c:1205
+#: lib/dfa.c:1217
 msgid "character class syntax is [[:space:]], not [:space:]"
-msgstr "sintaksa znakovne klase je [[:space]], ne [:space:]"
+msgstr "sintaksa znakovne klase je [[:space]], a ne [:space:]"
 
-#: lib/dfa.c:1272
+#: lib/dfa.c:1284
 msgid "unfinished \\ escape"
 msgstr "nedovršena \\ escape sekvencija"
 
-#: lib/dfa.c:1433
+#: lib/dfa.c:1445
 msgid "invalid content of \\{\\}"
 msgstr "nevaljani sadržaj od \\{\\}"
 
-#: lib/dfa.c:1436
+#: lib/dfa.c:1448
 msgid "regular expression too big"
 msgstr "regularni izraz je preveliki"
 
-#: lib/dfa.c:1850
+#: lib/dfa.c:1863
 msgid "unbalanced ("
 msgstr "nesparena ("
 
-#: lib/dfa.c:1968
+#: lib/dfa.c:1981
 msgid "no syntax specified"
 msgstr "sintaksa nije navedena"
 
-#: lib/dfa.c:1976
+#: lib/dfa.c:1992
 msgid "unbalanced )"
 msgstr "nesparena )"
 
@@ -200,13 +200,13 @@ msgstr "Preuranjeni kraj regularnog izraza"
 
 #: lib/regcomp.c:180
 msgid "Regular expression too big"
-msgstr "Regularni izraz je preveliki"
+msgstr "Regularni izraz je prevelik"
 
 #: lib/regcomp.c:183
 msgid "Unmatched ) or \\)"
 msgstr "Nesparena ) ili \\)"
 
-#: lib/regcomp.c:689
+#: lib/regcomp.c:688
 msgid "No previous regular expression"
 msgstr "Nema prethodnog regularnog izraza"
 
@@ -398,7 +398,7 @@ msgstr "neočekivani „,“"
 
 #: sed/compile.c:149
 msgid "invalid usage of +N or ~N as first address"
-msgstr "nevaljano korištenje +N ili ~N kao prva adresa"
+msgstr "nevaljana uporaba +N ili ~N kao prve adrese"
 
 #: sed/compile.c:150
 msgid "unmatched `{'"
@@ -436,167 +436,179 @@ msgstr "nedostaje naredba"
 msgid "command only uses one address"
 msgstr "naredba koristi samo jednu adresu"
 
-#: sed/compile.c:164
+#: sed/compile.c:165
 msgid "unterminated address regex"
 msgstr "nezavršeni regularni izraz adrese"
 
-#: sed/compile.c:165
+#: sed/compile.c:166
 msgid "unterminated `s' command"
 msgstr "nezavršena naredba „s“"
 
-#: sed/compile.c:166
+#: sed/compile.c:167
 msgid "unterminated `y' command"
 msgstr "nezavršena naredba „y“"
 
-#: sed/compile.c:167
+#: sed/compile.c:168
 msgid "unknown option to `s'"
 msgstr "nepoznata opcija za „s“"
 
-#: sed/compile.c:169
+#: sed/compile.c:170
 msgid "multiple `p' options to `s' command"
 msgstr "višestruke opcije „p“ za naredbu „s“"
 
-#: sed/compile.c:171
+#: sed/compile.c:172
 msgid "multiple `g' options to `s' command"
 msgstr "višestruke opcije „g“ za naredbu „s“"
 
-#: sed/compile.c:173
+#: sed/compile.c:174
 msgid "multiple number options to `s' command"
-msgstr "višestruke brojčane opcije za naredbu „s“"
+msgstr "višestruke numeričke opcije za naredbu „s“"
 
-#: sed/compile.c:175
+#: sed/compile.c:176
 msgid "number option to `s' command may not be zero"
-msgstr "brojčana opcija za naredbu „s“ ne smije biti nula"
+msgstr "numerička opcija za naredbu „s“ ne smije biti nula"
 
-#: sed/compile.c:177
+#: sed/compile.c:178
 msgid "strings for `y' command are different lengths"
 msgstr "stringovi za naredbu „y“ su različitih duljina"
 
-#: sed/compile.c:179
+#: sed/compile.c:180
 msgid "delimiter character is not a single-byte character"
 msgstr "znak razdvajanja nije jednobajtni znak"
 
-#: sed/compile.c:181
+#: sed/compile.c:182
 msgid "expected newer version of sed"
-msgstr "očekivala se novija inačica programa sed"
+msgstr "očekivala se novija inačica sed programa"
 
-#: sed/compile.c:183
+#: sed/compile.c:184
 msgid "invalid usage of line address 0"
 msgstr "nevaljano korištenje adrese retka 0"
 
-#: sed/compile.c:184
+#: sed/compile.c:185
 #, c-format
 msgid "unknown command: `%c'"
 msgstr "nepoznata naredba: „%c“"
 
-#: sed/compile.c:186
+#: sed/compile.c:187
 msgid "incomplete command"
 msgstr "nepotpuna naredba"
 
-#: sed/compile.c:188
+#: sed/compile.c:189
 msgid "\":\" lacks a label"
 msgstr "\":\" nema etikete"
 
-#: sed/compile.c:190
+#: sed/compile.c:191
 msgid "recursive escaping after \\c not allowed"
 msgstr "rekurzivno maskiranje (escaping) nakon \\c nije dopušteno"
 
-#: sed/compile.c:213
+#: sed/compile.c:193
+msgid "e/r/w commands disabled in sandbox mode"
+msgstr "e/r/w naredbe su onemogućene u „sandbox“ modu (u izoliranom načinu rada)"
+
+#: sed/compile.c:215
 #, c-format
 msgid "%s: file %s line %lu: %s\n"
 msgstr "%s: datoteka %s redak %lu: %s\n"
 
-#: sed/compile.c:216
+#: sed/compile.c:218
 #, c-format
 msgid "%s: -e expression #%lu, char %lu: %s\n"
 msgstr "%s: -e izraz #%lu, znak %lu: %s\n"
 
-#: sed/compile.c:1644
+#: sed/compile.c:1607
 #, c-format
 msgid "can't find label for jump to `%s'"
 msgstr "nije moguće naći etiketu za skok na „%s“"
 
-#: sed/execute.c:254 sed/execute.c:271
+#: sed/execute.c:253 sed/execute.c:270
 #, c-format
 msgid "case conversion produced an invalid character"
 msgstr "pretvaranje veličine slova proizvelo je nevaljani znak"
 
-#: sed/execute.c:565
+#: sed/execute.c:561
 #, c-format
 msgid "%s: can't read %s: %s\n"
-msgstr "%s: ne može se čitati %s: %s\n"
+msgstr "%s: ne može se pročitati %s: %s\n"
 
-#: sed/execute.c:590
+#: sed/execute.c:587
 #, c-format
 msgid "couldn't edit %s: is a terminal"
 msgstr "nije bilo moguće urediti %s: to je terminal"
 
-#: sed/execute.c:595
+#: sed/execute.c:592
 #, c-format
 msgid "couldn't edit %s: not a regular file"
 msgstr "ne može se uređivati %s: to nije obična datoteka"
 
-#: sed/execute.c:606
+#: sed/execute.c:603
 #, c-format
 msgid "%s: warning: failed to set default file creation context to %s: %s"
 msgstr "%s: upozorenje: nije uspjelo postaviti zadani kontekst za stvaranje datoteke na %s: %s"
 
-#: sed/execute.c:614
+#: sed/execute.c:611
 #, c-format
 msgid "%s: warning: failed to get security context of %s: %s"
 msgstr "%s: upozorenje: nije uspjelo dobiti sigurnosni kontekst %s: %s"
 
-#: sed/execute.c:633 sed/utils.c:178
+#: sed/execute.c:630 sed/utils.c:188
 #, c-format
 msgid "couldn't open temporary file %s: %s"
 msgstr "nije bilo moguće otvoriti privremenu datoteku %s: %s"
 
-#: sed/execute.c:1148 sed/execute.c:1358
+#: sed/execute.c:1167 sed/execute.c:1366
 msgid "error in subprocess"
 msgstr "greška u potprocesu"
 
-#: sed/execute.c:1150
+#: sed/execute.c:1169
 msgid "option `e' not supported"
 msgstr "opcija „e“ nije podržana"
 
-#: sed/execute.c:1339
+#: sed/execute.c:1347
 msgid "`e' command not supported"
 msgstr "naredba „e“ nije podržana"
 
-#: sed/execute.c:1665
+#: sed/execute.c:1662
 msgid "no input files"
 msgstr "nema ulaznih datoteka"
 
-#: sed/regexp.c:39
+#: sed/regexp.c:40
 msgid "no previous regular expression"
 msgstr "nema prethodnoga regularnog izraza"
 
-#: sed/regexp.c:141
+#: sed/regexp.c:125
 #, c-format
 msgid "invalid reference \\%d on `s' command's RHS"
 msgstr "nevaljana referencija \\%d na desnoj strani naredbe „s“"
 
-#: sed/regexp.c:259
+#: sed/regexp.c:196
 msgid "regex input buffer length larger than INT_MAX"
 msgstr "duljina ulaznog međuspremnika regularnog izraza (regex) je veća od INT_MAX"
 
-#: sed/sed.c:35
+#: sed/sed.c:36
 msgid "Jay Fenlason"
 msgstr "Jay Fenlason"
 
-#: sed/sed.c:36
+#: sed/sed.c:37
 msgid "Tom Lord"
 msgstr "Tom Lord"
 
-#: sed/sed.c:37
+#: sed/sed.c:38
 msgid "Ken Pizzini"
 msgstr "Ken Pizzini"
 
-#: sed/sed.c:38
+#: sed/sed.c:39
 msgid "Paolo Bonzini"
 msgstr "Paolo Bonzini"
 
-#: sed/sed.c:113
+#: sed/sed.c:40
+msgid "Jim Meyering"
+msgstr "Jim Meyering"
+
+#: sed/sed.c:41
+msgid "Assaf Gordon"
+msgstr "Assaf Gordon"
+
+#: sed/sed.c:124
 #, c-format
 msgid ""
 "GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
@@ -605,20 +617,12 @@ msgstr ""
 "Web stranica GNU sed: <http://www.gnu.org/software/sed/>.\n"
 "Općenita pomoć za korištenje GNU softvera: <http://www.gnu.org/gethelp/>.\n"
 
-#: sed/sed.c:120
+#: sed/sed.c:130
 #, c-format
 msgid "E-mail bug reports to: <%s>.\n"
 msgstr "Pogreške u ovom programu javite na: <%s>.\n"
 
-#: sed/sed.c:129
-msgid ""
-"  -R, --regexp-perl\n"
-"                 use Perl 5's regular expressions syntax in the script.\n"
-msgstr ""
-"  -R, --regexp-perl\n"
-"                 koristi Perl 5 sintaksu za regularne izraze u skripti\n"
-
-#: sed/sed.c:134
+#: sed/sed.c:138
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... {script-only-if-no-other-script} [input-file]...\n"
@@ -627,16 +631,25 @@ msgstr ""
 "Uporaba: %s [OPCIJA]... {SKRIPTA-samo-kad-je-jedina} [ulazna-datoteka]...\n"
 "\n"
 
-#: sed/sed.c:138
+#: sed/sed.c:142
 #, c-format
 msgid ""
 "  -n, --quiet, --silent\n"
 "                 suppress automatic printing of pattern space\n"
 msgstr ""
 "  -n, --quiet, --silent\n"
-"                 izostavi automatsko ispisivanje prostora uzorka\n"
+"                 izostavi automatsko ispisivanje prostora uzoraka\n"
 
-#: sed/sed.c:140
+#: sed/sed.c:144
+#, c-format
+msgid ""
+"      --debug\n"
+"                 annotate program execution\n"
+msgstr ""
+"      --debug\n"
+"                 komentira izrvršavanje programa\n"
+
+#: sed/sed.c:146
 #, c-format
 msgid ""
 "  -e script, --expression=script\n"
@@ -645,7 +658,7 @@ msgstr ""
 "  -e script, --expression=SKRIPT\n"
 "                 doda SKRIPTU naredbama koje će se izvršiti\n"
 
-#: sed/sed.c:142
+#: sed/sed.c:148
 #, c-format
 msgid ""
 "  -f script-file, --file=script-file\n"
@@ -654,7 +667,7 @@ msgstr ""
 "  -f datoteka-skripte, --file=SKRIPT-DATOTEKA\n"
 "                 doda sadržaj SKRIPT-DATOTEKE naredbama koje će se izvršiti\n"
 
-#: sed/sed.c:146
+#: sed/sed.c:152
 #, c-format
 msgid ""
 "  --follow-symlinks\n"
@@ -663,7 +676,7 @@ msgstr ""
 "  --follow-symlinks\n"
 "                 slijedi simboličke veze (kad radi na-mjestu (in-place))\n"
 
-#: sed/sed.c:149
+#: sed/sed.c:155
 #, c-format
 msgid ""
 "  -i[SUFFIX], --in-place[=SUFFIX]\n"
@@ -673,7 +686,7 @@ msgstr ""
 "                 izravno, na-mjestu, mijenja ulaznu datoteku\n"
 "                   (napravi osiguranje ako je navedeni SUFIKS)\n"
 
-#: sed/sed.c:153
+#: sed/sed.c:158
 #, c-format
 msgid ""
 "  -b, --binary\n"
@@ -683,16 +696,16 @@ msgstr ""
 "                 otvori datoteke i obradi ih kao da su binarne\n"
 "                   (CR+LF ne obrađuju se specijalno)\n"
 
-#: sed/sed.c:157
+#: sed/sed.c:162
 #, c-format
 msgid ""
 "  -l N, --line-length=N\n"
 "                 specify the desired line-wrap length for the `l' command\n"
 msgstr ""
 "  -l N, --line-length=BROJ\n"
-"                 na toj duljini prelamaju se redci za „l“ naredbu\n"
+"                 na poziciji BROJ prelamaju se redci za „l“ naredbu\n"
 
-#: sed/sed.c:159
+#: sed/sed.c:164
 #, c-format
 msgid ""
 "  --posix\n"
@@ -701,7 +714,7 @@ msgstr ""
 "  --posix\n"
 "                 onemogućuje sva GNU proširenja\n"
 
-#: sed/sed.c:161
+#: sed/sed.c:166
 #, c-format
 msgid ""
 "  -E, -r, --regexp-extended\n"
@@ -712,7 +725,7 @@ msgstr ""
 "                 koristi proširene regularne izraze u skripti\n"
 "                   (za prenosivost rabite POSIX opciju -E)\n"
 
-#: sed/sed.c:167
+#: sed/sed.c:169
 #, c-format
 msgid ""
 "  -s, --separate\n"
@@ -722,16 +735,16 @@ msgstr ""
 "  -s, --separate\n"
 "                 smatra datoteke kao zasebne a ne kao jedan dugački stream\n"
 
-#: sed/sed.c:170
+#: sed/sed.c:172
 #, c-format
 msgid ""
 "      --sandbox\n"
 "                 operate in sandbox mode (disable e/r/w commands).\n"
 msgstr ""
 "      --sandbox\n"
-"                 radi u sandbox načinu (onemogući e/r/w naredbe)\n"
+"                 radi u sandbox (izoliranom) načinu (onemogući e/r/w naredbe)\n"
 
-#: sed/sed.c:172
+#: sed/sed.c:174
 #, c-format
 msgid ""
 "  -u, --unbuffered\n"
@@ -742,7 +755,7 @@ msgstr ""
 "                 učitava minimalne količine podataka iz ulaznih datoteka\n"
 "                   i češće prazni izlazne međuspremnike\n"
 
-#: sed/sed.c:175
+#: sed/sed.c:177
 #, c-format
 msgid ""
 "  -z, --null-data\n"
@@ -751,17 +764,17 @@ msgstr ""
 "  -z, --null-data\n"
 "                 retke odvaja s NUL znakom\n"
 
-#: sed/sed.c:177
+#: sed/sed.c:179
 #, c-format
 msgid "      --help     display this help and exit\n"
 msgstr "      --help     pokaže ovu pomoć i završi\n"
 
-#: sed/sed.c:178
+#: sed/sed.c:180
 #, c-format
 msgid "      --version  output version information and exit\n"
 msgstr "      --version  pokaže informacije o inačici ovog programa i završi\n"
 
-#: sed/sed.c:179
+#: sed/sed.c:181
 #, c-format
 msgid ""
 "\n"
@@ -779,22 +792,35 @@ msgstr ""
 "datoteka, čita se standardni ulaz.\n"
 "\n"
 
-#: sed/utils.c:73 sed/utils.c:384
+#: sed/sed.c:373
+msgid "failed to set binary mode on STDIN"
+msgstr "nije uspjelo postaviti STDIN u binarni način rada"
+
+#: sed/sed.c:375
+msgid "failed to set binary mode on STDOUT"
+msgstr "nije uspjelo postaviti STDOUT u binarni način rada"
+
+#: sed/utils.c:77 sed/utils.c:395
 #, c-format
 msgid "cannot remove %s: %s"
 msgstr "nije moguće ukloniti %s: %s"
 
-#: sed/utils.c:136
+#: sed/utils.c:146
 #, c-format
 msgid "couldn't open file %s: %s"
 msgstr "nije bilo moguće otvoriti datoteku %s: %s"
 
-#: sed/utils.c:155
+#: sed/utils.c:165
 #, c-format
 msgid "couldn't attach to %s: %s"
 msgstr "nije bilo moguće pridružiti na %s: %s"
 
 #: sed/utils.c:192
+#, c-format
+msgid "failed to set binary mode on '%s'"
+msgstr "nije uspjelo postaviti binarni način rada na „%s“"
+
+#: sed/utils.c:207
 #, c-format
 msgid "couldn't write %llu item to %s: %s"
 msgid_plural "couldn't write %llu items to %s: %s"
@@ -802,25 +828,32 @@ msgstr[0] "ne može zapisati %llu stavku na %s: %s"
 msgstr[1] "ne može zapisati %llu stavke na %s: %s"
 msgstr[2] "ne može zapisati %llu stavki na %s: %s"
 
-#: sed/utils.c:204 sed/utils.c:223
+#: sed/utils.c:219 sed/utils.c:238
 #, c-format
 msgid "read error on %s: %s"
 msgstr "greška čitanja na %s: %s"
 
-#: sed/utils.c:325
+#: sed/utils.c:336
 #, c-format
 msgid "couldn't follow symlink %s: %s"
 msgstr "nije bilo moguće slijediti simboličku vezu %s: %s"
 
-#: sed/utils.c:359
+#: sed/utils.c:370
 #, c-format
 msgid "cannot stat %s: %s"
 msgstr "ne može se dobiti status od %s: %s"
 
-#: sed/utils.c:389
+#: sed/utils.c:400
 #, c-format
 msgid "cannot rename %s: %s"
 msgstr "ne može se preimenovati %s: %s"
+
+#~ msgid ""
+#~ "  -R, --regexp-perl\n"
+#~ "                 use Perl 5's regular expressions syntax in the script.\n"
+#~ msgstr ""
+#~ "  -R, --regexp-perl\n"
+#~ "                 koristi Perl 5 sintaksu za regularne izraze u skripti\n"
 
 #~ msgid "cannot specify modifiers on empty regexp"
 #~ msgstr "ne možete navesti modifikatore praznog regularnog izraza"
