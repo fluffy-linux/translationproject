@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the bison package.
 #
 # Maxim V. Dziumanenko <dziumanenko@gmail.com>, 2007.
-# Yuri Chornoivan <yurchor@ukr.net>, 2012, 2013, 2018.
+# Yuri Chornoivan <yurchor@ukr.net>, 2012, 2013, 2018, 2019.
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.1.90\n"
+"Project-Id-Version: bison 3.3\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2018-10-17 06:35+0200\n"
-"PO-Revision-Date: 2018-10-17 21:08+0300\n"
+"POT-Creation-Date: 2019-01-26 11:33+0100\n"
+"PO-Revision-Date: 2019-01-27 10:31+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <translation-team-uk@lists.sourceforge.net>\n"
 "Language: uk\n"
@@ -20,37 +20,53 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2\n"
 "X-Generator: Lokalize 2.0\n"
 
-#: src/complain.c:317
+#: src/complain.c:321
 msgid "fatal error"
 msgstr "критична помилка: "
 
-#: src/complain.c:318
+#: src/complain.c:322
 msgid "error"
 msgstr "помилка"
 
-#: src/complain.c:319
+#: src/complain.c:323
 msgid "warning"
 msgstr "попередження"
 
-#: src/complain.c:382
+#: src/complain.c:386
+#, c-format
+msgid "POSIX Yacc does not support %s"
+msgstr "У Yacc POSIX не передбачено підтримки %s"
+
+#: src/complain.c:394
 #, c-format
 msgid "deprecated directive, use %s"
 msgstr "застаріла інструкція, скористайтеся %s"
 
-#: src/complain.c:386
+#: src/complain.c:398
 #, c-format
 msgid "deprecated directive: %s, use %s"
 msgstr "застаріла інструкція: %s, скористайтеся %s"
 
-#: src/complain.c:395
+#: src/complain.c:411
 #, c-format
-msgid "only one %s allowed per rule"
-msgstr "у правилі допускається лише один %s"
+msgid "duplicate directive"
+msgstr "дублювання інструкції"
 
-#: src/complain.c:397 src/reader.c:140 src/symtab.c:289 src/symtab.c:302
+#: src/complain.c:413
+#, c-format
+msgid "duplicate directive: %s"
+msgstr "дублювання інструкції: %s"
+
+#: src/complain.c:415 src/complain.c:426 src/reader.c:135 src/symtab.c:286
+#: src/symtab.c:299
 #, c-format
 msgid "previous declaration"
 msgstr "попереднє оголошення"
+
+#: src/complain.c:424
+#, c-format
+msgid "only one %s allowed per rule"
+msgstr "у правилі допускається лише один %s"
 
 #: src/conflicts.c:77
 #, c-format
@@ -67,37 +83,47 @@ msgstr "    Конфлікт між правилом %d та лексемою %s
 msgid "    Conflict between rule %d and token %s resolved as an error"
 msgstr "    Конфлікт між правилом %d та лексемою %s розв'язаний як помилка"
 
-#: src/conflicts.c:522
+#: src/conflicts.c:594
 #, c-format
 msgid "State %d "
 msgstr "Стан %d "
 
-#: src/conflicts.c:525
+#: src/conflicts.c:597
 #, c-format
 msgid "conflicts: %d shift/reduce, %d reduce/reduce\n"
 msgstr "конфлікти: %d зсуву/виводу, %d виводу/виводу\n"
 
-#: src/conflicts.c:528
+#: src/conflicts.c:600
 #, c-format
 msgid "conflicts: %d shift/reduce\n"
 msgstr "конфлікти: %d зсуву/виводу\n"
 
-#: src/conflicts.c:530
+#: src/conflicts.c:602
 #, c-format
 msgid "conflicts: %d reduce/reduce\n"
 msgstr "конфлікти: %d виводу/виводу\n"
 
-#: src/conflicts.c:561
+#: src/conflicts.c:638
+#, c-format
+msgid "shift/reduce conflicts for rule %d: %d found, %d expected"
+msgstr "конфлікти зсуву/виводу для правила %d: виявлено: %d, мало бути: %d"
+
+#: src/conflicts.c:644
+#, c-format
+msgid "reduce/reduce conflicts for rule %d: %d found, %d expected"
+msgstr "конфлікти виводу/виводу для правила %d: виявлено: %d, мало бути: %d"
+
+#: src/conflicts.c:662
 #, c-format
 msgid "%%expect-rr applies only to GLR parsers"
 msgstr "%%expect-rr застосовується лише до аналізатору GLR"
 
-#: src/conflicts.c:578
+#: src/conflicts.c:679
 #, c-format
 msgid "shift/reduce conflicts: %d found, %d expected"
 msgstr "конфлікти зсуву/виводу: виявлено: %d, мало бути: %d"
 
-#: src/conflicts.c:583
+#: src/conflicts.c:684
 #, c-format
 msgid "%d shift/reduce conflict"
 msgid_plural "%d shift/reduce conflicts"
@@ -106,12 +132,12 @@ msgstr[1] "%d конфлікти зсуву/виводу"
 msgstr[2] "%d конфліктів зсуву/виводу"
 msgstr[3] "%d конфлікт зсуву/виводу"
 
-#: src/conflicts.c:600
+#: src/conflicts.c:701
 #, c-format
 msgid "reduce/reduce conflicts: %d found, %d expected"
 msgstr "конфлікти виводу/виводу: виявлено: %d, мало бути: %d"
 
-#: src/conflicts.c:605
+#: src/conflicts.c:706
 #, c-format
 msgid "%d reduce/reduce conflict"
 msgid_plural "%d reduce/reduce conflicts"
@@ -140,22 +166,27 @@ msgstr "не вдається закрити файл"
 msgid "refusing to overwrite the input file %s"
 msgstr "відмовлено у перезаписі файла вхідних даних %s"
 
-#: src/files.c:382
+#: src/files.c:380
 #, c-format
 msgid "conflicting outputs to file %s"
 msgstr "суперечливий вивід у файл %s"
 
-#: src/getargs.c:253
+#: src/fixits.c:117
+#, c-format
+msgid "%s: cannot backup"
+msgstr "%s: не вдалося створити резервну копію"
+
+#: src/getargs.c:257
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Віддайте команду «%s --help», щоб дізнатися більше.\n"
 
-#: src/getargs.c:262
+#: src/getargs.c:266
 #, c-format
 msgid "Usage: %s [OPTION]... FILE\n"
 msgstr "Використання: %s [КЛЮЧІ]... ФАЙЛ\n"
 
-#: src/getargs.c:263
+#: src/getargs.c:267
 msgid ""
 "Generate a deterministic LR or generalized LR (GLR) parser employing\n"
 "LALR(1), IELR(1), or canonical LR(1) parser tables.  IELR(1) and\n"
@@ -167,22 +198,25 @@ msgstr ""
 "IELR(1) та канонічних таблиць LR(1) ще недостатньо перевірено.\n"
 "\n"
 
-#: src/getargs.c:270
+#: src/getargs.c:274
 msgid "Mandatory arguments to long options are mandatory for short options too.\n"
 msgstr "Обов’язкові аргументи для довгих форм запису параметрів є обов’язковими і для скорочених форм.\n"
 
-#: src/getargs.c:273
+#: src/getargs.c:277
 msgid "The same is true for optional arguments.\n"
 msgstr "Те саме стосується необов’язкових аргументів.\n"
 
-#: src/getargs.c:277
+#: src/getargs.c:281
 msgid ""
 "\n"
 "Operation modes:\n"
 "  -h, --help                 display this help and exit\n"
 "  -V, --version              output version information and exit\n"
 "      --print-localedir      output directory containing locale-dependent data\n"
+"                             and exit\n"
 "      --print-datadir        output directory containing skeletons and XSLT\n"
+"                             and exit\n"
+"  -u, --update               apply fixes to the source grammar file and exit\n"
 "  -y, --yacc                 emulate POSIX Yacc\n"
 "  -W, --warnings[=CATEGORY]  report the warnings falling in CATEGORY\n"
 "  -f, --feature[=FEATURE]    activate miscellaneous features\n"
@@ -192,14 +226,17 @@ msgstr ""
 "Режими роботи:\n"
 "  -h, --help                 вивести цю довідку і завершити роботу\n"
 "  -V, --version              вивести інформацію щодо версії і завершити роботу\n"
-"      --print-localedir      вивести назву каталогу, де містяться залежні від локалі дані\n"
-"      --print-datadir        вивести назву каталогу, де містяться шаблони та XSLT\n"
+"      --print-localedir      вивести назву каталогу, де містяться залежні від локалі\n"
+"                             дані, і вийти\n"
+"      --print-datadir        вивести назву каталогу, де містяться шаблони та XSLT,\n"
+"                             і вийти\n"
+"  -u, --update               застосувати виправлення до початкового файла граматики і вийти\n"
 "  -y, --yacc                 імітувати Yacc POSIX\n"
 "  -W, --warnings[=КАТЕГОРІЯ] виводити попередження з категорії КАТЕГОРІЯ\n"
 "  -f, --feature[=МОЖЛИВІСТЬ] задіяти різноманітні можливості\n"
 "\n"
 
-#: src/getargs.c:290
+#: src/getargs.c:297
 #, c-format
 msgid ""
 "Parser:\n"
@@ -228,7 +265,7 @@ msgstr ""
 "  -l, --no-lines                   не створювати інструкцій «#line»\n"
 "  -k, --token-table                включити таблицю назв елементів\n"
 
-#: src/getargs.c:308
+#: src/getargs.c:315
 msgid ""
 "Output:\n"
 "      --defines[=FILE]       also produce a header file\n"
@@ -254,7 +291,7 @@ msgstr ""
 "  -x, --xml[=ФАЙЛ]           вивести звіт автомата у форматі XML\n"
 "                             (схему XML перевірено недостатньо)\n"
 
-#: src/getargs.c:323
+#: src/getargs.c:330
 #, c-format
 msgid ""
 "Warning categories include:\n"
@@ -286,7 +323,7 @@ msgstr ""
 "  «error»           вважати попередження помилками\n"
 "\n"
 
-#: src/getargs.c:340
+#: src/getargs.c:347
 msgid ""
 "THINGS is a list of comma separated words that can include:\n"
 "  'state'        describe the states\n"
@@ -304,7 +341,7 @@ msgstr ""
 "  «all»          включати всю наведену вище інформацію\n"
 "  «none»         вимкнути звіт\n"
 
-#: src/getargs.c:351
+#: src/getargs.c:358
 msgid ""
 "FEATURE is a list of comma separated words that can include:\n"
 "  'caret'        show errors with carets\n"
@@ -318,17 +355,17 @@ msgstr ""
 "  «none»         вимкнути всі вказані вище\n"
 "  "
 
-#: src/getargs.c:359
+#: src/getargs.c:366
 #, c-format
 msgid "Report bugs to <%s>.\n"
 msgstr "Сповіщайте про помилки за адресою <%s>.\n"
 
-#: src/getargs.c:360
+#: src/getargs.c:367
 #, c-format
 msgid "%s home page: <%s>.\n"
 msgstr "Домашня сторінка %s: <%s>.\n"
 
-#: src/getargs.c:361
+#: src/getargs.c:368
 msgid "General help using GNU software: <http://www.gnu.org/gethelp/>.\n"
 msgstr "Загальна довідка щодо використання програмного забезпечення GNU: <http://www.gnu.org/gethelp/>.\n"
 
@@ -337,29 +374,29 @@ msgstr "Загальна довідка щодо використання про
 #. form one of the URLs at http://translationproject.org/team/.
 #. Otherwise, replace the entire URL with your translation team's
 #. email address.
-#: src/getargs.c:376
+#: src/getargs.c:383
 msgid "Report translation bugs to <http://translationproject.org/team/>.\n"
 msgstr "Звіти щодо вад у перекладах слід надсилати за адресами, вказаними тут: <http://translationproject.org/team/>.\n"
 
-#: src/getargs.c:379
+#: src/getargs.c:386
 msgid "For complete documentation, run: info bison.\n"
 msgstr "З повною документацією можна ознайомитися за допомогою команди info bison.\n"
 
-#: src/getargs.c:395
+#: src/getargs.c:402
 #, c-format
 msgid "bison (GNU Bison) %s"
 msgstr "bison (GNU Bison) %s"
 
-#: src/getargs.c:397
+#: src/getargs.c:404
 msgid "Written by Robert Corbett and Richard Stallman.\n"
 msgstr "Автори: Роберт Корбет та Річард Столмен.\n"
 
-#: src/getargs.c:401
+#: src/getargs.c:408
 #, c-format
 msgid "Copyright (C) %d Free Software Foundation, Inc.\n"
 msgstr "Copyright (C) %d Free Software Foundation, Inc.\n"
 
-#: src/getargs.c:404
+#: src/getargs.c:411
 msgid ""
 "This is free software; see the source for copying conditions.  There is NO\n"
 "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
@@ -368,26 +405,26 @@ msgstr ""
 "Умовами ліцензування програми НЕ передбачено жодних гарантій, зокрема гарантій працездатності\n"
 "або придатності для певної мети.\n"
 
-#: src/getargs.c:426
+#: src/getargs.c:433
 #, c-format
 msgid "multiple skeleton declarations are invalid"
 msgstr "не можна використовувати декілька оголошень шаблонів"
 
-#: src/getargs.c:443
+#: src/getargs.c:450
 #, c-format
 msgid "%s: invalid language"
 msgstr "%s: некоректна мова"
 
-#: src/getargs.c:446
+#: src/getargs.c:453
 msgid "multiple language declarations are invalid"
 msgstr "визначення декількох оголошень мов є некоректним"
 
-#: src/getargs.c:727
+#: src/getargs.c:740
 #, c-format
 msgid "missing operand"
 msgstr "пропущено операнд"
 
-#: src/getargs.c:729
+#: src/getargs.c:742
 #, c-format
 msgid "extra operand %s"
 msgstr "зайвий операнд %s"
@@ -409,181 +446,190 @@ msgstr ""
 "// Домашня сторінка: <%s>.\n"
 "\n"
 
-#: src/location.c:93 src/scan-gram.l:932
+#: src/location.c:94 src/scan-gram.l:937
 #, c-format
 msgid "line number overflow"
 msgstr "переповнення номеру рядка"
 
-#: src/location.c:95
+#: src/location.c:96
 #, c-format
 msgid "column number overflow"
 msgstr "переповнення номеру стовпчика"
 
-#: src/main.c:146
+#: src/main.c:154
 msgid "rule useless in parser due to conflicts"
 msgstr "правило є зайвим у аналізаторі через конфлікти"
 
-#: src/muscle-tab.c:502
+#: src/main.c:244
+#, c-format
+msgid "fix-its can be applied.  Rerun with option '--update'."
+msgstr "можна застосувати виправлення. Запустіть ще раз із параметром «--update»."
+
+#: src/muscle-tab.c:536
 #, c-format
 msgid "%%define variable %s redefined"
 msgstr "змінну %%define %s перевизначено"
 
-#: src/muscle-tab.c:506
+#: src/muscle-tab.c:540 src/symtab.c:312
 #, c-format
 msgid "previous definition"
 msgstr "попереднє визначення"
 
-#: src/muscle-tab.c:556 src/muscle-tab.c:657 src/muscle-tab.c:716
+#: src/muscle-tab.c:599 src/muscle-tab.c:700 src/muscle-tab.c:759
 #, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "%s: невизначена змінна %%define %s"
 
-#: src/muscle-tab.c:651
+#: src/muscle-tab.c:694
 #, c-format
 msgid "invalid value for %%define Boolean variable %s"
 msgstr "некоректне значення булевої змінної %%define %s"
 
-#: src/muscle-tab.c:703
+#: src/muscle-tab.c:746
 #, c-format
 msgid "invalid value for %%define variable %s: %s"
 msgstr "некоректне значення змінної %%define %s: %s"
 
-#: src/muscle-tab.c:708
+#: src/muscle-tab.c:751
 #, c-format
 msgid "accepted value: %s"
 msgstr "прийняте значення: %s"
 
-#: src/parse-gram.y:808
+#: src/parse-gram.y:724
+msgid "character literals cannot be nonterminals"
+msgstr "символьні літерали не можуть бути нетермінальними"
+
+#: src/parse-gram.y:856
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "у описі параметра відсутній ідентифікатор"
 
-#: src/parse-gram.y:833 src/parse-gram.y:841
+#: src/parse-gram.y:948 src/parse-gram.y:956
 #, c-format
 msgid "invalid version requirement: %s"
 msgstr "некоректна вимога щодо версії: %s"
 
-#: src/parse-gram.y:855
+#: src/parse-gram.y:970
 #, c-format
 msgid "require bison %s, but have %s"
 msgstr "потрібна версія bison %s, а маємо лише %s"
 
-#: src/print.c:159
+#: src/print.c:153
 #, c-format
 msgid "shift, and go to state %d\n"
 msgstr "зсув, та перехід у стан %d\n"
 
-#: src/print.c:161
+#: src/print.c:155
 #, c-format
 msgid "go to state %d\n"
 msgstr "перехід у стан %d\n"
 
-#: src/print.c:198
+#: src/print.c:190
 msgid "error (nonassociative)\n"
 msgstr "помилка (не асоціативна)\n"
 
-#: src/print.c:221
+#: src/print.c:212
 #, c-format
 msgid "reduce using rule %d (%s)"
 msgstr "вивід з використанням правила %d (%s)"
 
-#: src/print.c:224
+#: src/print.c:215
 #, c-format
 msgid "accept"
 msgstr "прийняти"
 
-#: src/print.c:260 src/print.c:334
+#: src/print.c:252 src/print.c:326
 msgid "$default"
 msgstr "$default"
 
-#: src/print.c:370 src/print_graph.c:61
+#: src/print.c:362 src/print_graph.c:61
 #, c-format
 msgid "State %d"
 msgstr "Стан %d"
 
-#: src/print.c:402
+#: src/print.c:392
 msgid "Terminals, with rules where they appear"
 msgstr "Термінальні символи з правилами, у яких вони з'являються"
 
-#: src/print.c:442
+#: src/print.c:428
 msgid "Nonterminals, with rules where they appear"
 msgstr "Нетермінальні символи з правилами, у яких вони з'являються"
 
-#: src/print.c:475
+#: src/print.c:459
 #, c-format
 msgid " on left:"
 msgstr " ліворуч:"
 
-#: src/print.c:492
+#: src/print.c:476
 #, c-format
 msgid " on right:"
 msgstr " праворуч:"
 
-#: src/print.c:518
+#: src/print.c:502
 msgid "Rules useless in parser due to conflicts"
 msgstr "Правила є зайвими у аналізаторі через конфлікти"
 
-#: src/reader.c:62
+#: src/reader.c:59
 #, c-format
 msgid "multiple %s declarations"
 msgstr "багатократні описи %s"
 
-#: src/reader.c:133
+#: src/reader.c:128
 #, c-format
 msgid "result type clash on merge function %s: <%s> != <%s>"
 msgstr "конфлікт типів результатів під час об’єднання функції %s: <%s> != <%s>"
 
-#: src/reader.c:206
+#: src/reader.c:201
 #, c-format
 msgid "duplicated symbol name for %s ignored"
 msgstr "проігноровано дублікат назви символу %s"
 
-#: src/reader.c:248
+#: src/reader.c:243
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "правило задано для %s, який є лексемою"
 
-#: src/reader.c:305
+#: src/reader.c:300
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "конфлікт типів на типовій дії: <%s> != <%s>"
 
-#: src/reader.c:328
+#: src/reader.c:323
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "порожнє правило для типізованого нетермінального символу, та відсутня дія"
 
-#: src/reader.c:344
+#: src/reader.c:339
 #, c-format
 msgid "unused value: $%d"
 msgstr "не використане значення: $%d"
 
-#: src/reader.c:346
+#: src/reader.c:341
 #, c-format
 msgid "unset value: $$"
 msgstr "не встановлене значення: $$"
 
-#: src/reader.c:355
+#: src/reader.c:350
 #, c-format
 msgid "%%empty on non-empty rule"
 msgstr "%%empty у непорожньому правилі"
 
-#: src/reader.c:361
+#: src/reader.c:356
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "порожнє правило без %%empty"
 
-#: src/reader.c:371
+#: src/reader.c:366
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "елемент %%prec не визначено: %s"
 
-#: src/reader.c:376
+#: src/reader.c:371
 #, c-format
 msgid "only midrule actions can be typed: %s"
 msgstr "типізованими можуть бути лише проміжні дії: %s"
 
-#: src/reader.c:498 src/reader.c:520
+#: src/reader.c:498 src/reader.c:520 src/reader.c:591
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s впливає лише на аналізатори GLR"
@@ -598,12 +644,12 @@ msgstr "за %s повинно слідувати додатне число"
 msgid "POSIX Yacc does not support typed midrule actions"
 msgstr "У Yacc POSIX не передбачено підтримки типізованих проміжних дій"
 
-#: src/reader.c:640
+#: src/reader.c:661
 #, c-format
 msgid "rule is too long"
 msgstr "правило надто довге"
 
-#: src/reader.c:771
+#: src/reader.c:791
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "відсутні правила у вхідній граматиці"
@@ -682,7 +728,7 @@ msgstr " у %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", доступ з дії проміжного правила неможливий у $%d"
 
-#: src/scan-code.l:422 src/scan-gram.l:855
+#: src/scan-code.l:422 src/scan-gram.l:860
 #, c-format
 msgid "integer out of range: %s"
 msgstr "вихід за межі діапазону цілого числа: %s"
@@ -722,42 +768,42 @@ msgstr "неоднозначне посилання: %s"
 msgid "explicit type given in untyped grammar"
 msgstr "у нетипізованій граматиці явним чином вказано тип"
 
-#: src/scan-code.l:640
+#: src/scan-code.l:638
 #, c-format
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ для проміжного правила у $%d %s немає оголошеного типу"
 
-#: src/scan-code.l:646
+#: src/scan-code.l:644
 #, c-format
 msgid "$$ of %s has no declared type"
 msgstr "$$ %s не має оголошеного типу"
 
-#: src/scan-code.l:668
+#: src/scan-code.l:670
 #, c-format
 msgid "$%s of %s has no declared type"
 msgstr "$%s %s не має оголошеного типу"
 
-#: src/scan-code.l:684
+#: src/scan-code.l:691
 #, c-format
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "декілька записів $%d із api.value.automove"
 
-#: src/scan-gram.l:186
+#: src/scan-gram.l:190
 #, c-format
 msgid "stray ',' treated as white space"
 msgstr "зайва кома, вважатиметься пробілом"
 
-#: src/scan-gram.l:276
+#: src/scan-gram.l:285
 #, c-format
 msgid "invalid directive: %s"
 msgstr "некоректна директива: %s"
 
-#: src/scan-gram.l:302
+#: src/scan-gram.l:305
 #, c-format
 msgid "invalid identifier: %s"
 msgstr "некоректний ідентифікатор: %s"
 
-#: src/scan-gram.l:354
+#: src/scan-gram.l:357
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "некоректні символи"
@@ -765,22 +811,22 @@ msgstr[1] "некоректні символи"
 msgstr[2] "некоректні символи"
 msgstr[3] "некоректний символ"
 
-#: src/scan-gram.l:372
+#: src/scan-gram.l:375
 #, c-format
 msgid "invalid null character"
 msgstr "неприпустимий null-символ"
 
-#: src/scan-gram.l:425
+#: src/scan-gram.l:428
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "неочікуваний ідентифікатор у назву у дужках: %s"
 
-#: src/scan-gram.l:447
+#: src/scan-gram.l:450
 #, c-format
 msgid "an identifier expected"
 msgstr "мало бути вказано ідентифікатор"
 
-#: src/scan-gram.l:452
+#: src/scan-gram.l:455
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "некоректні символи у назві у дужках"
@@ -788,32 +834,42 @@ msgstr[1] "некоректні символи у назві у дужках"
 msgstr[2] "некоректні символи у назві у дужках"
 msgstr[3] "некоректний символ у назві у дужках"
 
-#: src/scan-gram.l:544
+#: src/scan-gram.l:526
+#, c-format
+msgid "POSIX Yacc does not support string literals"
+msgstr "У Yacc POSIX не передбачено підтримки рядкових літералів"
+
+#: src/scan-gram.l:548
 #, c-format
 msgid "empty character literal"
 msgstr "порожня символьна стала"
 
-#: src/scan-gram.l:550
+#: src/scan-gram.l:554
 #, c-format
 msgid "extra characters in character literal"
 msgstr "зайві символи у символьній сталій"
 
-#: src/scan-gram.l:596 src/scan-gram.l:606 src/scan-gram.l:626
+#: src/scan-gram.l:601 src/scan-gram.l:611 src/scan-gram.l:631
 #, c-format
 msgid "invalid number after \\-escape: %s"
 msgstr "некоректне число після екранування \\: %s"
 
-#: src/scan-gram.l:638
+#: src/scan-gram.l:643
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "некоректний символ після екранування \\: %s"
 
-#: src/scan-gram.l:984
+#: src/scan-gram.l:854
+#, c-format
+msgid "POSIX Yacc does not support hexadecimal literals"
+msgstr "У Yacc POSIX не передбачено підтримки шістнадцяткових літералів"
+
+#: src/scan-gram.l:989
 #, c-format
 msgid "missing %s at end of file"
 msgstr "не вистачає %s наприкінці файла"
 
-#: src/scan-gram.l:995
+#: src/scan-gram.l:1000
 #, c-format
 msgid "missing %s at end of line"
 msgstr "не вистачає %s наприкінці рядка"
@@ -833,160 +889,115 @@ msgstr "занадто мало аргументів у інструкції %s 
 msgid "too many arguments for %s directive in skeleton"
 msgstr "занадто багато аргументів у інструкції %s шаблона"
 
-#: src/symtab.c:101
+#: src/symtab.c:98
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "Yacc POSIX забороняє використання дефісів у назва символів: %s"
 
-#: src/symtab.c:111
+#: src/symtab.c:108
 #, c-format
 msgid "too many symbols in input grammar (limit is %d)"
 msgstr "надто багато символів (лексеми плюс нетермінали); максимально %d"
 
-#: src/symtab.c:286
+#: src/symtab.c:283
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "повторний опис %s для %s"
 
-#: src/symtab.c:299
+#: src/symtab.c:296
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "повторний опис %s для <%s>"
 
-#: src/symtab.c:436
+#: src/symtab.c:308
 #, c-format
-msgid "symbol %s redefined"
-msgstr "повторне визначення символу %s"
+msgid "symbol %s redeclared as a token"
+msgstr "символ %s визначений повторно як лексема"
 
-#: src/symtab.c:451
+#: src/symtab.c:309
+#, c-format
+msgid "symbol %s redeclared as a nonterminal"
+msgstr "символ %s визначений повторно як нетермінальний"
+
+#: src/symtab.c:460
 #, c-format
 msgid "symbol %s redeclared"
 msgstr "символ %s визначений повторно"
 
-#: src/symtab.c:470
+#: src/symtab.c:478
+#, c-format
+msgid "nonterminals cannot be given an explicit number"
+msgstr "нетермінальні записи не можна надавати як явні числа"
+
+#: src/symtab.c:481
 #, c-format
 msgid "redefining user token number of %s"
 msgstr "перевизначення номера лексеми користувача для %s"
 
-#: src/symtab.c:501
+#: src/symtab.c:514
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "символ %s використовується, але не визначений як лексема та не має правил"
 
-#: src/symtab.c:535
+#: src/symtab.c:548
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "непотрібне %s для типу <%s>"
 
-#: src/symtab.c:540
+#: src/symtab.c:553
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr "використано тип <%s>, але його не пов’язано з жодним символом"
 
-#: src/symtab.c:601
+#: src/symtab.c:614
+#, c-format
+msgid "nonterminals cannot be given a string alias"
+msgstr "нетермінальні записи не можна надавати як альтернативу рядка"
+
+#: src/symtab.c:617
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "символ %s використано декілька разів як сталий рядок символів"
 
-#: src/symtab.c:604
+#: src/symtab.c:620
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "символ %s вказано декілька сталих рядків (літералів)"
 
-#: src/symtab.c:646
+#: src/symtab.c:662
 #, c-format
 msgid "user token number %d redeclaration for %s"
 msgstr "повторне оголошення елемента користувача з номером %d для %s"
 
-#: src/symtab.c:650
+#: src/symtab.c:666
 #, c-format
 msgid "previous declaration for %s"
 msgstr "попереднє оголошення %s"
 
-#: src/symtab.c:1017
+#: src/symtab.c:1033
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "початковий символ %s невизначений"
 
-#: src/symtab.c:1021
+#: src/symtab.c:1037
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "початковий символ %s є лексемою"
 
-#: src/symtab.c:1192
+#: src/symtab.c:1208
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "непотрібна пріоритетність або прив’язка для %s"
 
-#: src/symtab.c:1195
+#: src/symtab.c:1211
 #, c-format
 msgid "useless precedence for %s"
 msgstr "непотрібна пріоритетність для %s"
 
-#: src/symtab.c:1199
+#: src/symtab.c:1215
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "непотрібна прив’язка для %s, скористайтеся %%precedence"
-
-#: djgpp/subpipe.c:63 djgpp/subpipe.c:286 djgpp/subpipe.c:288
-#, c-format
-msgid "removing of '%s' failed"
-msgstr "спроба вилучення «%s» зазнала невдачі"
-
-#: djgpp/subpipe.c:85 djgpp/subpipe.c:92
-#, c-format
-msgid "creation of a temporary file failed"
-msgstr "спроба створення тимчасового файла зазнала невдачі"
-
-#: djgpp/subpipe.c:127
-#, c-format
-msgid "saving stdin failed"
-msgstr "спроба збереження stdin зазнала невдачі"
-
-#: djgpp/subpipe.c:131
-#, c-format
-msgid "saving stdout failed"
-msgstr "спроба збереження stdout зазнала невдачі"
-
-#: djgpp/subpipe.c:153 djgpp/subpipe.c:197 djgpp/subpipe.c:258
-#, c-format
-msgid "opening of tmpfile failed"
-msgstr "спроба відкриття файла тимчасових даних зазнала невдачі"
-
-#: djgpp/subpipe.c:157
-#, c-format
-msgid "redirecting bison's stdout to the temporary file failed"
-msgstr "спроба переспрямовування стандартного виведення bison до тимчасового файла зазнала невдачі"
-
-#: djgpp/subpipe.c:201
-#, c-format
-msgid "redirecting m4's stdin from the temporary file failed"
-msgstr "спроба переспрямовування стандартного джерела даних m4 з тимчасового файла зазнала невдачі"
-
-#: djgpp/subpipe.c:212
-#, c-format
-msgid "opening of a temporary file failed"
-msgstr "не вдалося відкрити файл тимчасових даних"
-
-#: djgpp/subpipe.c:218
-#, c-format
-msgid "redirecting m4's stdout to a temporary file failed"
-msgstr "спроба переспрямовування стандартного виведення m4 до тимчасового файла зазнала невдачі"
-
-#: djgpp/subpipe.c:234
-#, c-format
-msgid "subsidiary program '%s' interrupted"
-msgstr "виконання допоміжної програми '%s' перервано"
-
-#: djgpp/subpipe.c:241
-#, c-format
-msgid "subsidiary program '%s' not found"
-msgstr "не вдалося знайти допоміжну програму '%s'"
-
-#: djgpp/subpipe.c:265
-#, c-format
-msgid "redirecting bison's stdin from the temporary file failed"
-msgstr "спроба переспрямовування стандартного джерела даних bison з тимчасового файла зазнала невдачі"
 
 #: lib/argmatch.c:134
 #, c-format
@@ -1001,74 +1012,6 @@ msgstr "неоднозначний аргумент %s для %s"
 #: lib/argmatch.c:154
 msgid "Valid arguments are:"
 msgstr "Допустимі аргументи:"
-
-#: lib/bitset_stats.c:177
-#, c-format
-msgid "%u bitset_allocs, %u freed (%.2f%%).\n"
-msgstr "%u bitset_allocs, %u звільнено (%.2f%%).\n"
-
-#: lib/bitset_stats.c:180
-#, c-format
-msgid "%u bitset_sets, %u cached (%.2f%%)\n"
-msgstr "%u bitset_sets, %u кешовано (%.2f%%)\n"
-
-#: lib/bitset_stats.c:183
-#, c-format
-msgid "%u bitset_resets, %u cached (%.2f%%)\n"
-msgstr "%u bitset_resets, %u кешовано (%.2f%%)\n"
-
-#: lib/bitset_stats.c:186
-#, c-format
-msgid "%u bitset_tests, %u cached (%.2f%%)\n"
-msgstr "%u bitset_tests, %u кешовано (%.2f%%)\n"
-
-#: lib/bitset_stats.c:190
-#, c-format
-msgid "%u bitset_lists\n"
-msgstr "%u bitset_lists\n"
-
-#: lib/bitset_stats.c:192
-msgid "count log histogram\n"
-msgstr "гістограма журналу лічильників\n"
-
-#: lib/bitset_stats.c:195
-msgid "size log histogram\n"
-msgstr "гістограма журналу розміру\n"
-
-#: lib/bitset_stats.c:198
-msgid "density histogram\n"
-msgstr "гістограма щільності\n"
-
-#: lib/bitset_stats.c:210
-#, c-format
-msgid ""
-"Bitset statistics:\n"
-"\n"
-msgstr ""
-"Статистика бітових полів:\n"
-"\n"
-
-#: lib/bitset_stats.c:213
-#, c-format
-msgid "Accumulated runs = %u\n"
-msgstr "Акумульовані запуски = %u\n"
-
-#: lib/bitset_stats.c:255 lib/bitset_stats.c:260
-msgid "cannot read stats file"
-msgstr "не вдалося прочитати файл статистичних даних"
-
-#: lib/bitset_stats.c:257
-#, c-format
-msgid "bad stats file size\n"
-msgstr "помилковий розмір файла статистичних даних\n"
-
-#: lib/bitset_stats.c:281 lib/bitset_stats.c:283
-msgid "cannot write stats file"
-msgstr "не вдалося записати файл статистичних даних."
-
-#: lib/bitset_stats.c:286
-msgid "cannot open stats file for writing"
-msgstr "не вдалося відкрити файл статистичних даних для запису"
 
 #: lib/closeout.c:122
 msgid "write error"
@@ -1193,6 +1136,91 @@ msgstr "Підпроцес %s"
 #, c-format
 msgid "%s subprocess got fatal signal %d"
 msgstr "Підпроцесом %s отримано сигнал щодо аварійного завершення %d"
+
+#~ msgid "symbol %s redefined"
+#~ msgstr "повторне визначення символу %s"
+
+#~ msgid "removing of '%s' failed"
+#~ msgstr "спроба вилучення «%s» зазнала невдачі"
+
+#~ msgid "creation of a temporary file failed"
+#~ msgstr "спроба створення тимчасового файла зазнала невдачі"
+
+#~ msgid "saving stdin failed"
+#~ msgstr "спроба збереження stdin зазнала невдачі"
+
+#~ msgid "saving stdout failed"
+#~ msgstr "спроба збереження stdout зазнала невдачі"
+
+#~ msgid "opening of tmpfile failed"
+#~ msgstr "спроба відкриття файла тимчасових даних зазнала невдачі"
+
+#~ msgid "redirecting bison's stdout to the temporary file failed"
+#~ msgstr "спроба переспрямовування стандартного виведення bison до тимчасового файла зазнала невдачі"
+
+#~ msgid "redirecting m4's stdin from the temporary file failed"
+#~ msgstr "спроба переспрямовування стандартного джерела даних m4 з тимчасового файла зазнала невдачі"
+
+#~ msgid "opening of a temporary file failed"
+#~ msgstr "не вдалося відкрити файл тимчасових даних"
+
+#~ msgid "redirecting m4's stdout to a temporary file failed"
+#~ msgstr "спроба переспрямовування стандартного виведення m4 до тимчасового файла зазнала невдачі"
+
+#~ msgid "subsidiary program '%s' interrupted"
+#~ msgstr "виконання допоміжної програми '%s' перервано"
+
+#~ msgid "subsidiary program '%s' not found"
+#~ msgstr "не вдалося знайти допоміжну програму '%s'"
+
+#~ msgid "redirecting bison's stdin from the temporary file failed"
+#~ msgstr "спроба переспрямовування стандартного джерела даних bison з тимчасового файла зазнала невдачі"
+
+#~ msgid "%u bitset_allocs, %u freed (%.2f%%).\n"
+#~ msgstr "%u bitset_allocs, %u звільнено (%.2f%%).\n"
+
+#~ msgid "%u bitset_sets, %u cached (%.2f%%)\n"
+#~ msgstr "%u bitset_sets, %u кешовано (%.2f%%)\n"
+
+#~ msgid "%u bitset_resets, %u cached (%.2f%%)\n"
+#~ msgstr "%u bitset_resets, %u кешовано (%.2f%%)\n"
+
+#~ msgid "%u bitset_tests, %u cached (%.2f%%)\n"
+#~ msgstr "%u bitset_tests, %u кешовано (%.2f%%)\n"
+
+#~ msgid "%u bitset_lists\n"
+#~ msgstr "%u bitset_lists\n"
+
+#~ msgid "count log histogram\n"
+#~ msgstr "гістограма журналу лічильників\n"
+
+#~ msgid "size log histogram\n"
+#~ msgstr "гістограма журналу розміру\n"
+
+#~ msgid "density histogram\n"
+#~ msgstr "гістограма щільності\n"
+
+#~ msgid ""
+#~ "Bitset statistics:\n"
+#~ "\n"
+#~ msgstr ""
+#~ "Статистика бітових полів:\n"
+#~ "\n"
+
+#~ msgid "Accumulated runs = %u\n"
+#~ msgstr "Акумульовані запуски = %u\n"
+
+#~ msgid "cannot read stats file"
+#~ msgstr "не вдалося прочитати файл статистичних даних"
+
+#~ msgid "bad stats file size\n"
+#~ msgstr "помилковий розмір файла статистичних даних\n"
+
+#~ msgid "cannot write stats file"
+#~ msgstr "не вдалося записати файл статистичних даних."
+
+#~ msgid "cannot open stats file for writing"
+#~ msgstr "не вдалося відкрити файл статистичних даних для запису"
 
 #~ msgid " TOTAL                 :"
 #~ msgstr " ЗАГАЛОМ               :"
