@@ -6,10 +6,10 @@
 # Frédéric Marchal <fmarchal@perso.be>, 2019.
 msgid ""
 msgstr ""
-"Project-Id-Version: GNU bison 3.2.91\n"
+"Project-Id-Version: GNU bison 3.3\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2019-01-19 07:26+0100\n"
-"PO-Revision-Date: 2019-01-21 09:31+0100\n"
+"POT-Creation-Date: 2019-01-26 11:33+0100\n"
+"PO-Revision-Date: 2019-02-03 17:05+0100\n"
 "Last-Translator: Frédéric Marchal <fmarchal@perso.be>\n"
 "Language-Team: French <traduc@traduc.org>\n"
 "Language: fr\n"
@@ -19,50 +19,50 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n >= 2);\n"
 
-#: src/complain.c:318
+#: src/complain.c:321
 msgid "fatal error"
 msgstr "erreur fatale"
 
-#: src/complain.c:319
+#: src/complain.c:322
 msgid "error"
 msgstr "erreur"
 
-#: src/complain.c:320
+#: src/complain.c:323
 msgid "warning"
 msgstr "avertissement"
 
-#: src/complain.c:383
+#: src/complain.c:386
 #, c-format
 msgid "POSIX Yacc does not support %s"
 msgstr "POSIX Yacc ne supporte pas %s"
 
-#: src/complain.c:391
+#: src/complain.c:394
 #, c-format
 msgid "deprecated directive, use %s"
 msgstr "directive dépréciée, utilisez %s"
 
-#: src/complain.c:395
+#: src/complain.c:398
 #, c-format
 msgid "deprecated directive: %s, use %s"
 msgstr "directive dépréciée: %s, utilisez %s"
 
-#: src/complain.c:408
+#: src/complain.c:411
 #, c-format
 msgid "duplicate directive"
 msgstr "directive dupliquée"
 
-#: src/complain.c:410
+#: src/complain.c:413
 #, c-format
 msgid "duplicate directive: %s"
 msgstr "directive dupliquée: %s"
 
-#: src/complain.c:412 src/complain.c:423 src/reader.c:135 src/symtab.c:286
+#: src/complain.c:415 src/complain.c:426 src/reader.c:135 src/symtab.c:286
 #: src/symtab.c:299
 #, c-format
 msgid "previous declaration"
 msgstr "déclaration précédente"
 
-#: src/complain.c:421
+#: src/complain.c:424
 #, c-format
 msgid "only one %s allowed per rule"
 msgstr "seul un %s est permis par règle"
@@ -211,7 +211,7 @@ msgid ""
 "                             and exit\n"
 "      --print-datadir        output directory containing skeletons and XSLT\n"
 "                             and exit\n"
-"  -u, --update               apply fixes to the source grammar file\n"
+"  -u, --update               apply fixes to the source grammar file and exit\n"
 "  -y, --yacc                 emulate POSIX Yacc\n"
 "  -W, --warnings[=CATEGORY]  report the warnings falling in CATEGORY\n"
 "  -f, --feature[=FEATURE]    activate miscellaneous features\n"
@@ -226,7 +226,8 @@ msgstr ""
 "                             dépendance des locales et terminer\n"
 "      --print-datadir        afficher le répertoire contenant les squelettes et\n"
 "                             XSLT et terminer\n"
-"      --update               appliquer les correctifs au fichier de grammaire source\n"
+"  -u, --update               appliquer les correctifs au fichier de grammaire source\n"
+"                             et terminer\n"
 "  -y, --yacc                 émuler Yacc en mode POSIX\n"
 "  -W, --warnings[=CATÉGORIE] signaler les avertissements de la CATÉGORIE\n"
 "  -f, --feature[=FONCTION]   activer des fonctionnalités diverses\n"
@@ -249,7 +250,7 @@ msgid ""
 "  -k, --token-table                include a table of token names\n"
 msgstr ""
 "Analyseur:\n"
-"  -L, --language=LANGAGE           indiquer la langage de programmation de sortie\n"
+"  -L, --language=LANGAGE           indiquer le langage de programmation de sortie\n"
 "  -S, --skeleton=FICHIER           utiliser le FICHIER squelette\n"
 "  -t, --debug                      activer le mode de suivi\n"
 "                                   identique à « -Dparse.trace »\n"
@@ -329,12 +330,12 @@ msgid ""
 "  'none'         disable the report\n"
 msgstr ""
 "CHOSES est une liste de mots séparés par des virgules qui peuvent inclure :\n"
-"  `state'        décrire des états\n"
-"  `itemset'      compléter le corps du jeu d'items avec leur fermeture\n"
-"  `lookahead'    associer explicitement les jetons lookahead aux items\n"
-"  `solved'       décrire la résolution des conflits décalage/réduction\n"
-"  `all'          inclure toutes les informations ci-haut\n"
-"  `none'         désactiver la génération de rapport\n"
+"  « state »      décrire les états de l'automate\n"
+"  « itemset »    compléter le noyau du jeu d'items avec leur fermeture\n"
+"  « lookahead »  associer explicitement les jetons lookahead aux items\n"
+"  « solved »     décrire la résolution des conflits décalage/réduction\n"
+"  « all »        inclure toutes les informations ci-haut\n"
+"  « none »       désactiver la génération de rapport\n"
 
 #: src/getargs.c:358
 msgid ""
@@ -412,7 +413,7 @@ msgstr "%s: langage inacceptable"
 
 #: src/getargs.c:453
 msgid "multiple language declarations are invalid"
-msgstr "les déclarations multiples du langage sont interdits"
+msgstr "les déclarations multiples du langage sont inacceptables"
 
 #: src/getargs.c:740
 #, c-format
@@ -455,37 +456,37 @@ msgstr "débordement du nombre de colonnes"
 msgid "rule useless in parser due to conflicts"
 msgstr "la règle est inutile dans l'analyseur à cause de conflits"
 
-#: src/main.c:238
+#: src/main.c:244
 #, c-format
 msgid "fix-its can be applied.  Rerun with option '--update'."
-msgstr "fix-its peut être appliqué. Exécutez à nouveau avec l'option « --update  »."
+msgstr "des fix-its peuvent être appliqués. Exécutez à nouveau avec l'option « --update »."
 
-#: src/muscle-tab.c:531
+#: src/muscle-tab.c:536
 #, c-format
 msgid "%%define variable %s redefined"
 msgstr "variable %%define %s redéfinie"
 
-#: src/muscle-tab.c:535 src/symtab.c:312
+#: src/muscle-tab.c:540 src/symtab.c:312
 #, c-format
 msgid "previous definition"
 msgstr "définition précédente"
 
-#: src/muscle-tab.c:593 src/muscle-tab.c:694 src/muscle-tab.c:753
+#: src/muscle-tab.c:599 src/muscle-tab.c:700 src/muscle-tab.c:759
 #, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "%s: variable %%define %s non définie"
 
-#: src/muscle-tab.c:688
+#: src/muscle-tab.c:694
 #, c-format
 msgid "invalid value for %%define Boolean variable %s"
 msgstr "valeur inacceptable pour %%define de la variable Booléenne %s"
 
-#: src/muscle-tab.c:740
+#: src/muscle-tab.c:746
 #, c-format
 msgid "invalid value for %%define variable %s: %s"
 msgstr "valeur inacceptable pour %%define de la variable %s : %s"
 
-#: src/muscle-tab.c:745
+#: src/muscle-tab.c:751
 #, c-format
 msgid "accepted value: %s"
 msgstr "valeur acceptée : %s"
@@ -502,7 +503,7 @@ msgstr "identificateur manquant dans la déclaration de paramètres"
 #: src/parse-gram.y:948 src/parse-gram.y:956
 #, c-format
 msgid "invalid version requirement: %s"
-msgstr "exigence de version invalide: %s"
+msgstr "exigence de version invalide : %s"
 
 #: src/parse-gram.y:970
 #, c-format
@@ -582,7 +583,7 @@ msgstr "doublon dans le nom de symbole %s est ignoré"
 #: src/reader.c:243
 #, c-format
 msgid "rule given for %s, which is a token"
-msgstr "la règle pour %s, qui est un terminal"
+msgstr "règle donnée pour %s, qui est un terminal"
 
 #: src/reader.c:300
 #, c-format
@@ -592,17 +593,17 @@ msgstr "conflit de type pour l'action par défaut: <%s> != <%s>"
 #: src/reader.c:323
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
-msgstr "règle vide pour une catégorie typée et aucune action"
+msgstr "règle vide pour un non terminal typé et aucune action"
 
 #: src/reader.c:339
 #, c-format
 msgid "unused value: $%d"
-msgstr "valeur inutilisée: $%d"
+msgstr "valeur inutilisée : $%d"
 
 #: src/reader.c:341
 #, c-format
 msgid "unset value: $$"
-msgstr "valeur non initialisée: $$"
+msgstr "valeur non initialisée : $$"
 
 #: src/reader.c:350
 #, c-format
@@ -617,7 +618,7 @@ msgstr "règle vide sans %%empty"
 #: src/reader.c:366
 #, c-format
 msgid "token for %%prec is not defined: %s"
-msgstr "le jeton pour %%prec n'est pas défini : %s"
+msgstr "le jeton pour %%prec n'est pas défini : %s"
 
 #: src/reader.c:371
 #, c-format
@@ -637,7 +638,7 @@ msgstr "%s doit être suivi d'un nombre positif"
 #: src/reader.c:556
 #, c-format
 msgid "POSIX Yacc does not support typed midrule actions"
-msgstr "POSIX Yacc ne supporte pas les actions de règles intermédiaires typées"
+msgstr "POSIX Yacc ne supporte pas les actions de milieu de règle typées"
 
 #: src/reader.c:661
 #, c-format
@@ -656,7 +657,7 @@ msgstr "règle inutile dans la grammaire"
 #: src/reduce.c:280
 #, c-format
 msgid "nonterminal useless in grammar: %s"
-msgstr "unité non terminale inutile dans la grammaire : %s"
+msgstr "non terminal inutile dans la grammaire : %s"
 
 #: src/reduce.c:323
 msgid "Nonterminals useless in grammar"
@@ -702,7 +703,7 @@ msgstr "voir %c%s à %s"
 #: src/scan-code.l:353
 #, c-format
 msgid "possibly meant: %c"
-msgstr "signifiait probablement: %c"
+msgstr "signifiait probablement : %c"
 
 #: src/scan-code.l:362
 #, c-format
@@ -722,12 +723,12 @@ msgstr ", n'est pas accessible depuis une action de milieu de règle à %d"
 #: src/scan-code.l:422 src/scan-gram.l:860
 #, c-format
 msgid "integer out of range: %s"
-msgstr "entier hors limite: %s"
+msgstr "entier hors limite : %s"
 
 #: src/scan-code.l:497
 #, c-format
 msgid "invalid reference: %s"
-msgstr "référence invalide: %s"
+msgstr "référence invalide : %s"
 
 #: src/scan-code.l:505
 #, c-format
@@ -737,22 +738,22 @@ msgstr "erreur de syntaxe après « %c », attendu : entier, lettre, « _ �
 #: src/scan-code.l:511
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
-msgstr "symbole pas trouvé en production avant $%d: %.*s"
+msgstr "symbole pas trouvé en production avant $%d : %.*s"
 
 #: src/scan-code.l:516
 #, c-format
 msgid "symbol not found in production: %.*s"
-msgstr "symbole pas trouvé en production: %.*s"
+msgstr "symbole pas trouvé en production : %.*s"
 
 #: src/scan-code.l:531
 #, c-format
 msgid "misleading reference: %s"
-msgstr "référence trompeuse: %s"
+msgstr "référence trompeuse : %s"
 
 #: src/scan-code.l:547
 #, c-format
 msgid "ambiguous reference: %s"
-msgstr "référence ambiguë: %s"
+msgstr "référence ambiguë : %s"
 
 #: src/scan-code.l:583
 #, c-format
@@ -787,12 +788,12 @@ msgstr "« , » superflue traitée comme un blanc"
 #: src/scan-gram.l:285
 #, c-format
 msgid "invalid directive: %s"
-msgstr "directive invalide: %s"
+msgstr "directive invalide : %s"
 
 #: src/scan-gram.l:305
 #, c-format
 msgid "invalid identifier: %s"
-msgstr "identificateur invalide: %s"
+msgstr "identificateur invalide : %s"
 
 #: src/scan-gram.l:357
 msgid "invalid character"
@@ -808,7 +809,7 @@ msgstr "caractère nul invalide"
 #: src/scan-gram.l:428
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
-msgstr "identificateur inattendu dans un nom entre accolades: %s"
+msgstr "identificateur inattendu dans un nom entre accolades : %s"
 
 #: src/scan-gram.l:450
 #, c-format
@@ -839,12 +840,12 @@ msgstr "caractères en trop dans le caractère littéral"
 #: src/scan-gram.l:601 src/scan-gram.l:611 src/scan-gram.l:631
 #, c-format
 msgid "invalid number after \\-escape: %s"
-msgstr "nombre incorrect après la séquence d'échappement \\ : %s"
+msgstr "nombre incorrect après la séquence d'échappement \\ : %s"
 
 #: src/scan-gram.l:643
 #, c-format
 msgid "invalid character after \\-escape: %s"
-msgstr "caractère invalide après la séquence d'échappement \\ : %s"
+msgstr "caractère invalide après la séquence d'échappement \\ : %s"
 
 #: src/scan-gram.l:854
 #, c-format
@@ -854,12 +855,12 @@ msgstr "POSIX Yacc ne supporte pas les nombres hexadécimaux littéraux"
 #: src/scan-gram.l:989
 #, c-format
 msgid "missing %s at end of file"
-msgstr "chaîne de caractères %s manquante en fin de fichier"
+msgstr "%s manquant en fin de fichier"
 
 #: src/scan-gram.l:1000
 #, c-format
 msgid "missing %s at end of line"
-msgstr "%s manquant à la fin de fichier"
+msgstr "%s manquant en fin de fichier"
 
 #: src/scan-skel.l:140
 #, c-format
@@ -879,7 +880,7 @@ msgstr "trop de paramètres pour la directive %s du squelette"
 #: src/symtab.c:98
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
-msgstr "Le Yacc POSIX interdit les tirets dans les noms de symboles: %s"
+msgstr "Le Yacc POSIX interdit les tirets dans les noms de symboles : %s"
 
 #: src/symtab.c:108
 #, c-format
@@ -939,7 +940,7 @@ msgstr "le type <%s> est utilisé mais n'est pas associé à un symbole"
 #: src/symtab.c:614
 #, c-format
 msgid "nonterminals cannot be given a string alias"
-msgstr "les non terminaux ne peuvent pas recevoir le synonyme d'une chaîne"
+msgstr "les non terminaux ne peuvent pas recevoir une chaîne synonyme"
 
 #: src/symtab.c:617
 #, c-format
@@ -998,7 +999,7 @@ msgstr "paramètre %s ambigu pour %s"
 
 #: lib/argmatch.c:154
 msgid "Valid arguments are:"
-msgstr "Les paramètres valides sont:"
+msgstr "Les paramètres valides sont :"
 
 #: lib/closeout.c:122
 msgid "write error"
@@ -1016,7 +1017,7 @@ msgstr "%s: l'option « %s%s » est ambiguë\n"
 #: lib/getopt.c:284
 #, c-format
 msgid "%s: option '%s%s' is ambiguous; possibilities:"
-msgstr "%s: l'option « %s%s » est ambiguë; les possibilités sont:"
+msgstr "%s: l'option « %s%s » est ambiguë ; les possibilités sont :"
 
 #: lib/getopt.c:319
 #, c-format
@@ -1112,7 +1113,7 @@ msgstr "_open_osfhandle a échoué"
 #: lib/w32spawn.h:90
 #, c-format
 msgid "cannot restore fd %d: dup2 failed"
-msgstr "impossible de rétablir le fd %d: dup2 a échoué"
+msgstr "impossible de rétablir le fd %d : dup2 a échoué"
 
 #: lib/wait-process.c:223 lib/wait-process.c:255 lib/wait-process.c:317
 #, c-format
