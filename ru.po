@@ -2,14 +2,14 @@
 # Copyright (C) 2009, 2010 Free Software Foundation, Inc.
 # This file is distributed under the same license as the grub package.
 #
-# Yuri Kozlov <yuray@komyakino.ru>, 2009, 2010, 2011, 2012, 2013, 2014, 2017.
+# Yuri Kozlov <yuray@komyakino.ru>, 2009, 2010, 2011, 2012, 2013, 2014, 2017, 2019.
 # Vladimir 'φ-coder/phcoder' Serbinenko <phcoder@gmail.com>, 2012.
 msgid ""
 msgstr ""
-"Project-Id-Version: grub 2.02-pre3\n"
+"Project-Id-Version: grub 2.04-pre1\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
-"POT-Creation-Date: 2017-02-03 12:45+0100\n"
-"PO-Revision-Date: 2017-02-17 21:25+0300\n"
+"POT-Creation-Date: 2019-04-09 03:12+0200\n"
+"PO-Revision-Date: 2019-04-11 18:56+0300\n"
 "Last-Translator: Yuri Kozlov <yuray@komyakino.ru>\n"
 "Language-Team: Russian <gnu@d07.ru>\n"
 "Language: ru\n"
@@ -88,48 +88,49 @@ msgstr "Не обновлять EBDA. Может помочь при ошибк�
 #: grub-core/commands/acpi.c:650 grub-core/commands/acpi.c:667
 #: grub-core/commands/i386/pc/play.c:105 grub-core/commands/keylayouts.c:230
 #: grub-core/commands/keylayouts.c:245 grub-core/commands/keylayouts.c:263
-#: grub-core/commands/verify.c:928 grub-core/efiemu/loadcore.c:350
+#: grub-core/commands/verifiers.c:156 grub-core/efiemu/loadcore.c:350
 #: grub-core/kern/elf.c:117 grub-core/kern/elfXX.c:29
-#: grub-core/kern/elfXX.c:156 grub-core/loader/arm/linux.c:316
-#: grub-core/loader/arm64/fdt.c:126 grub-core/loader/arm64/linux.c:294
-#: grub-core/loader/arm64/xen_boot.c:345
+#: grub-core/kern/elfXX.c:156 grub-core/loader/arm/linux.c:319
+#: grub-core/loader/arm64/linux.c:330 grub-core/loader/arm64/xen_boot.c:356
 #: grub-core/loader/efi/chainloader.c:270
 #: grub-core/loader/efi/chainloader.c:291
-#: grub-core/loader/efi/chainloader.c:323 grub-core/loader/i386/bsd.c:1270
-#: grub-core/loader/i386/bsd.c:2110 grub-core/loader/i386/bsdXX.c:20
-#: grub-core/loader/i386/bsdXX.c:36 grub-core/loader/i386/bsdXX.c:63
-#: grub-core/loader/i386/bsdXX.c:357 grub-core/loader/i386/bsdXX.c:376
-#: grub-core/loader/i386/bsdXX.c:519 grub-core/loader/i386/bsdXX.c:535
-#: grub-core/loader/i386/bsdXX.c:615 grub-core/loader/i386/bsdXX.c:638
+#: grub-core/loader/efi/chainloader.c:323 grub-core/loader/efi/fdt.c:138
+#: grub-core/loader/i386/bsd.c:1276 grub-core/loader/i386/bsd.c:2116
+#: grub-core/loader/i386/bsdXX.c:20 grub-core/loader/i386/bsdXX.c:36
+#: grub-core/loader/i386/bsdXX.c:63 grub-core/loader/i386/bsdXX.c:357
+#: grub-core/loader/i386/bsdXX.c:376 grub-core/loader/i386/bsdXX.c:519
+#: grub-core/loader/i386/bsdXX.c:535 grub-core/loader/i386/bsdXX.c:615
+#: grub-core/loader/i386/bsdXX.c:638
 #: grub-core/loader/i386/coreboot/chainloader.c:112
 #: grub-core/loader/i386/coreboot/chainloader.c:148
 #: grub-core/loader/i386/coreboot/chainloader.c:170
-#: grub-core/loader/i386/linux.c:705 grub-core/loader/i386/linux.c:812
-#: grub-core/loader/i386/linux.c:1020
+#: grub-core/loader/i386/linux.c:667 grub-core/loader/i386/linux.c:788
+#: grub-core/loader/i386/linux.c:1005
 #: grub-core/loader/i386/multiboot_mbi.c:171
-#: grub-core/loader/i386/pc/chainloader.c:186
+#: grub-core/loader/i386/pc/chainloader.c:202
 #: grub-core/loader/i386/pc/linux.c:149 grub-core/loader/i386/pc/linux.c:320
-#: grub-core/loader/i386/pc/linux.c:360 grub-core/loader/i386/pc/plan9.c:456
-#: grub-core/loader/i386/pc/plan9.c:539 grub-core/loader/i386/pc/plan9.c:555
-#: grub-core/loader/i386/xen.c:930 grub-core/loader/i386/xen_fileXX.c:43
+#: grub-core/loader/i386/pc/linux.c:362 grub-core/loader/i386/pc/plan9.c:457
+#: grub-core/loader/i386/pc/plan9.c:550 grub-core/loader/i386/pc/plan9.c:566
+#: grub-core/loader/i386/xen.c:934 grub-core/loader/i386/xen_file.c:72
+#: grub-core/loader/i386/xen_fileXX.c:43
 #: grub-core/loader/i386/xen_fileXX.c:186
 #: grub-core/loader/i386/xen_fileXX.c:339
-#: grub-core/loader/ia64/efi/linux.c:464 grub-core/loader/ia64/efi/linux.c:512
+#: grub-core/loader/ia64/efi/linux.c:423 grub-core/loader/ia64/efi/linux.c:471
 #: grub-core/loader/linux.c:286 grub-core/loader/macho.c:84
 #: grub-core/loader/macho.c:109 grub-core/loader/machoXX.c:33
 #: grub-core/loader/machoXX.c:46 grub-core/loader/machoXX.c:76
 #: grub-core/loader/machoXX.c:116 grub-core/loader/machoXX.c:131
 #: grub-core/loader/machoXX.c:147 grub-core/loader/machoXX.c:196
-#: grub-core/loader/machoXX.c:317 grub-core/loader/multiboot.c:421
-#: grub-core/loader/multiboot_elfxx.c:154
-#: grub-core/loader/multiboot_elfxx.c:217
-#: grub-core/loader/multiboot_elfxx.c:261
-#: grub-core/loader/multiboot_mbi2.c:129 grub-core/loader/xnu.c:728
-#: grub-core/loader/xnu.c:786 grub-core/loader/xnu.c:807
-#: grub-core/loader/xnu.c:862 grub-core/loader/xnu.c:905
-#: grub-core/loader/xnu.c:943 grub-core/loader/xnu_resume.c:68
+#: grub-core/loader/machoXX.c:317 grub-core/loader/multiboot.c:434
+#: grub-core/loader/multiboot_elfxx.c:171
+#: grub-core/loader/multiboot_elfxx.c:234
+#: grub-core/loader/multiboot_elfxx.c:278
+#: grub-core/loader/multiboot_mbi2.c:129 grub-core/loader/xnu.c:737
+#: grub-core/loader/xnu.c:795 grub-core/loader/xnu.c:816
+#: grub-core/loader/xnu.c:871 grub-core/loader/xnu.c:914
+#: grub-core/loader/xnu.c:952 grub-core/loader/xnu_resume.c:68
 #: grub-core/loader/xnu_resume.c:153 grub-core/loader/xnu_resume.c:165
-#: util/grub-mkimagexx.c:1920
+#: util/grub-mkimagexx.c:2290
 #, c-format
 msgid "premature end of file %s"
 msgstr "преждевременный конец файла %s"
@@ -147,30 +148,29 @@ msgstr "Загружать таблицы ACPI машины и таблицы, �
 msgid "error: %s.\n"
 msgstr "ошибка: %s.\n"
 
-#: grub-core/commands/acpihalt.c:368 grub-core/kern/emu/misc.c:93
-#: grub-core/kern/emu/misc.c:103 grub-core/kern/emu/misc.c:132
+#: grub-core/commands/acpihalt.c:368 grub-core/kern/emu/misc.c:95
+#: grub-core/kern/emu/misc.c:105 grub-core/kern/emu/misc.c:134
 #: grub-core/kern/emu/mm.c:34 grub-core/kern/emu/mm.c:62
 #: grub-core/kern/mm.c:374 grub-core/lib/relocator.c:1282
 #: grub-core/lib/relocator.c:1439 grub-core/lib/relocator.c:1538
-#: grub-core/loader/arm/linux.c:421 grub-core/loader/arm/linux.c:480
-#: grub-core/loader/arm64/linux.c:229 grub-core/loader/arm64/linux.c:285
-#: grub-core/loader/arm64/linux.c:304 grub-core/loader/arm64/xen_boot.c:333
-#: grub-core/loader/arm64/xen_boot.c:356
+#: grub-core/loader/arm/linux.c:259 grub-core/loader/arm64/linux.c:265
+#: grub-core/loader/arm64/linux.c:321 grub-core/loader/arm64/linux.c:340
+#: grub-core/loader/arm64/xen_boot.c:344 grub-core/loader/arm64/xen_boot.c:367
 #: grub-core/loader/efi/chainloader.c:283 grub-core/osdep/unix/dl.c:48
 #: grub-core/osdep/windows/dl.c:46 grub-core/script/lexer.c:156
 #: grub-core/script/lexer.c:182
 msgid "out of memory"
 msgstr "недостаточно памяти"
 
-#: grub-core/commands/acpihalt.c:374 grub-core/disk/cryptodisk.c:586
-#: grub-core/disk/cryptodisk.c:631 grub-core/kern/emu/hostdisk.c:307
-#: grub-core/kern/emu/hostfs.c:149 grub-core/kern/emu/misc.c:198
-#: grub-core/osdep/linux/ofpath.c:152 grub-core/osdep/linux/ofpath.c:371
-#: grub-core/osdep/linux/ofpath.c:384 util/glue-efi.c:80 util/glue-efi.c:94
+#: grub-core/commands/acpihalt.c:374 grub-core/disk/cryptodisk.c:587
+#: grub-core/disk/cryptodisk.c:632 grub-core/kern/emu/hostdisk.c:307
+#: grub-core/kern/emu/hostfs.c:149 grub-core/kern/emu/misc.c:200
+#: grub-core/osdep/linux/ofpath.c:195 grub-core/osdep/linux/ofpath.c:521
+#: grub-core/osdep/linux/ofpath.c:534 util/glue-efi.c:80 util/glue-efi.c:94
 #: util/grub-editenv.c:155 util/grub-fstest.c:577
-#: util/grub-install-common.c:918 util/grub-mkrescue.c:624
-#: util/grub-mkrescue.c:867 util/grub-mount.c:506 util/grub-render-label.c:176
-#: util/misc.c:95 util/setup.c:734 util/setup.c:753
+#: util/grub-install-common.c:943 util/grub-mkrescue.c:634
+#: util/grub-mkrescue.c:888 util/grub-mount.c:506 util/grub-render-label.c:176
+#: util/misc.c:95 util/setup.c:814 util/setup.c:833
 #, c-format
 msgid "cannot read `%s': %s"
 msgstr "не удалось прочитать «%s»: %s"
@@ -186,40 +186,40 @@ msgstr "Вывести список устройств."
 
 #: grub-core/commands/blocklist.c:122 grub-core/commands/cat.c:57
 #: grub-core/commands/configfile.c:35 grub-core/commands/efi/loadbios.c:168
-#: grub-core/commands/file.c:152 grub-core/commands/hexdump.c:47
+#: grub-core/commands/file.c:159 grub-core/commands/hexdump.c:47
 #: grub-core/commands/legacycfg.c:209 grub-core/commands/legacycfg.c:315
 #: grub-core/commands/minicmd.c:44 grub-core/commands/syslinuxcfg.c:146
 #: grub-core/commands/testload.c:58 grub-core/commands/testspeed.c:52
 #: grub-core/disk/loopback.c:93 grub-core/efiemu/main.c:293
 #: grub-core/font/font_cmd.c:32 grub-core/kern/emu/hostdisk.c:519
-#: grub-core/loader/arm/linux.c:360 grub-core/loader/arm/linux.c:402
-#: grub-core/loader/arm/linux.c:463 grub-core/loader/arm64/linux.c:208
-#: grub-core/loader/arm64/linux.c:261 grub-core/loader/arm64/xen_boot.c:385
-#: grub-core/loader/arm64/xen_boot.c:434
-#: grub-core/loader/efi/chainloader.c:210 grub-core/loader/i386/bsd.c:1456
-#: grub-core/loader/i386/bsd.c:1801 grub-core/loader/i386/bsd.c:2079
-#: grub-core/loader/i386/coreboot/chainloader.c:437
-#: grub-core/loader/i386/linux.c:694 grub-core/loader/i386/linux.c:1056
-#: grub-core/loader/i386/pc/chainloader.c:274
+#: grub-core/loader/arm/linux.c:364 grub-core/loader/arm/linux.c:409
+#: grub-core/loader/arm/linux.c:472 grub-core/loader/arm64/linux.c:243
+#: grub-core/loader/arm64/linux.c:297 grub-core/loader/arm64/xen_boot.c:398
+#: grub-core/loader/arm64/xen_boot.c:411 grub-core/loader/arm64/xen_boot.c:462
+#: grub-core/loader/efi/chainloader.c:210 grub-core/loader/i386/bsd.c:1462
+#: grub-core/loader/i386/bsd.c:1807 grub-core/loader/i386/bsd.c:2085
+#: grub-core/loader/i386/coreboot/chainloader.c:438
+#: grub-core/loader/i386/linux.c:656 grub-core/loader/i386/linux.c:1041
+#: grub-core/loader/i386/pc/chainloader.c:290
 #: grub-core/loader/i386/pc/freedos.c:105 grub-core/loader/i386/pc/linux.c:138
-#: grub-core/loader/i386/pc/linux.c:398 grub-core/loader/i386/pc/ntldr.c:85
-#: grub-core/loader/i386/pc/plan9.c:408
+#: grub-core/loader/i386/pc/linux.c:400 grub-core/loader/i386/pc/ntldr.c:85
+#: grub-core/loader/i386/pc/plan9.c:409
 #: grub-core/loader/i386/pc/pxechainloader.c:94
-#: grub-core/loader/i386/pc/truecrypt.c:96 grub-core/loader/i386/xen.c:642
-#: grub-core/loader/i386/xen.c:766 grub-core/loader/i386/xen.c:842
-#: grub-core/loader/i386/xen.c:852 grub-core/loader/i386/xnu.c:488
-#: grub-core/loader/ia64/efi/linux.c:500 grub-core/loader/ia64/efi/linux.c:575
-#: grub-core/loader/mips/linux.c:238 grub-core/loader/mips/linux.c:421
-#: grub-core/loader/multiboot.c:307 grub-core/loader/multiboot.c:359
-#: grub-core/loader/multiboot.c:369
+#: grub-core/loader/i386/pc/truecrypt.c:96 grub-core/loader/i386/xen.c:641
+#: grub-core/loader/i386/xen.c:768 grub-core/loader/i386/xen.c:844
+#: grub-core/loader/i386/xen.c:854 grub-core/loader/i386/xnu.c:488
+#: grub-core/loader/ia64/efi/linux.c:459 grub-core/loader/ia64/efi/linux.c:539
+#: grub-core/loader/mips/linux.c:238 grub-core/loader/mips/linux.c:429
+#: grub-core/loader/multiboot.c:322 grub-core/loader/multiboot.c:374
+#: grub-core/loader/multiboot.c:384
 #: grub-core/loader/powerpc/ieee1275/linux.c:269
-#: grub-core/loader/powerpc/ieee1275/linux.c:340
+#: grub-core/loader/powerpc/ieee1275/linux.c:341
 #: grub-core/loader/sparc64/ieee1275/linux.c:305
-#: grub-core/loader/sparc64/ieee1275/linux.c:380 grub-core/loader/xnu.c:350
-#: grub-core/loader/xnu.c:455 grub-core/loader/xnu.c:769
-#: grub-core/loader/xnu.c:883 grub-core/loader/xnu.c:1268
-#: grub-core/loader/xnu.c:1418 grub-core/loader/xnu.c:1444
-#: grub-core/video/readers/jpeg.c:811 grub-core/video/readers/png.c:1123
+#: grub-core/loader/sparc64/ieee1275/linux.c:381 grub-core/loader/xnu.c:351
+#: grub-core/loader/xnu.c:460 grub-core/loader/xnu.c:778
+#: grub-core/loader/xnu.c:892 grub-core/loader/xnu.c:1277
+#: grub-core/loader/xnu.c:1427 grub-core/loader/xnu.c:1453
+#: grub-core/video/readers/jpeg.c:812 grub-core/video/readers/png.c:1123
 msgid "filename expected"
 msgstr "ожидается имя файла"
 
@@ -230,27 +230,27 @@ msgstr "ожидается имя файла"
 #: grub-core/commands/configfile.c:86 grub-core/commands/hashsum.c:34
 #: grub-core/commands/legacycfg.c:834 grub-core/commands/legacycfg.c:841
 #: grub-core/commands/legacycfg.c:846 grub-core/commands/legacycfg.c:851
-#: grub-core/commands/macbless.c:222 grub-core/commands/minicmd.c:195
+#: grub-core/commands/macbless.c:222 grub-core/commands/minicmd.c:198
 #: grub-core/commands/syslinuxcfg.c:186 grub-core/commands/syslinuxcfg.c:194
 #: grub-core/commands/syslinuxcfg.c:200 grub-core/commands/syslinuxcfg.c:206
 #: grub-core/commands/testload.c:163 grub-core/efiemu/main.c:312
 #: grub-core/kern/emu/main.c:100 grub-core/kern/emu/main.c:103
-#: grub-core/loader/i386/bsd.c:2131 grub-core/loader/i386/bsd.c:2134
-#: grub-core/loader/i386/bsd.c:2137
-#: grub-core/loader/i386/coreboot/chainloader.c:504
-#: grub-core/loader/ia64/efi/linux.c:630 include/grub/util/install.h:62
-#: util/grub-glue-efi.c:52 util/grub-glue-efi.c:54 util/grub-glue-efi.c:56
-#: util/grub-install.c:254 util/grub-install.c:301 util/grub-mkfont.c:936
-#: util/grub-mkimage.c:68 util/grub-mkimage.c:75 util/grub-mkimage.c:77
-#: util/grub-mkimage.c:80 util/grub-mklayout.c:52 util/grub-mklayout.c:54
+#: grub-core/loader/i386/bsd.c:2137 grub-core/loader/i386/bsd.c:2140
+#: grub-core/loader/i386/bsd.c:2143
+#: grub-core/loader/i386/coreboot/chainloader.c:505
+#: grub-core/loader/ia64/efi/linux.c:594 include/grub/util/install.h:32
+#: include/grub/util/install.h:64 util/grub-glue-efi.c:52
+#: util/grub-glue-efi.c:54 util/grub-glue-efi.c:56 util/grub-install.c:254
+#: util/grub-install.c:301 util/grub-mkfont.c:936 util/grub-mkimage.c:68
+#: util/grub-mkimage.c:74 util/grub-mkimage.c:76 util/grub-mkimage.c:78
+#: util/grub-mkimage.c:81 util/grub-mklayout.c:52 util/grub-mklayout.c:54
 #: util/grub-mkrescue.c:97 util/grub-mkrescue.c:101 util/grub-mkrescue.c:104
 #: util/grub-mkrescue.c:105 util/grub-mkrescue.c:106
 #: util/grub-mkstandalone.c:47 util/grub-mkstandalone.c:49
-#: util/grub-probe.c:684 util/grub-render-label.c:59
+#: util/grub-probe.c:732 util/grub-render-label.c:59
 #: util/grub-render-label.c:70 util/grub-render-label.c:72
 #: util/grub-setup.c:78 util/grub-setup.c:80 util/grub-setup.c:84
 #: util/grub-syslinux2cfg.c:74 util/grub-syslinux2cfg.c:147
-#: util/grub-kbdcomp.in:29 util/grub-mkconfig.in:60
 msgid "FILE"
 msgstr "ФАЙЛ"
 
@@ -259,19 +259,19 @@ msgid "Print a block list."
 msgstr "Показать список блоков."
 
 #: grub-core/commands/boot.c:147 grub-core/commands/legacycfg.c:533
-#: grub-core/commands/legacycfg.c:574 grub-core/loader/arm64/linux.c:215
-#: grub-core/loader/i386/bsd.c:1793 grub-core/loader/i386/bsd.c:1894
-#: grub-core/loader/i386/bsd.c:2001 grub-core/loader/i386/bsd.c:2034
-#: grub-core/loader/i386/bsd.c:2083 grub-core/loader/i386/linux.c:1062
-#: grub-core/loader/i386/pc/linux.c:404 grub-core/loader/i386/xen.c:773
-#: grub-core/loader/i386/xen.c:857 grub-core/loader/ia64/efi/linux.c:581
-#: grub-core/loader/mips/linux.c:424 grub-core/loader/multiboot.c:373
-#: grub-core/loader/powerpc/ieee1275/linux.c:346
-#: grub-core/loader/sparc64/ieee1275/linux.c:386 grub-core/loader/xnu.c:563
-#: grub-core/loader/xnu.c:656 grub-core/loader/xnu.c:772
-#: grub-core/loader/xnu.c:886 grub-core/loader/xnu.c:1082
-#: grub-core/loader/xnu.c:1249 grub-core/loader/xnu.c:1280
-#: grub-core/loader/xnu.c:1421
+#: grub-core/commands/legacycfg.c:574 grub-core/loader/arm64/linux.c:250
+#: grub-core/loader/i386/bsd.c:1799 grub-core/loader/i386/bsd.c:1900
+#: grub-core/loader/i386/bsd.c:2007 grub-core/loader/i386/bsd.c:2040
+#: grub-core/loader/i386/bsd.c:2089 grub-core/loader/i386/linux.c:1047
+#: grub-core/loader/i386/pc/linux.c:406 grub-core/loader/i386/xen.c:775
+#: grub-core/loader/i386/xen.c:859 grub-core/loader/ia64/efi/linux.c:545
+#: grub-core/loader/mips/linux.c:432 grub-core/loader/multiboot.c:388
+#: grub-core/loader/powerpc/ieee1275/linux.c:347
+#: grub-core/loader/sparc64/ieee1275/linux.c:387 grub-core/loader/xnu.c:572
+#: grub-core/loader/xnu.c:665 grub-core/loader/xnu.c:781
+#: grub-core/loader/xnu.c:895 grub-core/loader/xnu.c:1091
+#: grub-core/loader/xnu.c:1258 grub-core/loader/xnu.c:1289
+#: grub-core/loader/xnu.c:1430
 msgid "you need to load the kernel first"
 msgstr "сначала вам нужно загрузить ядро"
 
@@ -305,15 +305,16 @@ msgstr "Получить информацию о кэше диска."
 msgid "Accept DOS-style CR/NL line endings."
 msgstr "Использовать DOS-стиль CR/NL для окончаний строк."
 
-#: grub-core/commands/cat.c:163 grub-core/commands/minicmd.c:195
+#: grub-core/commands/cat.c:163 grub-core/commands/minicmd.c:198
 msgid "Show the contents of a file."
 msgstr "Показать содержимое файла."
 
 #: grub-core/commands/cmp.c:43 grub-core/commands/i386/pc/drivemap.c:239
-#: grub-core/commands/iorw.c:85 grub-core/commands/memrw.c:84
-#: grub-core/commands/password.c:75 grub-core/commands/password_pbkdf2.c:94
-#: grub-core/commands/regexp.c:113 grub-core/commands/verify.c:767
-#: grub-core/mmap/mmap.c:517 grub-core/net/dns.c:639
+#: grub-core/commands/i386/wrmsr.c:60 grub-core/commands/iorw.c:85
+#: grub-core/commands/memrw.c:84 grub-core/commands/password.c:75
+#: grub-core/commands/password_pbkdf2.c:94 grub-core/commands/pgp.c:826
+#: grub-core/commands/regexp.c:113 grub-core/mmap/mmap.c:517
+#: grub-core/net/dns.c:639
 msgid "two arguments expected"
 msgstr "ожидается два аргумента"
 
@@ -413,6 +414,49 @@ msgstr "ДАМП_BIOSа [ДАМП_INT10]"
 msgid "Load BIOS dump."
 msgstr "Загрузить дамп BIOS."
 
+#: grub-core/commands/efi/shim_lock.c:76
+#, c-format
+msgid "module cannot be loaded in UEFI secure boot mode: %s"
+msgstr "модуль нельзя загрузить в режиме безопасной загрузки UEFI: %s"
+
+#: grub-core/commands/efi/shim_lock.c:98
+#, c-format
+msgid "cannot boot due to dangerous module in memory: %s"
+msgstr "невозможно загрузиться из-за опасного модуля в памяти: %s"
+
+#: grub-core/commands/efi/shim_lock.c:116
+msgid "bad shim signature"
+msgstr "некорректная подпись shim"
+
+#: grub-core/commands/efi/tpm.c:149 grub-core/commands/efi/tpm.c:189
+#: grub-core/commands/efi/tpm.c:256 grub-core/commands/efi/tpm.c:306
+msgid "Command failed"
+msgstr "Сбой команды"
+
+#: grub-core/commands/efi/tpm.c:151 grub-core/commands/efi/tpm.c:191
+#: grub-core/commands/efi/tpm.c:258 grub-core/commands/efi/tpm.c:308
+msgid "Invalid parameter"
+msgstr "Некорректный параметр"
+
+#: grub-core/commands/efi/tpm.c:154 grub-core/commands/efi/tpm.c:194
+#: grub-core/commands/efi/tpm.c:261 grub-core/commands/efi/tpm.c:311
+msgid "Output buffer too small"
+msgstr "Выходной буфер слишком мал"
+
+#: grub-core/commands/efi/tpm.c:156 grub-core/commands/efi/tpm.c:196
+#: grub-core/commands/efi/tpm.c:263 grub-core/commands/efi/tpm.c:313
+msgid "TPM unavailable"
+msgstr "TPM недоступен"
+
+#: grub-core/commands/efi/tpm.c:158 grub-core/commands/efi/tpm.c:198
+#: grub-core/commands/efi/tpm.c:265 grub-core/commands/efi/tpm.c:315
+msgid "Unknown TPM error"
+msgstr "Неизвестная ошибка TPM"
+
+#: grub-core/commands/efi/tpm.c:240 grub-core/commands/efi/tpm.c:288
+msgid "cannot allocate TPM event buffer"
+msgstr "невозможно выделить буфер под события TPM"
+
 #: grub-core/commands/eval.c:63
 msgid "STRING ..."
 msgstr "СТРОКА …"
@@ -421,141 +465,149 @@ msgstr "СТРОКА …"
 msgid "Evaluate arguments as GRUB commands"
 msgstr "Вычислить аргументы как команды GRUB"
 
-#: grub-core/commands/file.c:39
+#: grub-core/commands/file.c:41
 msgid "Check if FILE can be booted as i386 PAE Xen unprivileged guest kernel"
 msgstr "Проверить, можно ли загрузить ФАЙЛ как непривилегированное гостевое ядро i386 PAE Xen"
 
-#: grub-core/commands/file.c:42
+#: grub-core/commands/file.c:44
 msgid "Check if FILE can be booted as x86_64 Xen unprivileged guest kernel"
 msgstr "Проверить, можно ли загрузить ФАЙЛ как непривилегированное гостевое ядро x86_64 Xen"
 
-#: grub-core/commands/file.c:44
+#: grub-core/commands/file.c:46
 msgid "Check if FILE can be used as Xen x86 privileged guest kernel"
 msgstr "Проверить, можно ли использовать ФАЙЛ как привилегированное гостевое ядро Xen x86"
 
-#: grub-core/commands/file.c:46
+#: grub-core/commands/file.c:48
 msgid "Check if FILE can be used as x86 multiboot kernel"
 msgstr "Проверить, можно ли использовать ФАЙЛ как ядро x86 multiboot"
 
-#: grub-core/commands/file.c:48
+#: grub-core/commands/file.c:50
 msgid "Check if FILE can be used as x86 multiboot2 kernel"
 msgstr "Проверить, можно ли использовать ФАЙЛ как ядро x86 multiboot2"
 
-#: grub-core/commands/file.c:50
+#: grub-core/commands/file.c:52
 msgid "Check if FILE is ARM Linux"
 msgstr "Проверить, является ли ФАЙЛ ядром ARM Linux"
 
-#: grub-core/commands/file.c:52
+#: grub-core/commands/file.c:54
 msgid "Check if FILE is ARM64 Linux"
 msgstr "Проверить, является ли ФАЙЛ ядром ARM64 Linux"
 
-#: grub-core/commands/file.c:54
+#: grub-core/commands/file.c:56
 msgid "Check if FILE is IA64 Linux"
 msgstr "Проверить, является ли ФАЙЛ ядром IA64 Linux"
 
-#: grub-core/commands/file.c:56
+#: grub-core/commands/file.c:58
 msgid "Check if FILE is MIPS Linux"
 msgstr "Проверить, является ли ФАЙЛ ядром MIPS Linux"
 
-#: grub-core/commands/file.c:58
+#: grub-core/commands/file.c:60
 msgid "Check if FILE is MIPSEL Linux"
 msgstr "Проверить, является ли ФАЙЛ ядром MIPSEL Linux"
 
-#: grub-core/commands/file.c:60
+#: grub-core/commands/file.c:62
 msgid "Check if FILE is SPARC64 Linux"
 msgstr "Проверить, является ли ФАЙЛ ядром SPARC64 Linux"
 
-#: grub-core/commands/file.c:62
+#: grub-core/commands/file.c:64
 msgid "Check if FILE is POWERPC Linux"
 msgstr "Проверить, является ли ФАЙЛ ядром POWERPC Linux"
 
-#: grub-core/commands/file.c:64
+#: grub-core/commands/file.c:66
 msgid "Check if FILE is x86 Linux"
 msgstr "Проверить, является ли ФАЙЛ ядром x86 Linux"
 
-#: grub-core/commands/file.c:66
+#: grub-core/commands/file.c:68
 msgid "Check if FILE is x86 Linux supporting 32-bit protocol"
 msgstr "Проверить, является ли ФАЙЛ ядром x86 Linux с поддержкой 32-битного протокола"
 
-#: grub-core/commands/file.c:68
+#: grub-core/commands/file.c:70
 msgid "Check if FILE is x86 kFreeBSD"
 msgstr "Проверить, является ли ФАЙЛ ядром x86 kFreeBSD"
 
-#: grub-core/commands/file.c:70
+#: grub-core/commands/file.c:72
 msgid "Check if FILE is i386 kFreeBSD"
 msgstr "Проверить, является ли ФАЙЛ ядром i386 kFreeBSD"
 
-#: grub-core/commands/file.c:72
+#: grub-core/commands/file.c:74
 msgid "Check if FILE is x86_64 kFreeBSD"
 msgstr "Проверить, является ли ФАЙЛ ядром x86_64 kFreeBSD"
 
-#: grub-core/commands/file.c:75
+#: grub-core/commands/file.c:77
 msgid "Check if FILE is x86 kNetBSD"
 msgstr "Проверить, является ли ФАЙЛ ядром x86 kNetBSD"
 
-#: grub-core/commands/file.c:77
+#: grub-core/commands/file.c:79
 msgid "Check if FILE is i386 kNetBSD"
 msgstr "Проверить, является ли ФАЙЛ ядром i386 kNetBSD"
 
-#: grub-core/commands/file.c:79
+#: grub-core/commands/file.c:81
 msgid "Check if FILE is x86_64 kNetBSD"
 msgstr "Проверить, является ли ФАЙЛ ядром x86_64 kNetBSD"
 
-#: grub-core/commands/file.c:82
+#: grub-core/commands/file.c:84
 msgid "Check if FILE is i386 EFI file"
 msgstr "Проверить, является ли ФАЙЛ файлом i386 EFI"
 
-#: grub-core/commands/file.c:84
+#: grub-core/commands/file.c:86
 msgid "Check if FILE is x86_64 EFI file"
 msgstr "Проверить, является ли ФАЙЛ файлом x86_64 EFI"
 
-#: grub-core/commands/file.c:86
+#: grub-core/commands/file.c:88
 msgid "Check if FILE is IA64 EFI file"
 msgstr "Проверить, является ли ФАЙЛ файлом IA64 EFI"
 
-#: grub-core/commands/file.c:88
+#: grub-core/commands/file.c:90
 msgid "Check if FILE is ARM64 EFI file"
 msgstr "Проверить, является ли ФАЙЛ файлом ARM64 EFI"
 
-#: grub-core/commands/file.c:90
+#: grub-core/commands/file.c:92
 msgid "Check if FILE is ARM EFI file"
 msgstr "Проверить, является ли ФАЙЛ файлом ARM EFI"
 
-#: grub-core/commands/file.c:92
+#: grub-core/commands/file.c:94
+msgid "Check if FILE is RISC-V 32bit EFI file"
+msgstr "Проверить, является ли ФАЙЛ 32-битным файлом RISC-V EFI"
+
+#: grub-core/commands/file.c:96
+msgid "Check if FILE is RISC-V 64bit EFI file"
+msgstr "Проверить, является ли ФАЙЛ 64-битным файлом RISC-V EFI"
+
+#: grub-core/commands/file.c:98
 msgid "Check if FILE is hiberfil.sys in hibernated state"
 msgstr "Проверить, является ли ФАЙЛ hiberfil.sys с состоянием спящего режима"
 
-#: grub-core/commands/file.c:94
+#: grub-core/commands/file.c:100
 msgid "Check if FILE is x86_64 XNU (Mac OS X kernel)"
 msgstr "Проверить, является ли ФАЙЛ файлом x86_64 XNU (ядро Mac OS X)"
 
-#: grub-core/commands/file.c:96
+#: grub-core/commands/file.c:102
 msgid "Check if FILE is i386 XNU (Mac OS X kernel)"
 msgstr "Проверить, является ли ФАЙЛ файлом i386 XNU (ядро Mac OS X)"
 
-#: grub-core/commands/file.c:98
+#: grub-core/commands/file.c:104
 msgid "Check if FILE is XNU (Mac OS X kernel) hibernated image"
 msgstr "Проверить, является ли ФАЙЛ образом XNU в спящем режиме (ядро Mac OS X)"
 
-#: grub-core/commands/file.c:100
+#: grub-core/commands/file.c:106
 msgid "Check if FILE is BIOS bootsector"
 msgstr "Проверить, является ли ФАЙЛ загрузочным сектором BIOS"
 
 #. TRANSLATORS: it's a standalone boolean value,
 #. opposite of "true".
-#: grub-core/commands/file.c:662 grub-core/commands/i386/cmostest.c:63
+#: grub-core/commands/file.c:675 grub-core/commands/i386/cmostest.c:63
 #: grub-core/commands/i386/cpuid.c:71 grub-core/commands/keystatus.c:83
 #: grub-core/commands/keystatus.c:87 grub-core/commands/keystatus.c:96
 #: grub-core/commands/test.c:436 grub-core/commands/true.c:39
-#: grub-core/script/execute.c:246 grub-core/script/execute.c:1017
+#: grub-core/script/execute.c:247 grub-core/script/execute.c:1039
 msgid "false"
 msgstr "ложь"
 
-#: grub-core/commands/file.c:671
+#: grub-core/commands/file.c:684
 msgid "OPTIONS FILE"
 msgstr "ПАРАМЕТРЫ ФАЙЛ"
 
-#: grub-core/commands/file.c:672
+#: grub-core/commands/file.c:685
 msgid "Check if FILE is of specified type."
 msgstr "Проверить, имеет ли ФАЙЛ указанный тип."
 
@@ -604,15 +656,14 @@ msgstr "Базовый каталог для списка хэшей."
 #: grub-core/commands/hashsum.c:35 grub-core/commands/ls.c:150
 #: grub-core/commands/macbless.c:226 grub-core/commands/syslinuxcfg.c:51
 #: grub-core/commands/syslinuxcfg.c:54 grub-core/kern/emu/main.c:106
-#: include/grub/util/install.h:48 include/grub/util/install.h:51
-#: include/grub/util/install.h:54 include/grub/util/install.h:57
+#: include/grub/util/install.h:50 include/grub/util/install.h:53
+#: include/grub/util/install.h:56 include/grub/util/install.h:59
 #: util/grub-install.c:250 util/grub-install.c:252 util/grub-install.c:297
 #: util/grub-install.c:299 util/grub-mkimage.c:64 util/grub-mkimage.c:67
 #: util/grub-mknetdir.c:46 util/grub-mknetdir.c:48 util/grub-mkrescue.c:99
 #: util/grub-setup.c:82 util/grub-syslinux2cfg.c:63
 #: util/grub-syslinux2cfg.c:65 util/grub-syslinux2cfg.c:67
-#: util/grub-syslinux2cfg.c:71 util/grub-reboot.in:52
-#: util/grub-set-default.in:54
+#: util/grub-syslinux2cfg.c:71
 msgid "DIR"
 msgstr "КАТАЛОГ"
 
@@ -624,37 +675,37 @@ msgstr "Не останавливаться после первой ошибки
 msgid "Uncompress file before checksumming."
 msgstr "Расжать файл перед проверкой контрольной суммы."
 
-#: grub-core/commands/hashsum.c:165
+#: grub-core/commands/hashsum.c:163
 #, c-format
 msgid "%s: READ ERROR\n"
 msgstr "%s: ОШИБКА ЧТЕНИЯ\n"
 
-#: grub-core/commands/hashsum.c:179
+#: grub-core/commands/hashsum.c:177
 #, c-format
 msgid "%s: HASH MISMATCH\n"
 msgstr "%s: НЕСОВПАДЕНИЕ ХЭША\n"
 
-#: grub-core/commands/hashsum.c:190
+#: grub-core/commands/hashsum.c:188
 #, c-format
 msgid "%s: OK\n"
 msgstr "%s: OK\n"
 
-#: grub-core/commands/hashsum.c:284
+#: grub-core/commands/hashsum.c:282
 msgid "-h HASH [-c FILE [-p PREFIX]] [FILE1 [FILE2 ...]]"
 msgstr "-h ХЭШ [-c ФАЙЛ [-p ПРЕФИКС]] [ФАЙЛ1 [ФАЙЛ2 …]]"
 
 #. TRANSLATORS: "hash checksum" is just to
 #. be a bit more precise, you can treat it as
 #. just "hash".
-#: grub-core/commands/hashsum.c:289 grub-core/commands/hashsum.c:294
-#: grub-core/commands/hashsum.c:299 grub-core/commands/hashsum.c:304
-#: grub-core/commands/hashsum.c:309 grub-core/commands/hashsum.c:315
+#: grub-core/commands/hashsum.c:287 grub-core/commands/hashsum.c:292
+#: grub-core/commands/hashsum.c:297 grub-core/commands/hashsum.c:302
+#: grub-core/commands/hashsum.c:307 grub-core/commands/hashsum.c:313
 msgid "Compute or check hash checksum."
 msgstr "Вычислить и проверить хэш контрольной суммы."
 
-#: grub-core/commands/hashsum.c:292 grub-core/commands/hashsum.c:297
-#: grub-core/commands/hashsum.c:302 grub-core/commands/hashsum.c:307
-#: grub-core/commands/hashsum.c:313
+#: grub-core/commands/hashsum.c:290 grub-core/commands/hashsum.c:295
+#: grub-core/commands/hashsum.c:300 grub-core/commands/hashsum.c:305
+#: grub-core/commands/hashsum.c:311
 msgid "[-c FILE [-p PREFIX]] [FILE1 [FILE2 ...]]"
 msgstr "[-c ФАЙЛ [-p ПРЕФИКС]] [ФАЙЛ1 [ФАЙЛ2 …]]"
 
@@ -718,31 +769,32 @@ msgstr "Выключить/включить SMART (0/1)."
 msgid "Do not print messages."
 msgstr "Не показывать сообщения."
 
-#: grub-core/commands/hdparm.c:286 grub-core/commands/iorw.c:47
-#: grub-core/commands/legacycfg.c:760 grub-core/commands/legacycfg.c:812
-#: grub-core/commands/macbless.c:190 grub-core/commands/memrw.c:47
-#: grub-core/commands/search.c:304 grub-core/commands/search_wrap.c:179
-#: grub-core/commands/setpci.c:243 grub-core/commands/sleep.c:71
-#: grub-core/commands/verify.c:681 grub-core/commands/verify.c:733
-#: grub-core/fs/zfs/zfsinfo.c:279 grub-core/fs/zfs/zfsinfo.c:358
-#: grub-core/gettext/gettext.c:492 grub-core/kern/corecmd.c:65
-#: grub-core/kern/corecmd.c:79 grub-core/mmap/mmap.c:430
-#: grub-core/net/dns.c:713 grub-core/net/dns.c:745 grub-core/net/net.c:694
-#: grub-core/net/net.c:1052 grub-core/normal/context.c:194
-#: grub-core/script/execute.c:130 grub-core/term/gfxterm_background.c:136
+#: grub-core/commands/hdparm.c:286 grub-core/commands/i386/rdmsr.c:68
+#: grub-core/commands/iorw.c:47 grub-core/commands/legacycfg.c:760
+#: grub-core/commands/legacycfg.c:812 grub-core/commands/macbless.c:190
+#: grub-core/commands/memrw.c:47 grub-core/commands/pgp.c:738
+#: grub-core/commands/pgp.c:792 grub-core/commands/search.c:304
+#: grub-core/commands/search_wrap.c:179 grub-core/commands/setpci.c:243
+#: grub-core/commands/sleep.c:71 grub-core/fs/zfs/zfsinfo.c:279
+#: grub-core/fs/zfs/zfsinfo.c:358 grub-core/gettext/gettext.c:492
+#: grub-core/kern/corecmd.c:65 grub-core/kern/corecmd.c:79
+#: grub-core/mmap/mmap.c:430 grub-core/net/dns.c:713 grub-core/net/dns.c:745
+#: grub-core/net/net.c:694 grub-core/net/net.c:1052
+#: grub-core/normal/context.c:194 grub-core/script/execute.c:131
+#: grub-core/term/gfxterm_background.c:136
 msgid "one argument expected"
 msgstr "ожидается один аргумент"
 
-#: grub-core/commands/hdparm.c:439
+#: grub-core/commands/hdparm.c:440
 msgid "[OPTIONS] DISK"
 msgstr "[ПАРАМЕТРЫ] ДИСК"
 
-#: grub-core/commands/hdparm.c:440
+#: grub-core/commands/hdparm.c:441
 msgid "Get/set ATA disk parameters."
 msgstr "Получить/Задать параметры ATA-диска."
 
-#: grub-core/commands/help.c:132 grub-core/gnulib/argp-help.c:1646
-#: grub-core/lib/arg.c:109
+#: grub-core/commands/help.c:132 grub-core/lib/arg.c:109
+#: grub-core/lib/gnulib/argp-help.c:1616
 msgid "Usage:"
 msgstr "Использование:"
 
@@ -934,9 +986,9 @@ msgstr "Неверный темп в %s"
 
 #: grub-core/commands/i386/pc/play.c:151 grub-core/commands/macbless.c:172
 #: grub-core/fs/archelp.c:260 grub-core/fs/bfs.c:621 grub-core/fs/bfs.c:704
-#: grub-core/fs/btrfs.c:1305 grub-core/fs/btrfs.c:1334
-#: grub-core/fs/btrfs.c:1378 grub-core/fs/btrfs.c:1461
-#: grub-core/fs/btrfs.c:1485 grub-core/fs/fshelp.c:257 grub-core/fs/jfs.c:689
+#: grub-core/fs/btrfs.c:1726 grub-core/fs/btrfs.c:1755
+#: grub-core/fs/btrfs.c:1799 grub-core/fs/btrfs.c:1882
+#: grub-core/fs/btrfs.c:1906 grub-core/fs/fshelp.c:257 grub-core/fs/jfs.c:689
 #: grub-core/fs/minix.c:426 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2083
 #: grub-core/fs/zfs/zfs.c:2095 grub-core/fs/zfs/zfs.c:2301
 #: grub-core/net/http.c:120
@@ -945,8 +997,8 @@ msgid "file `%s' not found"
 msgstr "файл «%s» не найден"
 
 #: grub-core/commands/i386/pc/play.c:162 grub-core/commands/i386/pc/play.c:171
-#: grub-core/kern/misc.c:418 grub-core/script/execute.c:137
-#: grub-core/script/execute.c:243
+#: grub-core/kern/misc.c:419 grub-core/script/execute.c:138
+#: grub-core/script/execute.c:244
 msgid "unrecognized number"
 msgstr "нераспознанное число"
 
@@ -1036,6 +1088,46 @@ msgstr "[НАБОРНАЖАТИЙ1] [НАБОРНАЖАТИЙ2] …"
 msgid "Emulate a keystroke sequence"
 msgstr "Эмулировать набор нажатий"
 
+#: grub-core/commands/i386/rdmsr.c:37 grub-core/commands/iorw.c:34
+#: grub-core/commands/memrw.c:33 grub-core/commands/setpci.c:73
+msgid "Save read value into variable VARNAME."
+msgstr "Сохранить прочитанное значение в переменную ИМЯ_ПЕРЕМЕННОЙ."
+
+#: grub-core/commands/i386/rdmsr.c:38 grub-core/commands/iorw.c:35
+#: grub-core/commands/memrw.c:34 grub-core/commands/probe.c:40
+#: grub-core/commands/search_wrap.c:40 grub-core/commands/setpci.c:74
+#: grub-core/commands/tr.c:32
+msgid "VARNAME"
+msgstr "ИМЯ_ПЕРЕМЕННОЙ"
+
+#: grub-core/commands/i386/rdmsr.c:55 grub-core/commands/i386/rdmsr.c:60
+#: grub-core/commands/i386/rdmsr.c:65 grub-core/commands/i386/wrmsr.c:47
+#: grub-core/commands/i386/wrmsr.c:52 grub-core/commands/i386/wrmsr.c:57
+msgid "unsupported instruction"
+msgstr "неподдерживаемая инструкция"
+
+#: grub-core/commands/i386/rdmsr.c:77 grub-core/commands/i386/wrmsr.c:69
+#: grub-core/commands/i386/wrmsr.c:77 grub-core/net/dns.c:727
+msgid "invalid argument"
+msgstr "неверный аргумент"
+
+#: grub-core/commands/i386/rdmsr.c:94 grub-core/commands/memrw.c:125
+#: grub-core/commands/memrw.c:129 grub-core/commands/memrw.c:133
+msgid "ADDR"
+msgstr "АДРЕС"
+
+#: grub-core/commands/i386/rdmsr.c:95
+msgid "Read a CPU model specific register."
+msgstr "Прочитать специальный регистр модели ЦП."
+
+#: grub-core/commands/i386/wrmsr.c:86
+msgid "ADDR VALUE"
+msgstr "АДРЕС ЗНАЧЕНИЕ"
+
+#: grub-core/commands/i386/wrmsr.c:87
+msgid "Write a value to a CPU model specific register."
+msgstr "Записать в специальный регистр модели ЦП."
+
 #: grub-core/commands/ieee1275/suspend.c:34
 msgid "Run `go' to resume GRUB."
 msgstr "Введите «go» для возобновления работы GRUB."
@@ -1043,17 +1135,6 @@ msgstr "Введите «go» для возобновления работы GRU
 #: grub-core/commands/ieee1275/suspend.c:45
 msgid "Return to IEEE1275 prompt."
 msgstr "Вернуться в приглашение IEEE1275."
-
-#: grub-core/commands/iorw.c:34 grub-core/commands/memrw.c:33
-#: grub-core/commands/setpci.c:73
-msgid "Save read value into variable VARNAME."
-msgstr "Сохранить прочитанное значение в переменную ИМЯ_ПЕРЕМЕННОЙ."
-
-#: grub-core/commands/iorw.c:35 grub-core/commands/memrw.c:34
-#: grub-core/commands/probe.c:40 grub-core/commands/search_wrap.c:40
-#: grub-core/commands/setpci.c:74 grub-core/commands/tr.c:32
-msgid "VARNAME"
-msgstr "ИМЯ_ПЕРЕМЕННОЙ"
 
 #: grub-core/commands/iorw.c:123 grub-core/commands/iorw.c:127
 #: grub-core/commands/iorw.c:131 grub-core/gdb/gdb.c:79
@@ -1093,8 +1174,8 @@ msgstr "АДРЕС ЗНАЧЕНИЕ [МАСКА]"
 msgid "Write 32-bit VALUE to PORT."
 msgstr "Записать 32-битное ЗНАЧЕНИЕ в ПОРТ."
 
-#: grub-core/commands/keylayouts.c:215 grub-core/commands/loadenv.c:60
-#: grub-core/commands/nativedisk.c:187 grub-core/efiemu/main.c:235
+#: grub-core/commands/keylayouts.c:215 grub-core/commands/loadenv.c:61
+#: grub-core/commands/nativedisk.c:189 grub-core/efiemu/main.c:235
 #: grub-core/font/font.c:428 grub-core/gfxmenu/gfxmenu.c:63
 #: grub-core/kern/device.c:42 grub-core/kern/dl.c:740
 #, c-format
@@ -1197,27 +1278,27 @@ msgstr "Указать имя файла."
 msgid "Skip signature-checking of the environment file."
 msgstr "Пропустить проверку подписи файла окружения."
 
-#: grub-core/commands/loadenv.c:449
+#: grub-core/commands/loadenv.c:451
 msgid "[-f FILE] [-s|--skip-sig] [variable_name_to_whitelist] [...]"
 msgstr "[-f ФАЙЛ] [-s|--skip-sig] [имя_переменной_для_белого_списка] […]"
 
-#: grub-core/commands/loadenv.c:450
+#: grub-core/commands/loadenv.c:452
 msgid "Load variables from environment block file."
 msgstr "Загрузить переменные из файла блока окружения."
 
-#: grub-core/commands/loadenv.c:453
+#: grub-core/commands/loadenv.c:455
 msgid "[-f FILE]"
 msgstr "[-f ФАЙЛ]"
 
-#: grub-core/commands/loadenv.c:454
+#: grub-core/commands/loadenv.c:456
 msgid "List variables from environment block file."
 msgstr "Показать список переменных из файла блока окружения."
 
-#: grub-core/commands/loadenv.c:458
+#: grub-core/commands/loadenv.c:460
 msgid "[-f FILE] variable_name [...]"
 msgstr "[-f ФАЙЛ] имя_переменной […]"
 
-#: grub-core/commands/loadenv.c:459
+#: grub-core/commands/loadenv.c:461
 msgid "Save variables to environment block file."
 msgstr "Сохранить переменные в файл блока окружения."
 
@@ -1237,11 +1318,11 @@ msgstr "Показать список всех файлов."
 msgid "Network protocols:"
 msgstr "Сетевые протоколы:"
 
-#: grub-core/commands/ls.c:286
+#: grub-core/commands/ls.c:295
 msgid "[-l|-h|-a] [FILE ...]"
 msgstr "[-l|-h|-a] [ФАЙЛ …]"
 
-#: grub-core/commands/ls.c:287
+#: grub-core/commands/ls.c:296
 msgid "List devices and files."
 msgstr "Вывести список устройств и файлов."
 
@@ -1322,11 +1403,6 @@ msgstr "Сделать ФАЙЛ на разделе HFS или HFS+ загруз
 #: grub-core/commands/macbless.c:228
 msgid "Bless DIR of HFS or HFS+ partition for PPC macs."
 msgstr "Сделать КАТ на разделе HFS или HFS+ загрузочным для PPC Mac."
-
-#: grub-core/commands/memrw.c:125 grub-core/commands/memrw.c:129
-#: grub-core/commands/memrw.c:133
-msgid "ADDR"
-msgstr "АДРЕС"
 
 #: grub-core/commands/memrw.c:125
 msgid "Read 8-bit value from ADDR."
@@ -1414,36 +1490,36 @@ msgstr "Определить подменю."
 #. (how many modules or open descriptors use it).
 #. Dependencies are the other modules it uses.
 #.
-#: grub-core/commands/minicmd.c:159
+#: grub-core/commands/minicmd.c:162
 msgid "Name\tRef Count\tDependencies\n"
 msgstr "Имя\tСчётчик ссылок\tЗависимости\n"
 
-#: grub-core/commands/minicmd.c:198
+#: grub-core/commands/minicmd.c:201
 msgid "Show this message."
 msgstr "Показать это сообщение."
 
-#: grub-core/commands/minicmd.c:201
+#: grub-core/commands/minicmd.c:204
 msgid "ADDR [SIZE]"
 msgstr "АДРЕС [РАЗМЕР]"
 
-#: grub-core/commands/minicmd.c:201
+#: grub-core/commands/minicmd.c:204
 msgid "Show memory contents."
 msgstr "Показать содержимое памяти."
 
-#: grub-core/commands/minicmd.c:204 grub-core/kern/corecmd.c:188
+#: grub-core/commands/minicmd.c:207 grub-core/kern/corecmd.c:188
 #: util/grub-install.c:275
 msgid "MODULE"
 msgstr "МОДУЛЬ"
 
-#: grub-core/commands/minicmd.c:204
+#: grub-core/commands/minicmd.c:207
 msgid "Remove a module."
 msgstr "Удалить модуль."
 
-#: grub-core/commands/minicmd.c:207
+#: grub-core/commands/minicmd.c:210
 msgid "Show loaded modules."
 msgstr "Показать загруженные модули."
 
-#: grub-core/commands/minicmd.c:210
+#: grub-core/commands/minicmd.c:213
 msgid "Exit from GRUB."
 msgstr "Выйти из GRUB."
 
@@ -1499,17 +1575,17 @@ msgstr "Тип памяти: неизвестен."
 msgid "Print Memory information."
 msgstr "Показать информацию о памяти."
 
-#: grub-core/commands/nativedisk.c:116 grub-core/commands/probe.c:118
-#: grub-core/commands/probe.c:124 util/grub-probe.c:394
+#: grub-core/commands/nativedisk.c:118 grub-core/commands/probe.c:118
+#: grub-core/commands/probe.c:124 util/grub-probe.c:450
 #, c-format
 msgid "%s does not support UUIDs"
 msgstr "%s не поддерживает UUID"
 
-#: grub-core/commands/nativedisk.c:322
+#: grub-core/commands/nativedisk.c:325
 msgid "[MODULE1 MODULE2 ...]"
 msgstr "[МОДУЛЬ1 МОДУЛЬ2 …]"
 
-#: grub-core/commands/nativedisk.c:323
+#: grub-core/commands/nativedisk.c:326
 msgid "Switch to native disk drivers. If no modules are specified default set (pata,ahci,usbms,ohci,uhci,ehci) is used"
 msgstr "Перейти на родные дисковые драйверы. Если модули не указаны, то используется набор по умолчанию (pata,ahci,usbms,ohci,uhci,ehci)"
 
@@ -1587,7 +1663,7 @@ msgstr "[шина]:[слот][.функция]"
 #: grub-core/commands/pcidump.c:109 grub-core/commands/pcidump.c:138
 #: grub-core/commands/setpci.c:183 grub-core/commands/setpci.c:214
 #: grub-core/fs/zfs/zfs.c:3794 grub-core/kern/emu/hostdisk.c:458
-#: grub-core/kern/emu/hostdisk.c:473 grub-core/kern/file.c:45
+#: grub-core/kern/emu/hostdisk.c:473 grub-core/kern/file.c:44
 #, c-format
 msgid "missing `%c' symbol"
 msgstr "отсутствует символ «%c»"
@@ -1599,6 +1675,68 @@ msgstr "[-s ПОЗИЦИЯ] [-d УСТРОЙСТВО]"
 #: grub-core/commands/pcidump.c:169
 msgid "Show raw dump of the PCI configuration space."
 msgstr "Показать дамп пространства настроек PCI."
+
+#: grub-core/commands/pgp.c:45
+msgid "Skip signature-checking of the public key file."
+msgstr "Пропустить проверку подписи файла открытого ключа."
+
+#. TRANSLATORS: it's about GNUPG signatures.
+#: grub-core/commands/pgp.c:71 grub-core/commands/pgp.c:81
+#: grub-core/commands/pgp.c:86 grub-core/commands/pgp.c:96
+#: grub-core/commands/pgp.c:103 grub-core/commands/pgp.c:107
+#: grub-core/commands/pgp.c:114 grub-core/commands/pgp.c:119
+#: grub-core/commands/pgp.c:124 grub-core/commands/pgp.c:128
+#: grub-core/commands/pgp.c:268 grub-core/commands/pgp.c:276
+#: grub-core/commands/pgp.c:281 grub-core/commands/pgp.c:289
+#: grub-core/commands/pgp.c:320 grub-core/commands/pgp.c:327
+#: grub-core/commands/pgp.c:332 grub-core/commands/pgp.c:342
+#: grub-core/commands/pgp.c:468 grub-core/commands/pgp.c:471
+#: grub-core/commands/pgp.c:474 grub-core/commands/pgp.c:477
+#: grub-core/commands/pgp.c:484 grub-core/commands/pgp.c:490
+#: grub-core/commands/pgp.c:665
+msgid "bad signature"
+msgstr "некорректная подпись"
+
+#. TRANSLATORS: %08x is 32-bit key id.
+#: grub-core/commands/pgp.c:636 grub-core/commands/pgp.c:812
+#, c-format
+msgid "public key %08x not found"
+msgstr "открытый ключ %08x не найден"
+
+#: grub-core/commands/pgp.c:651 grub-core/disk/diskfilter.c:772
+#: grub-core/disk/diskfilter.c:782 grub-core/fs/ntfs.c:404
+#: grub-core/fs/zfs/zfs.c:1933 grub-core/normal/menu.c:428
+#, c-format
+msgid "module `%s' isn't loaded"
+msgstr "модуль «%s» не загружен"
+
+#: grub-core/commands/pgp.c:994
+msgid "[-s|--skip-sig] FILE SIGNATURE_FILE [PUBKEY_FILE]"
+msgstr "[-s|--skip-sig] ФАЙЛ ФАЙЛ_С_ПОДПИСЬЮ [ФАЙЛ_С_ОТКРЫТЫМ_КЛЮЧОМ]"
+
+#: grub-core/commands/pgp.c:995
+msgid "Verify detached signature."
+msgstr "Проверить отсоединённую подпись."
+
+#: grub-core/commands/pgp.c:998
+msgid "[-s|--skip-sig] PUBKEY_FILE"
+msgstr "[-s|--skip-sig] ФАЙЛ_С_ОТКРЫТЫМ_КЛЮЧОМ"
+
+#: grub-core/commands/pgp.c:999
+msgid "Add PUBKEY_FILE to trusted keys."
+msgstr "Добавить ФАЙЛ_С_ОТКРЫТЫМ_КЛЮЧОМ к доверительным ключам."
+
+#: grub-core/commands/pgp.c:1003
+msgid "Show the list of trusted keys."
+msgstr "Показать список доверительных ключей."
+
+#: grub-core/commands/pgp.c:1005
+msgid "PUBKEY_ID"
+msgstr "ID_ОТКРЫТОГО_КЛЮЧА"
+
+#: grub-core/commands/pgp.c:1006
+msgid "Remove PUBKEY_ID from trusted keys."
+msgstr "Удалить ID_ОТКРЫТОГО_КЛЮЧА из доверительных ключей."
 
 #: grub-core/commands/probe.c:40 grub-core/commands/tr.c:32
 msgid "Set a variable to return value."
@@ -1627,13 +1765,13 @@ msgid "Determine filesystem label."
 msgstr "Определить метку файловой системы."
 
 #: grub-core/commands/probe.c:139 grub-core/commands/probe.c:146
-#: util/grub-probe.c:406
+#: util/grub-probe.c:462
 #, c-format
 msgid "filesystem `%s' does not support labels"
 msgstr "файловая система «%s» не поддерживает метки"
 
 #: grub-core/commands/probe.c:165 grub-core/fs/zfs/zfsinfo.c:430
-#: grub-core/loader/i386/bsd.c:168 util/grub-setup.c:223
+#: grub-core/loader/i386/bsd.c:169 util/grub-setup.c:223
 msgid "DEVICE"
 msgstr "УСТРОЙСТВО"
 
@@ -1906,7 +2044,7 @@ msgstr "[-s РАЗМЕР] ИМЯФАЙЛА"
 msgid "Test file read speed."
 msgstr "Тест скорости чтения файла."
 
-#: grub-core/commands/time.c:38 grub-core/script/execute.c:952
+#: grub-core/commands/time.c:38 grub-core/script/execute.c:974
 msgid "no command is specified"
 msgstr "команда не указана"
 
@@ -1953,67 +2091,14 @@ msgstr "Ничего не делать, неудачное завершение.
 msgid "Test USB support."
 msgstr "Протестировать поддержку USB."
 
-#: grub-core/commands/verify.c:51
-msgid "Skip signature-checking of the public key file."
-msgstr "Пропустить проверку подписи файла открытого ключа."
-
-#. TRANSLATORS: it's about GNUPG signatures.
-#: grub-core/commands/verify.c:77 grub-core/commands/verify.c:87
-#: grub-core/commands/verify.c:92 grub-core/commands/verify.c:102
-#: grub-core/commands/verify.c:109 grub-core/commands/verify.c:113
-#: grub-core/commands/verify.c:120 grub-core/commands/verify.c:125
-#: grub-core/commands/verify.c:130 grub-core/commands/verify.c:134
-#: grub-core/commands/verify.c:274 grub-core/commands/verify.c:282
-#: grub-core/commands/verify.c:287 grub-core/commands/verify.c:295
-#: grub-core/commands/verify.c:326 grub-core/commands/verify.c:333
-#: grub-core/commands/verify.c:338 grub-core/commands/verify.c:348
-#: grub-core/commands/verify.c:470 grub-core/commands/verify.c:473
-#: grub-core/commands/verify.c:476 grub-core/commands/verify.c:479
-#: grub-core/commands/verify.c:486 grub-core/commands/verify.c:492
-#: grub-core/commands/verify.c:661
-msgid "bad signature"
-msgstr "некорректная подпись"
-
-#. TRANSLATORS: %08x is 32-bit key id.
-#: grub-core/commands/verify.c:630 grub-core/commands/verify.c:753
+#: grub-core/commands/verifiers.c:120
 #, c-format
-msgid "public key %08x not found"
-msgstr "открытый ключ %08x не найден"
+msgid "verification requested but nobody cares: %s"
+msgstr "проверка запрошена, но никому не нужна: %s"
 
-#: grub-core/commands/verify.c:645 grub-core/disk/diskfilter.c:772
-#: grub-core/disk/diskfilter.c:782 grub-core/fs/ntfs.c:404
-#: grub-core/fs/zfs/zfs.c:1933 grub-core/normal/menu.c:428
-#, c-format
-msgid "module `%s' isn't loaded"
-msgstr "модуль «%s» не загружен"
-
-#: grub-core/commands/verify.c:1020
-msgid "[-s|--skip-sig] FILE SIGNATURE_FILE [PUBKEY_FILE]"
-msgstr "[-s|--skip-sig] ФАЙЛ ФАЙЛ_С_ПОДПИСЬЮ [ФАЙЛ_С_ОТКРЫТЫМ_КЛЮЧОМ]"
-
-#: grub-core/commands/verify.c:1021
-msgid "Verify detached signature."
-msgstr "Проверить отсоединённую подпись."
-
-#: grub-core/commands/verify.c:1024
-msgid "[-s|--skip-sig] PUBKEY_FILE"
-msgstr "[-s|--skip-sig] ФАЙЛ_С_ОТКРЫТЫМ_КЛЮЧОМ"
-
-#: grub-core/commands/verify.c:1025
-msgid "Add PUBKEY_FILE to trusted keys."
-msgstr "Добавить ФАЙЛ_С_ОТКРЫТЫМ_КЛЮЧОМ к доверительным ключам."
-
-#: grub-core/commands/verify.c:1029
-msgid "Show the list of trusted keys."
-msgstr "Показать список доверительных ключей."
-
-#: grub-core/commands/verify.c:1031
-msgid "PUBKEY_ID"
-msgstr "ID_ОТКРЫТОГО_КЛЮЧА"
-
-#: grub-core/commands/verify.c:1032
-msgid "Remove PUBKEY_ID from trusted keys."
-msgstr "Удалить ID_ОТКРЫТОГО_КЛЮЧА из доверительных ключей."
+#: grub-core/commands/verifiers.c:140
+msgid "big file signature isn't implemented yet"
+msgstr "подпись больших файлов ещё не реализована"
 
 #: grub-core/commands/videoinfo.c:61
 msgid "Text-only "
@@ -2157,14 +2242,15 @@ msgstr "[-l] GRUBUUID [ИМЯ_ПЕРЕМЕННОЙ]"
 msgid "Transform 64-bit UUID to format suitable for XNU. If -l is given keep it lowercase as done by blkid."
 msgstr "Преобразовать 64-бит UUID в формат, пригодный для XNU. Если указан -l, то оставить в нижнем регистре, как это делает blkid."
 
-#: grub-core/disk/arc/arcdisk.c:248 grub-core/disk/efi/efidisk.c:588
+#: grub-core/disk/arc/arcdisk.c:248 grub-core/disk/efi/efidisk.c:603
 #: grub-core/disk/i386/pc/biosdisk.c:498 grub-core/disk/i386/pc/biosdisk.c:543
-#: grub-core/disk/ieee1275/nand.c:198 grub-core/disk/ieee1275/ofdisk.c:586
+#: grub-core/disk/ieee1275/nand.c:198 grub-core/disk/ieee1275/obdisk.c:527
+#: grub-core/disk/ieee1275/ofdisk.c:586
 #, c-format
 msgid "failure reading sector 0x%llx from `%s'"
 msgstr "ошибка при чтении сектора 0x%llx на «%s»"
 
-#: grub-core/disk/arc/arcdisk.c:284 grub-core/disk/efi/efidisk.c:611
+#: grub-core/disk/arc/arcdisk.c:284 grub-core/disk/efi/efidisk.c:626
 #: grub-core/disk/i386/pc/biosdisk.c:548 grub-core/disk/ieee1275/ofdisk.c:606
 #, c-format
 msgid "failure writing sector 0x%llx to `%s'"
@@ -2185,48 +2271,48 @@ msgstr "Смонтировать все тома с установленным �
 
 #. TRANSLATORS: The first %s is the file being looked at, the second %s is
 #. the error message.
-#: grub-core/disk/cryptodisk.c:525 grub-core/kern/emu/hostdisk.c:152
+#: grub-core/disk/cryptodisk.c:526 grub-core/kern/emu/hostdisk.c:152
 #: grub-core/kern/emu/hostdisk.c:262 grub-core/kern/emu/hostdisk.c:434
-#: grub-core/kern/emu/misc.c:166 grub-core/kern/emu/misc.c:172
-#: grub-core/kern/emu/misc.c:194 grub-core/osdep/bsd/getroot.c:92
+#: grub-core/kern/emu/misc.c:168 grub-core/kern/emu/misc.c:174
+#: grub-core/kern/emu/misc.c:196 grub-core/osdep/bsd/getroot.c:92
 #: grub-core/osdep/bsd/getroot.c:168 grub-core/osdep/hurd/getroot.c:68
 #: grub-core/osdep/linux/blocklist.c:65 grub-core/osdep/linux/getroot.c:150
-#: grub-core/osdep/linux/hostdisk.c:194 grub-core/osdep/linux/hostdisk.c:420
-#: grub-core/osdep/linux/ofpath.c:325 grub-core/osdep/linux/ofpath.c:330
-#: grub-core/osdep/linux/ofpath.c:367 grub-core/osdep/linux/ofpath.c:380
+#: grub-core/osdep/linux/hostdisk.c:194 grub-core/osdep/linux/hostdisk.c:421
+#: grub-core/osdep/linux/ofpath.c:417 grub-core/osdep/linux/ofpath.c:422
+#: grub-core/osdep/linux/ofpath.c:517 grub-core/osdep/linux/ofpath.c:530
 #: grub-core/osdep/sun/getroot.c:110 grub-core/osdep/windows/blocklist.c:98
 #: grub-core/tests/video_checksum.c:279 util/editenv.c:46 util/glue-efi.c:115
 #: util/glue-efi.c:120 util/glue-efi.c:130 util/grub-editenv.c:138
 #: util/grub-editenv.c:192 util/grub-file.c:83 util/grub-fstest.c:128
-#: util/grub-fstest.c:568 util/grub-install-common.c:91
-#: util/grub-install-common.c:93 util/grub-install-common.c:100
-#: util/grub-install-common.c:517 util/grub-menulst2cfg.c:53
-#: util/grub-menulst2cfg.c:68 util/grub-mkimage.c:283 util/grub-mklayout.c:504
-#: util/grub-mklayout.c:516 util/grub-mknetdir.c:131 util/grub-mknetdir.c:149
-#: util/grub-mkrescue.c:617 util/grub-mkrescue.c:621 util/grub-mkrescue.c:858
-#: util/grub-mkrescue.c:862 util/grub-mkstandalone.c:253 util/grub-mount.c:498
+#: util/grub-fstest.c:568 util/grub-install-common.c:92
+#: util/grub-install-common.c:94 util/grub-install-common.c:101
+#: util/grub-install-common.c:529 util/grub-menulst2cfg.c:53
+#: util/grub-menulst2cfg.c:68 util/grub-mkimage.c:292 util/grub-mklayout.c:504
+#: util/grub-mklayout.c:516 util/grub-mknetdir.c:133 util/grub-mknetdir.c:151
+#: util/grub-mkrescue.c:627 util/grub-mkrescue.c:631 util/grub-mkrescue.c:879
+#: util/grub-mkrescue.c:883 util/grub-mkstandalone.c:253 util/grub-mount.c:498
 #: util/grub-render-label.c:169 util/grub-script-check.c:175
 #: util/grub-syslinux2cfg.c:181 util/grub-syslinux2cfg.c:191
 #: util/grub-syslinux2cfg.c:212 util/grub-syslinux2cfg.c:228 util/misc.c:91
 #: util/render-label.c:76 util/render-label.c:163 util/render-label.c:174
-#: util/resolve.c:246 util/setup.c:708
+#: util/resolve.c:246 util/setup.c:783
 #, c-format
 msgid "cannot open `%s': %s"
 msgstr "не удалось открыть «%s»: %s"
 
-#: grub-core/disk/cryptodisk.c:582 grub-core/disk/cryptodisk.c:627
+#: grub-core/disk/cryptodisk.c:583 grub-core/disk/cryptodisk.c:628
 #: grub-core/kern/emu/hostdisk.c:270 grub-core/kern/emu/hostfs.c:142
-#: grub-core/osdep/linux/hostdisk.c:455 util/grub-editenv.c:143
+#: grub-core/osdep/linux/hostdisk.c:456 util/grub-editenv.c:143
 #: util/grub-editenv.c:149 util/grub-fstest.c:320 util/misc.c:111
 #, c-format
 msgid "cannot seek `%s': %s"
 msgstr "невозможно сместиться в «%s»: %s"
 
-#: grub-core/disk/cryptodisk.c:1143
+#: grub-core/disk/cryptodisk.c:1144
 msgid "SOURCE|-u UUID|-a|-b"
 msgstr "ИСТОЧНИК|-u UUID|-a|-b"
 
-#: grub-core/disk/cryptodisk.c:1144
+#: grub-core/disk/cryptodisk.c:1145
 msgid "Mount a crypto device."
 msgstr "Смонтировать крипто-устройство."
 
@@ -2245,7 +2331,7 @@ msgstr "Невозможно найти физический том «%s». Не
 msgid "physical volume %s not found"
 msgstr "физический том %s не найден"
 
-#: grub-core/disk/efi/efidisk.c:585 grub-core/disk/efi/efidisk.c:608
+#: grub-core/disk/efi/efidisk.c:600 grub-core/disk/efi/efidisk.c:623
 #, c-format
 msgid "no media in `%s'"
 msgstr "нет носителя в «%s»"
@@ -2319,38 +2405,39 @@ msgstr "данный LDM не содержит встраиваемого раз
 msgid "Delete the specified loopback drive."
 msgstr "Удалить указанный привод обратной петли."
 
-#: grub-core/disk/loopback.c:236
+#: grub-core/disk/loopback.c:237
 msgid "[-d] DEVICENAME FILE."
 msgstr "[-d] ИМЯ_УСТРОЙСТВА ФАЙЛ."
 
 #. TRANSLATORS: The file itself is not destroyed
 #. or transformed into drive.
-#: grub-core/disk/loopback.c:239
+#: grub-core/disk/loopback.c:240
 msgid "Make a virtual drive from a file."
 msgstr "Создать виртуальный привод из файла."
 
 #: grub-core/efiemu/i386/loadcore32.c:111
-#: grub-core/efiemu/i386/loadcore64.c:124 grub-core/kern/arm/dl.c:256
+#: grub-core/efiemu/i386/loadcore64.c:125 grub-core/kern/arm/dl.c:256
 #: grub-core/kern/arm64/dl.c:187 grub-core/kern/i386/dl.c:75
-#: grub-core/kern/ia64/dl.c:139 grub-core/kern/mips/dl.c:257
-#: grub-core/kern/powerpc/dl.c:161 grub-core/kern/sparc64/dl.c:179
-#: grub-core/kern/x86_64/dl.c:109 util/grub-mkimagexx.c:692
-#: util/grub-mkimagexx.c:811 util/grub-mkimagexx.c:874
-#: util/grub-mkimagexx.c:954 util/grub-mkimagexx.c:1048
-#: util/grub-mkimagexx.c:1150 util/grub-mkimagexx.c:1366
-#: util/grub-mkimagexx.c:1403 util/grub-mkimagexx.c:1435
-#: util/grub-mkimagexx.c:1466
+#: grub-core/kern/ia64/dl.c:140 grub-core/kern/mips/dl.c:258
+#: grub-core/kern/powerpc/dl.c:163 grub-core/kern/riscv/dl.c:334
+#: grub-core/kern/sparc64/dl.c:180 grub-core/kern/x86_64/dl.c:110
+#: util/grub-mkimagexx.c:756 util/grub-mkimagexx.c:881
+#: util/grub-mkimagexx.c:945 util/grub-mkimagexx.c:1026
+#: util/grub-mkimagexx.c:1120 util/grub-mkimagexx.c:1222
+#: util/grub-mkimagexx.c:1413 util/grub-mkimagexx.c:1628
+#: util/grub-mkimagexx.c:1665 util/grub-mkimagexx.c:1697
+#: util/grub-mkimagexx.c:1767 util/grub-mkimagexx.c:1797
 #, c-format
 msgid "relocation 0x%x is not implemented yet"
 msgstr "возможность перемещения 0x%x ещё не реализована"
 
 #: grub-core/efiemu/loadcore.c:200 grub-core/efiemu/loadcore.c:237
-#: grub-core/loader/i386/bsdXX.c:317 util/grub-mkimagexx.c:1995
+#: grub-core/loader/i386/bsdXX.c:317 util/grub-mkimagexx.c:2362
 msgid "no symbol table"
 msgstr "отсутствует таблица символов"
 
 #: grub-core/efiemu/loadcore.c:346 grub-core/kern/dl.c:609
-#: grub-core/loader/ia64/efi/linux.c:386 grub-core/loader/mips/linux.c:248
+#: grub-core/loader/ia64/efi/linux.c:345 grub-core/loader/mips/linux.c:248
 #: grub-core/loader/multiboot_elfxx.c:76
 #: grub-core/loader/powerpc/ieee1275/linux.c:280
 #: grub-core/loader/sparc64/ieee1275/linux.c:320
@@ -2391,21 +2478,17 @@ msgid "List the loaded fonts."
 msgstr "Вывести список загруженных шрифтов."
 
 #: grub-core/fs/archelp.c:216 grub-core/fs/archelp.c:278
-#: grub-core/fs/btrfs.c:1394 grub-core/fs/fshelp.c:227 grub-core/fs/jfs.c:729
+#: grub-core/fs/btrfs.c:1815 grub-core/fs/fshelp.c:227 grub-core/fs/jfs.c:729
 #: grub-core/fs/minix.c:369 grub-core/fs/ufs.c:454
 msgid "too deep nesting of symlinks"
 msgstr "слишком большая вложенность символьных ссылок"
 
 #: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:368 grub-core/fs/minix.c:270
-#: grub-core/kern/file.c:158
+#: grub-core/kern/file.c:156
 msgid "attempt to read past the end of file"
 msgstr "попытка чтения за концом файла"
 
-#: grub-core/fs/btrfs.c:584 grub-core/fs/zfs/zfs.c:1465
-msgid "couldn't find a necessary member device of multi-device filesystem"
-msgstr "невозможно найти необходимое устройство-компонент в файловой системе с несколькими устройствами"
-
-#: grub-core/fs/btrfs.c:1277 grub-core/fs/btrfs.c:1536
+#: grub-core/fs/btrfs.c:1698 grub-core/fs/btrfs.c:1957
 #: grub-core/fs/fshelp.c:189 grub-core/fs/fshelp.c:309 grub-core/fs/jfs.c:431
 #: grub-core/fs/minix.c:414 grub-core/fs/minix.c:562
 #: grub-core/fs/reiserfs.c:732 grub-core/fs/ufs.c:531 grub-core/fs/ufs.c:671
@@ -2413,12 +2496,12 @@ msgstr "невозможно найти необходимое устройст�
 msgid "not a directory"
 msgstr "не каталог"
 
-#: grub-core/fs/btrfs.c:1642 grub-core/fs/fshelp.c:307 grub-core/fs/jfs.c:828
+#: grub-core/fs/btrfs.c:2063 grub-core/fs/fshelp.c:307 grub-core/fs/jfs.c:828
 #: grub-core/fs/zfs/zfs.c:3801
 msgid "not a regular file"
 msgstr "не обычный файл"
 
-#: grub-core/fs/btrfs.c:1736 grub-core/fs/zfs/zfs.c:4333
+#: grub-core/fs/btrfs.c:2157 grub-core/fs/zfs/zfs.c:4333
 #: grub-core/partmap/msdos.c:400
 msgid "your core.img is unusually large.  It won't fit in the embedding area"
 msgstr "данный core.img необычно большого размера. Он не влезет во встраиваемую область"
@@ -2432,6 +2515,10 @@ msgstr "неверное имя файла «%s»"
 #: grub-core/fs/zfs/zfs.c:453
 msgid "checksum verification failed"
 msgstr "ошибка при сверке контрольной суммы"
+
+#: grub-core/fs/zfs/zfs.c:1465
+msgid "couldn't find a necessary member device of multi-device filesystem"
+msgstr "невозможно найти необходимое устройство-компонент в файловой системе с несколькими устройствами"
 
 #: grub-core/fs/zfs/zfscrypt.c:292
 msgid "no decryption key available"
@@ -2723,230 +2810,6 @@ msgstr "%dс"
 msgid "GRUB Boot Menu"
 msgstr "Загрузочное меню GRUB"
 
-#: grub-core/gnulib/argp-help.c:149
-#, c-format
-msgid "ARGP_HELP_FMT: %s value is less than or equal to %s"
-msgstr "ARGP_HELP_FMT: значение %s меньше или равно %s"
-
-#: grub-core/gnulib/argp-help.c:222
-#, c-format
-msgid "%.*s: ARGP_HELP_FMT parameter requires a value"
-msgstr "%.*s: параметр ARGP_HELP_FMT требует значение"
-
-#: grub-core/gnulib/argp-help.c:228
-#, c-format
-msgid "%.*s: ARGP_HELP_FMT parameter must be positive"
-msgstr "%.*s: значение параметра ARGP_HELP_FMT должно быть положительным"
-
-#: grub-core/gnulib/argp-help.c:237
-#, c-format
-msgid "%.*s: Unknown ARGP_HELP_FMT parameter"
-msgstr "%.*s: неизвестный параметр ARGP_HELP_FMT"
-
-#: grub-core/gnulib/argp-help.c:249
-#, c-format
-msgid "Garbage in ARGP_HELP_FMT: %s"
-msgstr "Мусор в ARGP_HELP_FMT: %s"
-
-#: grub-core/gnulib/argp-help.c:1249
-msgid "Mandatory or optional arguments to long options are also mandatory or optional for any corresponding short options."
-msgstr "Обязательные или необязательные аргументы для длинных параметров также являются обязательными или необязательными для соответствующих коротких параметров."
-
-#: grub-core/gnulib/argp-help.c:1650
-msgid "  or: "
-msgstr "  или: "
-
-#: grub-core/gnulib/argp-help.c:1662
-msgid " [OPTION...]"
-msgstr " [ПАРАМЕТР…]"
-
-#: grub-core/gnulib/argp-help.c:1689
-#, c-format
-msgid "Try '%s --help' or '%s --usage' for more information.\n"
-msgstr "Попробуйте «%s --help» или «%s --usage» для получения более подробного описания.\n"
-
-#: grub-core/gnulib/argp-help.c:1717
-#, c-format
-msgid "Report bugs to %s.\n"
-msgstr "Сообщения об ошибках отправляйте на %s.\n"
-
-#: grub-core/gnulib/argp-help.c:1936 grub-core/gnulib/error.c:188
-msgid "Unknown system error"
-msgstr "Неизвестная системная ошибка"
-
-#: grub-core/gnulib/argp-parse.c:81
-msgid "give this help list"
-msgstr "показать эту справку"
-
-#: grub-core/gnulib/argp-parse.c:82
-msgid "give a short usage message"
-msgstr "показать короткую справку по использованию"
-
-#: grub-core/gnulib/argp-parse.c:83 util/grub-mkfont.c:946
-msgid "NAME"
-msgstr "ИМЯ"
-
-#: grub-core/gnulib/argp-parse.c:83
-msgid "set the program name"
-msgstr "задать имя программы"
-
-#: grub-core/gnulib/argp-parse.c:84 grub-core/kern/emu/main.c:109
-msgid "SECS"
-msgstr "СЕКУНД"
-
-#: grub-core/gnulib/argp-parse.c:85
-msgid "hang for SECS seconds (default 3600)"
-msgstr "остановиться на заданное число СЕКУНД (по умолчанию 3600)"
-
-#: grub-core/gnulib/argp-parse.c:142
-msgid "print program version"
-msgstr "показать номер версии программы"
-
-#: grub-core/gnulib/argp-parse.c:159
-msgid "(PROGRAM ERROR) No version known!?"
-msgstr "(ОШИБКА ПРОГРАММЫ) Версия неизвестна!?"
-
-#: grub-core/gnulib/argp-parse.c:612
-#, c-format
-msgid "%s: Too many arguments\n"
-msgstr "%s: Слишком много аргументов\n"
-
-#: grub-core/gnulib/argp-parse.c:755
-msgid "(PROGRAM ERROR) Option should have been recognized!?"
-msgstr "(ОШИБКА ПРОГРАММЫ) Параметр должен быть распознан!?"
-
-#: grub-core/gnulib/getopt.c:547 grub-core/gnulib/getopt.c:576
-#, c-format
-msgid "%s: option '%s' is ambiguous; possibilities:"
-msgstr "%s: двусмысленный параметр «%s»; возможные варианты:"
-
-#: grub-core/gnulib/getopt.c:624 grub-core/gnulib/getopt.c:628
-#, c-format
-msgid "%s: option '--%s' doesn't allow an argument\n"
-msgstr "%s: у параметра «--%s» не может быть аргумента\n"
-
-#: grub-core/gnulib/getopt.c:637 grub-core/gnulib/getopt.c:642
-#, c-format
-msgid "%s: option '%c%s' doesn't allow an argument\n"
-msgstr "%s: у параметра «%c%s» не может быть аргумента\n"
-
-#: grub-core/gnulib/getopt.c:685 grub-core/gnulib/getopt.c:704
-#, c-format
-msgid "%s: option '--%s' requires an argument\n"
-msgstr "%s: для параметра «--%s» требуется аргумент\n"
-
-#: grub-core/gnulib/getopt.c:742 grub-core/gnulib/getopt.c:745
-#, c-format
-msgid "%s: unrecognized option '--%s'\n"
-msgstr "%s: неизвестный параметр «--%s»\n"
-
-#: grub-core/gnulib/getopt.c:753 grub-core/gnulib/getopt.c:756
-#, c-format
-msgid "%s: unrecognized option '%c%s'\n"
-msgstr "%s: неизвестный параметр «%c%s»\n"
-
-#: grub-core/gnulib/getopt.c:805 grub-core/gnulib/getopt.c:808
-#, c-format
-msgid "%s: invalid option -- '%c'\n"
-msgstr "%s: неверный параметр «%c»\n"
-
-#: grub-core/gnulib/getopt.c:861 grub-core/gnulib/getopt.c:878
-#: grub-core/gnulib/getopt.c:1088 grub-core/gnulib/getopt.c:1106
-#, c-format
-msgid "%s: option requires an argument -- '%c'\n"
-msgstr "%s: параметру требуется аргумент «%c»\n"
-
-#: grub-core/gnulib/getopt.c:934 grub-core/gnulib/getopt.c:950
-#, c-format
-msgid "%s: option '-W %s' is ambiguous\n"
-msgstr "%s: двусмысленный параметр «-W %s»\n"
-
-#: grub-core/gnulib/getopt.c:974 grub-core/gnulib/getopt.c:992
-#, c-format
-msgid "%s: option '-W %s' doesn't allow an argument\n"
-msgstr "%s: у параметра «-W %s» не может быть аргумента\n"
-
-#: grub-core/gnulib/getopt.c:1013 grub-core/gnulib/getopt.c:1031
-#, c-format
-msgid "%s: option '-W %s' requires an argument\n"
-msgstr "%s: параметру «-W %s» требуется аргумент\n"
-
-#: grub-core/gnulib/regcomp.c:131 grub-core/osdep/aros/hostdisk.c:515
-msgid "Success"
-msgstr "Успешно"
-
-#: grub-core/gnulib/regcomp.c:134
-msgid "No match"
-msgstr "Нет совпадения"
-
-#: grub-core/gnulib/regcomp.c:137
-msgid "Invalid regular expression"
-msgstr "Неправильное регулярное выражение"
-
-#: grub-core/gnulib/regcomp.c:140
-msgid "Invalid collation character"
-msgstr "Неправильный символ сравнения"
-
-#: grub-core/gnulib/regcomp.c:143
-msgid "Invalid character class name"
-msgstr "Неправильное имя класса символов"
-
-#: grub-core/gnulib/regcomp.c:146
-msgid "Trailing backslash"
-msgstr "Обратная косая черта в конце"
-
-#: grub-core/gnulib/regcomp.c:149
-msgid "Invalid back reference"
-msgstr "Неправильная обратная ссылка"
-
-#: grub-core/gnulib/regcomp.c:152
-msgid "Unmatched [ or [^"
-msgstr "Непарная [ или [^"
-
-#: grub-core/gnulib/regcomp.c:155
-msgid "Unmatched ( or \\("
-msgstr "Непарная ( или \\("
-
-#: grub-core/gnulib/regcomp.c:158
-msgid "Unmatched \\{"
-msgstr "Непарная \\{"
-
-#: grub-core/gnulib/regcomp.c:161
-msgid "Invalid content of \\{\\}"
-msgstr "Неверное содержимое \\{\\}"
-
-#: grub-core/gnulib/regcomp.c:164
-msgid "Invalid range end"
-msgstr "Неверный конец диапазона"
-
-#: grub-core/gnulib/regcomp.c:167
-msgid "Memory exhausted"
-msgstr "Закончилась память"
-
-#: grub-core/gnulib/regcomp.c:170
-msgid "Invalid preceding regular expression"
-msgstr "Неверное предшествующее регулярное выражение"
-
-#: grub-core/gnulib/regcomp.c:173
-msgid "Premature end of regular expression"
-msgstr "Преждевременный конец регулярного выражения"
-
-#: grub-core/gnulib/regcomp.c:176
-msgid "Regular expression too big"
-msgstr "Регулярное выражение слишком велико"
-
-#: grub-core/gnulib/regcomp.c:179
-msgid "Unmatched ) or \\)"
-msgstr "Непарная ) или \\)"
-
-#: grub-core/gnulib/regcomp.c:553
-msgid "unknown regexp error"
-msgstr "неизвестная ошибка в регулярном выражении"
-
-#: grub-core/gnulib/regcomp.c:700
-msgid "No previous regular expression"
-msgstr "Отсутствует предыдущее регулярное выражение"
-
 #: grub-core/hello/hello.c:36
 msgid "Hello World"
 msgstr "Привет, мир"
@@ -2955,31 +2818,32 @@ msgstr "Привет, мир"
 msgid "Say `Hello World'."
 msgstr "Сказать «Привет, мир»."
 
-#: grub-core/io/gzio.c:397 grub-core/kern/file.c:212
+#: grub-core/io/gzio.c:409 grub-core/kern/file.c:210
 msgid "attempt to seek outside of the file"
 msgstr "попытка перемещения за пределы файла"
 
 #. TRANSLATORS: It's about given file having some strange format, not
 #. complete lack of gzip support.
-#: grub-core/io/gzio.c:1190 grub-core/io/gzio.c:1199 grub-core/io/gzio.c:1206
+#: grub-core/io/gzio.c:1228 grub-core/io/gzio.c:1237 grub-core/io/gzio.c:1244
 msgid "unsupported gzip format"
 msgstr "неподдерживаемый формат gzip"
 
-#: grub-core/io/lzopio.c:509
+#: grub-core/io/lzopio.c:511
 msgid "lzop file corrupted"
 msgstr "файл lzop повреждён"
 
-#: grub-core/io/xzio.c:276
+#: grub-core/io/xzio.c:278
 msgid "xz file corrupted or unsupported block options"
 msgstr "файл xz повреждён или имеются неподдерживаемые параметры блока"
 
 #: grub-core/kern/arm/dl.c:277 grub-core/kern/arm64/dl.c:44
 #: grub-core/kern/i386/dl.c:36 grub-core/kern/ia64/dl.c:41
 #: grub-core/kern/mips/dl.c:48 grub-core/kern/powerpc/dl.c:36
-#: grub-core/kern/sparc64/dl.c:36 grub-core/kern/x86_64/dl.c:36
-#: grub-core/loader/i386/bsd.c:1439 grub-core/loader/i386/bsdXX.c:49
-#: grub-core/loader/ia64/efi/linux.c:382 grub-core/loader/mips/linux.c:298
-#: grub-core/loader/multiboot.c:217 grub-core/loader/multiboot_elfxx.c:73
+#: grub-core/kern/riscv/dl.c:47 grub-core/kern/sparc64/dl.c:36
+#: grub-core/kern/x86_64/dl.c:36 grub-core/loader/i386/bsd.c:1445
+#: grub-core/loader/i386/bsdXX.c:49 grub-core/loader/ia64/efi/linux.c:341
+#: grub-core/loader/mips/linux.c:298 grub-core/loader/multiboot.c:232
+#: grub-core/loader/multiboot_elfxx.c:73
 #: grub-core/loader/powerpc/ieee1275/linux.c:294
 #: grub-core/loader/sparc64/ieee1275/linux.c:331
 msgid "invalid arch-dependent ELF magic"
@@ -3023,7 +2887,7 @@ msgid "attempt to read or write outside of partition"
 msgstr "попытка чтения или записи вне пределов раздела"
 
 #: grub-core/kern/dl.c:212 grub-core/kern/elf.c:61 grub-core/kern/elf.c:79
-#: grub-core/loader/i386/bsdXX.c:46 grub-core/loader/ia64/efi/linux.c:376
+#: grub-core/loader/i386/bsdXX.c:46 grub-core/loader/ia64/efi/linux.c:335
 #: grub-core/loader/multiboot_elfxx.c:69
 msgid "invalid arch-independent ELF magic"
 msgstr "неверный архитектурно-независимый отличительный идентификатор ELF"
@@ -3035,7 +2899,7 @@ msgstr "превышен предел счётчика устройств"
 
 #: grub-core/kern/emu/hostdisk.c:342 util/editenv.c:54 util/grub-editenv.c:197
 #: util/grub-fstest.c:191 util/grub-mkfont.c:796 util/misc.c:114
-#: util/misc.c:129 util/setup.c:713
+#: util/misc.c:129 util/setup.c:788
 #, c-format
 msgid "cannot write to `%s': %s"
 msgstr "невозможно записать в «%s»: %s"
@@ -3073,14 +2937,14 @@ msgstr "не удалось открыть «%s»: %s"
 msgid "DEVICE_NAME"
 msgstr "ИМЯ_УСТРОЙСТВА"
 
-#: grub-core/kern/emu/main.c:99 grub-core/loader/i386/bsd.c:135
-#: grub-core/loader/i386/bsd.c:168 util/grub-fstest.c:516
+#: grub-core/kern/emu/main.c:99 grub-core/loader/i386/bsd.c:136
+#: grub-core/loader/i386/bsd.c:169 util/grub-fstest.c:516
 #: util/grub-mount.c:452
 msgid "Set root device."
 msgstr "Задать корневое устройство."
 
 #. TRANSLATORS: There are many devices in device map.
-#: grub-core/kern/emu/main.c:102 util/grub-probe.c:685 util/grub-setup.c:85
+#: grub-core/kern/emu/main.c:102 util/grub-probe.c:733 util/grub-setup.c:85
 #, c-format
 msgid "use FILE as the device map [default=%s]"
 msgstr "использовать ФАЙЛ в качестве карты устройств [по умолчанию %s]"
@@ -3095,21 +2959,25 @@ msgstr "использовать ФАЙЛ как memdisk"
 msgid "use GRUB files in the directory DIR [default=%s]"
 msgstr "использовать файлы GRUB в каталоге, заданном в КАТ [по умолчанию %s]"
 
-#: grub-core/kern/emu/main.c:108 include/grub/util/install.h:65
+#: grub-core/kern/emu/main.c:108 include/grub/util/install.h:67
 #: util/grub-editenv.c:58 util/grub-fstest.c:525 util/grub-glue-efi.c:58
-#: util/grub-macbless.c:104 util/grub-mkfont.c:962 util/grub-mkimage.c:83
-#: util/grub-mklayout.c:56 util/grub-mount.c:458 util/grub-probe.c:687
+#: util/grub-macbless.c:104 util/grub-mkfont.c:962 util/grub-mkimage.c:84
+#: util/grub-mklayout.c:56 util/grub-mount.c:458 util/grub-probe.c:735
 #: util/grub-render-label.c:74 util/grub-script-check.c:52
 #: util/grub-setup.c:90 util/grub-syslinux2cfg.c:78
 msgid "print verbose messages."
 msgstr "показывать подробные сообщения."
+
+#: grub-core/kern/emu/main.c:109 grub-core/lib/gnulib/argp-parse.c:85
+msgid "SECS"
+msgstr "СЕКУНД"
 
 #: grub-core/kern/emu/main.c:109
 msgid "wait until a debugger will attach"
 msgstr "подождать пока подключиться отладчик"
 
 #: grub-core/kern/emu/main.c:171 util/grub-macbless.c:143
-#: util/grub-mkrelpath.c:61 util/grub-probe.c:826 util/grub-script-check.c:75
+#: util/grub-mkrelpath.c:61 util/grub-probe.c:874 util/grub-script-check.c:75
 #: util/grub-setup.c:203
 #, c-format
 msgid "Unknown extra argument `%s'."
@@ -3119,11 +2987,11 @@ msgstr "Неизвестный дополнительный параметр «%
 msgid "GRUB emulator."
 msgstr "Эмулятор GRUB."
 
-#: grub-core/kern/emu/main.c:213 util/grub-editenv.c:261
+#: grub-core/kern/emu/main.c:213 util/grub-editenv.c:262
 #: util/grub-glue-efi.c:110 util/grub-macbless.c:173 util/grub-mkfont.c:1177
-#: util/grub-mkimage.c:257 util/grub-mklayout.c:494
+#: util/grub-mkimage.c:266 util/grub-mklayout.c:494
 #: util/grub-mkpasswd-pbkdf2.c:132 util/grub-mkrelpath.c:96
-#: util/grub-probe.c:815 util/grub-render-label.c:152
+#: util/grub-probe.c:863 util/grub-render-label.c:152
 #: util/grub-script-check.c:160 util/grub-setup.c:262
 #: util/grub-syslinux2cfg.c:163
 msgid "Error in parsing command line arguments\n"
@@ -3135,23 +3003,23 @@ msgstr "Ошибка при разборе аргументов командно
 msgid "Run `gdb %s %d', and set ARGS.HOLD to zero.\n"
 msgstr "Запустите «gdb %s %d», и установите значение ARGS.HOLD равным нулю.\n"
 
-#: grub-core/kern/emu/misc.c:46
+#: grub-core/kern/emu/misc.c:48
 #, c-format
 msgid "%s: warning:"
 msgstr "%s: предупреждение:"
 
-#: grub-core/kern/emu/misc.c:62
+#: grub-core/kern/emu/misc.c:64
 #, c-format
 msgid "%s: info:"
 msgstr "%s: информация:"
 
-#: grub-core/kern/emu/misc.c:77 util/grub-fstest.c:567 util/grub-fstest.c:576
+#: grub-core/kern/emu/misc.c:79 util/grub-fstest.c:567 util/grub-fstest.c:576
 #: util/grub-mount.c:497 util/grub-mount.c:505
 #, c-format
 msgid "%s: error:"
 msgstr "%s: ошибка:"
 
-#: grub-core/kern/emu/misc.c:174
+#: grub-core/kern/emu/misc.c:176
 #, c-format
 msgid "file `%s' is too big"
 msgstr "файл «%s» слишком большой"
@@ -3168,7 +3036,7 @@ msgstr "Не удалось выполнить выключение"
 msgid "Exit failed"
 msgstr "Не удалось выполнить выход"
 
-#: grub-core/kern/misc.c:351 grub-core/kern/misc.c:407 include/grub/misc.h:269
+#: grub-core/kern/misc.c:351 grub-core/kern/misc.c:408 include/grub/misc.h:269
 #: include/grub/misc.h:278
 msgid "overflow is detected"
 msgstr "обнаружено переполнение"
@@ -3178,7 +3046,7 @@ msgstr "обнаружено переполнение"
 msgid "Discarding improperly nested partition (%s,%s,%s%d)"
 msgstr "Отбрасывается неправильно вложенный раздел (%s,%s,%s%d)"
 
-#: grub-core/kern/rescue_parser.c:73 util/grub-editenv.c:291
+#: grub-core/kern/rescue_parser.c:73 util/grub-editenv.c:292
 #, c-format
 msgid "Unknown command `%s'.\n"
 msgstr "Неизвестная команда «%s».\n"
@@ -3209,6 +3077,210 @@ msgstr "для аргумента «%s» назначено значение, н
 #: grub-core/lib/backtrace.c:64
 msgid "Print backtrace."
 msgstr "Показать стек вызовов."
+
+#: grub-core/lib/gnulib/argp-help.c:149
+#, c-format
+msgid "ARGP_HELP_FMT: %s value is less than or equal to %s"
+msgstr "ARGP_HELP_FMT: значение %s меньше или равно %s"
+
+#: grub-core/lib/gnulib/argp-help.c:225
+#, c-format
+msgid "%.*s: ARGP_HELP_FMT parameter requires a value"
+msgstr "%.*s: параметр ARGP_HELP_FMT требует значение"
+
+#: grub-core/lib/gnulib/argp-help.c:235
+#, c-format
+msgid "%.*s: Unknown ARGP_HELP_FMT parameter"
+msgstr "%.*s: неизвестный параметр ARGP_HELP_FMT"
+
+#: grub-core/lib/gnulib/argp-help.c:248
+#, c-format
+msgid "Garbage in ARGP_HELP_FMT: %s"
+msgstr "Мусор в ARGP_HELP_FMT: %s"
+
+#: grub-core/lib/gnulib/argp-help.c:1229
+msgid "Mandatory or optional arguments to long options are also mandatory or optional for any corresponding short options."
+msgstr "Обязательные или необязательные аргументы для длинных параметров также являются обязательными или необязательными для соответствующих коротких параметров."
+
+#: grub-core/lib/gnulib/argp-help.c:1620
+msgid "  or: "
+msgstr "  или: "
+
+#: grub-core/lib/gnulib/argp-help.c:1632
+msgid " [OPTION...]"
+msgstr " [ПАРАМЕТР…]"
+
+#: grub-core/lib/gnulib/argp-help.c:1659
+#, c-format
+msgid "Try '%s --help' or '%s --usage' for more information.\n"
+msgstr "Попробуйте «%s --help» или «%s --usage» для получения более подробного описания.\n"
+
+#: grub-core/lib/gnulib/argp-help.c:1687
+#, c-format
+msgid "Report bugs to %s.\n"
+msgstr "Сообщения об ошибках отправляйте на %s.\n"
+
+#: grub-core/lib/gnulib/argp-help.c:1888 grub-core/lib/gnulib/error.c:195
+msgid "Unknown system error"
+msgstr "Неизвестная системная ошибка"
+
+#: grub-core/lib/gnulib/argp-parse.c:81
+msgid "give this help list"
+msgstr "показать эту справку"
+
+#: grub-core/lib/gnulib/argp-parse.c:82
+msgid "give a short usage message"
+msgstr "показать короткую справку по использованию"
+
+#: grub-core/lib/gnulib/argp-parse.c:83 util/grub-mkfont.c:946
+msgid "NAME"
+msgstr "ИМЯ"
+
+#: grub-core/lib/gnulib/argp-parse.c:84
+msgid "set the program name"
+msgstr "задать имя программы"
+
+#: grub-core/lib/gnulib/argp-parse.c:86
+msgid "hang for SECS seconds (default 3600)"
+msgstr "остановиться на заданное число СЕКУНД (по умолчанию 3600)"
+
+#: grub-core/lib/gnulib/argp-parse.c:143
+msgid "print program version"
+msgstr "показать номер версии программы"
+
+#: grub-core/lib/gnulib/argp-parse.c:160
+msgid "(PROGRAM ERROR) No version known!?"
+msgstr "(ОШИБКА ПРОГРАММЫ) Версия неизвестна!?"
+
+#: grub-core/lib/gnulib/argp-parse.c:613
+#, c-format
+msgid "%s: Too many arguments\n"
+msgstr "%s: Слишком много аргументов\n"
+
+#: grub-core/lib/gnulib/argp-parse.c:759
+msgid "(PROGRAM ERROR) Option should have been recognized!?"
+msgstr "(ОШИБКА ПРОГРАММЫ) Параметр должен быть распознан!?"
+
+#: grub-core/lib/gnulib/getopt.c:278
+#, c-format
+msgid "%s: option '%s%s' is ambiguous\n"
+msgstr "%s: двусмысленный параметр «%s%s»\n"
+
+#: grub-core/lib/gnulib/getopt.c:284
+#, c-format
+msgid "%s: option '%s%s' is ambiguous; possibilities:"
+msgstr "%s: двусмысленный параметр «%s%s»; возможные варианты:"
+
+#: grub-core/lib/gnulib/getopt.c:319
+#, c-format
+msgid "%s: unrecognized option '%s%s'\n"
+msgstr "%s: нераспознанный параметр «%s%s»\n"
+
+#: grub-core/lib/gnulib/getopt.c:345
+#, c-format
+msgid "%s: option '%s%s' doesn't allow an argument\n"
+msgstr "%s: для параметра «%s%s» нельзя использовать аргумент\n"
+
+#: grub-core/lib/gnulib/getopt.c:360
+#, c-format
+msgid "%s: option '%s%s' requires an argument\n"
+msgstr "%s: для параметра «%s%s» требуется аргумент\n"
+
+#: grub-core/lib/gnulib/getopt.c:621
+#, c-format
+msgid "%s: invalid option -- '%c'\n"
+msgstr "%s: неверный параметр «%c»\n"
+
+#: grub-core/lib/gnulib/getopt.c:636 grub-core/lib/gnulib/getopt.c:682
+#, c-format
+msgid "%s: option requires an argument -- '%c'\n"
+msgstr "%s: параметру требуется аргумент «%c»\n"
+
+#: grub-core/lib/gnulib/openat-die.c:38
+#, c-format
+msgid "unable to record current working directory"
+msgstr "не удалось запомнить текущий рабочий каталог"
+
+#: grub-core/lib/gnulib/openat-die.c:57
+#, c-format
+msgid "failed to return to initial working directory"
+msgstr "не удалось вернуться в первоначальный рабочий каталог"
+
+#: grub-core/lib/gnulib/regcomp.c:135 grub-core/osdep/aros/hostdisk.c:523
+msgid "Success"
+msgstr "Успешно"
+
+#: grub-core/lib/gnulib/regcomp.c:138
+msgid "No match"
+msgstr "Нет совпадения"
+
+#: grub-core/lib/gnulib/regcomp.c:141
+msgid "Invalid regular expression"
+msgstr "Неправильное регулярное выражение"
+
+#: grub-core/lib/gnulib/regcomp.c:144
+msgid "Invalid collation character"
+msgstr "Неправильный символ сравнения"
+
+#: grub-core/lib/gnulib/regcomp.c:147
+msgid "Invalid character class name"
+msgstr "Неправильное имя класса символов"
+
+#: grub-core/lib/gnulib/regcomp.c:150
+msgid "Trailing backslash"
+msgstr "Обратная косая черта в конце"
+
+#: grub-core/lib/gnulib/regcomp.c:153
+msgid "Invalid back reference"
+msgstr "Неправильная обратная ссылка"
+
+#: grub-core/lib/gnulib/regcomp.c:156
+msgid "Unmatched [, [^, [:, [., or [="
+msgstr "Непарная [, [^, [:, [. или [="
+
+#: grub-core/lib/gnulib/regcomp.c:159
+msgid "Unmatched ( or \\("
+msgstr "Непарная ( или \\("
+
+#: grub-core/lib/gnulib/regcomp.c:162
+msgid "Unmatched \\{"
+msgstr "Непарная \\{"
+
+#: grub-core/lib/gnulib/regcomp.c:165
+msgid "Invalid content of \\{\\}"
+msgstr "Неверное содержимое \\{\\}"
+
+#: grub-core/lib/gnulib/regcomp.c:168
+msgid "Invalid range end"
+msgstr "Неверный конец диапазона"
+
+#: grub-core/lib/gnulib/regcomp.c:171
+msgid "Memory exhausted"
+msgstr "Закончилась память"
+
+#: grub-core/lib/gnulib/regcomp.c:174
+msgid "Invalid preceding regular expression"
+msgstr "Неверное предшествующее регулярное выражение"
+
+#: grub-core/lib/gnulib/regcomp.c:177
+msgid "Premature end of regular expression"
+msgstr "Преждевременный конец регулярного выражения"
+
+#: grub-core/lib/gnulib/regcomp.c:180
+msgid "Regular expression too big"
+msgstr "Регулярное выражение слишком велико"
+
+#: grub-core/lib/gnulib/regcomp.c:183
+msgid "Unmatched ) or \\)"
+msgstr "Непарная ) или \\)"
+
+#: grub-core/lib/gnulib/regcomp.c:531
+msgid "unknown regexp error"
+msgstr "неизвестная ошибка в регулярном выражении"
+
+#: grub-core/lib/gnulib/regcomp.c:676
+msgid "No previous regular expression"
+msgstr "Отсутствует предыдущее регулярное выражение"
 
 #: grub-core/lib/i386/halt.c:77
 msgid "GRUB doesn't know how to halt this machine yet!"
@@ -3241,54 +3313,56 @@ msgstr "Шестнадцатеричный дамп произвольных д�
 msgid "device tree must be supplied (see `devicetree' command)"
 msgstr "должно быть указано дерево устройств (смотрите команду «devicetree»)"
 
-#: grub-core/loader/arm/linux.c:330
+#: grub-core/loader/arm/linux.c:334
 msgid "invalid zImage"
 msgstr "неверный zImage"
 
-#: grub-core/loader/arm/linux.c:449 grub-core/loader/arm64/fdt.c:132
+#: grub-core/loader/arm/linux.c:450 grub-core/loader/efi/fdt.c:144
 msgid "invalid device tree"
 msgstr "неверное дерево устройств"
 
-#: grub-core/loader/arm/linux.c:513 grub-core/loader/arm64/linux.c:344
-#: grub-core/loader/i386/linux.c:1140 grub-core/loader/i386/pc/linux.c:477
-#: grub-core/loader/i386/xen.c:958 grub-core/loader/i386/xen.c:960
-#: grub-core/loader/ia64/efi/linux.c:627 grub-core/loader/mips/linux.c:493
-#: grub-core/loader/powerpc/ieee1275/linux.c:382
-#: grub-core/loader/sparc64/ieee1275/linux.c:510
+#: grub-core/loader/arm/linux.c:493 grub-core/loader/arm64/linux.c:383
+#: grub-core/loader/i386/linux.c:1125 grub-core/loader/i386/pc/linux.c:479
+#: grub-core/loader/i386/xen.c:962 grub-core/loader/i386/xen.c:964
+#: grub-core/loader/ia64/efi/linux.c:591 grub-core/loader/mips/linux.c:501
+#: grub-core/loader/powerpc/ieee1275/linux.c:383
+#: grub-core/loader/riscv/linux.c:50
+#: grub-core/loader/sparc64/ieee1275/linux.c:511
 msgid "Load Linux."
 msgstr "Загрузить Linux."
 
-#: grub-core/loader/arm/linux.c:515 grub-core/loader/arm64/linux.c:346
-#: grub-core/loader/i386/linux.c:1142 grub-core/loader/i386/pc/linux.c:480
-#: grub-core/loader/i386/xen.c:962 grub-core/loader/ia64/efi/linux.c:630
-#: grub-core/loader/mips/linux.c:495
-#: grub-core/loader/powerpc/ieee1275/linux.c:384
-#: grub-core/loader/sparc64/ieee1275/linux.c:512
+#: grub-core/loader/arm/linux.c:495 grub-core/loader/arm64/linux.c:385
+#: grub-core/loader/i386/linux.c:1127 grub-core/loader/i386/pc/linux.c:482
+#: grub-core/loader/i386/xen.c:966 grub-core/loader/ia64/efi/linux.c:594
+#: grub-core/loader/mips/linux.c:503
+#: grub-core/loader/powerpc/ieee1275/linux.c:385
+#: grub-core/loader/riscv/linux.c:52
+#: grub-core/loader/sparc64/ieee1275/linux.c:513
 msgid "Load initrd."
 msgstr "Загрузить initrd."
 
 #. TRANSLATORS: DTB stands for device tree blob.
-#: grub-core/loader/arm/linux.c:518 grub-core/loader/arm64/fdt.c:157
+#: grub-core/loader/arm/linux.c:498 grub-core/loader/efi/fdt.c:169
 msgid "Load DTB file."
 msgstr "Загрузить файл DTB."
 
-#: grub-core/loader/arm64/linux.c:57
+#: grub-core/loader/arm64/linux.c:59
 msgid "plain image kernel not supported - rebuild with CONFIG_(U)EFI_STUB enabled"
 msgstr "обычный образ ядра не поддерживается — пересоберите его с включённым параметром CONFIG_(U)EFI_STUB"
 
-#: grub-core/loader/arm64/xen_boot.c:144
+#: grub-core/loader/arm64/xen_boot.c:156
 msgid "failed to get FDT"
 msgstr "не удалось получить FDT"
 
-#: grub-core/loader/arm64/xen_boot.c:392
+#: grub-core/loader/arm64/xen_boot.c:418
 msgid "you need to load the Xen Hypervisor first"
 msgstr "сначала нужно загрузить Xen Hypervisor"
 
-#: grub-core/loader/arm64/xen_boot.c:488
+#: grub-core/loader/arm64/xen_boot.c:516
 msgid "Load a xen hypervisor."
 msgstr "Загрузить гипервизор xen."
 
-#: grub-core/loader/arm64/xen_boot.c:491
+#: grub-core/loader/arm64/xen_boot.c:519
 msgid "Load a xen module."
 msgstr "Загрузить модуль xen."
 
@@ -3304,160 +3378,160 @@ msgid "Boot BIOS-based system."
 msgstr "Загрузить систему, указанную в BIOS"
 
 #: grub-core/loader/efi/chainloader.c:415
-#: grub-core/loader/i386/pc/chainloader.c:287
+#: grub-core/loader/i386/pc/chainloader.c:303
 msgid "Load another boot loader."
 msgstr "Загрузить другой загрузчик."
 
-#: grub-core/loader/i386/bsd.c:102
+#: grub-core/loader/i386/bsd.c:103
 msgid "Display output on all consoles."
 msgstr "Выводить сообщения на всех консолях."
 
-#: grub-core/loader/i386/bsd.c:103 grub-core/loader/i386/bsd.c:137
-#: grub-core/loader/i386/bsd.c:170
+#: grub-core/loader/i386/bsd.c:104 grub-core/loader/i386/bsd.c:138
+#: grub-core/loader/i386/bsd.c:171
 msgid "Use serial console."
 msgstr "Использовать консоль на последовательном порту."
 
-#: grub-core/loader/i386/bsd.c:104 grub-core/loader/i386/bsd.c:130
-#: grub-core/loader/i386/bsd.c:158
+#: grub-core/loader/i386/bsd.c:105 grub-core/loader/i386/bsd.c:131
+#: grub-core/loader/i386/bsd.c:159
 msgid "Ask for file name to reboot from."
 msgstr "Запросить имя файла для перезагрузки."
 
-#: grub-core/loader/i386/bsd.c:105
+#: grub-core/loader/i386/bsd.c:106
 msgid "Use CD-ROM as root."
 msgstr "Использовать компакт-диск в качестве корня."
 
-#: grub-core/loader/i386/bsd.c:106
+#: grub-core/loader/i386/bsd.c:107
 msgid "Invoke user configuration routing."
 msgstr "Выполнить пользовательскую настройку маршрутизации."
 
-#: grub-core/loader/i386/bsd.c:107 grub-core/loader/i386/bsd.c:134
-#: grub-core/loader/i386/bsd.c:161
+#: grub-core/loader/i386/bsd.c:108 grub-core/loader/i386/bsd.c:135
+#: grub-core/loader/i386/bsd.c:162
 msgid "Enter in KDB on boot."
 msgstr "Войти в KDB при загрузке."
 
-#: grub-core/loader/i386/bsd.c:108
+#: grub-core/loader/i386/bsd.c:109
 msgid "Use GDB remote debugger instead of DDB."
 msgstr "Использовать удалённый отладчик GDB вместо DDB."
 
-#: grub-core/loader/i386/bsd.c:109
+#: grub-core/loader/i386/bsd.c:110
 msgid "Disable all boot output."
 msgstr "Выключить вывод при загрузке."
 
-#: grub-core/loader/i386/bsd.c:111
+#: grub-core/loader/i386/bsd.c:112
 msgid "Wait for keypress after every line of output."
 msgstr "Ждать нажатия любой клавиши после каждой выводимой строки."
 
-#: grub-core/loader/i386/bsd.c:113
+#: grub-core/loader/i386/bsd.c:114
 msgid "Use compiled-in root device."
 msgstr "Использовать вкомпилированное корневое устройство."
 
-#: grub-core/loader/i386/bsd.c:114 grub-core/loader/i386/bsd.c:133
-#: grub-core/loader/i386/bsd.c:164
+#: grub-core/loader/i386/bsd.c:115 grub-core/loader/i386/bsd.c:134
+#: grub-core/loader/i386/bsd.c:165
 msgid "Boot into single mode."
 msgstr "Загрузиться в однопользовательский режим."
 
-#: grub-core/loader/i386/bsd.c:115 grub-core/loader/i386/bsd.c:165
+#: grub-core/loader/i386/bsd.c:116 grub-core/loader/i386/bsd.c:166
 msgid "Boot with verbose messages."
 msgstr "Показывать подробные сообщения при загрузке."
 
-#: grub-core/loader/i386/bsd.c:131 grub-core/loader/i386/bsd.c:159
+#: grub-core/loader/i386/bsd.c:132 grub-core/loader/i386/bsd.c:160
 msgid "Don't reboot, just halt."
 msgstr "Не перезагружаться, а выполнить останов."
 
-#: grub-core/loader/i386/bsd.c:132 grub-core/loader/i386/bsd.c:160
+#: grub-core/loader/i386/bsd.c:133 grub-core/loader/i386/bsd.c:161
 msgid "Change configured devices."
 msgstr "Изменить настроенные устройства."
 
 #. TRANSLATORS: "com" is static and not to be translated. It refers to
 #. serial ports e.g. com1.
 #.
-#: grub-core/loader/i386/bsd.c:141
+#: grub-core/loader/i386/bsd.c:142
 msgid "comUNIT[,SPEED]"
 msgstr "comНОМЕР[,СКОРОСТЬ]"
 
-#: grub-core/loader/i386/bsd.c:156
+#: grub-core/loader/i386/bsd.c:157
 msgid "Disable SMP."
 msgstr "Выключить SMP."
 
-#: grub-core/loader/i386/bsd.c:157
+#: grub-core/loader/i386/bsd.c:158
 msgid "Disable ACPI."
 msgstr "Выключить ACPI."
 
-#: grub-core/loader/i386/bsd.c:163
+#: grub-core/loader/i386/bsd.c:164
 msgid "Don't display boot diagnostic messages."
 msgstr "Не выводить отладочные загрузочные сообщения."
 
-#: grub-core/loader/i386/bsd.c:166
+#: grub-core/loader/i386/bsd.c:167
 msgid "Boot with debug messages."
 msgstr "Загружаться с выводом отладочных сообщений."
 
-#: grub-core/loader/i386/bsd.c:167
+#: grub-core/loader/i386/bsd.c:168
 msgid "Suppress normal output (warnings remain)."
 msgstr "Не показывать обычные сообщения (только предупреждения)."
 
 #. TRANSLATORS: "com" is static and not to be translated. It refers to
 #. serial ports e.g. com1.
 #.
-#: grub-core/loader/i386/bsd.c:174
+#: grub-core/loader/i386/bsd.c:175
 msgid "[ADDR|comUNIT][,SPEED]"
 msgstr "[АДРЕС|comНОМЕР][,СКОРОСТЬ]"
 
-#: grub-core/loader/i386/bsd.c:483 grub-core/loader/i386/bsd.c:549
+#: grub-core/loader/i386/bsd.c:489 grub-core/loader/i386/bsd.c:555
 msgid "name"
 msgstr "имя"
 
-#: grub-core/loader/i386/bsd.c:483 grub-core/loader/i386/bsd.c:549
+#: grub-core/loader/i386/bsd.c:489 grub-core/loader/i386/bsd.c:555
 msgid "type"
 msgstr "тип"
 
-#: grub-core/loader/i386/bsd.c:483 grub-core/loader/i386/bsd.c:549
+#: grub-core/loader/i386/bsd.c:489 grub-core/loader/i386/bsd.c:555
 msgid "addr"
 msgstr "адрес"
 
-#: grub-core/loader/i386/bsd.c:484 grub-core/loader/i386/bsd.c:550
+#: grub-core/loader/i386/bsd.c:490 grub-core/loader/i386/bsd.c:556
 msgid "size"
 msgstr "размер"
 
-#: grub-core/loader/i386/bsd.c:1141 grub-core/loader/i386/linux.c:508
+#: grub-core/loader/i386/bsd.c:1147 grub-core/loader/i386/linux.c:466
 #: grub-core/loader/i386/xnu.c:1030
 msgid "Booting in blind mode"
 msgstr "Загрузка в слепом режиме"
 
-#: grub-core/loader/i386/bsd.c:2131
+#: grub-core/loader/i386/bsd.c:2137
 msgid "Load kernel of FreeBSD."
 msgstr "Загрузить ядро FreeBSD."
 
-#: grub-core/loader/i386/bsd.c:2134
+#: grub-core/loader/i386/bsd.c:2140
 msgid "Load kernel of OpenBSD."
 msgstr "Загрузить ядро OpenBSD."
 
-#: grub-core/loader/i386/bsd.c:2137
+#: grub-core/loader/i386/bsd.c:2143
 msgid "Load kernel of NetBSD."
 msgstr "Загрузить ядро NetBSD."
 
-#: grub-core/loader/i386/bsd.c:2141
+#: grub-core/loader/i386/bsd.c:2147
 msgid "Load FreeBSD env."
 msgstr "Загрузить окружение FreeBSD."
 
-#: grub-core/loader/i386/bsd.c:2144
+#: grub-core/loader/i386/bsd.c:2150
 msgid "Load FreeBSD kernel module."
 msgstr "Загрузить модуль ядра FreeBSD."
 
-#: grub-core/loader/i386/bsd.c:2147
+#: grub-core/loader/i386/bsd.c:2153
 msgid "Load NetBSD kernel module."
 msgstr "Загрузить модуль ядра NetBSD."
 
-#: grub-core/loader/i386/bsd.c:2150
+#: grub-core/loader/i386/bsd.c:2156
 msgid "Load NetBSD kernel module (ELF)."
 msgstr "Загрузить модуль ядра NetBSD (ELF)."
 
-#: grub-core/loader/i386/bsd.c:2153
+#: grub-core/loader/i386/bsd.c:2159
 msgid "Load FreeBSD kernel module (ELF)."
 msgstr "Загрузить модуль ядра FreeBSD (ELF)."
 
 #. TRANSLATORS: ramdisk isn't identifier,
 #. it can be translated.
-#: grub-core/loader/i386/bsd.c:2159
+#: grub-core/loader/i386/bsd.c:2165
 msgid "Load kOpenBSD ramdisk."
 msgstr "Загрузить виртуальный диск kOpenBSD."
 
@@ -3465,32 +3539,32 @@ msgstr "Загрузить виртуальный диск kOpenBSD."
 #. by coreboot and must be translated in
 #. sync with coreboot. If unsure,
 #. let it untranslated.
-#: grub-core/loader/i386/coreboot/chainloader.c:509
+#: grub-core/loader/i386/coreboot/chainloader.c:510
 msgid "Load another coreboot payload"
 msgstr "Загрузить другой coreboot payload"
 
-#: grub-core/loader/i386/linux.c:900
+#: grub-core/loader/i386/linux.c:876
 msgid "Legacy `ask' parameter no longer supported."
 msgstr "Устаревший параметр «ask» больше не поддерживается."
 
-#: grub-core/loader/i386/linux.c:916 grub-core/loader/i386/linux.c:926
-#: grub-core/loader/i386/linux.c:956
+#: grub-core/loader/i386/linux.c:892 grub-core/loader/i386/linux.c:902
+#: grub-core/loader/i386/linux.c:932
 #, c-format
 msgid "%s is deprecated. Use set gfxpayload=%s before linux command instead.\n"
 msgstr "%s устарел. Используйте вместо него set gfxpayload=%s до команды linux.\n"
 
 #. TRANSLATORS: "x" has to be entered in, like an identifier,
 #. so please don't use better Unicode codepoints.
-#: grub-core/loader/i386/linux.c:939
+#: grub-core/loader/i386/linux.c:915
 #, c-format
 msgid "%s is deprecated. VGA mode %d isn't recognized. Use set gfxpayload=WIDTHxHEIGHT[xDEPTH] before linux command instead.\n"
 msgstr "%s устарел. Режим VGA %d не распознан. Используйте вместо него set gfxpayload=ШИРИНАxВЫСОТА[xГЛУБИНА] до команды linux.\n"
 
-#: grub-core/loader/i386/pc/chainloader.c:286
+#: grub-core/loader/i386/pc/chainloader.c:302
 msgid "[--force|--bpb] FILE"
 msgstr "[--force|--bpb] ФАЙЛ"
 
-#: grub-core/loader/i386/pc/freedos.c:148 util/setup.c:292
+#: grub-core/loader/i386/pc/freedos.c:148 util/setup.c:293
 #, c-format
 msgid "the size of `%s' is too large"
 msgstr "размер «%s» слишком велик"
@@ -3509,19 +3583,19 @@ msgstr "Загрузить NTLDR или BootMGR."
 #. means that the GRUBDEVICE and PLAN9DEVICE are
 #. actually the same device, just named differently
 #. in OS and GRUB.
-#: grub-core/loader/i386/pc/plan9.c:58
+#: grub-core/loader/i386/pc/plan9.c:59
 msgid "Override guessed mapping of Plan9 devices."
 msgstr "Заменить предугаданное соответствие устройств Plan9."
 
-#: grub-core/loader/i386/pc/plan9.c:59
+#: grub-core/loader/i386/pc/plan9.c:60
 msgid "GRUBDEVICE=PLAN9DEVICE"
 msgstr "УСТРОЙСТВО_GRUB=УСТРОЙСТВО_PLAN9"
 
-#: grub-core/loader/i386/pc/plan9.c:588
+#: grub-core/loader/i386/pc/plan9.c:599
 msgid "KERNEL ARGS"
 msgstr "АРГУМЕНТЫ ЯДРА"
 
-#: grub-core/loader/i386/pc/plan9.c:588
+#: grub-core/loader/i386/pc/plan9.c:599
 msgid "Load Plan9 kernel."
 msgstr "Загрузить ядро Plan9."
 
@@ -3533,11 +3607,11 @@ msgstr "Загрузить образ PXE."
 msgid "Load Truecrypt ISO."
 msgstr "Загрузить Truecrypt ISO."
 
-#: grub-core/loader/i386/xen.c:779 grub-core/loader/i386/xen.c:863
+#: grub-core/loader/i386/xen.c:781 grub-core/loader/i386/xen.c:865
 msgid "initrd already loaded"
 msgstr "initrd уже загружен"
 
-#: grub-core/loader/i386/xen.c:964
+#: grub-core/loader/i386/xen.c:968
 msgid "Load module."
 msgstr "Загрузить модуль."
 
@@ -3552,52 +3626,56 @@ msgstr "Нажмите любую клавишу для запуска xnu"
 msgid "Load `device-properties' dump."
 msgstr "Загрузить дамп «device-properties»."
 
-#: grub-core/loader/ia64/efi/linux.c:123
+#: grub-core/loader/ia64/efi/linux.c:124
 msgid "Could not locate FPSWA driver"
 msgstr "Не удалось найти драйвер FPSWA"
 
-#: grub-core/loader/ia64/efi/linux.c:131
+#: grub-core/loader/ia64/efi/linux.c:132
 msgid "FPSWA protocol wasn't able to find the interface"
 msgstr "Протоколом FPSWA не удалось найти интерфейс"
 
-#: grub-core/loader/ia64/efi/linux.c:616
+#: grub-core/loader/ia64/efi/linux.c:580
 msgid "No FPSWA found"
 msgstr "FPSWA не найден"
 
-#: grub-core/loader/ia64/efi/linux.c:618
+#: grub-core/loader/ia64/efi/linux.c:582
 #, c-format
 msgid "FPSWA revision: %x\n"
 msgstr "Редакция FPSWA: %x\n"
 
-#: grub-core/loader/ia64/efi/linux.c:627
+#: grub-core/loader/ia64/efi/linux.c:591
 msgid "FILE [ARGS...]"
 msgstr "ФАЙЛ [АРГУМЕНТЫ…]"
 
-#: grub-core/loader/ia64/efi/linux.c:633
+#: grub-core/loader/ia64/efi/linux.c:597
 msgid "Display FPSWA version."
 msgstr "Показать версию FPSWA."
 
-#: grub-core/loader/multiboot.c:233
+#: grub-core/loader/multiboot.c:248
 msgid "WARNING: no console will be available to OS"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: консоль в ОС будет недоступна"
 
-#: grub-core/loader/multiboot.c:437
+#: grub-core/loader/multiboot.c:450
 msgid "Load a multiboot 2 kernel."
 msgstr "Загрузить ядро multiboot 2."
 
-#: grub-core/loader/multiboot.c:440
+#: grub-core/loader/multiboot.c:453
 msgid "Load a multiboot 2 module."
 msgstr "Загрузить модуль multiboot 2."
 
-#: grub-core/loader/multiboot.c:443
+#: grub-core/loader/multiboot.c:456
 msgid "Load a multiboot kernel."
 msgstr "Загрузить ядро multiboot."
 
-#: grub-core/loader/multiboot.c:446
+#: grub-core/loader/multiboot.c:459
 msgid "Load a multiboot module."
 msgstr "Загрузить модуль multiboot."
 
-#: grub-core/loader/xnu.c:1407 grub-core/term/gfxterm_background.c:45
+#: grub-core/loader/riscv/linux.c:30 grub-core/loader/riscv/linux.c:40
+msgid "Linux not supported yet"
+msgstr "Пока не поддерживается в Linux"
+
+#: grub-core/loader/xnu.c:1416 grub-core/term/gfxterm_background.c:45
 msgid "Background image mode."
 msgstr "Режим фонового изображения."
 
@@ -3610,23 +3688,23 @@ msgstr "Режим фонового изображения."
 #. may not know the word stretch or normal I recommend
 #. putting the translation either here or in "Background image mode."
 #. string.
-#: grub-core/loader/xnu.c:1407 grub-core/term/gfxterm_background.c:55
+#: grub-core/loader/xnu.c:1416 grub-core/term/gfxterm_background.c:55
 msgid "stretch|normal"
 msgstr "stretch|normal"
 
-#: grub-core/loader/xnu.c:1473
+#: grub-core/loader/xnu.c:1482
 msgid "Load XNU image."
 msgstr "Загрузить образ XNU."
 
-#: grub-core/loader/xnu.c:1475
+#: grub-core/loader/xnu.c:1484
 msgid "Load 64-bit XNU image."
 msgstr "Загрузить 64-битный образ XNU."
 
-#: grub-core/loader/xnu.c:1477
+#: grub-core/loader/xnu.c:1486
 msgid "Load XNU extension package."
 msgstr "Загрузить пакет расширения XNU."
 
-#: grub-core/loader/xnu.c:1479
+#: grub-core/loader/xnu.c:1488
 msgid "Load XNU extension."
 msgstr "Загрузить расширение XNU."
 
@@ -3635,26 +3713,26 @@ msgstr "Загрузить расширение XNU."
 #. manifests. It behaves mostly like
 #. GNU/Linux runlevels.
 #.
-#: grub-core/loader/xnu.c:1486
+#: grub-core/loader/xnu.c:1495
 msgid "DIRECTORY [OSBundleRequired]"
 msgstr "КАТАЛОГ [OSBundleRequired]"
 
 #. TRANSLATORS: There are many extensions
 #. in extension directory.
-#: grub-core/loader/xnu.c:1489
+#: grub-core/loader/xnu.c:1498
 msgid "Load XNU extension directory."
 msgstr "Загрузить каталог расширений XNU."
 
 #. TRANSLATORS: ramdisk here isn't identifier. It can be translated.
-#: grub-core/loader/xnu.c:1492
+#: grub-core/loader/xnu.c:1501
 msgid "Load XNU ramdisk. It will be available in OS as md0."
 msgstr "Загрузить виртуальный диск XNU. Он будет доступен в ОС как md0."
 
-#: grub-core/loader/xnu.c:1496
+#: grub-core/loader/xnu.c:1505
 msgid "Load a splash image for XNU."
 msgstr "Загрузить образ заставки для XNU."
 
-#: grub-core/loader/xnu.c:1501
+#: grub-core/loader/xnu.c:1510
 msgid "Load an image of hibernated XNU."
 msgstr "Загрузить образ XNU, находящегося в спящем режиме."
 
@@ -3674,55 +3752,63 @@ msgstr "С[K|M|G] ПО[K|M|G]"
 msgid "Remove any memory regions in specified range."
 msgstr "Удалить все области памяти в указанном диапазоне."
 
-#: grub-core/net/bootp.c:324
+#: grub-core/net/bootp.c:653
 msgid "four arguments expected"
 msgstr "ожидается четыре аргумента"
 
-#: grub-core/net/bootp.c:332 grub-core/net/net.c:1155
+#: grub-core/net/bootp.c:661 grub-core/net/net.c:1155
 #, c-format
 msgid "unrecognised network interface `%s'"
 msgstr "нераспознанный сетевой интерфейс «%s»"
 
-#: grub-core/net/bootp.c:335
+#: grub-core/net/bootp.c:664
 msgid "no DHCP info found"
 msgstr "информация о DHCP не найдена"
 
-#: grub-core/net/bootp.c:338 grub-core/net/bootp.c:350
+#: grub-core/net/bootp.c:674
 msgid "no DHCP options found"
 msgstr "параметры DHCP не найдены"
 
-#: grub-core/net/bootp.c:357 grub-core/net/bootp.c:367
-#, c-format
-msgid "no DHCP option %d found"
-msgstr "параметр DHCP %d не найден"
+#: grub-core/net/bootp.c:682
+msgid "invalid DHCP option code"
+msgstr "неправильный код параметра DHCP"
 
-#: grub-core/net/bootp.c:431
+#: grub-core/net/bootp.c:686
+#, c-format
+msgid "no DHCP option %u found"
+msgstr "параметр DHCP %u не найден"
+
+#: grub-core/net/bootp.c:743
 #, c-format
 msgid "unrecognised DHCP option format specification `%s'"
 msgstr "неопознанный формат указания параметра DHCP «%s»"
 
-#: grub-core/net/bootp.c:455
+#: grub-core/net/bootp.c:767
 msgid "no network card found"
 msgstr "сетевая карта не найдена"
 
-#: grub-core/net/bootp.c:577 grub-core/net/net.c:389
+#: grub-core/net/bootp.c:859 grub-core/net/net.c:389
 #, c-format
 msgid "couldn't autoconfigure %s"
 msgstr "не удалось выполнить автоматическую настройку %s"
 
-#: grub-core/net/bootp.c:591
+#: grub-core/net/bootp.c:873 grub-core/net/bootp.c:876
 msgid "[CARD]"
 msgstr "[КАРТА]"
 
-#: grub-core/net/bootp.c:592
+#: grub-core/net/bootp.c:874
 msgid "perform a bootp autoconfiguration"
 msgstr "выполнить автоматическую настройку по bootp"
 
-#: grub-core/net/bootp.c:594
+#: grub-core/net/bootp.c:877
+msgid "perform a DHCP autoconfiguration"
+msgstr "выполнить автоматическую настройку по DHCP"
+
+#: grub-core/net/bootp.c:879
 msgid "VAR INTERFACE NUMBER DESCRIPTION"
 msgstr "ПЕРЕМЕННАЯ ИНТЕРФЕЙС НОМЕР ОПИСАНИЕ"
 
-#: grub-core/net/bootp.c:595
+#: grub-core/net/bootp.c:880
 msgid "retrieve DHCP option and save it into VAR. If VAR is - then print the value."
 msgstr "получить параметр DHCP и сохранить его в ПЕРЕМЕННУЮ. Если значение ПЕРЕМЕННОЙ равно -, то показать значение."
 
@@ -3758,10 +3844,6 @@ msgstr "предпочитать ipv4"
 msgid "prefer ipv6"
 msgstr "предпочитать ipv6"
 
-#: grub-core/net/dns.c:727
-msgid "invalid argument"
-msgstr "неверный аргумент"
-
 #: grub-core/net/dns.c:759
 msgid "ADDRESS DNSSERVER"
 msgstr "АДРЕС СЕРВЕР_DNS"
@@ -3794,16 +3876,16 @@ msgstr "Список серверов DNS"
 msgid "couldn't send network packet"
 msgstr "не удалось послать сетевой пакет"
 
-#: grub-core/net/drivers/ieee1275/ofnet.c:319
-#: grub-core/net/drivers/ieee1275/ofnet.c:352
+#: grub-core/net/drivers/ieee1275/ofnet.c:326
+#: grub-core/net/drivers/ieee1275/ofnet.c:359
 msgid "interpret is not supported"
 msgstr "интерпретация не поддерживается"
 
-#: grub-core/net/drivers/ieee1275/ofnet.c:329
+#: grub-core/net/drivers/ieee1275/ofnet.c:336
 msgid "alloc-mem failed"
 msgstr "ошибка в alloc-mem"
 
-#: grub-core/net/drivers/ieee1275/ofnet.c:363
+#: grub-core/net/drivers/ieee1275/ofnet.c:370
 msgid "free-mem failed"
 msgstr "ошибка в free-mem"
 
@@ -4086,17 +4168,17 @@ msgstr "Выйти из нормального режима."
 msgid "Press any key to continue..."
 msgstr "Нажмите любую клавишу для продолжения…"
 
-#: grub-core/normal/menu.c:814
+#: grub-core/normal/menu.c:815
 #, c-format
 msgid "Booting `%s'"
 msgstr "Загружается «%s»"
 
-#: grub-core/normal/menu.c:826
+#: grub-core/normal/menu.c:827
 #, c-format
 msgid "Falling back to `%s'"
 msgstr "Откат к резервному «%s»"
 
-#: grub-core/normal/menu.c:842
+#: grub-core/normal/menu.c:843
 msgid "Failed to boot both default and fallback entries.\n"
 msgstr "Не удалось загрузиться согласно пунктам по умолчанию и резервному.\n"
 
@@ -4262,7 +4344,7 @@ msgid "no compression is available for your platform"
 msgstr "для вашей платформы сжатие не поддерживается"
 
 #: grub-core/osdep/basic/no_platform.c:30
-#: grub-core/osdep/windows/platform.c:416
+#: grub-core/osdep/windows/platform.c:418
 msgid "no IEEE1275 routines are available for your platform"
 msgstr "для вашей платформы процедуры IEEE1275 не поддерживаются"
 
@@ -4271,7 +4353,7 @@ msgid "no EFI routines are available for your platform"
 msgstr "для вашей платформы процедуры EFI не поддерживаются"
 
 #: grub-core/osdep/basic/no_platform.c:45
-#: grub-core/osdep/windows/platform.c:423
+#: grub-core/osdep/windows/platform.c:425
 msgid "no SGI routines are available for your platform"
 msgstr "для вашей платформы процедуры SGI не поддерживаются"
 
@@ -4328,12 +4410,12 @@ msgstr "попытка прочитать базовый образ «%s» из 
 msgid "attempting to read the core image `%s' from GRUB again"
 msgstr "повторная попытка прочитать базовый образ «%s» из GRUB"
 
-#: grub-core/osdep/generic/blocklist.c:116
+#: grub-core/osdep/generic/blocklist.c:115
 #, c-format
 msgid "cannot read `%s' correctly"
 msgstr "не удалось прочитать «%s» правильно"
 
-#: grub-core/osdep/generic/blocklist.c:128
+#: grub-core/osdep/generic/blocklist.c:126
 msgid "failed to read the sectors of the core image"
 msgstr "не удалось прочитать секторы базового образа"
 
@@ -4398,7 +4480,7 @@ msgstr "размер блока не делится на 512"
 msgid "invalid zero blocksize"
 msgstr "неверный нулевой размер блока"
 
-#: grub-core/osdep/linux/blocklist.c:90 util/setup.c:669
+#: grub-core/osdep/linux/blocklist.c:90 util/setup.c:744
 msgid "can't retrieve blocklists"
 msgstr "не удалось получить список блоков"
 
@@ -4423,9 +4505,9 @@ msgid "ioctl GET_DISK_INFO error: %s"
 msgstr "ошибка ioctl GET_DISK_INFO: %s"
 
 #: grub-core/osdep/linux/getroot.c:608 grub-core/osdep/linux/getroot.c:678
-#: grub-core/osdep/linux/hostdisk.c:126 grub-core/osdep/unix/getroot.c:250
-#: grub-core/osdep/unix/getroot.c:631 grub-core/osdep/unix/platform.c:91
-#: grub-core/osdep/unix/platform.c:99
+#: grub-core/osdep/linux/hostdisk.c:126 grub-core/osdep/unix/getroot.c:253
+#: grub-core/osdep/unix/getroot.c:642 grub-core/osdep/unix/platform.c:92
+#: grub-core/osdep/unix/platform.c:100
 #, c-format
 msgid "Unable to open stream from %s: %s"
 msgstr "Не удалось открыть поток из %s: %s"
@@ -4435,24 +4517,24 @@ msgstr "Не удалось открыть поток из %s: %s"
 msgid "unknown kind of RAID device `%s'"
 msgstr "неизвестный тип RAID-устройства «%s»"
 
-#: grub-core/osdep/linux/ofpath.c:138
+#: grub-core/osdep/linux/ofpath.c:181
 #, c-format
 msgid "`obppath' not found in parent dirs of `%s', no IEEE1275 name discovery"
 msgstr "«obppath» не найден в родительских каталогах «%s», обнаружение имени по IEEE1275 отсутствует"
 
-#: grub-core/osdep/linux/ofpath.c:179 grub-core/osdep/unix/getroot.c:494
-#: grub-core/osdep/unix/getroot.c:518 grub-core/osdep/unix/relpath.c:49
-#: util/grub-install.c:972 util/grub-install.c:1305 util/grub-probe.c:267
+#: grub-core/osdep/linux/ofpath.c:222 grub-core/osdep/unix/getroot.c:505
+#: grub-core/osdep/unix/getroot.c:529 grub-core/osdep/unix/relpath.c:49
+#: util/grub-install.c:984 util/grub-install.c:1331 util/grub-probe.c:323
 #, c-format
 msgid "failed to get canonical path of `%s'"
 msgstr "не удалось получить канонический путь «%s»"
 
-#: grub-core/osdep/linux/ofpath.c:542
+#: grub-core/osdep/linux/ofpath.c:740
 #, c-format
 msgid "unknown device type %s"
 msgstr "неизвестный тип устройства %s"
 
-#: grub-core/osdep/linux/ofpath.c:560 util/ieee1275/grub-ofpathname.c:39
+#: grub-core/osdep/linux/ofpath.c:758 util/ieee1275/grub-ofpathname.c:39
 #, c-format
 msgid "Usage: %s DEVICE\n"
 msgstr "Использование: %s УСТРОЙСТВО\n"
@@ -4468,26 +4550,30 @@ msgstr "Не удалось выполнить fork: %s"
 msgid "Unable to create pipe: %s"
 msgstr "Не удалось создать канал: %s"
 
-#: grub-core/osdep/unix/getroot.c:415 grub-core/osdep/unix/getroot.c:469
-#: grub-core/osdep/unix/getroot.c:478
+#: grub-core/osdep/unix/getroot.c:370
+msgid "cannot save the original directory"
+msgstr "не удалось сохранить первоначальный каталог"
+
+#: grub-core/osdep/unix/getroot.c:423 grub-core/osdep/unix/getroot.c:480
+#: grub-core/osdep/unix/getroot.c:489
 msgid "cannot restore the original directory"
 msgstr "не удалось восстановить первоначальный каталог"
 
 #. TRANSLATORS: "stat" comes from the name of POSIX function.
-#: grub-core/osdep/unix/getroot.c:540 grub-core/osdep/unix/hostdisk.c:61
+#: grub-core/osdep/unix/getroot.c:551 grub-core/osdep/unix/hostdisk.c:61
 #: grub-core/osdep/unix/relpath.c:73 grub-core/osdep/unix/relpath.c:97
-#: util/getroot.c:160 util/getroot.c:162 util/grub-install.c:770
+#: util/getroot.c:160 util/getroot.c:162 util/grub-install.c:774
 #: util/grub-macbless.c:70
 #, c-format
 msgid "cannot stat `%s': %s"
 msgstr "невозможно выполнить stat «%s»: %s"
 
-#: grub-core/osdep/unix/hostdisk.c:283
+#: grub-core/osdep/unix/hostdisk.c:293
 #, c-format
 msgid "cannot make temporary file: %s"
 msgstr "не удалось создать временный файл: %s"
 
-#: grub-core/osdep/unix/hostdisk.c:301
+#: grub-core/osdep/unix/hostdisk.c:311
 #, c-format
 msgid "cannot make temporary directory: %s"
 msgstr "не удалось создать временный каталог: %s"
@@ -4503,12 +4589,12 @@ msgstr ""
 
 #. TRANSLATORS: This message is shown when required executable `%s'
 #. isn't found.
-#: grub-core/osdep/unix/platform.c:146 grub-core/osdep/unix/platform.c:183
+#: grub-core/osdep/unix/platform.c:149 grub-core/osdep/unix/platform.c:189
 #, c-format
 msgid "%s: not found"
 msgstr "%s: не найдено"
 
-#: grub-core/osdep/unix/platform.c:219
+#: grub-core/osdep/unix/platform.c:225
 #, c-format
 msgid ""
 "`nvsetenv' failed. \n"
@@ -4520,7 +4606,7 @@ msgstr ""
 "В приглашении IEEE1275 наберите:\n"
 "  %s\n"
 
-#: grub-core/osdep/unix/platform.c:234
+#: grub-core/osdep/unix/platform.c:240
 msgid "You will have to set `SystemPartition' and `OSLoader' manually."
 msgstr "Вам нужно установить «SystemPartition» и «OSLoader» вручную."
 
@@ -4536,7 +4622,7 @@ msgstr "в каноническом имени файла отсутствует
 msgid "cygwin_conv_path() failed"
 msgstr "cygwin_conv_path() завершилась с ошибкой"
 
-#: grub-core/osdep/windows/hostdisk.c:489 util/grub-install.c:566
+#: grub-core/osdep/windows/hostdisk.c:501 util/grub-install.c:570
 msgid "couldn't retrieve random data"
 msgstr "не удалось получить произвольные данные"
 
@@ -4633,7 +4719,7 @@ msgstr "Назначение типа раздела равным 0x%x\n"
 #. TRANSLATORS: 0 is a quantifier. "break" (similar to bash)
 #. can be used e.g. to break 3 loops at once.
 #. But asking it to break 0 loops makes no sense.
-#: grub-core/script/execute.c:142
+#: grub-core/script/execute.c:143
 msgid "can't break 0 loops"
 msgstr "невозможно разорвать 0 циклов"
 
@@ -4641,14 +4727,18 @@ msgstr "невозможно разорвать 0 циклов"
 #. inside a function. "return" can be used only
 #. in a function and this error occurs if it's used
 #. anywhere else.
-#: grub-core/script/execute.c:226
+#: grub-core/script/execute.c:227
 msgid "not in function body"
 msgstr "не в функции"
 
-#: grub-core/script/execute.c:370
+#: grub-core/script/execute.c:371
 #, c-format
 msgid "invalid variable name `%s'"
 msgstr "некорректное имя переменной «%s»"
+
+#: grub-core/script/execute.c:953
+msgid "cannot allocate command buffer"
+msgstr "невозможно выделить буфер под команды"
 
 #: grub-core/script/lexer.c:144 util/grub-fstest.c:330
 msgid "unexpected end of file"
@@ -4708,7 +4798,7 @@ msgstr "ЦВЕТ"
 msgid "Set background color for active terminal."
 msgstr "Назначить цвет фона активного терминала."
 
-#: grub-core/term/i386/coreboot/cbmemc.c:119
+#: grub-core/term/i386/coreboot/cbmemc.c:139
 msgid "Show CBMEM console content."
 msgstr "Показать содержимое консоли CBMEM."
 
@@ -4860,7 +4950,7 @@ msgstr "не найден подходящий видео-режим"
 msgid "access denied"
 msgstr "доступ запрещён"
 
-#: include/grub/util/install.h:30 include/grub/util/install.h:33
+#: include/grub/util/install.h:30 include/grub/util/install.h:35
 msgid "MODULES"
 msgstr "МОДУЛИ"
 
@@ -4868,66 +4958,76 @@ msgstr "МОДУЛИ"
 msgid "pre-load specified modules MODULES"
 msgstr "заранее загрузить указанные МОДУЛИ"
 
-#: include/grub/util/install.h:34
+#: include/grub/util/install.h:33
+msgid "embed a specific DTB"
+msgstr "встроить специальное DTB"
+
+#: include/grub/util/install.h:36
 msgid "install only MODULES and their dependencies [default=all]"
 msgstr "установить только МОДУЛИ и их зависимости [по умолчанию all]"
 
-#: include/grub/util/install.h:35
+#: include/grub/util/install.h:37
 msgid "THEMES"
 msgstr "ТЕМЫ"
 
-#: include/grub/util/install.h:36
+#: include/grub/util/install.h:38
 #, c-format
 msgid "install THEMES [default=%s]"
 msgstr "установить ТЕМЫ [по умолчанию %s]"
 
-#: include/grub/util/install.h:37
+#: include/grub/util/install.h:39
 msgid "FONTS"
 msgstr "ШРИФТЫ"
 
-#: include/grub/util/install.h:38
+#: include/grub/util/install.h:40
 #, c-format
 msgid "install FONTS [default=%s]"
 msgstr "установить ШРИФТЫ [по умолчанию %s]"
 
-#: include/grub/util/install.h:39
+#: include/grub/util/install.h:41
 msgid "LOCALES"
 msgstr "ЛОКАЛИ"
 
-#: include/grub/util/install.h:40
+#: include/grub/util/install.h:42
 msgid "install only LOCALES [default=all]"
 msgstr "установить только ЛОКАЛИ [по умолчанию all]"
 
-#: include/grub/util/install.h:43
+#: include/grub/util/install.h:45
 msgid "compress GRUB files [optional]"
 msgstr "сжимать файлы GRUB [необязательно]"
 
-#: include/grub/util/install.h:46 util/grub-mkimage.c:82
+#: include/grub/util/install.h:48 util/grub-mkimage.c:83
 msgid "choose the compression to use for core image"
 msgstr "выбрать алгоритм сжатия, применяемый для базового образа"
 
 #. TRANSLATORS: platform here isn't identifier. It can be translated.
-#: include/grub/util/install.h:49 include/grub/util/install.h:52
+#: include/grub/util/install.h:51 include/grub/util/install.h:54
 #: util/grub-mkimage.c:66
 #, c-format
 msgid "use images and modules under DIR [default=%s/<platform>]"
 msgstr "использовать образы и модули из КАТАЛОГА [по умолчанию %s/<платформа>]"
 
-#: include/grub/util/install.h:55
+#: include/grub/util/install.h:57
 #, c-format
 msgid "use translations under DIR [default=%s]"
 msgstr "использовать переводы из КАТАЛОГА [по умолчанию %s]"
 
-#: include/grub/util/install.h:58
+#: include/grub/util/install.h:60
 #, c-format
 msgid "use themes under DIR [default=%s]"
 msgstr "использовать темы из КАТАЛОГА [по умолчанию %s]"
 
-#: include/grub/util/install.h:63 util/grub-mkimage.c:77
+#: include/grub/util/install.h:65 util/grub-mkimage.c:78
 msgid "embed FILE as public key for signature checking"
 msgstr "встраивать ФАЙЛ как открытый ключ для проверки подписи"
 
-#: util/editenv.c:63
+#: util/editenv.c:59 util/grub-editenv.c:201 util/grub-install-common.c:535
+#: util/grub-mkimage.c:315 util/setup.c:791
+#, c-format
+msgid "cannot sync `%s': %s"
+msgstr "невозможно выполнить sync «%s»: %s"
+
+#: util/editenv.c:64
 #, c-format
 msgid "cannot rename the file %s to %s"
 msgstr "не удалось переименовать файл %s в %s"
@@ -5000,12 +5100,12 @@ msgstr ""
 msgid "invalid environment block"
 msgstr "неправильный блок окружения"
 
-#: util/grub-editenv.c:216
+#: util/grub-editenv.c:217
 #, c-format
 msgid "invalid parameter %s"
 msgstr "некорректный параметр %s"
 
-#: util/grub-editenv.c:221
+#: util/grub-editenv.c:222
 msgid "environment block too small"
 msgstr "блок окружения слишком мал"
 
@@ -5191,7 +5291,7 @@ msgstr "Неверная команда %s.\n"
 msgid "IMAGE_PATH COMMANDS"
 msgstr "ПУТЬ_К_ОБРАЗУ КОМАНДЫ"
 
-#: util/grub-fstest.c:725 util/grub-mount.c:552
+#: util/grub-fstest.c:725 util/grub-mount.c:553
 msgid "Debug tool for filesystem driver."
 msgstr "Инструмент отладки драйвера файловой системы."
 
@@ -5220,62 +5320,62 @@ msgstr "Объединить 32-битный и 64-битный двоичный
 msgid "Missing input file\n"
 msgstr "Отсутствует входной файл\n"
 
-#: util/grub-install-common.c:121 util/grub-install-common.c:145
+#: util/grub-install-common.c:127 util/grub-install-common.c:151
 #, c-format
 msgid "cannot copy `%s' to `%s': %s"
 msgstr "не удалось скопировать «%s» в «%s»: %s"
 
-#: util/grub-install-common.c:141
+#: util/grub-install-common.c:147
 #, c-format
 msgid "can't compress `%s' to `%s'"
 msgstr "не удалось сжать «%s» в «%s»"
 
-#: util/grub-install-common.c:190 util/grub-install-common.c:539
-#: util/grub-install-common.c:566 util/grub-install-common.c:607
+#: util/grub-install-common.c:196 util/grub-install-common.c:552
+#: util/grub-install-common.c:579 util/grub-install-common.c:621
 #, c-format
 msgid "cannot open directory `%s': %s"
 msgstr "не удалось открыть каталог «%s»: %s"
 
-#: util/grub-install-common.c:206
+#: util/grub-install-common.c:212
 #, c-format
 msgid "cannot delete `%s': %s"
 msgstr "не удалось удалить «%s»: %s"
 
-#: util/grub-install-common.c:318 util/grub-mkimage.c:200
+#: util/grub-install-common.c:324 util/grub-mkimage.c:209
 msgid "grub-mkimage is compiled without XZ support"
 msgstr "grub-mkimage собран без поддержки XZ"
 
-#: util/grub-install-common.c:326 util/grub-mkimage.c:208
+#: util/grub-install-common.c:332 util/grub-mkimage.c:217
 #, c-format
 msgid "Unknown compression format %s"
 msgstr "Неизвестный формат сжатия %s"
 
-#: util/grub-install-common.c:389
+#: util/grub-install-common.c:400
 #, c-format
 msgid "Unrecognized compression `%s'"
 msgstr "Тип сжатия «%s» не распознано"
 
-#: util/grub-install-common.c:497
+#: util/grub-install-common.c:509
 #, c-format
 msgid "unknown target format %s"
 msgstr "неизвестный целевой формат %s"
 
-#: util/grub-install-common.c:831
+#: util/grub-install-common.c:700
 #, c-format
 msgid "cannot find locale `%s'"
 msgstr "не удалось найти локаль «%s»"
 
-#: util/grub-install-common.c:914
+#: util/grub-install-common.c:939
 #, c-format
 msgid "%s doesn't exist. Please specify --target or --directory"
 msgstr "%s не существует. Укажите --target или --directory"
 
-#: util/grub-install-common.c:923 util/grub-install-common.c:926
+#: util/grub-install-common.c:948 util/grub-install-common.c:951
 #, c-format
 msgid "invalid modinfo file `%s'"
 msgstr "некорректный файл modinfo «%s»"
 
-#: util/grub-install-common.c:941
+#: util/grub-install-common.c:966
 #, c-format
 msgid "Unknown platform `%s-%s'"
 msgstr "Неизвестная платформа «%s-%s»"
@@ -5289,7 +5389,7 @@ msgstr "Более одного устройства для установки?"
 msgid "install GRUB images under the directory DIR/%s instead of the %s directory"
 msgstr "устанавливать образы GRUB в каталог КАТ/%s, а не в каталог %s"
 
-#: util/grub-install.c:256 util/grub-probe.c:686
+#: util/grub-install.c:256 util/grub-probe.c:734
 msgid "TARGET"
 msgstr "ЦЕЛЬ"
 
@@ -5393,96 +5493,101 @@ msgstr ""
 "устройства. %s копирует образы GRUB на %s.\n"
 "На некоторых платформах он также может установить GRUB в загрузочный сектор."
 
-#: util/grub-install.c:668
+#: util/grub-install.c:672
 #, c-format
 msgid "the drive %s is defined multiple times in the device map %s"
 msgstr "привод %s объявлен несколько раз в карте устройств %s"
 
-#: util/grub-install.c:874
+#: util/grub-install.c:878
 msgid "Unable to determine your platform. Use --target."
 msgstr "Не удалось определить вашу платформу. Используйте --target."
 
-#: util/grub-install.c:887
+#: util/grub-install.c:891
 #, c-format
 msgid "Installing for %s platform.\n"
 msgstr "Выполняется установка для платформы %s.\n"
 
-#: util/grub-install.c:931
+#: util/grub-install.c:939
 msgid "install device isn't specified"
 msgstr "не указано устройство, на которое нужно выполнить установку"
 
-#: util/grub-install.c:1043
+#: util/grub-install.c:1057
 msgid "cannot find EFI directory"
 msgstr "не удалось найти каталог EFI"
 
-#: util/grub-install.c:1046 util/grub-install.c:1183 util/grub-install.c:1228
-#: util/grub-macbless.c:76 util/grub-probe.c:273 util/setup.c:316
+#: util/grub-install.c:1060 util/grub-install.c:1209 util/grub-install.c:1254
+#: util/grub-macbless.c:76 util/grub-probe.c:329 util/setup.c:316
 #, c-format
 msgid "cannot find a device for %s (is /dev mounted?)"
 msgstr "не удалось найти устройство для %s (/dev смонтирован?)"
 
-#: util/grub-install.c:1055 util/grub-install.c:1191 util/grub-install.c:1244
-#: util/grub-install.c:1339 util/grub-macbless.c:80 util/grub-probe.c:316
+#: util/grub-install.c:1069 util/grub-install.c:1217 util/grub-install.c:1270
+#: util/grub-install.c:1365 util/grub-macbless.c:80 util/grub-probe.c:372
 #, c-format
 msgid "cannot find a GRUB drive for %s.  Check your device.map"
 msgstr "не удалось найти привод GRUB для %s. Проверьте device.map"
 
-#: util/grub-install.c:1073
+#: util/grub-install.c:1087
 #, c-format
 msgid "%s doesn't look like an EFI partition"
 msgstr "%s не похоже на раздел EFI"
 
-#: util/grub-install.c:1109 util/grub-install.c:1579
+#: util/grub-install.c:1129 util/grub-install.c:1614
 msgid "You've found a bug"
 msgstr "Вы нашли ошибку"
 
-#: util/grub-install.c:1205
+#: util/grub-install.c:1231
 #, c-format
 msgid "filesystem on %s is neither HFS nor HFS+"
 msgstr "файловая система на %s не является HFS или HFS+"
 
-#: util/grub-install.c:1273
+#: util/grub-install.c:1299
 #, c-format
 msgid "attempt to install to encrypted disk without cryptodisk enabled. Set `%s' in file `%s'"
 msgstr "попытка установки на шифрованный диск без включённого cryptodisk. Задайте «%s» в файле «%s»"
 
-#: util/grub-install.c:1384 util/grub-install.c:1733 util/grub-install.c:1833
+#: util/grub-install.c:1410 util/grub-install.c:1772 util/grub-install.c:1872
 #, c-format
 msgid "Can't create file: %s"
 msgstr "Не удалось создать файл: %s"
 
-#: util/grub-install.c:1461
+#: util/grub-install.c:1491
 msgid "no hints available for your platform. Expect reduced performance"
 msgstr "для вашей платформы нет рекомендаций. Ожидается снижение производительности"
 
 #. TRANSLATORS: This is a prefix in the log to indicate that usually
 #. a command would be executed but due to an option was skipped.
-#: util/grub-install.c:1663
+#: util/grub-install.c:1702
 msgid "NOT RUNNING: "
 msgstr "НЕ ЗАПУЩЕНО: "
 
-#: util/grub-install.c:1767
+#: util/grub-install.c:1806
 msgid "the chosen partition is not a PReP partition"
 msgstr "выбранный раздел не является разделом PReP"
 
-#: util/grub-install.c:1772
+#: util/grub-install.c:1811
 msgid "failed to copy Grub to the PReP partition"
 msgstr "не удалось скопировать Grub на раздел PReP"
 
-#: util/grub-install.c:1777
+#: util/grub-install.c:1816
 #, c-format
 msgid "the PReP partition is not empty. If you are sure you want to use it, run dd to clear it: `%s'"
 msgstr "раздел PReP не пуст. Если вы уверены, что хотите использовать его, запустите dd для его очистки: «%s»"
 
-#: util/grub-install.c:1869
+#: util/grub-install.c:1888 util/grub-install.c:1932
+#, c-format
+msgid "efibootmgr failed to register the boot entry: %s"
+msgstr "efibootmgr не удалось зарегистрировать загрузочную запись: %s"
+
+#: util/grub-install.c:1916
 msgid "EFI bootloader id isn't specified."
 msgstr "Не указан загрузчик EFI."
 
-#: util/grub-install.c:1898
+#: util/grub-install.c:1950
 msgid "WARNING: no platform-specific install was performed"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: никаких специальных установок для платформы не произведено"
 
-#: util/grub-install.c:1905
+#: util/grub-install.c:1957
 msgid "Installation finished. No error reported."
 msgstr "Установка завершена. Ошибок нет."
 
@@ -5494,7 +5599,7 @@ msgstr "загрузка для mac на основе x86"
 msgid "bless for ppc-based macs"
 msgstr "загрузка для mac на основе ppc"
 
-#: util/grub-macbless.c:136 util/grub-probe.c:775
+#: util/grub-macbless.c:136 util/grub-probe.c:823
 msgid "No path or device is specified.\n"
 msgstr "Не указан путь или устройство.\n"
 
@@ -5567,7 +5672,6 @@ msgid "WARNING: unsupported font feature parameters: %x\n"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: неподдерживаемые параметры свойств шрифта: %x\n"
 
 #: util/grub-mkfont.c:936 util/grub-mkrescue.c:98 util/grub-mkstandalone.c:48
-#: util/grub-kbdcomp.in:29
 msgid "save output in FILE [required]"
 msgstr "сохранить вывод в ФАЙЛ [требуется]"
 
@@ -5642,8 +5746,8 @@ msgstr "[ПАРАМЕТРЫ] ФАЙЛЫ_ШРИФТА"
 msgid "Convert common font file formats into PF2"
 msgstr "Преобразует файлы шрифтов распространённых форматов в PF2"
 
-#: util/grub-mkfont.c:1182 util/grub-mkrescue.c:479
-#: util/grub-mkstandalone.c:306 util/grub-kbdcomp.in:70
+#: util/grub-mkfont.c:1182 util/grub-mkrescue.c:483
+#: util/grub-mkstandalone.c:306
 msgid "output file must be specified"
 msgstr "требуется указать выходной файл"
 
@@ -5676,53 +5780,62 @@ msgstr ""
 "Означает «-p (memdisk)/boot/grub» и заменяет любой префикс, указанный ранее,\n"
 "но префикс всё ещё можно изменить в последующих параметрах"
 
-#: util/grub-mkimage.c:75
+#: util/grub-mkimage.c:74
+msgid "embed FILE as a device tree (DTB)\n"
+msgstr "встраивать ФАЙЛ как дерево устройств (DTB)\n"
+
+#: util/grub-mkimage.c:76
 msgid "embed FILE as an early config"
 msgstr "встраивать ФАЙЛ как файл ранней настройки"
 
 #. TRANSLATORS: NOTE is a name of segment.
-#: util/grub-mkimage.c:79
+#: util/grub-mkimage.c:80
 msgid "add NOTE segment for CHRP IEEE1275"
 msgstr "добавить сегмент NOTE в CHRP IEEE1275"
 
-#: util/grub-mkimage.c:80
+#: util/grub-mkimage.c:81
 msgid "output a generated image to FILE [default=stdout]"
 msgstr "записать сгенерированный образ в ФАЙЛ [по умолчанию: на стандартный вывод]"
 
-#: util/grub-mkimage.c:81
+#: util/grub-mkimage.c:82
 msgid "FORMAT"
 msgstr "ФОРМАТ"
 
-#: util/grub-mkimage.c:99 util/grub-mkstandalone.c:62
+#: util/grub-mkimage.c:100 util/grub-mkstandalone.c:62
 msgid "generate an image in FORMAT"
 msgstr "генерировать образ в ФОРМАТЕ"
 
-#: util/grub-mkimage.c:100 util/grub-mkstandalone.c:63
+#: util/grub-mkimage.c:101 util/grub-mkstandalone.c:63
 msgid "available formats:"
 msgstr "Доступные форматы:"
 
-#: util/grub-mkimage.c:150 util/grub-mkstandalone.c:96
+#: util/grub-mkimage.c:152 util/grub-mkstandalone.c:96
 #, c-format
 msgid "unknown target format %s\n"
 msgstr "неизвестный целевой формат %s\n"
 
-#: util/grub-mkimage.c:233
+#: util/grub-mkimage.c:242
 msgid "[OPTION]... [MODULES]"
 msgstr "[ПАРАМЕТР]… [МОДУЛИ]"
 
-#: util/grub-mkimage.c:234
+#: util/grub-mkimage.c:243
 msgid "Make a bootable image of GRUB."
 msgstr "Создаёт загрузочный образ GRUB."
 
-#: util/grub-mkimage.c:264 util/grub-mkstandalone.c:309
+#: util/grub-mkimage.c:273 util/grub-mkstandalone.c:309
 msgid "Target format not specified (use the -O option)."
 msgstr "Целевой формат не указан (используйте параметр -O)."
 
-#: util/grub-mkimage.c:273
+#: util/grub-mkimage.c:282
 msgid "Prefix not specified (use the -p option)."
 msgstr "Префикс не указан (используйте параметр -p)."
 
-#: util/grub-mkimagexx.c:1814
+#: util/grub-mkimage.c:318 util/setup.c:793
+#, c-format
+msgid "cannot close `%s': %s"
+msgstr "не удалось закрыть «%s»: %s"
+
+#: util/grub-mkimagexx.c:2191
 #, c-format
 msgid "`%s' is miscompiled: its start address is 0x%llx instead of 0x%llx: ld.gold bug?"
 msgstr "некорректная компиляция «%s»: начальный адрес равен 0x%llx вместо 0x%llx: ошибка в ld.gold?"
@@ -5766,13 +5879,13 @@ msgstr "относительный подкаталог на сетевом се
 msgid "Prepares GRUB network boot images at net_directory/subdir assuming net_directory being TFTP root."
 msgstr "Подготавливает образы для сетевой загрузки GRUB в net_directory/subdir; предполагается, что net_directory является корнем TFTP."
 
-#: util/grub-mknetdir.c:144
+#: util/grub-mknetdir.c:146
 #, c-format
 msgid "unsupported platform %s"
 msgstr "неподдерживаемая платформа %s"
 
 #. TRANSLATORS: First %s is replaced by platform name. Second one by filename.
-#: util/grub-mknetdir.c:163
+#: util/grub-mknetdir.c:165
 #, c-format
 msgid "Netboot directory for %s created. Configure your DHCP server to point to %s\n"
 msgstr "Создан каталог netboot для %s. Настройте сервер DHCP так, чтобы он указывал на %s\n"
@@ -5874,16 +5987,20 @@ msgstr "Отправляйте запросы поддержки xorriso по а
 msgid "[OPTION] SOURCE..."
 msgstr "[ПАРАМЕТР] ИСХОДНЫЕ…"
 
-#: util/grub-mkrescue.c:257 util/grub-mkrescue.c:300 util/grub-mkrescue.c:578
+#: util/grub-mkrescue.c:257 util/grub-mkrescue.c:300 util/grub-mkrescue.c:588
 #, c-format
 msgid "enabling %s support ..."
 msgstr "включение поддержки %s …"
 
-#: util/grub-mkrescue.c:613
+#: util/grub-mkrescue.c:486
+msgid "xorriso not found"
+msgstr "xorriso не найдена"
+
+#: util/grub-mkrescue.c:623
 msgid "Your xorriso doesn't support `--grub2-boot-info'. Some features are disabled. Please use xorriso 1.2.9 or later."
 msgstr "Имеющийся xorriso не поддерживает  «--grub2-boot-info». Некоторые возможности отключены. Используйте xorriso 1.2.9 или новее."
 
-#: util/grub-mkrescue.c:640
+#: util/grub-mkrescue.c:650
 msgid "Your xorriso doesn't support `--grub2-boot-info'. Your core image is too big. Boot as disk is disabled. Please use xorriso 1.2.9 or later."
 msgstr "Имеющийся xorriso не поддерживает  «--grub2-boot-info». Базовый образ слишком большой. Загрузка с диска отключена. Используйте xorriso 1.2.9 или новее."
 
@@ -5895,40 +6012,40 @@ msgstr "Сгенерировать автономный образ (содерж
 msgid "Graft point syntax (E.g. /boot/grub/grub.cfg=./grub.cfg) is accepted"
 msgstr "Принимается синтаксис с начальной точкой (например, /boot/grub/grub.cfg=./grub.cfg)"
 
-#: util/grub-mount.c:551
+#: util/grub-mount.c:552
 msgid "IMAGE1 [IMAGE2 ...] MOUNTPOINT"
 msgstr "ОБРАЗ1 [ОБРАЗ2 …] ТОЧКА_МОНТИРОВАНИЯ"
 
-#: util/grub-mount.c:574
+#: util/grub-mount.c:575
 msgid "need an image and mountpoint"
 msgstr "требуется образ и точка монтирования"
 
-#: util/grub-probe.c:683
+#: util/grub-probe.c:731
 msgid "given argument is a system device, not a path"
 msgstr "указанный аргумент является системным устройством, а не путём"
 
-#: util/grub-probe.c:688
+#: util/grub-probe.c:736
 msgid "separate items in output using ASCII NUL characters"
 msgstr "разделение элементов в выводе символами ASCII NUL"
 
-#: util/grub-probe.c:706
+#: util/grub-probe.c:754
 #, c-format
 msgid "[default=%s]"
 msgstr "[по умолчанию %s]"
 
-#: util/grub-probe.c:708
+#: util/grub-probe.c:756
 msgid "print TARGET"
 msgstr "печатать ЦЕЛЬ"
 
-#: util/grub-probe.c:709
+#: util/grub-probe.c:757
 msgid "available targets:"
 msgstr "доступные цели:"
 
-#: util/grub-probe.c:791
+#: util/grub-probe.c:839
 msgid "[OPTION]... [PATH|DEVICE]"
 msgstr "[ПАРАМЕТР]… [ПУТЬ|УСТРОЙСТВО]"
 
-#: util/grub-probe.c:792
+#: util/grub-probe.c:840
 msgid "Probe device information for a given path (or device, if the -d option is given)."
 msgstr "Собирает информацию об устройстве для заданного пути (или устройства, если указан параметр -d)."
 
@@ -6034,39 +6151,39 @@ msgstr "записать вывод в ФАЙЛ [по умолчанию stdout]
 msgid "Transform syslinux config into GRUB one."
 msgstr "Преобразовать настройки syslinux в GRUB."
 
-#: util/mkimage.c:604 util/mkimage.c:633 util/mkimage.c:650
+#: util/mkimage.c:688 util/mkimage.c:717 util/mkimage.c:734
 msgid "cannot compress the kernel image"
 msgstr "не удалось сжать образ ядра"
 
-#: util/mkimage.c:682 util/mkimage.c:974
+#: util/mkimage.c:766 util/mkimage.c:1077
 #, c-format
 msgid "unknown compression %d"
 msgstr "неизвестный тип сжатия %d"
 
-#: util/mkimage.c:985
+#: util/mkimage.c:1088
 msgid "Decompressor is too big"
 msgstr "Декомпрессор слишком большой"
 
-#: util/mkimage.c:1030
+#: util/mkimage.c:1133
 #, c-format
 msgid "core image is too big (0x%x > 0x%x)"
 msgstr "базовый образ слишком большой (0x%x > 0x%x)"
 
-#: util/mkimage.c:1037
+#: util/mkimage.c:1140
 #, c-format
 msgid "kernel image is too big (0x%x > 0x%x)"
 msgstr "образ ядра слишком большой (0x%x > 0x%x)"
 
-#: util/mkimage.c:1116 util/mkimage.c:1397
+#: util/mkimage.c:1220 util/mkimage.c:1501
 #, c-format
 msgid "diskboot.img size must be %u bytes"
 msgstr "размер diskboot.img должен быть %u байт"
 
-#: util/mkimage.c:1467
+#: util/mkimage.c:1571
 msgid "fwstart.img doesn't match the known good version. proceed at your own risk"
 msgstr "fwstart.img не подходит ни под одну проверенную версию. Продолжаем на ваш страх и риск"
 
-#: util/mkimage.c:1471 util/mkimage.c:1497
+#: util/mkimage.c:1575 util/mkimage.c:1601
 msgid "firmware image is too big"
 msgstr "размер образа микропрограммы слишком большой"
 
@@ -6075,435 +6192,362 @@ msgstr "размер образа микропрограммы слишком б
 msgid "invalid line format: %s"
 msgstr "неверный формат строки: %s"
 
-#: util/setup.c:160
+#: util/setup.c:167
 msgid "the first sector of the core file is not sector-aligned"
 msgstr "первый сектор базового файла не выровнен посекторно"
 
-#: util/setup.c:170
+#: util/setup.c:177
 msgid "non-sector-aligned data is found in the core file"
 msgstr "в базовом файле найдены не выровненные посекторно данные"
 
-#: util/setup.c:192
+#: util/setup.c:199
 msgid "the sectors of the core file are too fragmented"
 msgstr "секторы базового файла слишком фрагментированы"
 
-#: util/setup.c:277
+#: util/setup.c:280
 #, c-format
 msgid "the size of `%s' is not %u"
 msgstr "размер «%s» не равен %u"
 
-#: util/setup.c:289
+#: util/setup.c:290
 #, c-format
 msgid "the size of `%s' is too small"
 msgstr "размер «%s» слишком мал"
 
-#: util/setup.c:425
+#: util/setup.c:428
 msgid "Attempting to install GRUB to a disk with multiple partition labels or both partition label and filesystem.  This is not supported yet."
 msgstr "Попытка установить GRUB на диск с несколькими разметками разделов или с разметкой разделов и файловой системой. Лучше этого НЕ ДЕЛАТЬ."
 
-#: util/setup.c:438
+#: util/setup.c:441
 #, c-format
 msgid "unable to identify a filesystem in %s; safety check can't be performed"
 msgstr "не удалось определить файловую систему в %s; невозможно выполнить безопасную проверку"
 
 #. TRANSLATORS: Filesystem may reserve the space just GRUB isn't sure about it.
-#: util/setup.c:442
+#: util/setup.c:445
 #, c-format
 msgid "%s appears to contain a %s filesystem which isn't known to reserve space for DOS-style boot.  Installing GRUB there could result in FILESYSTEM DESTRUCTION if valuable data is overwritten by grub-setup (--skip-fs-probe disables this check, use at your own risk)"
 msgstr "Кажется, что %s содержит файловую систему %s, на которой неизвестно о наличии места для загрузчика в стиле DOS. Установка GRUB в этом случае может привести к ПОВРЕЖДЕНИЮ ФАЙЛОВОЙ СИСТЕМЫ, если важные данные будут перезаписаны grub-setup (параметр --skip-fs-probe выключает эту проверку, но вас предупредили)"
 
 #. TRANSLATORS: Partition map may reserve the space just GRUB isn't sure about it.
-#: util/setup.c:455
+#: util/setup.c:458
 #, c-format
 msgid "%s appears to contain a %s partition map which isn't known to reserve space for DOS-style boot.  Installing GRUB there could result in FILESYSTEM DESTRUCTION if valuable data is overwritten by grub-setup (--skip-fs-probe disables this check, use at your own risk)"
 msgstr "Кажется, что %s содержит карту разделов %s, на которой неизвестно о наличии места для загрузчика в стиле DOS. Установка GRUB в этом случае может привести к ПОВРЕЖДЕНИЮ ФАЙЛОВОЙ СИСТЕМЫ, если важные данные будут перезаписаны grub-setup (параметр --skip-fs-probe выключает эту проверку, но вас предупредили)"
 
-#: util/setup.c:462
+#: util/setup.c:465
 #, c-format
 msgid "%s appears to contain a %s partition map and LDM which isn't known to be a safe combination.  Installing GRUB there could result in FILESYSTEM DESTRUCTION if valuable data is overwritten by grub-setup (--skip-fs-probe disables this check, use at your own risk)"
 msgstr "Кажется, что %s содержит карту разделов %s и LDM, что не является безопасной комбинацией. Установка GRUB в этом случае может привести к ПОВРЕЖДЕНИЮ ФАЙЛОВОЙ СИСТЕМЫ, если важные данные будут перезаписаны grub-setup (параметр --skip-fs-probe выключает эту проверку, но вас предупредили)"
 
-#: util/setup.c:475
+#: util/setup.c:478
 msgid "Attempting to install GRUB to a partitionless disk or to a partition.  This is a BAD idea."
 msgstr "Попытка установить GRUB на диск без разделов или на раздел. Лучше этого НЕ ДЕЛАТЬ."
 
-#: util/setup.c:480
+#: util/setup.c:483
 msgid "Attempting to install GRUB to a disk with multiple partition labels.  This is not supported yet."
 msgstr "Попытка установить GRUB на диск с несколькими разметками разделов. Это пока не поддерживается."
 
-#: util/setup.c:486
+#: util/setup.c:489
 #, c-format
 msgid "Partition style `%s' doesn't support embedding"
 msgstr "Стиль раздела «%s» не поддерживает встраивание"
 
-#: util/setup.c:493
+#: util/setup.c:496
 #, c-format
 msgid "File system `%s' doesn't support embedding"
 msgstr "Файловая система «%s» не поддерживает встраивание"
 
-#: util/setup.c:522
+#: util/setup.c:537
 msgid "Your embedding area is unusually small.  core.img won't fit in it."
 msgstr "Встраиваемая область необычно маленького размера. core.img не влезет в неё."
 
-#: util/setup.c:544 util/setup.c:660 util/setup.c:764
+#: util/setup.c:559 util/setup.c:725 util/setup.c:844
 msgid "no terminator in the core image"
 msgstr "в базовом образе нет метки окончания"
 
-#: util/setup.c:577
+#: util/setup.c:622
 msgid "core.img version mismatch"
 msgstr "Несоответствие версии core.img"
 
-#: util/setup.c:610
+#: util/setup.c:675
 msgid "embedding is not possible, but this is required for RAID and LVM install"
 msgstr "встраивание невозможно, но оно необходимо при установке на RAID и LVM"
 
-#: util/setup.c:617
+#: util/setup.c:682
 #, c-format
 msgid "can't determine filesystem on %s"
 msgstr "невозможно определить тип файловой системы на %s"
 
-#: util/setup.c:620
+#: util/setup.c:685
 #, c-format
 msgid "filesystem `%s' doesn't support blocklists"
 msgstr "файловая система «%s» не поддерживает списки блоков"
 
 #. TRANSLATORS: cross-disk refers to /boot being on one disk
 #. but MBR on another.
-#: util/setup.c:629
+#: util/setup.c:694
 msgid "embedding is not possible, but this is required for cross-disk install"
 msgstr "встраивание невозможно, но оно необходимо для междисковой установки"
 
-#: util/setup.c:635
+#: util/setup.c:700
 msgid "Embedding is not possible.  GRUB can only be installed in this setup by using blocklists.  However, blocklists are UNRELIABLE and their use is discouraged."
 msgstr "Встраивание невозможно. При имеющихся параметрах GRUB можно установить только с помощью списка блоков (blocklists). Однако, список блоков является НЕНАДЁЖНЫМ механизмом и его лучше не использовать."
 
 #. TRANSLATORS: Here GRUB refuses to continue with blocklist install.
-#: util/setup.c:640
+#: util/setup.c:705
 msgid "will not proceed with blocklists"
 msgstr "не будет продолжена с использованием blocklists"
 
-#: util/setup.c:737 util/setup.c:757
+#: util/setup.c:817 util/setup.c:837
 msgid "blocklists are invalid"
 msgstr "некорректный список блоков"
 
-#: util/setup.c:767
+#: util/setup.c:847
 msgid "blocklists are incomplete"
 msgstr "незавершённый список блоков"
 
-#: util/grub-kbdcomp.in:24
-msgid "Usage: %s -o OUTPUT CKBMAP_ARGUMENTS...\\n"
-msgstr "Использование: %s -o ВЫВОД АРГУМЕНТЫ_CKBMAP…\\n"
-
-#: util/grub-kbdcomp.in:25
-msgid "Make GRUB keyboard layout file."
-msgstr "Создаёт файл раскладки клавиатуры GRUB."
-
-#: util/grub-kbdcomp.in:27 util/grub-mkconfig.in:61 util/grub-reboot.in:49
-#: util/grub-set-default.in:51
-msgid "print this message and exit"
-msgstr "показать эту справку и закончить работу"
-
-#: util/grub-kbdcomp.in:28 util/grub-mkconfig.in:62 util/grub-reboot.in:50
-#: util/grub-set-default.in:52
-msgid "print the version information and exit"
-msgstr "показать информацию о версии и завершить работу"
-
-#: util/grub-kbdcomp.in:31
-msgid "%s generates a keyboard layout for GRUB using ckbcomp\\n"
-msgstr "%s генерирует раскладку клавиатуры GRUB с помощью ckbcomp\\n"
-
-#: util/grub-kbdcomp.in:33 util/grub-mkconfig.in:64 util/grub-reboot.in:60
-#: util/grub-set-default.in:58
-msgid "Report bugs to <bug-grub@gnu.org>."
-msgstr "Сообщения об ошибках отправляйте на <bug-grub@gnu.org>."
-
-#: util/grub-kbdcomp.in:41 util/grub-mkconfig.in:72 util/grub-reboot.in:68
-#: util/grub-set-default.in:66
-msgid "%s: option requires an argument -- `%s'\\n"
-msgstr "%s: параметр должен использоваться с аргументом — «%s»\\n"
-
-#: util/grub-mkconfig.in:57
-msgid "Usage: %s [OPTION]\\n"
-msgstr "Использование: %s [ПАРАМЕТР]\\n"
-
-#: util/grub-mkconfig.in:58
-msgid "Generate a grub config file"
-msgstr "Генерирует файл настройки grub"
-
-#: util/grub-mkconfig.in:60
-msgid "output generated config to FILE [default=stdout]"
-msgstr "вывести сгенерированные настройки в ФАЙЛ [по умолчанию stdout]"
-
-#: util/grub-mkconfig.in:97 util/grub-reboot.in:100
-#: util/grub-set-default.in:98
-msgid "Unrecognized option `%s'\\n"
-msgstr "Неизвестный параметр «%s»\\n"
-
-#: util/grub-mkconfig.in:121
-msgid "%s: You must run this as root\\n"
-msgstr "%s: Вы должны запускать программу имея права суперпользователя\\n"
-
-#: util/grub-mkconfig.in:130
-msgid "%s: Not found.\\n"
-msgstr "%s: не найдено.\\n"
-
-#: util/grub-mkconfig.in:238
-msgid "Generating grub configuration file ..."
-msgstr "Генерируется файл настройки grub …"
-
-#. TRANSLATORS: %s is replaced by filename
-#: util/grub-mkconfig.in:271
-msgid ""
-"Syntax errors are detected in generated GRUB config file.\n"
-"Ensure that there are no errors in /etc/default/grub\n"
-"and /etc/grub.d/* files or please file a bug report with\n"
-"%s file attached."
-msgstr ""
-"В сгенерированном файле настроек GRUB обнаружены синтаксические ошибки.\n"
-"Убедитесь, что в файлах /etc/default/grub\n"
-"и /etc/grub.d/* ошибки отсутствуют или пошлите сообщение об ошибке\n"
-"в прикреплённым файлом %s."
-
-#: util/grub-mkconfig.in:283
-msgid "done"
-msgstr "завершено"
-
-#: util/grub-mkconfig_lib.in:47
-msgid "Warning:"
-msgstr "Предупреждение:"
-
-#: util/grub-reboot.in:47 util/grub-set-default.in:47
-msgid "Usage: %s [OPTION] MENU_ENTRY\\n"
-msgstr "Использование: %s [ПАРАМЕТР] ПУНКТ_МЕНЮ\\n"
-
-#: util/grub-reboot.in:48
-msgid "Set the default boot menu entry for GRUB, for the next boot only."
-msgstr "Назначает пункт меню в GRUB для загрузки по умолчанию, только для следующей загрузки."
-
-#: util/grub-reboot.in:51 util/grub-set-default.in:53
-msgid "expect GRUB images under the directory DIR/%s instead of the %s directory"
-msgstr "образы GRUB находятся в каталоге КАТ/%s, а не в каталоге %s"
-
-#: util/grub-reboot.in:54
-msgid ""
-"MENU_ENTRY is a number, a menu item title or a menu item identifier. Please note that menu items in\n"
-"submenus or sub-submenus require specifying the submenu components and then the\n"
-"menu item component. The titles should be separated using the greater-than\n"
-"character (>) with no extra spaces. Depending on your shell some characters including > may need escaping. More information about this is available\n"
-"in the GRUB Manual in the section about the 'default' command. "
-msgstr ""
-"ПУНКТ_МЕНЮ — это число, заголовок или идентификатор пункта меню.\n"
-"Заметим, что пункты меню в подменю или под-подменю требуют указания\n"
-"компонентов подменю и самого компонента пункта меню. Заголовки должны\n"
-"отделяться с помощью символа «больше» (>) без дополнительных пробелов.\n"
-"В зависимости от вашей оболочки некоторые символы, включая >, могут\n"
-"экранироваться. Дополнительную информацию об этом можно найти в\n"
-"руководстве GRUB, в разделе о команде «default». "
-
-#: util/grub-reboot.in:106 util/grub-set-default.in:104
-msgid "More than one menu entry?"
-msgstr "Более одного пункта меню?"
-
-#: util/grub-reboot.in:116 util/grub-set-default.in:114
-msgid "Menu entry not specified."
-msgstr "Пункт меню не задан."
-
-#: util/grub-set-default.in:48
-msgid "Set the default boot menu entry for GRUB."
-msgstr "Назначает пункт меню GRUB для загрузки по умолчанию."
-
-#: util/grub-set-default.in:49
-msgid "This requires setting GRUB_DEFAULT=saved in %s/default/grub.\\n"
-msgstr "Для этого требуется строка GRUB_DEFAULT=saved в %s/default/grub.\\n"
-
-#: util/grub-set-default.in:56
-msgid "MENU_ENTRY is a number, a menu item title or a menu item identifier."
-msgstr "ПУНКТ_МЕНЮ задаётся номером, заголовком или идентификатором пункта меню."
-
-#: util/grub.d/00_header.in:141
-msgid "Requested serial terminal but GRUB_SERIAL_COMMAND is unspecified. Default parameters will be used."
-msgstr "Запрашивается последовательный терминал, но GRUB_SERIAL_COMMAND не задана. Будут использованы параметры по умолчанию."
-
-#: util/grub.d/00_header.in:232
-msgid "Found theme: %s\\n"
-msgstr "Найдена тема: %s\\n"
-
-#: util/grub.d/00_header.in:268
-msgid "Found background: %s\\n"
-msgstr "Найден фон: %s\\n"
-
-#: util/grub.d/00_header.in:273
-msgid "Unsupported image format"
-msgstr "Неподдерживаемый формат изображения"
-
-#: util/grub.d/00_header.in:292
-msgid "Setting GRUB_TIMEOUT to a non-zero value when GRUB_HIDDEN_TIMEOUT is set is no longer supported."
-msgstr "Назначение GRUB_TIMEOUT ненулевого значения при заданной GRUB_HIDDEN_TIMEOUT больше не поддерживается."
-
-#: util/grub.d/10_hurd.in:48
-msgid "Found GNU Mach: %s"
-msgstr "Найден GNU Mach: %s"
-
-#: util/grub.d/10_hurd.in:63
-msgid "Found Hurd module: %s"
-msgstr "Найден модуль Hurd: %s"
-
-#: util/grub.d/10_hurd.in:77
-msgid "Some Hurd stuff found, but not enough to boot."
-msgstr "Найдены некоторые компоненты Hurd, но их недостаточно для загрузки системы."
-
-#: util/grub.d/10_hurd.in:91
-msgid "%s, with Hurd %s (recovery mode)"
-msgstr "%s, с Hurd %s (режим восстановления)"
-
-#: util/grub.d/10_hurd.in:94
-msgid "%s, with Hurd %s"
-msgstr "%s, с Hurd %s"
-
-#: util/grub.d/10_hurd.in:100 util/grub.d/10_kfreebsd.in:87
-#: util/grub.d/10_linux.in:93 util/grub.d/10_netbsd.in:113
-#: util/grub.d/20_linux_xen.in:101 util/grub.d/30_os-prober.in:278
-msgid "Please don't use old title `%s' for GRUB_DEFAULT, use `%s' (for versions before 2.00) or `%s' (for 2.00 or later)"
-msgstr "Не используйте старое название «%s» для GRUB_DEFAULT, используйте «%s» (для версий старее 2.00) или «%s» (для 2.00 или новее)"
-
-#: util/grub.d/10_hurd.in:112
-msgid "Loading GNU Mach ..."
-msgstr "Загружается GNU Mach …"
-
-#: util/grub.d/10_hurd.in:128
-msgid "Loading the Hurd ..."
-msgstr "Загружается Hurd …"
-
-#. TRANSLATORS: %s is replaced with an OS name
-#: util/grub.d/10_hurd.in:164 util/grub.d/10_kfreebsd.in:225
-#: util/grub.d/10_linux.in:237 util/grub.d/10_netbsd.in:168
-#: util/grub.d/30_os-prober.in:254
-msgid "Advanced options for %s"
-msgstr "Дополнительные параметры для %s"
-
-#: util/grub.d/10_illumos.in:40
-msgid "Loading kernel of Illumos ..."
-msgstr "Загружается ядро Illumos …"
-
-#: util/grub.d/10_kfreebsd.in:79
-msgid "%s, with kFreeBSD %s (recovery mode)"
-msgstr "%s, с kFreeBSD %s (режим восстановления)"
-
-#: util/grub.d/10_kfreebsd.in:81
-msgid "%s, with kFreeBSD %s"
-msgstr "%s, с kFreeBSD %s"
-
-#: util/grub.d/10_kfreebsd.in:101
-msgid "Loading kernel of FreeBSD %s ..."
-msgstr "Загружается ядро FreeBSD %s …"
-
-#: util/grub.d/10_kfreebsd.in:164
-msgid "Found kernel of FreeBSD: %s\\n"
-msgstr "Найдено ядро FreeBSD: %s\\n"
-
-#: util/grub.d/10_kfreebsd.in:213
-msgid "Found kernel module directory: %s\\n"
-msgstr "Найден каталог модулей ядра: %s\\n"
-
-#: util/grub.d/10_linux.in:85
-msgid "%s, with Linux %s (recovery mode)"
-msgstr "%s, с Linux %s (режим восстановления)"
-
-#: util/grub.d/10_linux.in:87
-msgid "%s, with Linux %s"
-msgstr "%s, с Linux %s"
-
-#: util/grub.d/10_linux.in:131 util/grub.d/20_linux_xen.in:117
-msgid "Loading Linux %s ..."
-msgstr "Загружается Linux %s …"
-
-#. TRANSLATORS: ramdisk isn't identifier. Should be translated.
-#: util/grub.d/10_linux.in:138 util/grub.d/20_linux_xen.in:131
-msgid "Loading initial ramdisk ..."
-msgstr "Загружается начальный виртуальный диск …"
-
-#: util/grub.d/10_linux.in:183 util/grub.d/20_linux_xen.in:211
-msgid "Found linux image: %s\\n"
-msgstr "Найден образ linux: %s\\n"
-
-#: util/grub.d/10_linux.in:220 util/grub.d/20_linux_xen.in:234
-msgid "Found initrd image: %s\\n"
-msgstr "Найден образ initrd: %s\\n"
-
-#: util/grub.d/10_netbsd.in:105
-msgid "%s, with kernel %s (via %s, recovery mode)"
-msgstr "%s, с ядром %s (с использованием %s, режим восстановления)"
-
-#: util/grub.d/10_netbsd.in:107
-msgid "%s, with kernel %s (via %s)"
-msgstr "%s, с ядром %s (с использованием %s)"
-
-#: util/grub.d/10_netbsd.in:158
-msgid "Found NetBSD kernel: %s\\n"
-msgstr "Найдено ядро NetBSD: %s\\n"
-
-#: util/grub.d/10_windows.in:70
-msgid "Windows Vista/7 (loader)"
-msgstr "Windows Vista/7 (загрузчик)"
-
-#: util/grub.d/10_windows.in:74
-msgid "Windows NT/2000/XP (loader)"
-msgstr "Windows NT/2000/XP (загрузчик)"
-
-#: util/grub.d/10_windows.in:85
-msgid "Found %s on %s (%s)\\n"
-msgstr "Найден %s на %s (%s)\\n"
-
-#. TRANSLATORS: it refers to kernel architecture (32-bit)
-#: util/grub.d/10_xnu.in:32 util/grub.d/30_os-prober.in:47
-msgid "(32-bit)"
-msgstr "(32-бит)"
-
-#. TRANSLATORS: it refers to kernel architecture (64-bit)
-#: util/grub.d/10_xnu.in:35 util/grub.d/30_os-prober.in:50
-msgid "(64-bit)"
-msgstr "(64-бит)"
-
-#. TRANSLATORS: it refers on the OS residing on device %s
-#: util/grub.d/10_xnu.in:38 util/grub.d/30_os-prober.in:53
-#: util/grub.d/30_os-prober.in:149 util/grub.d/30_os-prober.in:181
-#: util/grub.d/30_os-prober.in:222 util/grub.d/30_os-prober.in:294
-msgid "(on %s)"
-msgstr "(на %s)"
-
-#: util/grub.d/20_linux_xen.in:93
-msgid "%s, with Xen %s and Linux %s (recovery mode)"
-msgstr "%s, с Xen %s и Linux %s (режим восстановления)"
-
-#: util/grub.d/20_linux_xen.in:95
-msgid "%s, with Xen %s and Linux %s"
-msgstr "%s, с Xen %s и Linux %s"
-
-#: util/grub.d/20_linux_xen.in:105
-msgid "%s, with Xen hypervisor"
-msgstr "%s, с гипервизором Xen"
-
-#: util/grub.d/20_linux_xen.in:116
-msgid "Loading Xen %s ..."
-msgstr "Загружается Xen %s …"
-
-#: util/grub.d/20_linux_xen.in:207 util/grub.d/20_linux_xen.in:251
-msgid "Xen hypervisor, version %s"
-msgstr "Гипервизор Xen, версия %s"
-
-#. TRANSLATORS: %s is replaced with an OS name
-#: util/grub.d/20_linux_xen.in:250
-msgid "Advanced options for %s (with Xen hypervisor)"
-msgstr "Дополнительные параметры для %s (с гипервизором Xen)"
-
-#: util/grub.d/30_os-prober.in:144
-msgid "Found %s on %s\\n"
-msgstr "Найден %s на %s\\n"
-
-#. TRANSLATORS: %s is replaced by OS name.
-#: util/grub.d/30_os-prober.in:332
-msgid "%s is not yet supported by grub-mkconfig.\\n"
-msgstr "%s пока не поддерживается grub-mkconfig.\\n"
+#~ msgid "%.*s: ARGP_HELP_FMT parameter must be positive"
+#~ msgstr "%.*s: значение параметра ARGP_HELP_FMT должно быть положительным"
+
+#~ msgid "%s: option '--%s' doesn't allow an argument\n"
+#~ msgstr "%s: у параметра «--%s» не может быть аргумента\n"
+
+#~ msgid "%s: unrecognized option '--%s'\n"
+#~ msgstr "%s: неизвестный параметр «--%s»\n"
+
+#~ msgid "%s: option '-W %s' doesn't allow an argument\n"
+#~ msgstr "%s: у параметра «-W %s» не может быть аргумента\n"
+
+#~ msgid "%s: option '-W %s' requires an argument\n"
+#~ msgstr "%s: параметру «-W %s» требуется аргумент\n"
+
+#~ msgid "Usage: %s -o OUTPUT CKBMAP_ARGUMENTS...\\n"
+#~ msgstr "Использование: %s -o ВЫВОД АРГУМЕНТЫ_CKBMAP…\\n"
+
+#~ msgid "Make GRUB keyboard layout file."
+#~ msgstr "Создаёт файл раскладки клавиатуры GRUB."
+
+#~ msgid "print this message and exit"
+#~ msgstr "показать эту справку и закончить работу"
+
+#~ msgid "print the version information and exit"
+#~ msgstr "показать информацию о версии и завершить работу"
+
+#~ msgid "%s generates a keyboard layout for GRUB using ckbcomp\\n"
+#~ msgstr "%s генерирует раскладку клавиатуры GRUB с помощью ckbcomp\\n"
+
+#~ msgid "Report bugs to <bug-grub@gnu.org>."
+#~ msgstr "Сообщения об ошибках отправляйте на <bug-grub@gnu.org>."
+
+#~ msgid "%s: option requires an argument -- `%s'\\n"
+#~ msgstr "%s: параметр должен использоваться с аргументом — «%s»\\n"
+
+#~ msgid "Usage: %s [OPTION]\\n"
+#~ msgstr "Использование: %s [ПАРАМЕТР]\\n"
+
+#~ msgid "Generate a grub config file"
+#~ msgstr "Генерирует файл настройки grub"
+
+#~ msgid "output generated config to FILE [default=stdout]"
+#~ msgstr "вывести сгенерированные настройки в ФАЙЛ [по умолчанию stdout]"
+
+#~ msgid "Unrecognized option `%s'\\n"
+#~ msgstr "Неизвестный параметр «%s»\\n"
+
+#~ msgid "%s: You must run this as root\\n"
+#~ msgstr "%s: Вы должны запускать программу имея права суперпользователя\\n"
+
+#~ msgid "%s: Not found.\\n"
+#~ msgstr "%s: не найдено.\\n"
+
+#~ msgid "Generating grub configuration file ..."
+#~ msgstr "Генерируется файл настройки grub …"
+
+#~ msgid ""
+#~ "Syntax errors are detected in generated GRUB config file.\n"
+#~ "Ensure that there are no errors in /etc/default/grub\n"
+#~ "and /etc/grub.d/* files or please file a bug report with\n"
+#~ "%s file attached."
+#~ msgstr ""
+#~ "В сгенерированном файле настроек GRUB обнаружены синтаксические ошибки.\n"
+#~ "Убедитесь, что в файлах /etc/default/grub\n"
+#~ "и /etc/grub.d/* ошибки отсутствуют или пошлите сообщение об ошибке\n"
+#~ "в прикреплённым файлом %s."
+
+#~ msgid "done"
+#~ msgstr "завершено"
+
+#~ msgid "Warning:"
+#~ msgstr "Предупреждение:"
+
+#~ msgid "Usage: %s [OPTION] MENU_ENTRY\\n"
+#~ msgstr "Использование: %s [ПАРАМЕТР] ПУНКТ_МЕНЮ\\n"
+
+#~ msgid "Set the default boot menu entry for GRUB, for the next boot only."
+#~ msgstr "Назначает пункт меню в GRUB для загрузки по умолчанию, только для следующей загрузки."
+
+#~ msgid "expect GRUB images under the directory DIR/%s instead of the %s directory"
+#~ msgstr "образы GRUB находятся в каталоге КАТ/%s, а не в каталоге %s"
+
+#~ msgid ""
+#~ "MENU_ENTRY is a number, a menu item title or a menu item identifier. Please note that menu items in\n"
+#~ "submenus or sub-submenus require specifying the submenu components and then the\n"
+#~ "menu item component. The titles should be separated using the greater-than\n"
+#~ "character (>) with no extra spaces. Depending on your shell some characters including > may need escaping. More information about this is available\n"
+#~ "in the GRUB Manual in the section about the 'default' command. "
+#~ msgstr ""
+#~ "ПУНКТ_МЕНЮ — это число, заголовок или идентификатор пункта меню.\n"
+#~ "Заметим, что пункты меню в подменю или под-подменю требуют указания\n"
+#~ "компонентов подменю и самого компонента пункта меню. Заголовки должны\n"
+#~ "отделяться с помощью символа «больше» (>) без дополнительных пробелов.\n"
+#~ "В зависимости от вашей оболочки некоторые символы, включая >, могут\n"
+#~ "экранироваться. Дополнительную информацию об этом можно найти в\n"
+#~ "руководстве GRUB, в разделе о команде «default». "
+
+#~ msgid "More than one menu entry?"
+#~ msgstr "Более одного пункта меню?"
+
+#~ msgid "Menu entry not specified."
+#~ msgstr "Пункт меню не задан."
+
+#~ msgid "Set the default boot menu entry for GRUB."
+#~ msgstr "Назначает пункт меню GRUB для загрузки по умолчанию."
+
+#~ msgid "This requires setting GRUB_DEFAULT=saved in %s/default/grub.\\n"
+#~ msgstr "Для этого требуется строка GRUB_DEFAULT=saved в %s/default/grub.\\n"
+
+#~ msgid "MENU_ENTRY is a number, a menu item title or a menu item identifier."
+#~ msgstr "ПУНКТ_МЕНЮ задаётся номером, заголовком или идентификатором пункта меню."
+
+#~ msgid "Requested serial terminal but GRUB_SERIAL_COMMAND is unspecified. Default parameters will be used."
+#~ msgstr "Запрашивается последовательный терминал, но GRUB_SERIAL_COMMAND не задана. Будут использованы параметры по умолчанию."
+
+#~ msgid "Found theme: %s\\n"
+#~ msgstr "Найдена тема: %s\\n"
+
+#~ msgid "Found background: %s\\n"
+#~ msgstr "Найден фон: %s\\n"
+
+#~ msgid "Unsupported image format"
+#~ msgstr "Неподдерживаемый формат изображения"
+
+#~ msgid "Setting GRUB_TIMEOUT to a non-zero value when GRUB_HIDDEN_TIMEOUT is set is no longer supported."
+#~ msgstr "Назначение GRUB_TIMEOUT ненулевого значения при заданной GRUB_HIDDEN_TIMEOUT больше не поддерживается."
+
+#~ msgid "Found GNU Mach: %s"
+#~ msgstr "Найден GNU Mach: %s"
+
+#~ msgid "Found Hurd module: %s"
+#~ msgstr "Найден модуль Hurd: %s"
+
+#~ msgid "Some Hurd stuff found, but not enough to boot."
+#~ msgstr "Найдены некоторые компоненты Hurd, но их недостаточно для загрузки системы."
+
+#~ msgid "%s, with Hurd %s (recovery mode)"
+#~ msgstr "%s, с Hurd %s (режим восстановления)"
+
+#~ msgid "%s, with Hurd %s"
+#~ msgstr "%s, с Hurd %s"
+
+#~ msgid "Please don't use old title `%s' for GRUB_DEFAULT, use `%s' (for versions before 2.00) or `%s' (for 2.00 or later)"
+#~ msgstr "Не используйте старое название «%s» для GRUB_DEFAULT, используйте «%s» (для версий старее 2.00) или «%s» (для 2.00 или новее)"
+
+#~ msgid "Loading GNU Mach ..."
+#~ msgstr "Загружается GNU Mach …"
+
+#~ msgid "Loading the Hurd ..."
+#~ msgstr "Загружается Hurd …"
+
+#~ msgid "Advanced options for %s"
+#~ msgstr "Дополнительные параметры для %s"
+
+#~ msgid "Loading kernel of Illumos ..."
+#~ msgstr "Загружается ядро Illumos …"
+
+#~ msgid "%s, with kFreeBSD %s (recovery mode)"
+#~ msgstr "%s, с kFreeBSD %s (режим восстановления)"
+
+#~ msgid "%s, with kFreeBSD %s"
+#~ msgstr "%s, с kFreeBSD %s"
+
+#~ msgid "Loading kernel of FreeBSD %s ..."
+#~ msgstr "Загружается ядро FreeBSD %s …"
+
+#~ msgid "Found kernel of FreeBSD: %s\\n"
+#~ msgstr "Найдено ядро FreeBSD: %s\\n"
+
+#~ msgid "Found kernel module directory: %s\\n"
+#~ msgstr "Найден каталог модулей ядра: %s\\n"
+
+#~ msgid "%s, with Linux %s (recovery mode)"
+#~ msgstr "%s, с Linux %s (режим восстановления)"
+
+#~ msgid "%s, with Linux %s"
+#~ msgstr "%s, с Linux %s"
+
+#~ msgid "Loading Linux %s ..."
+#~ msgstr "Загружается Linux %s …"
+
+#~ msgid "Loading initial ramdisk ..."
+#~ msgstr "Загружается начальный виртуальный диск …"
+
+#~ msgid "Found linux image: %s\\n"
+#~ msgstr "Найден образ linux: %s\\n"
+
+#~ msgid "Found initrd image: %s\\n"
+#~ msgstr "Найден образ initrd: %s\\n"
+
+#~ msgid "%s, with kernel %s (via %s, recovery mode)"
+#~ msgstr "%s, с ядром %s (с использованием %s, режим восстановления)"
+
+#~ msgid "%s, with kernel %s (via %s)"
+#~ msgstr "%s, с ядром %s (с использованием %s)"
+
+#~ msgid "Found NetBSD kernel: %s\\n"
+#~ msgstr "Найдено ядро NetBSD: %s\\n"
+
+#~ msgid "Windows Vista/7 (loader)"
+#~ msgstr "Windows Vista/7 (загрузчик)"
+
+#~ msgid "Windows NT/2000/XP (loader)"
+#~ msgstr "Windows NT/2000/XP (загрузчик)"
+
+#~ msgid "Found %s on %s (%s)\\n"
+#~ msgstr "Найден %s на %s (%s)\\n"
+
+#~ msgid "(32-bit)"
+#~ msgstr "(32-бит)"
+
+#~ msgid "(64-bit)"
+#~ msgstr "(64-бит)"
+
+#~ msgid "(on %s)"
+#~ msgstr "(на %s)"
+
+#~ msgid "%s, with Xen %s and Linux %s (recovery mode)"
+#~ msgstr "%s, с Xen %s и Linux %s (режим восстановления)"
+
+#~ msgid "%s, with Xen %s and Linux %s"
+#~ msgstr "%s, с Xen %s и Linux %s"
+
+#~ msgid "%s, with Xen hypervisor"
+#~ msgstr "%s, с гипервизором Xen"
+
+#~ msgid "Loading Xen %s ..."
+#~ msgstr "Загружается Xen %s …"
+
+#~ msgid "Xen hypervisor, version %s"
+#~ msgstr "Гипервизор Xen, версия %s"
+
+#~ msgid "Advanced options for %s (with Xen hypervisor)"
+#~ msgstr "Дополнительные параметры для %s (с гипервизором Xen)"
+
+#~ msgid "Found %s on %s\\n"
+#~ msgstr "Найден %s на %s\\n"
+
+#~ msgid "%s is not yet supported by grub-mkconfig.\\n"
+#~ msgstr "%s пока не поддерживается grub-mkconfig.\\n"
 
 #~ msgid "Unsupported substitution flag: 0x%x\n"
 #~ msgstr "Неподдерживаемый флаг подстановки: 0x%x\n"
@@ -6967,9 +7011,6 @@ msgstr "%s пока не поддерживается grub-mkconfig.\\n"
 
 #~ msgid "cannot stat %s"
 #~ msgstr "не удалось выполнить stat для %s"
-
-#~ msgid "read failed"
-#~ msgstr "чтение завершилось неудачно"
 
 #~ msgid "write failed"
 #~ msgstr "запись завершилась неудачно"
