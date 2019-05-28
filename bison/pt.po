@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bison-3.3\n"
+"Project-Id-Version: bison-3.3.90\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2019-01-26 11:33+0100\n"
-"PO-Revision-Date: 2019-01-28 06:22+0000\n"
+"POT-Creation-Date: 2019-04-28 11:47+0200\n"
+"PO-Revision-Date: 2019-04-28 16:30+0100\n"
 "Last-Translator: Pedro Albuquerque <palbuquerque73@gmail.com>\n"
 "Language-Team: Portuguese <translation-team-pt@lists.sourceforge.net>\n"
 "Language: pt\n"
@@ -16,53 +16,53 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\\n\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Gtranslator 2.91.7\n"
 
-#: src/complain.c:321
-msgid "fatal error"
-msgstr "erro fatal"
-
-#: src/complain.c:322
-msgid "error"
-msgstr "erro"
-
-#: src/complain.c:323
+#: src/complain.c:236
 msgid "warning"
 msgstr "aviso"
 
-#: src/complain.c:386
+#: src/complain.c:238
+msgid "error"
+msgstr "erro"
+
+#: src/complain.c:240
+msgid "fatal error"
+msgstr "erro fatal"
+
+#: src/complain.c:509
 #, c-format
 msgid "POSIX Yacc does not support %s"
 msgstr "POSIX Yacc não suporta %s"
 
-#: src/complain.c:394
+#: src/complain.c:517
 #, c-format
 msgid "deprecated directive, use %s"
 msgstr "directiva obsoleta, use %s"
 
-#: src/complain.c:398
+#: src/complain.c:521
 #, c-format
 msgid "deprecated directive: %s, use %s"
 msgstr "directiva obsoleta: %s, use %s"
 
-#: src/complain.c:411
+#: src/complain.c:534
 #, c-format
 msgid "duplicate directive"
 msgstr "directiva duplicada"
 
-#: src/complain.c:413
+#: src/complain.c:536
 #, c-format
 msgid "duplicate directive: %s"
 msgstr "directiva duplicada: %s"
 
-#: src/complain.c:415 src/complain.c:426 src/reader.c:135 src/symtab.c:286
-#: src/symtab.c:299
+#: src/complain.c:538 src/complain.c:551 src/reader.c:136 src/symtab.c:288
+#: src/symtab.c:301
 #, c-format
 msgid "previous declaration"
 msgstr "declaração anterior"
 
-#: src/complain.c:424
+#: src/complain.c:548
 #, c-format
 msgid "only one %s allowed per rule"
 msgstr "só uma %s permitida por regra"
@@ -82,86 +82,86 @@ msgstr "    Conflito entre regra %d e símbolo %s resolvido como redução"
 msgid "    Conflict between rule %d and token %s resolved as an error"
 msgstr "    Conflito entre regra %d e símbolo %s resolvido como erro"
 
-#: src/conflicts.c:594
+#: src/conflicts.c:597
 #, c-format
 msgid "State %d "
 msgstr "Estado %d"
 
-#: src/conflicts.c:597
+#: src/conflicts.c:600
 #, c-format
 msgid "conflicts: %d shift/reduce, %d reduce/reduce\n"
 msgstr "conflitos: %d troca/redução, %d redução/redução\n"
 
-#: src/conflicts.c:600
+#: src/conflicts.c:603
 #, c-format
 msgid "conflicts: %d shift/reduce\n"
 msgstr "conflitos: %d troca/redução\n"
 
-#: src/conflicts.c:602
+#: src/conflicts.c:605
 #, c-format
 msgid "conflicts: %d reduce/reduce\n"
 msgstr "conflitos: %d redução/redução\n"
 
-#: src/conflicts.c:638
+#: src/conflicts.c:641
 #, c-format
 msgid "shift/reduce conflicts for rule %d: %d found, %d expected"
 msgstr "conflitos troca/redução para a regra %d: %d encontrados, %d esperados"
 
-#: src/conflicts.c:644
+#: src/conflicts.c:647
 #, c-format
 msgid "reduce/reduce conflicts for rule %d: %d found, %d expected"
 msgstr "conflitos redução/redução para a regra %d: %d encontrados, %d esperados"
 
-#: src/conflicts.c:662
+#: src/conflicts.c:665
 #, c-format
 msgid "%%expect-rr applies only to GLR parsers"
 msgstr "%%expect-rr só se aplica a analisadores GLR"
 
-#: src/conflicts.c:679
+#: src/conflicts.c:682
 #, c-format
 msgid "shift/reduce conflicts: %d found, %d expected"
 msgstr "conflitos troca/redução: %d encontrados, %d esperados"
 
-#: src/conflicts.c:684
+#: src/conflicts.c:687
 #, c-format
 msgid "%d shift/reduce conflict"
 msgid_plural "%d shift/reduce conflicts"
 msgstr[0] "%d conflito troca/redução"
 msgstr[1] "%d conflitos troca/redução"
 
-#: src/conflicts.c:701
+#: src/conflicts.c:704
 #, c-format
 msgid "reduce/reduce conflicts: %d found, %d expected"
 msgstr "conflitos redução/redução: %d encontrados, %d esperados"
 
-#: src/conflicts.c:706
+#: src/conflicts.c:709
 #, c-format
 msgid "%d reduce/reduce conflict"
 msgid_plural "%d reduce/reduce conflicts"
 msgstr[0] "%d conflito troca/redução"
 msgstr[1] "%d conflitos troca/redução"
 
-#: src/files.c:123
+#: src/files.c:125
 #, c-format
 msgid "%s: cannot open"
 msgstr "%s: impossível abrir"
 
-#: src/files.c:139
+#: src/files.c:141
 #, c-format
 msgid "input/output error"
 msgstr "erro de entrada/saída"
 
-#: src/files.c:142
+#: src/files.c:144
 #, c-format
 msgid "cannot close file"
 msgstr "impossível fechar o ficheiro"
 
-#: src/files.c:372
+#: src/files.c:375
 #, c-format
 msgid "refusing to overwrite the input file %s"
 msgstr "recusa de sobrescrever ficheiro de entrada %s"
 
-#: src/files.c:380
+#: src/files.c:383
 #, c-format
 msgid "conflicting outputs to file %s"
 msgstr "saidas conflituosas para ficheiro %s"
@@ -171,17 +171,17 @@ msgstr "saidas conflituosas para ficheiro %s"
 msgid "%s: cannot backup"
 msgstr "%s: impossível criar segurança"
 
-#: src/getargs.c:257
+#: src/getargs.c:266
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Tente \"%s --help\" para mais informação.\n"
 
-#: src/getargs.c:266
+#: src/getargs.c:275
 #, c-format
 msgid "Usage: %s [OPTION]... FILE\n"
 msgstr "Uso: %s [OPÇÃO]... FICHEIRO\n"
 
-#: src/getargs.c:267
+#: src/getargs.c:276
 msgid ""
 "Generate a deterministic LR or generalized LR (GLR) parser employing\n"
 "LALR(1), IELR(1), or canonical LR(1) parser tables.  IELR(1) and\n"
@@ -193,15 +193,15 @@ msgstr ""
 "IELR(1) e LR(1) canónica é experimental.\n"
 "\n"
 
-#: src/getargs.c:274
+#: src/getargs.c:283
 msgid "Mandatory arguments to long options are mandatory for short options too.\n"
 msgstr "Argumentos obrigatórios para opções longas também são obrigatórios para opções curtas.\n"
 
-#: src/getargs.c:277
+#: src/getargs.c:286
 msgid "The same is true for optional arguments.\n"
 msgstr "Igualmente verdadeiro para argumentos opcionais.\n"
 
-#: src/getargs.c:281
+#: src/getargs.c:290
 msgid ""
 "\n"
 "Operation modes:\n"
@@ -214,7 +214,7 @@ msgid ""
 "  -u, --update               apply fixes to the source grammar file and exit\n"
 "  -y, --yacc                 emulate POSIX Yacc\n"
 "  -W, --warnings[=CATEGORY]  report the warnings falling in CATEGORY\n"
-"  -f, --feature[=FEATURE]    activate miscellaneous features\n"
+"  -f, --feature[=FEATURES]   activate miscellaneous features\n"
 "\n"
 msgstr ""
 "\n"
@@ -227,11 +227,11 @@ msgstr ""
 "                             e sai\n"
 "  -u, --update               aplica reparações ao ficheiro fonte de gramática e sai\n"
 "  -y, --yacc                 emula POSIX Yacc\n"
-"  -W, --warnings[=CATEGORY]  reporta os avisos dentro de CATEGORIA\n"
-"  -f, --feature[=FEATURE]    activa várias funcionalidades\n"
+"  -W, --warnings[=CATEGORIA] reporta os avisos dentro de CATEGORIA\n"
+"  -f, --feature[=FEATURES]   activa várias funcionalidades\n"
 "\n"
 
-#: src/getargs.c:297
+#: src/getargs.c:306
 #, c-format
 msgid ""
 "Parser:\n"
@@ -260,7 +260,7 @@ msgstr ""
 "  -l, --no-lines                   não gera directivas \"#line\"\n"
 "  -k, --token-table                inclui uma tabela de nomes de símbolos\n"
 
-#: src/getargs.c:315
+#: src/getargs.c:324
 msgid ""
 "Output:\n"
 "      --defines[=FILE]       also produce a header file\n"
@@ -286,17 +286,17 @@ msgstr ""
 "  -x, --xml[=FICHEIRO]       produz também um relatório XML do automaton\n"
 "                             (o esquema XML é experimental)\n"
 
-#: src/getargs.c:330
+#: src/getargs.c:339
 #, c-format
 msgid ""
 "Warning categories include:\n"
-"  'midrule-values'    unset or unused midrule values\n"
-"  'yacc'              incompatibilities with POSIX Yacc\n"
 "  'conflicts-sr'      S/R conflicts (enabled by default)\n"
 "  'conflicts-rr'      R/R conflicts (enabled by default)\n"
 "  'deprecated'        obsolete constructs\n"
 "  'empty-rule'        empty rules without %empty\n"
+"  'midrule-values'    unset or unused midrule values\n"
 "  'precedence'        useless precedence and associativity\n"
+"  'yacc'              incompatibilities with POSIX Yacc\n"
 "  'other'             all other warnings (enabled by default)\n"
 "  'all'               all the warnings except 'yacc'\n"
 "  'no-CATEGORY'       turn off warnings in CATEGORY\n"
@@ -304,20 +304,20 @@ msgid ""
 "  'error[=CATEGORY]'  treat warnings as errors\n"
 msgstr ""
 "Categorias de aviso incluem:\n"
-"  \"midrule-values\"    valores midrule não usados ou indefinidos\n"
-"  \"yacc\"              incompatibilidades com POSIX Yacc\n"
 "  \"conflicts-sr\"      conflitos S/R (activo por predefinição)\n"
 "  \"conflicts-rr\"      conflitos R/R (activo por predefinição)\n"
 "  \"deprecated\"        construções obsoletas\n"
 "  \"empty-rule\"        regras vazias sem %empty\n"
+"  \"midrule-values\"    valores midrule não usados ou indefinidos\n"
 "  \"precedence\"        precedência e associatividade inúteis\n"
+"  \"yacc\"              incompatibilidades com POSIX Yacc\n"
 "  \"other\"             todos os outros avisos (activo por predefinição)\n"
 "  \"all\"               todos os avisos excepto \"yacc\"\n"
 "  \"no-CATEGORIA\"      desliga avisos em CATEGORIA\n"
 "  \"none\"              desliga todos os avisos\n"
 "  \"error[=CATEGORIA]\" trata avisos como erros\n"
 
-#: src/getargs.c:347
+#: src/getargs.c:356
 msgid ""
 "THINGS is a list of comma separated words that can include:\n"
 "  'state'        describe the states\n"
@@ -335,31 +335,45 @@ msgstr ""
 "  \"all\"          inclui toda a informação acima\n"
 "  \"none\"         desactiva o relatório\n"
 
-#: src/getargs.c:358
+#: src/getargs.c:367
 msgid ""
-"FEATURE is a list of comma separated words that can include:\n"
-"  'caret'        show errors with carets\n"
-"  'all'          all of the above\n"
-"  'none'         disable all of the above\n"
+"FEATURES is a list of comma separated words that can include:\n"
+"  'caret', 'diagnostics-show-caret'\n"
+"    show errors with carets\n"
+"  'fixit', 'diagnostics-parseable-fixits'\n"
+"    show machine-readable fixes\n"
+"  'syntax-only'\n"
+"    do not generate any file\n"
+"  'all'\n"
+"    all of the above\n"
+"  'none'\n"
+"    disable all of the above\n"
 "  "
 msgstr ""
 "FUNCIONALIDADE é uma lista de palavras entre vírgulas que pode incluir:\n"
-"  \"caret\"        mostra erros com circunflexos\n"
-"  \"all\"          todos os acima\n"
-"  \"none\"         desactiva todos os acima\n"
+"  \"caret\", 'diagnostics-show-caret'\n"
+"    mostra erros com circunflexos\n"
+"  'fixit', 'diagnostics-parseable-fixits'\n"
+"    mostra reparações legíveis pela máquina\n"
+"  'syntax-only'\n"
+"    não gera nenhum ficheiro\n"
+"  \"all\"\n"
+"    todos os acima\n"
+"  \"none\"\n"
+"    desactiva todos os acima\n"
 ".."
 
-#: src/getargs.c:366
+#: src/getargs.c:382
 #, c-format
 msgid "Report bugs to <%s>.\n"
 msgstr "Reportar erros a <%s>.\n"
 
-#: src/getargs.c:367
+#: src/getargs.c:383
 #, c-format
 msgid "%s home page: <%s>.\n"
 msgstr "Página inicial de %s: <%s>.\n"
 
-#: src/getargs.c:368
+#: src/getargs.c:384
 msgid "General help using GNU software: <http://www.gnu.org/gethelp/>.\n"
 msgstr "Ajuda geral para usar programas GNU: <http://www.gnu.org/gethelp/>.\n"
 
@@ -368,29 +382,29 @@ msgstr "Ajuda geral para usar programas GNU: <http://www.gnu.org/gethelp/>.\n"
 #. form one of the URLs at http://translationproject.org/team/.
 #. Otherwise, replace the entire URL with your translation team's
 #. email address.
-#: src/getargs.c:383
+#: src/getargs.c:399
 msgid "Report translation bugs to <http://translationproject.org/team/>.\n"
 msgstr "Reportar erros de tradução a <http://translationproject.org/team/>.\n"
 
-#: src/getargs.c:386
+#: src/getargs.c:402
 msgid "For complete documentation, run: info bison.\n"
 msgstr "Para documentação completa, execute: info bison.\n"
 
-#: src/getargs.c:402
+#: src/getargs.c:418
 #, c-format
 msgid "bison (GNU Bison) %s"
 msgstr "bison (GNU Bison) %s"
 
-#: src/getargs.c:404
+#: src/getargs.c:420
 msgid "Written by Robert Corbett and Richard Stallman.\n"
 msgstr "Escrito por Robert Corbett e Richard Stallman.\n"
 
-#: src/getargs.c:408
+#: src/getargs.c:424
 #, c-format
 msgid "Copyright (C) %d Free Software Foundation, Inc.\n"
 msgstr "Copyright (C) %d Free Software Foundation, Inc.\n"
 
-#: src/getargs.c:411
+#: src/getargs.c:427
 msgid ""
 "This is free software; see the source for copying conditions.  There is NO\n"
 "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
@@ -398,31 +412,31 @@ msgstr ""
 "é um programa gratuito; veja a fonte para condições de cópia. NÃO há QUALQUER\n"
 "garantia; nem mesmo para COMERCIALIZAÇÃO ou ADEQUAÇÃO A UM PROPÓSITO PARTICULAR.\n"
 
-#: src/getargs.c:433
+#: src/getargs.c:449
 #, c-format
 msgid "multiple skeleton declarations are invalid"
 msgstr "múltiplas declarações de esqueleto são inválidas"
 
-#: src/getargs.c:450
+#: src/getargs.c:466
 #, c-format
 msgid "%s: invalid language"
 msgstr "%s: linguagem inválida"
 
-#: src/getargs.c:453
+#: src/getargs.c:469
 msgid "multiple language declarations are invalid"
 msgstr "múltiplas declarações de linguagem são inválidas"
 
-#: src/getargs.c:740
+#: src/getargs.c:795
 #, c-format
 msgid "missing operand"
 msgstr "operando em falta"
 
-#: src/getargs.c:742
+#: src/getargs.c:797
 #, c-format
 msgid "extra operand %s"
 msgstr "operando extra %s"
 
-#: src/gram.c:178
+#: src/gram.c:218
 msgid "Grammar"
 msgstr "Gramática"
 
@@ -439,165 +453,168 @@ msgstr ""
 "// Página inicial: <%s>.\n"
 "\n"
 
-#: src/location.c:94 src/scan-gram.l:937
+#: src/location.c:93 src/scan-gram.l:951
 #, c-format
 msgid "line number overflow"
 msgstr "transporte de nº de linha"
 
-#: src/location.c:96
+#: src/location.c:95
 #, c-format
 msgid "column number overflow"
 msgstr "transporte de nº de coluna"
 
-#: src/main.c:154
+#: src/location.c:97
+#, c-format
+msgid "byte number overflow"
+msgstr "transporte de nº de byte"
+
+#: src/main.c:155
 msgid "rule useless in parser due to conflicts"
 msgstr "regra inútil no analisador devidoa aconflitos"
 
-#: src/main.c:244
+#: src/main.c:246
 #, c-format
 msgid "fix-its can be applied.  Rerun with option '--update'."
 msgstr "podem ser aplicados fix-its. Re-executar com a opção \"--update\"."
 
-#: src/muscle-tab.c:536
+#: src/muscle-tab.c:532
 #, c-format
 msgid "%%define variable %s redefined"
 msgstr "Variável %%define %s redefinida"
 
-#: src/muscle-tab.c:540 src/symtab.c:312
+#: src/muscle-tab.c:536 src/symtab.c:316
 #, c-format
 msgid "previous definition"
 msgstr "definição anterior"
 
-#: src/muscle-tab.c:599 src/muscle-tab.c:700 src/muscle-tab.c:759
+#: src/muscle-tab.c:595 src/muscle-tab.c:696 src/muscle-tab.c:757
 #, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "%s: variável %%define %s indefinida"
 
-#: src/muscle-tab.c:694
+#: src/muscle-tab.c:690
 #, c-format
 msgid "invalid value for %%define Boolean variable %s"
 msgstr "valor inválido para variável %%define %s booliana"
 
-#: src/muscle-tab.c:746
+#: src/muscle-tab.c:744
 #, c-format
 msgid "invalid value for %%define variable %s: %s"
 msgstr "valor inválido para variável %%define %s: %s"
 
-#: src/muscle-tab.c:751
+#: src/muscle-tab.c:749
 #, c-format
 msgid "accepted value: %s"
 msgstr "valor aceite: %s"
 
-#: src/parse-gram.y:724
+#: src/parse-gram.y:733
 msgid "character literals cannot be nonterminals"
 msgstr "literais de caracteres não podem ser não-terminais"
 
-#: src/parse-gram.y:856
+#: src/parse-gram.y:865
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "identificador em falta na declaração do parâmetro"
 
-#: src/parse-gram.y:948 src/parse-gram.y:956
+#: src/parse-gram.y:957 src/parse-gram.y:965
 #, c-format
 msgid "invalid version requirement: %s"
 msgstr "requerimento de versão inválido: %s"
 
-#: src/parse-gram.y:970
+#: src/parse-gram.y:978
 #, c-format
 msgid "require bison %s, but have %s"
 msgstr "requerido bison %s, obtido %s"
 
-#: src/print.c:153
-#, c-format
-msgid "shift, and go to state %d\n"
-msgstr "troca e vai para estado %d\n"
-
-#: src/print.c:155
-#, c-format
-msgid "go to state %d\n"
-msgstr "vai para estado %d\n"
-
-#: src/print.c:190
-msgid "error (nonassociative)\n"
-msgstr "erro (não associativo)\n"
-
-#: src/print.c:212
-#, c-format
-msgid "reduce using rule %d (%s)"
-msgstr "redução com regra %d (%s)"
-
-#: src/print.c:215
-#, c-format
-msgid "accept"
-msgstr "aceitar"
-
-#: src/print.c:252 src/print.c:326
-msgid "$default"
-msgstr "$default"
-
-#: src/print.c:362 src/print_graph.c:61
+#: src/print-graph.c:62 src/print.c:345
 #, c-format
 msgid "State %d"
 msgstr "Estado %d"
 
-#: src/print.c:392
+#: src/print.c:136
+#, c-format
+msgid "shift, and go to state %d\n"
+msgstr "troca e vai para estado %d\n"
+
+#: src/print.c:138
+#, c-format
+msgid "go to state %d\n"
+msgstr "vai para estado %d\n"
+
+#: src/print.c:173
+msgid "error (nonassociative)\n"
+msgstr "erro (não associativo)\n"
+
+#: src/print.c:195
+#, c-format
+msgid "reduce using rule %d (%s)"
+msgstr "redução com regra %d (%s)"
+
+#: src/print.c:198
+#, c-format
+msgid "accept"
+msgstr "aceitar"
+
+#: src/print.c:235 src/print.c:309
+msgid "$default"
+msgstr "$default"
+
+#: src/print.c:364
 msgid "Terminals, with rules where they appear"
 msgstr "Terminais, com regras onde aparecem"
 
-#: src/print.c:428
+#: src/print.c:391
 msgid "Nonterminals, with rules where they appear"
 msgstr "Não terminais, com regras onde aparecem"
 
-#: src/print.c:459
-#, c-format
-msgid " on left:"
-msgstr " à esquerda:"
+#: src/print.c:416
+msgid "on left:"
+msgstr "à esquerda:"
 
-#: src/print.c:476
-#, c-format
-msgid " on right:"
-msgstr " à direita:"
+#: src/print.c:425
+msgid "on right:"
+msgstr "à direita:"
 
-#: src/print.c:502
+#: src/print.c:447
 msgid "Rules useless in parser due to conflicts"
 msgstr "Regras inúteis no analisador devido a conflitos"
 
-#: src/reader.c:59
+#: src/reader.c:60
 #, c-format
 msgid "multiple %s declarations"
 msgstr "múltiplas declarações %s"
 
-#: src/reader.c:128
+#: src/reader.c:129
 #, c-format
 msgid "result type clash on merge function %s: <%s> != <%s>"
 msgstr "choque no tipo de resultado na função de união %s: <%s> != <%s>"
 
-#: src/reader.c:201
+#: src/reader.c:202
 #, c-format
 msgid "duplicated symbol name for %s ignored"
 msgstr "nome de símbolo duplicado para %s ignorado"
 
-#: src/reader.c:243
+#: src/reader.c:242
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "regra dada para %s, que é um símbolo"
 
-#: src/reader.c:300
+#: src/reader.c:299
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "choque de tipo em acção predefinida: <%s> != <%s>"
 
-#: src/reader.c:323
+#: src/reader.c:322
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "regra vazia para não terminais digitados e sem acção"
 
-#: src/reader.c:339
+#: src/reader.c:338
 #, c-format
 msgid "unused value: $%d"
 msgstr "valor não usado: $%d"
 
-#: src/reader.c:341
+#: src/reader.c:340
 #, c-format
 msgid "unset value: $$"
 msgstr "valor não definido: $$"
@@ -607,47 +624,47 @@ msgstr "valor não definido: $$"
 msgid "%%empty on non-empty rule"
 msgstr "%%empty em regra não-vazia"
 
-#: src/reader.c:356
+#: src/reader.c:361
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "regra vazia sem %%empty"
 
-#: src/reader.c:366
+#: src/reader.c:373
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "símbolo para %%prec não está definido: %s"
 
-#: src/reader.c:371
+#: src/reader.c:378
 #, c-format
 msgid "only midrule actions can be typed: %s"
 msgstr "só acções na regra podem ser inseridas: %s"
 
-#: src/reader.c:498 src/reader.c:520 src/reader.c:591
+#: src/reader.c:505 src/reader.c:527 src/reader.c:598
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s só afecta analisadores GLR"
 
-#: src/reader.c:501
+#: src/reader.c:508
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "%s tem de ser seguido por um nº positivo"
 
-#: src/reader.c:556
+#: src/reader.c:563
 #, c-format
 msgid "POSIX Yacc does not support typed midrule actions"
 msgstr "POSIX Yacc não suporta inserção de acções na regra"
 
-#: src/reader.c:661
+#: src/reader.c:668
 #, c-format
 msgid "rule is too long"
 msgstr "regra muito longa"
 
-#: src/reader.c:791
+#: src/reader.c:799
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "sem regras na gramática de entrada"
 
-#: src/reduce.c:223
+#: src/reduce.c:225
 msgid "rule useless in grammar"
 msgstr "regra inútil na gramática"
 
@@ -656,33 +673,33 @@ msgstr "regra inútil na gramática"
 msgid "nonterminal useless in grammar: %s"
 msgstr "não-terminal inútil na gramática: %s"
 
-#: src/reduce.c:323
+#: src/reduce.c:321
 msgid "Nonterminals useless in grammar"
 msgstr "não-terminais inúteis na gramática"
 
-#: src/reduce.c:335
+#: src/reduce.c:333
 msgid "Terminals unused in grammar"
 msgstr "Terminais não usados na gramática"
 
-#: src/reduce.c:344
+#: src/reduce.c:342
 msgid "Rules useless in grammar"
 msgstr "Regras inúteis na gramática"
 
-#: src/reduce.c:357
+#: src/reduce.c:355
 #, c-format
 msgid "%d nonterminal useless in grammar"
 msgid_plural "%d nonterminals useless in grammar"
 msgstr[0] "%d não-terminal inútil na gramática"
 msgstr[1] "%d não-terminais inúteis na gramática"
 
-#: src/reduce.c:362
+#: src/reduce.c:360
 #, c-format
 msgid "%d rule useless in grammar"
 msgid_plural "%d rules useless in grammar"
 msgstr[0] "%d regra inútil na gramática"
 msgstr[1] "%d regras inúteis na gramática"
 
-#: src/reduce.c:389
+#: src/reduce.c:386
 #, c-format
 msgid "start symbol %s does not derive any sentence"
 msgstr "símbolo %s inicial não deriva nenhuma frase"
@@ -718,7 +735,7 @@ msgstr " em %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", não pode ser acedido de acção a meia regra em $%d"
 
-#: src/scan-code.l:422 src/scan-gram.l:860
+#: src/scan-code.l:422 src/scan-gram.l:874
 #, c-format
 msgid "integer out of range: %s"
 msgstr "inteiro fora do intervalo: %s"
@@ -773,89 +790,89 @@ msgstr "$$ de %s não tem tipo declarado"
 msgid "$%s of %s has no declared type"
 msgstr "$%s de %s não tem tipo declarado"
 
-#: src/scan-code.l:691
+#: src/scan-code.l:693
 #, c-format
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "múltiplas ocorrências de $%d com api.value.automove"
 
-#: src/scan-gram.l:190
+#: src/scan-gram.l:194
 #, c-format
 msgid "stray ',' treated as white space"
 msgstr "\",\" extraviada tratada como espaço"
 
-#: src/scan-gram.l:285
+#: src/scan-gram.l:289
 #, c-format
 msgid "invalid directive: %s"
 msgstr "directiva inválida: %s"
 
-#: src/scan-gram.l:305
+#: src/scan-gram.l:310
 #, c-format
 msgid "invalid identifier: %s"
 msgstr "identificador inválido: %s"
 
-#: src/scan-gram.l:357
+#: src/scan-gram.l:362
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "carácter inválido"
 msgstr[1] "caracteres inválidos"
 
-#: src/scan-gram.l:375
+#: src/scan-gram.l:380
 #, c-format
 msgid "invalid null character"
 msgstr "carácter nulo inválido"
 
-#: src/scan-gram.l:428
+#: src/scan-gram.l:434
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "identificador inesperado em nome entre parênteses: %s"
 
-#: src/scan-gram.l:450
+#: src/scan-gram.l:456
 #, c-format
 msgid "an identifier expected"
 msgstr "esperado um identificador"
 
-#: src/scan-gram.l:455
+#: src/scan-gram.l:461
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "carácter inválido em nome entre parênteses"
 msgstr[1] "caracteres inválidos em nome entre parênteses"
 
-#: src/scan-gram.l:526
+#: src/scan-gram.l:532
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "POSIX Yacc não suporta literais de cadeia"
 
-#: src/scan-gram.l:548
+#: src/scan-gram.l:554
 #, c-format
 msgid "empty character literal"
 msgstr "literal de carácter vazio"
 
-#: src/scan-gram.l:554
+#: src/scan-gram.l:560
 #, c-format
 msgid "extra characters in character literal"
 msgstr "caracteres extra em literal de carácter"
 
-#: src/scan-gram.l:601 src/scan-gram.l:611 src/scan-gram.l:631
+#: src/scan-gram.l:607 src/scan-gram.l:617 src/scan-gram.l:637
 #, c-format
 msgid "invalid number after \\-escape: %s"
 msgstr "número inválido após \\-escape: %s"
 
-#: src/scan-gram.l:643
+#: src/scan-gram.l:649
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "carácter inválido após \\-escape: %s"
 
-#: src/scan-gram.l:854
+#: src/scan-gram.l:868
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "POSIX Yacc não suporta literais hexadecimais"
 
-#: src/scan-gram.l:989
+#: src/scan-gram.l:1004
 #, c-format
 msgid "missing %s at end of file"
 msgstr "%s em falta no fim do ficheiro"
 
-#: src/scan-gram.l:1000
+#: src/scan-gram.l:1015
 #, c-format
 msgid "missing %s at end of line"
 msgstr "%s em falta no fim da linha"
@@ -875,253 +892,190 @@ msgstr "poucos argumentos na directiva %s no esqueleto"
 msgid "too many arguments for %s directive in skeleton"
 msgstr "muitos argumentos na directiva %s no esqueleto"
 
-#: src/symtab.c:98
+#: src/symtab.c:100
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "POSIX Yacc proíbe traços em nomes de símbolos: %s"
 
-#: src/symtab.c:108
+#: src/symtab.c:110
 #, c-format
 msgid "too many symbols in input grammar (limit is %d)"
 msgstr "muitos símbolos na gramática de entrada (limite é %d)"
 
-#: src/symtab.c:283
+#: src/symtab.c:285
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "re-declaração de %s para %s"
 
-#: src/symtab.c:296
+#: src/symtab.c:298
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "re-declaração de %s para <%s>"
 
-#: src/symtab.c:308
+#: src/symtab.c:310
 #, c-format
 msgid "symbol %s redeclared as a token"
 msgstr "símbolo %s re-declarado como síbolo"
 
-#: src/symtab.c:309
+#: src/symtab.c:311
 #, c-format
 msgid "symbol %s redeclared as a nonterminal"
 msgstr "símbolo %s re-declarado como não-terminal"
 
-#: src/symtab.c:460
+#: src/symtab.c:465
 #, c-format
 msgid "symbol %s redeclared"
 msgstr "símbolo %s re-declarado"
 
-#: src/symtab.c:478
+#: src/symtab.c:483
 #, c-format
 msgid "nonterminals cannot be given an explicit number"
 msgstr "não-terminais não podem receber um número explicíto"
 
-#: src/symtab.c:481
+#: src/symtab.c:486
 #, c-format
 msgid "redefining user token number of %s"
 msgstr "a redefinir número de símbolo do utilizador de %s"
 
-#: src/symtab.c:514
+#: src/symtab.c:519
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "símbolo %s usado mas não é definido como símbolo  não tem regras"
 
-#: src/symtab.c:548
+#: src/symtab.c:553
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "%s inútil para tipo <%s>"
 
-#: src/symtab.c:553
+#: src/symtab.c:558
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr "tipo <%s> usado mas não está associado a nenhum símbolo"
 
-#: src/symtab.c:614
+#: src/symtab.c:619
 #, c-format
 msgid "nonterminals cannot be given a string alias"
 msgstr "não terminais não podem receber um aliás de cadeia"
 
-#: src/symtab.c:617
+#: src/symtab.c:622
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "símbolo %s usado mais de uma vez como cadeia literal"
 
-#: src/symtab.c:620
+#: src/symtab.c:625
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "símbolo %s tem mais de uma cadeia literal"
 
-#: src/symtab.c:662
+#: src/symtab.c:667
 #, c-format
 msgid "user token number %d redeclaration for %s"
 msgstr "re-declaração de número de símbolo do utilizador %d para %s"
 
-#: src/symtab.c:666
+#: src/symtab.c:671
 #, c-format
 msgid "previous declaration for %s"
 msgstr "declaração anterior para %s"
 
-#: src/symtab.c:1033
+#: src/symtab.c:1038
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "símbolo inicial %s indefinido"
 
-#: src/symtab.c:1037
+#: src/symtab.c:1042
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "símbolo inicial %s é um símbolo"
 
-#: src/symtab.c:1208
+#: src/symtab.c:1213
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "precedência e associatividade inúteis para %s"
 
-#: src/symtab.c:1211
+#: src/symtab.c:1216
 #, c-format
 msgid "useless precedence for %s"
 msgstr "precedência inútil para %s"
 
-#: src/symtab.c:1215
+#: src/symtab.c:1220
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "associatividade inútil para %s, use %%precedência"
 
-#: lib/argmatch.c:134
-#, c-format
-msgid "invalid argument %s for %s"
-msgstr "argumento %s inválido para %s"
+#~ msgid "invalid argument %s for %s"
+#~ msgstr "argumento %s inválido para %s"
 
-#: lib/argmatch.c:135
-#, c-format
-msgid "ambiguous argument %s for %s"
-msgstr "argumento %s ambíguo para %s"
+#~ msgid "ambiguous argument %s for %s"
+#~ msgstr "argumento %s ambíguo para %s"
 
-#: lib/argmatch.c:154
-msgid "Valid arguments are:"
-msgstr "Argumentos válidos:"
+#~ msgid "Valid arguments are:"
+#~ msgstr "Argumentos válidos:"
 
-#: lib/closeout.c:122
-msgid "write error"
-msgstr "erro de escrita"
+#~ msgid "write error"
+#~ msgstr "erro de escrita"
 
-#: lib/error.c:195
-msgid "Unknown system error"
-msgstr "Erro de sistema desconhecido"
+#~ msgid "Unknown system error"
+#~ msgstr "Erro de sistema desconhecido"
 
-#: lib/getopt.c:278
-#, c-format
-msgid "%s: option '%s%s' is ambiguous\n"
-msgstr "%s: a opção \"%s%s\" é ambígua\n"
+#~ msgid "%s: option '%s%s' is ambiguous\n"
+#~ msgstr "%s: a opção \"%s%s\" é ambígua\n"
 
-#: lib/getopt.c:284
-#, c-format
-msgid "%s: option '%s%s' is ambiguous; possibilities:"
-msgstr "%s: opção \"%s%s\" é ambígua; possibilidades:"
+#~ msgid "%s: option '%s%s' is ambiguous; possibilities:"
+#~ msgstr "%s: opção \"%s%s\" é ambígua; possibilidades:"
 
-#: lib/getopt.c:319
-#, c-format
-msgid "%s: unrecognized option '%s%s'\n"
-msgstr "%s: opção não reconhecida \"%s%s\"\n"
+#~ msgid "%s: unrecognized option '%s%s'\n"
+#~ msgstr "%s: opção não reconhecida \"%s%s\"\n"
 
-#: lib/getopt.c:345
-#, c-format
-msgid "%s: option '%s%s' doesn't allow an argument\n"
-msgstr "%s: opção \"%s%s\" não permite um argumento\n"
+#~ msgid "%s: option '%s%s' doesn't allow an argument\n"
+#~ msgstr "%s: opção \"%s%s\" não permite um argumento\n"
 
-#: lib/getopt.c:360
-#, c-format
-msgid "%s: option '%s%s' requires an argument\n"
-msgstr "%s: opção \"%s%s\" requer um argumento\n"
+#~ msgid "%s: option '%s%s' requires an argument\n"
+#~ msgstr "%s: opção \"%s%s\" requer um argumento\n"
 
-#: lib/getopt.c:621
-#, c-format
-msgid "%s: invalid option -- '%c'\n"
-msgstr "%s: opção inválida -- \"%c\"\n"
+#~ msgid "%s: invalid option -- '%c'\n"
+#~ msgstr "%s: opção inválida -- \"%c\"\n"
 
-#: lib/getopt.c:636 lib/getopt.c:682
-#, c-format
-msgid "%s: option requires an argument -- '%c'\n"
-msgstr "%s: opção requer um argumento -- \"%c\"\n"
+#~ msgid "%s: option requires an argument -- '%c'\n"
+#~ msgstr "%s: opção requer um argumento -- \"%c\"\n"
 
-#: lib/obstack.c:338 lib/obstack.c:340 lib/xalloc-die.c:34
-msgid "memory exhausted"
-msgstr "memória esgotada"
+#~ msgid "memory exhausted"
+#~ msgstr "memória esgotada"
 
-#: lib/spawn-pipe.c:141 lib/spawn-pipe.c:144 lib/spawn-pipe.c:265
-#: lib/spawn-pipe.c:268
-#, c-format
-msgid "cannot create pipe"
-msgstr "impossível criar pipe"
+#~ msgid "cannot create pipe"
+#~ msgstr "impossível criar pipe"
 
-#: lib/spawn-pipe.c:235 lib/spawn-pipe.c:349 lib/wait-process.c:282
-#: lib/wait-process.c:356
-#, c-format
-msgid "%s subprocess failed"
-msgstr "falha no sub-processo %s"
+#~ msgid "%s subprocess failed"
+#~ msgstr "falha no sub-processo %s"
 
-#. TRANSLATORS:
-#. Get translations for open and closing quotation marks.
-#. The message catalog should translate "`" to a left
-#. quotation mark suitable for the locale, and similarly for
-#. "'".  For example, a French Unicode local should translate
-#. these to U+00AB (LEFT-POINTING DOUBLE ANGLE
-#. QUOTATION MARK), and U+00BB (RIGHT-POINTING DOUBLE ANGLE
-#. QUOTATION MARK), respectively.
-#.
-#. If the catalog has no translation, we will try to
-#. use Unicode U+2018 (LEFT SINGLE QUOTATION MARK) and
-#. Unicode U+2019 (RIGHT SINGLE QUOTATION MARK).  If the
-#. current locale is not Unicode, locale_quoting_style
-#. will quote 'like this', and clocale_quoting_style will
-#. quote "like this".  You should always include translations
-#. for "`" and "'" even if U+2018 and U+2019 are appropriate
-#. for your locale.
-#.
-#. If you don't know what to put here, please see
-#. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
-#. and use glyphs suitable for your language.
-#: lib/quotearg.c:362
-msgid "`"
-msgstr "\""
+#~ msgid "`"
+#~ msgstr "\""
 
-#: lib/quotearg.c:363
-msgid "'"
-msgstr "\""
+#~ msgid "'"
+#~ msgstr "\""
 
-#: lib/timevar.c:316
-msgid "Execution times (seconds)"
-msgstr "Tempos de execução (segundos)"
+#~ msgid "Execution times (seconds)"
+#~ msgstr "Tempos de execução (segundos)"
 
-#: lib/timevar.c:318
-msgid "CPU user"
-msgstr "utilizador de CPU"
+#~ msgid "CPU user"
+#~ msgstr "utilizador de CPU"
 
-#: lib/timevar.c:318
-msgid "CPU system"
-msgstr "sistema de CPU"
+#~ msgid "CPU system"
+#~ msgstr "sistema de CPU"
 
-#: lib/timevar.c:318
-msgid "wall clock"
-msgstr "relógio de parede"
+#~ msgid "wall clock"
+#~ msgstr "relógio de parede"
 
-#: lib/w32spawn.h:49
-#, c-format
-msgid "_open_osfhandle failed"
-msgstr "falha em _open_osfhandle"
+#~ msgid "_open_osfhandle failed"
+#~ msgstr "falha em _open_osfhandle"
 
-#: lib/w32spawn.h:90
-#, c-format
-msgid "cannot restore fd %d: dup2 failed"
-msgstr "impossível restaurar fd %d: falha em dup2"
+#~ msgid "cannot restore fd %d: dup2 failed"
+#~ msgstr "impossível restaurar fd %d: falha em dup2"
 
-#: lib/wait-process.c:223 lib/wait-process.c:255 lib/wait-process.c:317
-#, c-format
-msgid "%s subprocess"
-msgstr "sub-processo %s"
+#~ msgid "%s subprocess"
+#~ msgstr "sub-processo %s"
 
-#: lib/wait-process.c:274 lib/wait-process.c:346
-#, c-format
-msgid "%s subprocess got fatal signal %d"
-msgstr "sub-processo %s obteve um sinal fatal %d"
+#~ msgid "%s subprocess got fatal signal %d"
+#~ msgstr "sub-processo %s obteve um sinal fatal %d"
 
 #~ msgid "symbol %s redefined"
 #~ msgstr "símbolo %s redefinido"
