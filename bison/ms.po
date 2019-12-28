@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.3.90\n"
+"Project-Id-Version: bison 3.4.91\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2019-04-28 11:47+0200\n"
-"PO-Revision-Date: 2019-10-14 18:56+0800\n"
+"POT-Creation-Date: 2019-11-20 07:26+0100\n"
+"PO-Revision-Date: 2019-12-14 15:58+0800\n"
 "Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@gmail.com>\n"
 "Language-Team: Malay <translation-team-ms@lists.sourceforge.net>\n"
 "Language: ms\n"
@@ -19,116 +19,227 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 2.2.4\n"
 
-#: src/complain.c:236
+#: src/complain.c:114
+msgid "S/R conflicts (enabled by default)"
+msgstr ""
+
+#: src/complain.c:115
+msgid "R/R conflicts (enabled by default)"
+msgstr ""
+
+#: src/complain.c:116
+msgid "string aliases not attached to a symbol"
+msgstr ""
+
+#: src/complain.c:117
+#, fuzzy
+msgid "obsolete constructs"
+msgstr "kemasukan `%s' usang.  Diabaikan"
+
+#: src/complain.c:118
+#, fuzzy, c-format
+msgid "empty rules without %empty"
+msgstr "Macro adalah kosong"
+
+#: src/complain.c:119
+#, fuzzy
+msgid "unset or unused midrule values"
+msgstr ""
+"Kategori amaran termasuk:\n"
+"  `midrule-values'  nilai hukumtengah nyahtetap atau tidak digunakan\n"
+"  `yacc'            tidak serasi dengan POSIX YACC\n"
+"  `all'             semua amaran\n"
+"  `no-CATEGORY'     matikan amaran dalam CATEGORY\n"
+"  `none'            matikan semua amaran\n"
+"  `error'           jadikan amaran sebagai ralat\n"
+"\n"
+
+#: src/complain.c:120
+#, fuzzy
+#| msgid "useless precedence and associativity for %s"
+msgid "useless precedence and associativity"
+msgstr "keutamaan dan pengumpulan tidak berguna untuk %s"
+
+#: src/complain.c:121
+#, fuzzy
+msgid "incompatibilities with POSIX Yacc"
+msgstr ""
+"Kategori amaran termasuk:\n"
+"  `midrule-values'  nilai hukumtengah nyahtetap atau tidak digunakan\n"
+"  `yacc'            tidak serasi dengan POSIX YACC\n"
+"  `all'             semua amaran\n"
+"  `no-CATEGORY'     matikan amaran dalam CATEGORY\n"
+"  `none'            matikan semua amaran\n"
+"  `error'           jadikan amaran sebagai ralat\n"
+"\n"
+
+#: src/complain.c:122
+msgid "all other warnings (enabled by default)"
+msgstr ""
+
+#: src/complain.c:123
+msgid "all the warnings except 'dangling-alias' and 'yacc'"
+msgstr ""
+
+#: src/complain.c:124
+#, fuzzy
+msgid "turn off warnings in CATEGORY"
+msgstr ""
+"Kategori amaran termasuk:\n"
+"  `midrule-values'  nilai hukumtengah nyahtetap atau tidak digunakan\n"
+"  `yacc'            tidak serasi dengan POSIX YACC\n"
+"  `all'             semua amaran\n"
+"  `no-CATEGORY'     matikan amaran dalam CATEGORY\n"
+"  `none'            matikan semua amaran\n"
+"  `error'           jadikan amaran sebagai ralat\n"
+"\n"
+
+#: src/complain.c:125
+#, fuzzy
+msgid "turn off all the warnings"
+msgstr ""
+"Kategori amaran termasuk:\n"
+"  `midrule-values'  nilai hukumtengah nyahtetap atau tidak digunakan\n"
+"  `yacc'            tidak serasi dengan POSIX YACC\n"
+"  `all'             semua amaran\n"
+"  `no-CATEGORY'     matikan amaran dalam CATEGORY\n"
+"  `none'            matikan semua amaran\n"
+"  `error'           jadikan amaran sebagai ralat\n"
+"\n"
+
+#: src/complain.c:126
+#, fuzzy
+msgid "treat warnings as errors"
+msgstr ""
+"Kategori amaran termasuk:\n"
+"  `midrule-values'  nilai hukumtengah nyahtetap atau tidak digunakan\n"
+"  `yacc'            tidak serasi dengan POSIX YACC\n"
+"  `all'             semua amaran\n"
+"  `no-CATEGORY'     matikan amaran dalam CATEGORY\n"
+"  `none'            matikan semua amaran\n"
+"  `error'           jadikan amaran sebagai ralat\n"
+"\n"
+
+#: src/complain.c:151
+#, fuzzy
+msgid "Warning categories include:"
+msgstr ""
+"Kategori amaran termasuk:\n"
+"  `midrule-values'  nilai hukumtengah nyahtetap atau tidak digunakan\n"
+"  `yacc'            tidak serasi dengan POSIX YACC\n"
+"  `all'             semua amaran\n"
+"  `no-CATEGORY'     matikan amaran dalam CATEGORY\n"
+"  `none'            matikan semua amaran\n"
+"  `error'           jadikan amaran sebagai ralat\n"
+"\n"
+
+#: src/complain.c:254
 msgid "warning"
 msgstr "amaran"
 
-#: src/complain.c:238
+#: src/complain.c:256
 msgid "error"
 msgstr "ralat"
 
-#: src/complain.c:240
+#: src/complain.c:258
 msgid "fatal error"
 msgstr "ralat maut"
 
-#: src/complain.c:509
+#: src/complain.c:545
 #, c-format
 msgid "POSIX Yacc does not support %s"
 msgstr "POSIX Yacc tidak menyokong %s"
 
-#: src/complain.c:517
-#, fuzzy, c-format
-#| msgid "invalid directive: %s"
-msgid "deprecated directive, use %s"
-msgstr "arahan tidak sah: %s"
-
-#: src/complain.c:521
+#: src/complain.c:554
 #, fuzzy, c-format
 #| msgid "invalid directive: %s"
 msgid "deprecated directive: %s, use %s"
 msgstr "arahan tidak sah: %s"
 
-#: src/complain.c:534
+#: src/complain.c:569
 #, fuzzy, c-format
 #| msgid "invalid directive: %s"
 msgid "duplicate directive"
 msgstr "Salinan @E dijumpai."
 
-#: src/complain.c:536
+#: src/complain.c:571
 #, fuzzy, c-format
 #| msgid "invalid directive: %s"
 msgid "duplicate directive: %s"
 msgstr "arahan tidak sah: %s"
 
-#: src/complain.c:538 src/complain.c:551 src/reader.c:136 src/symtab.c:288
-#: src/symtab.c:301
+#: src/complain.c:573 src/complain.c:586 src/reader.c:136 src/symtab.c:303
+#: src/symtab.c:316 src/symtab.c:553
 #, c-format
 msgid "previous declaration"
 msgstr "pengisytiharan terdahulu"
 
-#: src/complain.c:548
+#: src/complain.c:583
 #, c-format
 msgid "only one %s allowed per rule"
 msgstr "hanya satu %s dibenarkan setiap hukum"
 
-#: src/conflicts.c:77
-#, c-format
-msgid "    Conflict between rule %d and token %s resolved as shift"
+#: src/conflicts.c:81
+#, fuzzy, c-format
+#| msgid "    Conflict between rule %d and token %s resolved as shift"
+msgid "Conflict between rule %d and token %s resolved as shift"
 msgstr "    Konflik antara hukum %d dan token %s diselesaikan sebagai pindahan"
 
-#: src/conflicts.c:86
-#, c-format
-msgid "    Conflict between rule %d and token %s resolved as reduce"
+#: src/conflicts.c:91
+#, fuzzy, c-format
+#| msgid "    Conflict between rule %d and token %s resolved as reduce"
+msgid "Conflict between rule %d and token %s resolved as reduce"
 msgstr "    Konflik antara hukum %d dan token %s diselesaikan sebagai pengurangan"
 
-#: src/conflicts.c:94
-#, c-format
-msgid "    Conflict between rule %d and token %s resolved as an error"
+#: src/conflicts.c:100
+#, fuzzy, c-format
+#| msgid "    Conflict between rule %d and token %s resolved as an error"
+msgid "Conflict between rule %d and token %s resolved as an error"
 msgstr "    Konflik antara hukum %d dan token %s diselesaikan sebagai ralat"
 
-#: src/conflicts.c:597
+#: src/conflicts.c:602
 #, c-format
 msgid "State %d "
 msgstr "Keadaan %d "
 
-#: src/conflicts.c:600
+#: src/conflicts.c:605
 #, c-format
 msgid "conflicts: %d shift/reduce, %d reduce/reduce\n"
 msgstr "konflik: %d pemindahan/pengurangan, %d pengurangan/pengurangan\n"
 
-#: src/conflicts.c:603
+#: src/conflicts.c:608
 #, c-format
 msgid "conflicts: %d shift/reduce\n"
 msgstr "konflik: %d pemindahan/pengurangan\n"
 
-#: src/conflicts.c:605
+#: src/conflicts.c:610
 #, c-format
 msgid "conflicts: %d reduce/reduce\n"
 msgstr "konflik: %d pengurangan/pengurangan\n"
 
-#: src/conflicts.c:641
+#: src/conflicts.c:645
 #, fuzzy, c-format
 #| msgid "shift/reduce conflicts: %d found, %d expected"
 msgid "shift/reduce conflicts for rule %d: %d found, %d expected"
 msgstr "konflik: %d pemindahan/pengurangan, %d pengurangan/pengurangan"
 
-#: src/conflicts.c:647
+#: src/conflicts.c:651
 #, fuzzy, c-format
 #| msgid "reduce/reduce conflicts: %d found, %d expected"
 msgid "reduce/reduce conflicts for rule %d: %d found, %d expected"
 msgstr "konflik: %d pemindahan/pengurangan, %d pengurangan/pengurangan"
 
-#: src/conflicts.c:665
+#: src/conflicts.c:669
 #, c-format
 msgid "%%expect-rr applies only to GLR parsers"
 msgstr "%%expect-rr hanya berkesan kepada parser GLR"
 
-#: src/conflicts.c:682
+#: src/conflicts.c:686
 #, c-format
 msgid "shift/reduce conflicts: %d found, %d expected"
 msgstr "konflik: %d pemindahan/pengurangan, %d pengurangan/pengurangan"
 
-#: src/conflicts.c:687
+#: src/conflicts.c:691
 #, fuzzy, c-format
 #| msgid "expected %d shift/reduce conflict"
 #| msgid_plural "expected %d shift/reduce conflicts"
@@ -136,12 +247,12 @@ msgid "%d shift/reduce conflict"
 msgid_plural "%d shift/reduce conflicts"
 msgstr[0] "jangkaan %d konflik pemindahan/pengurangan"
 
-#: src/conflicts.c:704
+#: src/conflicts.c:708
 #, c-format
 msgid "reduce/reduce conflicts: %d found, %d expected"
 msgstr "konflik pengurangan/pengurangan: %d dijumpai, %d diharapkan"
 
-#: src/conflicts.c:709
+#: src/conflicts.c:713
 #, fuzzy, c-format
 #| msgid "expected %d reduce/reduce conflict"
 #| msgid_plural "expected %d reduce/reduce conflicts"
@@ -149,53 +260,215 @@ msgid "%d reduce/reduce conflict"
 msgid_plural "%d reduce/reduce conflicts"
 msgstr[0] "dijangkakan %d pengurangan/pengurangan konflik"
 
-#: src/files.c:125
+#: src/files.c:124
 #, c-format
 msgid "%s: cannot open"
 msgstr "%s: tidak dapat dibuka"
 
-#: src/files.c:141
+#: src/files.c:140
 #, c-format
 msgid "input/output error"
 msgstr "ralat masukan/keluaran"
 
-#: src/files.c:144
+#: src/files.c:143
 #, c-format
 msgid "cannot close file"
 msgstr "tidak dapat menutup fail"
 
-#: src/files.c:375
+#: src/files.c:374
 #, c-format
 msgid "refusing to overwrite the input file %s"
 msgstr "enggan untuk menulisganti fail masukan %s"
 
-#: src/files.c:383
+#: src/files.c:382
 #, c-format
 msgid "conflicting outputs to file %s"
 msgstr "keluaran berkonflik kepada fail %s"
 
-#: src/fixits.c:117
+#: src/fixits.c:122
 #, fuzzy, c-format
 #| msgid "%s: cannot open"
 msgid "%s: cannot backup"
 msgstr "tak dapat backup %s"
 
-#: src/getargs.c:266
+#: src/getargs.c:173
+#, fuzzy
+msgid "colorize the output"
+msgstr "Keluaran:\n"
+
+#: src/getargs.c:174
+#, fuzzy
+msgid "don't colorize the output"
+msgstr "Keluaran:\n"
+
+#: src/getargs.c:175
+msgid "colorize if the output device is a tty"
+msgstr ""
+
+#. TRANSLATORS: Use the same translation for WHEN as in the
+#. --color=WHEN help message.
+#: src/getargs.c:196
+msgid "WHEN can be one of the following:"
+msgstr ""
+
+#: src/getargs.c:209
+#, fuzzy
+msgid "describe the states"
+msgstr ""
+"PERKARA adalah senarai perkataan dipisah koma yang boleh termasuk:\n"
+"  `state'        nyatakan keadaan\n"
+"  `itemset'      lengkapkan perkara asas dengan penutupnya\n"
+"  `lookahead'    dengan jelas kaitkan lookahead kepada perkara\n"
+"  `solved'       nyatakan penyelesaian konflik pemindahan/pengurangan\n"
+"  `all'          masukkan semua maklumat diatas\n"
+"  `none'         matikan laporan\n"
+
+#: src/getargs.c:210
+#, fuzzy
+msgid "complete the core item sets with their closure"
+msgstr ""
+"PERKARA adalah senarai perkataan dipisah koma yang boleh termasuk:\n"
+"  `state'        nyatakan keadaan\n"
+"  `itemset'      lengkapkan perkara asas dengan penutupnya\n"
+"  `lookahead'    dengan jelas kaitkan lookahead kepada perkara\n"
+"  `solved'       nyatakan penyelesaian konflik pemindahan/pengurangan\n"
+"  `all'          masukkan semua maklumat diatas\n"
+"  `none'         matikan laporan\n"
+
+#: src/getargs.c:211
+#, fuzzy
+msgid "explicitly associate lookahead tokens to items"
+msgstr ""
+"PERKARA adalah senarai perkataan dipisah koma yang boleh termasuk:\n"
+"  `state'        nyatakan keadaan\n"
+"  `itemset'      lengkapkan set perkara asas dengan penutupnya\n"
+"  `lookahead'    dengan jelas kaitkan token lookahead kepada perkara\n"
+"  `solved'       nyatakan penyelesaian konflik pemindahan/pengurangan\n"
+"  `all'          masukkan semua maklumat diatas\n"
+"  `none'         matikan laporan\n"
+
+#: src/getargs.c:212
+#, fuzzy
+#| msgid "expected %d shift/reduce conflict"
+#| msgid_plural "expected %d shift/reduce conflicts"
+msgid "describe shift/reduce conflicts solving"
+msgstr ""
+"PERKARA adalah senarai perkataan dipisah koma yang boleh termasuk:\n"
+"  `state'        nyatakan keadaan\n"
+"  `itemset'      lengkapkan perkara asas dengan penutupnya\n"
+"  `lookahead'    dengan jelas kaitkan lookahead kepada perkara\n"
+"  `solved'       nyatakan penyelesaian konflik pemindahan/pengurangan\n"
+"  `all'          masukkan semua maklumat diatas\n"
+"  `none'         matikan laporan\n"
+
+#: src/getargs.c:213
+#, fuzzy
+msgid "include all the above information"
+msgstr ""
+"PERKARA adalah senarai perkataan dipisah koma yang boleh termasuk:\n"
+"  `state'        nyatakan keadaan\n"
+"  `itemset'      lengkapkan perkara asas dengan penutupnya\n"
+"  `lookahead'    dengan jelas kaitkan lookahead kepada perkara\n"
+"  `solved'       nyatakan penyelesaian konflik pemindahan/pengurangan\n"
+"  `all'          masukkan semua maklumat diatas\n"
+"  `none'         matikan laporan\n"
+
+#: src/getargs.c:214
+#, fuzzy
+msgid "disable the report"
+msgstr ""
+"PERKARA adalah senarai perkataan dipisah koma yang boleh termasuk:\n"
+"  `state'        nyatakan keadaan\n"
+"  `itemset'      lengkapkan perkara asas dengan penutupnya\n"
+"  `lookahead'    dengan jelas kaitkan lookahead kepada perkara\n"
+"  `solved'       nyatakan penyelesaian konflik pemindahan/pengurangan\n"
+"  `all'          masukkan semua maklumat diatas\n"
+"  `none'         matikan laporan\n"
+
+#. TRANSLATORS: Use the same translation for THINGS as in the
+#. --report=THINGS help message.
+#: src/getargs.c:235
+#, fuzzy
+msgid "THINGS is a list of comma separated words that can include:"
+msgstr ""
+"PERKARA adalah senarai perkataan dipisah koma yang boleh termasuk:\n"
+"  `state'        nyatakan keadaan\n"
+"  `itemset'      lengkapkan perkara asas dengan penutupnya\n"
+"  `lookahead'    dengan jelas kaitkan lookahead kepada perkara\n"
+"  `solved'       nyatakan penyelesaian konflik pemindahan/pengurangan\n"
+"  `all'          masukkan semua maklumat diatas\n"
+"  `none'         matikan laporan\n"
+
+#: src/getargs.c:294
+msgid "TRACES is a list of comma separated words that can include:"
+msgstr ""
+
+#: src/getargs.c:306
+#, fuzzy
+msgid "show errors with carets"
+msgstr ""
+"FEATURE adalah senarai perkataan dipisahkan koma yang boleh termasuk:\n"
+"   'caret'       menunjukkan kesilapan dengan carets\n"
+"   'all'         semua di atas\n"
+"   'none'        melumpuhkan semua di atas\n"
+"  "
+
+#: src/getargs.c:307
+msgid "show machine-readable fixes"
+msgstr ""
+
+#: src/getargs.c:308
+#, fuzzy
+msgid "do not generate any file"
+msgstr "Jangan periksa kebenaran fail tetapan pengguna"
+
+#: src/getargs.c:309
+#, fuzzy
+msgid "all of the above"
+msgstr ""
+"FEATURE adalah senarai perkataan dipisahkan koma yang boleh termasuk:\n"
+"   'caret'       menunjukkan kesilapan dengan carets\n"
+"   'all'         semua di atas\n"
+"   'none'        melumpuhkan semua di atas\n"
+"  "
+
+#: src/getargs.c:310
+#, fuzzy
+msgid "disable all of the above"
+msgstr ""
+"FEATURE adalah senarai perkataan dipisahkan koma yang boleh termasuk:\n"
+"   'caret'       menunjukkan kesilapan dengan carets\n"
+"   'all'         semua di atas\n"
+"   'none'        melumpuhkan semua di atas\n"
+"  "
+
+#. TRANSLATORS: Use the same translation for FEATURES as in the
+#. --feature=FEATURES help message.
+#: src/getargs.c:332
+msgid "FEATURES is a list of comma separated words that can include:"
+msgstr ""
+
+#: src/getargs.c:346
 #, fuzzy, c-format
 #| msgid "Try `%s --help' for more information.\n"
 msgid "Try '%s --help' for more information.\n"
 msgstr "Cuba `%s --help' untuk lebih maklumat.\n"
 
-#: src/getargs.c:275
+#: src/getargs.c:355
 #, c-format
 msgid "Usage: %s [OPTION]... FILE\n"
 msgstr "Penggunaan: %s [PILIHAN]... FAIL\n"
 
-#: src/getargs.c:276
+#: src/getargs.c:356
+#, fuzzy
+#| msgid ""
+#| "Generate a deterministic LR or generalized LR (GLR) parser employing\n"
+#| "LALR(1), IELR(1), or canonical LR(1) parser tables.  IELR(1) and\n"
+#| "canonical LR(1) support is experimental.\n"
+#| "\n"
 msgid ""
 "Generate a deterministic LR or generalized LR (GLR) parser employing\n"
-"LALR(1), IELR(1), or canonical LR(1) parser tables.  IELR(1) and\n"
-"canonical LR(1) support is experimental.\n"
+"LALR(1), IELR(1), or canonical LR(1) parser tables.\n"
 "\n"
 msgstr ""
 "Menjana penghurai LR berketentuan atau LR umum (GLR) menggunakan\n"
@@ -203,15 +476,15 @@ msgstr ""
 "LR(1) berstruktur adalah eksperimen.\n"
 "\n"
 
-#: src/getargs.c:283
+#: src/getargs.c:362
 msgid "Mandatory arguments to long options are mandatory for short options too.\n"
 msgstr "Hujah wajib kepada pilihan panjang adalah wajib untuk pilihan pendek juga.\n"
 
-#: src/getargs.c:286
+#: src/getargs.c:365
 msgid "The same is true for optional arguments.\n"
 msgstr "Perkara yang sama bagi hujah pilihan.\n"
 
-#: src/getargs.c:290
+#: src/getargs.c:370
 #, fuzzy
 #| msgid ""
 #| "\n"
@@ -224,8 +497,7 @@ msgstr "Perkara yang sama bagi hujah pilihan.\n"
 #| "  -W, --warnings=[CATEGORY]  report the warnings falling in CATEGORY\n"
 #| "\n"
 msgid ""
-"\n"
-"Operation modes:\n"
+"Operation Modes:\n"
 "  -h, --help                 display this help and exit\n"
 "  -V, --version              output version information and exit\n"
 "      --print-localedir      output directory containing locale-dependent data\n"
@@ -233,8 +505,6 @@ msgid ""
 "      --print-datadir        output directory containing skeletons and XSLT\n"
 "                             and exit\n"
 "  -u, --update               apply fixes to the source grammar file and exit\n"
-"  -y, --yacc                 emulate POSIX Yacc\n"
-"  -W, --warnings[=CATEGORY]  report the warnings falling in CATEGORY\n"
 "  -f, --feature[=FEATURES]   activate miscellaneous features\n"
 "\n"
 msgstr ""
@@ -248,7 +518,16 @@ msgstr ""
 "  -W, --warnings=[KATEGORI]  lapor amaran yang berada dalam KATEGORI\n"
 "\n"
 
-#: src/getargs.c:306
+#: src/getargs.c:386
+msgid ""
+"Diagnostics:\n"
+"  -W, --warnings[=CATEGORY]  report the warnings falling in CATEGORY\n"
+"      --color[=WHEN]         whether to colorize the diagnostics\n"
+"      --style=FILE           specify the CSS FILE for colorizer diagnostics\n"
+"\n"
+msgstr ""
+
+#: src/getargs.c:400
 #, fuzzy, c-format
 #| msgid ""
 #| "Parser:\n"
@@ -262,18 +541,19 @@ msgstr ""
 #| "  -k, --token-table          include a table of token names\n"
 #| "\n"
 msgid ""
-"Parser:\n"
+"Tuning the Parser:\n"
 "  -L, --language=LANGUAGE          specify the output programming language\n"
 "  -S, --skeleton=FILE              specify the skeleton to use\n"
 "  -t, --debug                      instrument the parser for tracing\n"
 "                                   same as '-Dparse.trace'\n"
 "      --locations                  enable location support\n"
-"  -D, --define=NAME[=VALUE]        similar to '%define NAME \"VALUE\"'\n"
-"  -F, --force-define=NAME[=VALUE]  override '%define NAME \"VALUE\"'\n"
+"  -D, --define=NAME[=VALUE]        similar to '%define NAME VALUE'\n"
+"  -F, --force-define=NAME[=VALUE]  override '%define NAME VALUE'\n"
 "  -p, --name-prefix=PREFIX         prepend PREFIX to the external symbols\n"
-"                                   deprecated by '-Dapi.prefix=PREFIX'\n"
+"                                   deprecated by '-Dapi.prefix={PREFIX}'\n"
 "  -l, --no-lines                   don't generate '#line' directives\n"
 "  -k, --token-table                include a table of token names\n"
+"  -y, --yacc                       emulate POSIX Yacc\n"
 msgstr ""
 "Penghurai:\n"
 "  -L, --language=BAHASA      nyatakan bahasa pengaturcaraan keluaran\n"
@@ -286,7 +566,7 @@ msgstr ""
 "  -k, --token-table          sertakan jadual nama token\n"
 "\n"
 
-#: src/getargs.c:324
+#: src/getargs.c:419
 #, fuzzy
 #| msgid ""
 #| "Output:\n"
@@ -302,7 +582,7 @@ msgstr ""
 #| "                             (the XML schema is experimental)\n"
 #| "\n"
 msgid ""
-"Output:\n"
+"Output Files:\n"
 "      --defines[=FILE]       also produce a header file\n"
 "  -d                         likewise but cannot specify FILE (for POSIX Yacc)\n"
 "  -r, --report=THINGS        also produce details on the automaton\n"
@@ -312,7 +592,6 @@ msgid ""
 "  -o, --output=FILE          leave output to FILE\n"
 "  -g, --graph[=FILE]         also output a graph of the automaton\n"
 "  -x, --xml[=FILE]           also output an XML report of the automaton\n"
-"                             (the XML schema is experimental)\n"
 msgstr ""
 "Keluaran:\n"
 "      --defines[=FAIL]       juga hasilkan fail pengepala\n"
@@ -327,102 +606,12 @@ msgstr ""
 "                             (skema XML adalah masih tahap kajian)\n"
 "\n"
 
-#: src/getargs.c:339
-#, fuzzy, c-format
-#| msgid ""
-#| "Warning categories include:\n"
-#| "  `midrule-values'  unset or unused midrule values\n"
-#| "  `yacc'            incompatibilities with POSIX YACC\n"
-#| "  `all'             all the warnings\n"
-#| "  `no-CATEGORY'     turn off warnings in CATEGORY\n"
-#| "  `none'            turn off all the warnings\n"
-#| "  `error'           treat warnings as errors\n"
-#| "\n"
-msgid ""
-"Warning categories include:\n"
-"  'conflicts-sr'      S/R conflicts (enabled by default)\n"
-"  'conflicts-rr'      R/R conflicts (enabled by default)\n"
-"  'deprecated'        obsolete constructs\n"
-"  'empty-rule'        empty rules without %empty\n"
-"  'midrule-values'    unset or unused midrule values\n"
-"  'precedence'        useless precedence and associativity\n"
-"  'yacc'              incompatibilities with POSIX Yacc\n"
-"  'other'             all other warnings (enabled by default)\n"
-"  'all'               all the warnings except 'yacc'\n"
-"  'no-CATEGORY'       turn off warnings in CATEGORY\n"
-"  'none'              turn off all the warnings\n"
-"  'error[=CATEGORY]'  treat warnings as errors\n"
-msgstr ""
-"Kategori amaran termasuk:\n"
-"  `midrule-values'  nilai hukumtengah nyahtetap atau tidak digunakan\n"
-"  `yacc'            tidak serasi dengan POSIX YACC\n"
-"  `all'             semua amaran\n"
-"  `no-CATEGORY'     matikan amaran dalam CATEGORY\n"
-"  `none'            matikan semua amaran\n"
-"  `error'           jadikan amaran sebagai ralat\n"
-"\n"
-
-#: src/getargs.c:356
-#, fuzzy
-#| msgid ""
-#| "THINGS is a list of comma separated words that can include:\n"
-#| "  `state'        describe the states\n"
-#| "  `itemset'      complete the core item sets with their closure\n"
-#| "  `lookahead'    explicitly associate lookahead tokens to items\n"
-#| "  `solved'       describe shift/reduce conflicts solving\n"
-#| "  `all'          include all the above information\n"
-#| "  `none'         disable the report\n"
-msgid ""
-"THINGS is a list of comma separated words that can include:\n"
-"  'state'        describe the states\n"
-"  'itemset'      complete the core item sets with their closure\n"
-"  'lookahead'    explicitly associate lookahead tokens to items\n"
-"  'solved'       describe shift/reduce conflicts solving\n"
-"  'all'          include all the above information\n"
-"  'none'         disable the report\n"
-msgstr ""
-"PERKARA adalah senarai perkataan dipisah koma yang boleh termasuk:\n"
-"  `state'        nyatakan keadaan\n"
-"  `itemset'      lengkapkan set perkara asas dengan penutupnya\n"
-"  `lookahead'    dengan jelas kaitkan token lookahead kepada perkara\n"
-"  `solved'       nyatakan penyelesaian konflik pemindahan/pengurangan\n"
-"  `all'          masukkan semua maklumat diatas\n"
-"  `none'         matikan laporan\n"
-
-#: src/getargs.c:367
-#, fuzzy
-#| msgid ""
-#| "FEATURE is a list of comma separated words that can include:\n"
-#| "  'caret'        show errors with carets\n"
-#| "  'all'          all of the above\n"
-#| "  'none'         disable all of the above\n"
-#| "  "
-msgid ""
-"FEATURES is a list of comma separated words that can include:\n"
-"  'caret', 'diagnostics-show-caret'\n"
-"    show errors with carets\n"
-"  'fixit', 'diagnostics-parseable-fixits'\n"
-"    show machine-readable fixes\n"
-"  'syntax-only'\n"
-"    do not generate any file\n"
-"  'all'\n"
-"    all of the above\n"
-"  'none'\n"
-"    disable all of the above\n"
-"  "
-msgstr ""
-"FEATURE adalah senarai perkataan dipisahkan koma yang boleh termasuk:\n"
-"   'caret'       menunjukkan kesilapan dengan carets\n"
-"   'all'         semua di atas\n"
-"   'none'        melumpuhkan semua di atas\n"
-"  "
-
-#: src/getargs.c:382
+#: src/getargs.c:436
 #, c-format
 msgid "Report bugs to <%s>.\n"
 msgstr "Laporkan pepijat kepada <%s>.\n"
 
-#: src/getargs.c:383
+#: src/getargs.c:437
 #, fuzzy, c-format
 msgid "%s home page: <%s>.\n"
 msgstr ""
@@ -431,7 +620,7 @@ msgstr ""
 "// Laman utama: <%s>.\n"
 "\n"
 
-#: src/getargs.c:384
+#: src/getargs.c:438
 msgid "General help using GNU software: <http://www.gnu.org/gethelp/>.\n"
 msgstr "Bantuan umum menggunakan perisian GNU: <http://www.gnu.org/gethelp/>.\n"
 
@@ -440,29 +629,29 @@ msgstr "Bantuan umum menggunakan perisian GNU: <http://www.gnu.org/gethelp/>.\n"
 #. form one of the URLs at http://translationproject.org/team/.
 #. Otherwise, replace the entire URL with your translation team's
 #. email address.
-#: src/getargs.c:399
+#: src/getargs.c:453
 msgid "Report translation bugs to <http://translationproject.org/team/>.\n"
 msgstr "Lapor pepijat terjemahan kepada <http://translationproject.org/team/>.\n"
 
-#: src/getargs.c:402
+#: src/getargs.c:456
 msgid "For complete documentation, run: info bison.\n"
 msgstr "Untuk dokumentasi lengkap, laksanakan: info bison.\n"
 
-#: src/getargs.c:418
+#: src/getargs.c:472
 #, c-format
 msgid "bison (GNU Bison) %s"
 msgstr "bison (GNU Bison) %s"
 
-#: src/getargs.c:420
+#: src/getargs.c:474
 msgid "Written by Robert Corbett and Richard Stallman.\n"
 msgstr "Ditulis oleh Robert Corbett dan Richard Stallman.\n"
 
-#: src/getargs.c:424
+#: src/getargs.c:478
 #, c-format
 msgid "Copyright (C) %d Free Software Foundation, Inc.\n"
 msgstr "Hakcipta (C) %d Free Software Foundation, Inc.\n"
 
-#: src/getargs.c:427
+#: src/getargs.c:481
 msgid ""
 "This is free software; see the source for copying conditions.  There is NO\n"
 "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
@@ -470,28 +659,34 @@ msgstr ""
 "Ini adalah perisian bebas; lihat sumber untuk syarat menyalin.  TIADA\n"
 "jaminan disediakan; tidak juga untuk KEBOLEHDAGANGAN atau KEUPAYAAN UNTUK SESUATU TUJUAN KHUSUS.\n"
 
-#: src/getargs.c:449
+#: src/getargs.c:503
 #, c-format
 msgid "multiple skeleton declarations are invalid"
 msgstr "pelbagai rangka pengisytiharan tidak sah"
 
-#: src/getargs.c:466
+#: src/getargs.c:520
 #, fuzzy, c-format
 #| msgid "invalid language `%s'"
 msgid "%s: invalid language"
 msgstr "bahasa `%s' tidak sah"
 
-#: src/getargs.c:469
+#: src/getargs.c:523
 msgid "multiple language declarations are invalid"
 msgstr "pelbagai pengisytiharan bahasa adalah tidak sah"
 
-#: src/getargs.c:795
+#: src/getargs.c:816
+#, fuzzy, c-format
+#| msgid "invalid directive: %s"
+msgid "deprecated option: %s, use %s"
+msgstr "opsyen `%s' telah luput; guna `%s'"
+
+#: src/getargs.c:850
 #, fuzzy, c-format
 #| msgid "missing operand after `%s'"
 msgid "missing operand"
 msgstr "operan hilang selepas `%s'"
 
-#: src/getargs.c:797
+#: src/getargs.c:852
 #, fuzzy, c-format
 #| msgid "extra operand `%s'"
 msgid "extra operand %s"
@@ -514,27 +709,36 @@ msgstr ""
 "// Laman utama: <%s>.\n"
 "\n"
 
-#: src/location.c:93 src/scan-gram.l:951
+#: src/location.c:150 src/scan-gram.l:909
 #, c-format
 msgid "line number overflow"
 msgstr "nombor baris melimpah"
 
-#: src/location.c:95
+#: src/location.c:152
 #, c-format
 msgid "column number overflow"
 msgstr "nombor lajur melimpah"
 
-#: src/location.c:97
+#: src/location.c:155
 #, fuzzy, c-format
 #| msgid "line number overflow"
 msgid "byte number overflow"
 msgstr "nombor baris melimpah"
 
+#. TRANSLATORS: This is used when a line is too long, and is
+#. displayed truncated.  Use an ellipsis appropriate for your
+#. language, remembering that "…" (U+2026 HORIZONTAL ELLIPSIS)
+#. sometimes misdisplays and that "..." (three ASCII periods) is a
+#. safer choice in some locales.
+#: src/location.c:250
+msgid "..."
+msgstr ""
+
 #: src/main.c:155
 msgid "rule useless in parser due to conflicts"
 msgstr "hukum tidak digunakan kerana konflik"
 
-#: src/main.c:246
+#: src/main.c:245
 #, c-format
 msgid "fix-its can be applied.  Rerun with option '--update'."
 msgstr "pembetulan boleh diterapkan. Ulang laksana dengan pilihan '--update'."
@@ -545,7 +749,7 @@ msgstr "pembetulan boleh diterapkan. Ulang laksana dengan pilihan '--update'."
 msgid "%%define variable %s redefined"
 msgstr "nilai tidak sah untuk %%define pembolehubah Boolean `%s'"
 
-#: src/muscle-tab.c:536 src/symtab.c:316
+#: src/muscle-tab.c:536 src/symtab.c:331
 #, fuzzy, c-format
 #| msgid "previous declaration"
 msgid "previous definition"
@@ -555,6 +759,24 @@ msgstr "Takrifan sintaks untuk digunakan"
 #, fuzzy, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "simbol permulaan %s tidak ditakrifkan"
+
+#: src/muscle-tab.c:629
+#, fuzzy, c-format
+#| msgid "symbol %s redefined"
+msgid "%%define variable '%s' requires '{...}' values"
+msgstr "nilai tidak sah untuk %%define pembolehubah Boolean `%s'"
+
+#: src/muscle-tab.c:634
+#, fuzzy, c-format
+#| msgid "symbol %s redefined"
+msgid "%%define variable '%s' requires keyword values"
+msgstr "nilai tidak sah untuk %%define pembolehubah Boolean `%s'"
+
+#: src/muscle-tab.c:639
+#, fuzzy, c-format
+#| msgid "symbol %s redefined"
+msgid "%%define variable '%s' requires '\"...\"' values"
+msgstr "nilai tidak sah untuk %%define pembolehubah Boolean `%s'"
 
 #: src/muscle-tab.c:690
 #, fuzzy, c-format
@@ -572,22 +794,35 @@ msgstr "nilai tidak sah untuk %%define pembolehubah Boolean `%s'"
 msgid "accepted value: %s"
 msgstr "nilai --bytes `%s' tidak sah"
 
-#: src/parse-gram.y:733
+#: src/parse-gram.y:746
+#, c-format
 msgid "character literals cannot be nonterminals"
 msgstr "aksara literal tidak boleh bukan-penamat"
 
-#: src/parse-gram.y:865
+#: src/parse-gram.y:753
+#, fuzzy, c-format
+#| msgid "character literals cannot be nonterminals"
+msgid "character literals cannot be used together with %s"
+msgstr "aksara literal tidak boleh bukan-penamat"
+
+#: src/parse-gram.y:758
+#, fuzzy, c-format
+#| msgid "redefining user token number of %s"
+msgid "definition of %s"
+msgstr "definisi tidak sah bagi pencetak `%s': %s"
+
+#: src/parse-gram.y:889
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "pengecam hilang dalam parameter pengisytiharan"
 
-#: src/parse-gram.y:957 src/parse-gram.y:965
+#: src/parse-gram.y:1018
 #, fuzzy, c-format
 #| msgid "invalid directive: %s"
 msgid "invalid version requirement: %s"
 msgstr "nombor versi tidak sah `%s'"
 
-#: src/parse-gram.y:978
+#: src/parse-gram.y:1032
 #, fuzzy, c-format
 msgid "require bison %s, but have %s"
 msgstr "bison (GNU Bison) %s"
@@ -661,72 +896,72 @@ msgstr "jenis hasil bertelingkah pada fungsi gabung %s: <%s> != <%s>"
 msgid "duplicated symbol name for %s ignored"
 msgstr "nama simbol berulang bagi %s diabaikan"
 
-#: src/reader.c:242
+#: src/reader.c:238
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "hukum diberi untuk %s, dimana ia adalah token"
 
-#: src/reader.c:299
+#: src/reader.c:295
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "pertelingkahan jenis pada tindakan default: <%s> != <%s>"
 
-#: src/reader.c:322
+#: src/reader.c:318
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "hukum kosong untuk bukan terminal ditaip, dan tiada tindakan"
 
-#: src/reader.c:338
+#: src/reader.c:334
 #, c-format
 msgid "unused value: $%d"
 msgstr "nilai tidak digunakan: $%d"
 
-#: src/reader.c:340
+#: src/reader.c:336
 #, c-format
 msgid "unset value: $$"
 msgstr "nyahtetap nilai: $$"
 
-#: src/reader.c:350
+#: src/reader.c:346
 #, fuzzy, c-format
 msgid "%%empty on non-empty rule"
 msgstr "hukum kosong untuk bukan terminal ditaip, dan tiada tindakan"
 
-#: src/reader.c:361
+#: src/reader.c:356
 #, fuzzy, c-format
 msgid "empty rule without %%empty"
 msgstr "hukum kosong untuk bukan terminal ditaip, dan tiada tindakan"
 
-#: src/reader.c:373
+#: src/reader.c:372
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "tanda untuk %%prec tidak ditakrifkan: %s"
 
-#: src/reader.c:378
+#: src/reader.c:377
 #, c-format
 msgid "only midrule actions can be typed: %s"
 msgstr "hanya tindakan aturan-tengah boleh dijeniskan: %s"
 
-#: src/reader.c:505 src/reader.c:527 src/reader.c:598
+#: src/reader.c:504 src/reader.c:526 src/reader.c:597
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s hanya berkesan kepada parser GLR"
 
-#: src/reader.c:508
+#: src/reader.c:507
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "%s mesti diikuti dengan nombor positif"
 
-#: src/reader.c:563
+#: src/reader.c:562
 #, c-format
 msgid "POSIX Yacc does not support typed midrule actions"
 msgstr "POSIX Yacc tidak menyokong jenis tindakan aturan-tengah"
 
-#: src/reader.c:668
+#: src/reader.c:666
 #, c-format
 msgid "rule is too long"
 msgstr "peraturan terlalu panjang"
 
-#: src/reader.c:799
+#: src/reader.c:779
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "tiada hukum dalam masukan tatabahasa"
@@ -769,188 +1004,187 @@ msgstr[0] "%d hukum tidak digunakan dalam tatabahasa"
 msgid "start symbol %s does not derive any sentence"
 msgstr "simbol permulaan %s tidak menghasilkan sebarang perkataan"
 
-#: src/scan-code.l:157
+#: src/scan-code.l:158
 #, fuzzy, c-format
 #| msgid "stray `$'"
 msgid "stray '%s'"
 msgstr "`$' lilau"
 
-#: src/scan-code.l:329
+#: src/scan-code.l:330
 #, fuzzy, c-format
 msgid "refers to: %c%s at %s"
-msgstr "%s: opsyen tidak dibenarkan -- %c\n"
+msgstr "%s: pilihan tidak sah -- '%c'\n"
 
-#: src/scan-code.l:353
+#: src/scan-code.l:354
 #, fuzzy, c-format
 msgid "possibly meant: %c"
 msgstr "Mungkin bukan khidmat proksi SOCKS."
 
-#: src/scan-code.l:362
+#: src/scan-code.l:363
 #, fuzzy, c-format
 msgid ", hiding %c"
 msgstr "%c%c/panggilan"
 
-#: src/scan-code.l:370
+#: src/scan-code.l:371
 #, c-format
 msgid " at %s"
 msgstr " pada %s"
 
-#: src/scan-code.l:374
+#: src/scan-code.l:375
 #, fuzzy, c-format
 #| msgid ", cannot be accessed from mid-rule action at $%d"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", tidak boleh diakses dari tindakan peraturan pertengahan di $%d"
 
-#: src/scan-code.l:422 src/scan-gram.l:874
+#: src/scan-code.l:423 src/scan-gram.l:831
 #, c-format
 msgid "integer out of range: %s"
 msgstr "integer diluar julat: %s"
 
-#: src/scan-code.l:497
+#: src/scan-code.l:498
 #, fuzzy, c-format
 #| msgid "invalid directive: %s"
 msgid "invalid reference: %s"
 msgstr "Rujukan belakang tidak sah"
 
-#: src/scan-code.l:505
+#: src/scan-code.l:506
 #, c-format
 msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
 msgstr "ralat sintaks selepas '%c', menjangkakan nombor, huruf, '_', '[', atau '$'"
 
-#: src/scan-code.l:511
+#: src/scan-code.l:512
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
 msgstr "simbol tidak dijumpai di dalam pengeluaran sebelum $%d: %.*s"
 
-#: src/scan-code.l:516
+#: src/scan-code.l:517
 #, fuzzy, c-format
 msgid "symbol not found in production: %.*s"
 msgstr "simbol tidak dijumpai di dalam pengeluaran sebelum $%d: %.*s"
 
-#: src/scan-code.l:531
+#: src/scan-code.l:532
 #, fuzzy, c-format
 msgid "misleading reference: %s"
 msgstr "Rujukan belakang tidak sah"
 
-#: src/scan-code.l:547
+#: src/scan-code.l:548
 #, fuzzy, c-format
 #| msgid "ambiguous argument %s for %s"
 msgid "ambiguous reference: %s"
 msgstr "%s: pilihan '%s%s' adalah kabur\n"
 
-#: src/scan-code.l:583
+#: src/scan-code.l:584
 #, c-format
 msgid "explicit type given in untyped grammar"
 msgstr "Jenis tidak tersirat diberikan dalam tatabahasa tanpa jenis"
 
-#: src/scan-code.l:638
+#: src/scan-code.l:639
 #, fuzzy, c-format
 #| msgid "$$ for the midrule at $%d of `%s' has no declared type"
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ untuk hukum pertengahan pada $%d bagi `%s' tidak mempunyai jenis dinyatakan"
 
-#: src/scan-code.l:644
+#: src/scan-code.l:645
 #, fuzzy, c-format
 #| msgid "$$ of `%s' has no declared type"
 msgid "$$ of %s has no declared type"
 msgstr "$$ dari `%s' tiada jenis diisytiharkan"
 
-#: src/scan-code.l:670
+#: src/scan-code.l:671
 #, fuzzy, c-format
 #| msgid "$%d of `%s' has no declared type"
 msgid "$%s of %s has no declared type"
 msgstr "$$ bagi `%s' tiada jenis dinyatakan"
 
-#: src/scan-code.l:693
+#: src/scan-code.l:694
 #, fuzzy, c-format
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "%d tempat telah diganti"
 
-#: src/scan-gram.l:194
+#: src/scan-gram.l:198
 #, fuzzy, c-format
 #| msgid "stray `,' treated as white space"
 msgid "stray ',' treated as white space"
 msgstr "`,' sesat dianggap sebagai ruang"
 
-#: src/scan-gram.l:289
+#: src/scan-gram.l:292
 #, c-format
 msgid "invalid directive: %s"
 msgstr "arahan tidak sah: %s"
 
-#: src/scan-gram.l:310
+#: src/scan-gram.l:313
 #, fuzzy, c-format
 #| msgid "invalid directive: %s"
 msgid "invalid identifier: %s"
 msgstr "pengenalan pembolehubah tidak sah `%s'"
 
-#: src/scan-gram.l:362
+#: src/scan-gram.l:365
 #, fuzzy
 #| msgid "invalid character: %s"
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "aksara tidak sah: %s"
 
-#: src/scan-gram.l:380
+#: src/scan-gram.l:383
 #, c-format
 msgid "invalid null character"
 msgstr "aksara null tidak sah"
 
-#: src/scan-gram.l:434
+#: src/scan-gram.l:437
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "pengecam yang tidak dijangka dalam nama kurungan: %s"
 
-#: src/scan-gram.l:456
+#: src/scan-gram.l:459
 #, fuzzy, c-format
 msgid "an identifier expected"
 msgstr "')' dijangka\n"
 
-#: src/scan-gram.l:461
+#: src/scan-gram.l:464
 #, fuzzy
 #| msgid "invalid character: %s"
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "pengecam yang tidak dijangka dalam nama kurungan: %s"
 
-#: src/scan-gram.l:532
+#: src/scan-gram.l:535
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "POSIX Yacc tidak menyokong rentetan literal"
 
-#: src/scan-gram.l:554
+#: src/scan-gram.l:557
 #, fuzzy, c-format
 msgid "empty character literal"
 msgstr "aksara tambahan dalam kesalahan ejaan"
 
-#: src/scan-gram.l:560
+#: src/scan-gram.l:563
 #, c-format
 msgid "extra characters in character literal"
 msgstr "aksara tambahan dalam kesalahan ejaan"
 
-#: src/scan-gram.l:607 src/scan-gram.l:617 src/scan-gram.l:637
+#: src/scan-gram.l:612 src/scan-gram.l:622 src/scan-gram.l:640
 #, fuzzy, c-format
 #| msgid "invalid null character: %s"
 msgid "invalid number after \\-escape: %s"
 msgstr "turutan escape tidak sah: %s"
 
-#: src/scan-gram.l:649
+#: src/scan-gram.l:652
 #, fuzzy, c-format
 #| msgid "invalid character: %s"
 msgid "invalid character after \\-escape: %s"
 msgstr "turutan escape tidak sah: %s"
 
-#: src/scan-gram.l:868
-#, fuzzy, c-format
+#: src/scan-gram.l:824
+#, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
-msgstr "POSIX Yacc tidak menyokong rentetan literal"
+msgstr "POSIX Yacc tidak menyokong rentetan hexadecimal"
 
-#: src/scan-gram.l:1004
-#, fuzzy, c-format
-#| msgid "missing `%s' at end of file"
+#: src/scan-gram.l:962
+#, c-format
 msgid "missing %s at end of file"
-msgstr "`%s' hilang pada penghujung fail"
+msgstr "%s hilang pada penghujung fail"
 
-#: src/scan-gram.l:1015
+#: src/scan-gram.l:973
 #, c-format
 msgid "missing %s at end of line"
 msgstr "%s hilang pada penghujung baris"
@@ -970,112 +1204,138 @@ msgstr "terlalu sedikit hujah untuk arahan %s dalam rangka"
 msgid "too many arguments for %s directive in skeleton"
 msgstr "terlalu banyak hujah untuk arahan %s dalam rangka"
 
-#: src/symtab.c:100
+#: src/symtab.c:108
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "POSIX Yacc tidak membenarkan sengkang dalam nama simbol: %s"
 
-#: src/symtab.c:110
+#: src/symtab.c:118
 #, c-format
 msgid "too many symbols in input grammar (limit is %d)"
 msgstr "terlalu banyak simbol dalam tatabahasa masukan (had adalah %d)"
 
-#: src/symtab.c:285
+#: src/symtab.c:300
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "%s pengisytiharan semula untuk %s"
 
-#: src/symtab.c:298
+#: src/symtab.c:313
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "%s pengisytiharan semula untuk <%s>"
 
-#: src/symtab.c:310
+#: src/symtab.c:325
 #, c-format
 msgid "symbol %s redeclared as a token"
 msgstr "simbol %s ditakrif semula sebagai token"
 
-#: src/symtab.c:311
+#: src/symtab.c:326
 #, c-format
 msgid "symbol %s redeclared as a nonterminal"
 msgstr "simbol %s ditakrif semula sebagai bukan terminal"
 
-#: src/symtab.c:465
-#, c-format
-msgid "symbol %s redeclared"
-msgstr "simbol %s ditakrif semula"
+#: src/symtab.c:370
+#, fuzzy, c-format
+#| msgid "symbol %s is used, but is not defined as a token and has no rules"
+msgid "symbol %s is used, but is not defined as a token and has no rules; did you mean %s?"
+msgstr "simbol %s digunakan, tetapi tidak ditakrifkan sebagai token atau mempunyai hukum"
 
-#: src/symtab.c:483
-#, c-format
-msgid "nonterminals cannot be given an explicit number"
-msgstr ""
-
-#: src/symtab.c:486
-#, c-format
-msgid "redefining user token number of %s"
-msgstr "mentakrif semula nombor token pengguna %s"
-
-#: src/symtab.c:519
+#: src/symtab.c:380
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "simbol %s digunakan, tetapi tidak ditakrifkan sebagai token atau mempunyai hukum"
 
-#: src/symtab.c:553
+#: src/symtab.c:515
+#, c-format
+msgid "POSIX yacc reserves %%type to nonterminals"
+msgstr ""
+
+#: src/symtab.c:550
+#, c-format
+msgid "symbol %s redeclared"
+msgstr "simbol %s ditakrif semula"
+
+#: src/symtab.c:572
+#, c-format
+msgid "nonterminals cannot be given an explicit number"
+msgstr ""
+
+#: src/symtab.c:575
+#, c-format
+msgid "redefining user token number of %s"
+msgstr "mentakrif semula nombor token pengguna %s"
+
+#: src/symtab.c:578
+#, c-format
+msgid "user token number of %s too large"
+msgstr "nombor token pengguna %s terlalu besar"
+
+#: src/symtab.c:617
+#, c-format
+msgid "string literal %s not attached to a symbol"
+msgstr ""
+
+#: src/symtab.c:645
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "%s tidak berguna untuk jenis <%s>"
 
-#: src/symtab.c:558
+#: src/symtab.c:650
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr "jenis <%s> digunakan, tetapi tidak dihubungkan ke sebarang simbol"
 
-#: src/symtab.c:619
+#: src/symtab.c:695
 #, c-format
 msgid "nonterminals cannot be given a string alias"
 msgstr ""
 
-#: src/symtab.c:622
+#: src/symtab.c:698
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "simbol %s digunakan lebih dari sekali sebagai rentetan perkataan"
 
-#: src/symtab.c:625
+#: src/symtab.c:701
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "simbol %s diberikan lebih daripada satu rentetan perkataan"
 
-#: src/symtab.c:667
+#: src/symtab.c:736
 #, c-format
 msgid "user token number %d redeclaration for %s"
 msgstr "nombor token pengguna %d ditakrif semula untuk %s"
 
-#: src/symtab.c:671
+#: src/symtab.c:740
 #, c-format
 msgid "previous declaration for %s"
 msgstr "pengisytiharan terdahulu untuk %s"
 
-#: src/symtab.c:1038
+#: src/symtab.c:1063
+#, c-format
+msgid "token number too large"
+msgstr "nombor token terlalu besar"
+
+#: src/symtab.c:1119
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "simbol permulaan %s tidak ditakrifkan"
 
-#: src/symtab.c:1042
+#: src/symtab.c:1123
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "simbol permulaan %s adalah token"
 
-#: src/symtab.c:1213
+#: src/symtab.c:1294
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "keutamaan dan pengumpulan tidak berguna untuk %s"
 
-#: src/symtab.c:1216
+#: src/symtab.c:1297
 #, c-format
 msgid "useless precedence for %s"
 msgstr "keutamaan tidak berguna untuk %s"
 
-#: src/symtab.c:1220
+#: src/symtab.c:1301
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "kebolehkumpulan tidak berguna untuk %s, guna %%precendence"
