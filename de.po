@@ -2,15 +2,15 @@
 # This file is distributed under the same license as the sed package.
 # Copyright (C) 2001, 2002, 2003, 2004, 2005, 2009 Free Software Foundation, Inc.
 #
-# Walter Koch <koch@u32.de>, 2001-2005, 2009, 2016.
-# Mario Blättermann <mario.blaettermann@gmail.com>, 2014, 2019.
 #
+# Walter Koch <koch@u32.de>, 2001-2005, 2009, 2016.
+# Mario Blättermann <mario.blaettermann@gmail.com>, 2014, 2019, 2020.
 msgid ""
 msgstr ""
-"Project-Id-Version: sed 4.5.48\n"
+"Project-Id-Version: sed 4.7.13\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2018-12-12 22:13-0800\n"
-"PO-Revision-Date: 2019-02-15 14:22+0100\n"
+"POT-Creation-Date: 2020-01-05 13:50-0800\n"
+"PO-Revision-Date: 2020-01-11 10:24+0100\n"
 "Last-Translator: Mario Blättermann <mario.blaettermann@gmail.com>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
 "Language: de\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 18.12.2\n"
+"X-Generator: Lokalize 19.08.3\n"
 
 #: lib/closeout.c:122
 msgid "write error"
@@ -30,39 +30,39 @@ msgstr "Schreibfehler"
 msgid "preserving permissions for %s"
 msgstr "Rechte für %s werden beibehalten"
 
-#: lib/dfa.c:970
+#: lib/dfa.c:923
 msgid "unbalanced ["
 msgstr "nicht geschlossenes ["
 
-#: lib/dfa.c:1091
+#: lib/dfa.c:1044
 msgid "invalid character class"
 msgstr "Ungültige Zeichenklasse"
 
-#: lib/dfa.c:1217
+#: lib/dfa.c:1170
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "Die Syntax für Zeichenklasse lautet [[:space:]], nicht [:space:]"
 
-#: lib/dfa.c:1284
+#: lib/dfa.c:1237
 msgid "unfinished \\ escape"
 msgstr "nicht beendete \\-Escape-Sequenz"
 
-#: lib/dfa.c:1445
+#: lib/dfa.c:1398
 msgid "invalid content of \\{\\}"
 msgstr "Ungültiger Inhalt in \\{\\}"
 
-#: lib/dfa.c:1448
+#: lib/dfa.c:1401
 msgid "regular expression too big"
 msgstr "Regulärer Ausdruck ist zu groß"
 
-#: lib/dfa.c:1863
+#: lib/dfa.c:1872
 msgid "unbalanced ("
 msgstr "nicht geschlossene ("
 
-#: lib/dfa.c:1981
+#: lib/dfa.c:1989
 msgid "no syntax specified"
 msgstr "keine Syntax angegeben"
 
-#: lib/dfa.c:1992
+#: lib/dfa.c:2000
 msgid "unbalanced )"
 msgstr "nicht geschlossene )"
 
@@ -206,7 +206,7 @@ msgstr "Regulärer Ausdruck ist zu groß"
 msgid "Unmatched ) or \\)"
 msgstr "Nicht paarweises ) bzw. \\)"
 
-#: lib/regcomp.c:688
+#: lib/regcomp.c:676
 msgid "No previous regular expression"
 msgstr "Kein vorheriger regulärer Ausdruck"
 
@@ -215,12 +215,12 @@ msgstr "Kein vorheriger regulärer Ausdruck"
 msgid "setting permissions for %s"
 msgstr "Zugriffsrechte für %s werden gesetzt"
 
-#: lib/version-etc.c:74
+#: lib/version-etc.c:73
 #, c-format
 msgid "Packaged by %s (%s)\n"
 msgstr "Gepackt von %s (%s)\n"
 
-#: lib/version-etc.c:77
+#: lib/version-etc.c:76
 #, c-format
 msgid "Packaged by %s\n"
 msgstr "Gepackt von %s\n"
@@ -228,39 +228,37 @@ msgstr "Gepackt von %s\n"
 #. TRANSLATORS: Translate "(C)" to the copyright symbol
 #. (C-in-a-circle), if this symbol is available in the user's
 #. locale.  Otherwise, do not translate "(C)"; leave it as-is.
-#: lib/version-etc.c:84
+#: lib/version-etc.c:83
 msgid "(C)"
 msgstr "(C)"
 
-#: lib/version-etc.c:86
+#. TRANSLATORS: The %s placeholder is the web address of the GPL license.
+#: lib/version-etc.c:88
+#, c-format
 msgid ""
-"\n"
-"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\n"
+"License GPLv3+: GNU GPL version 3 or later <%s>.\n"
 "This is free software: you are free to change and redistribute it.\n"
 "There is NO WARRANTY, to the extent permitted by law.\n"
-"\n"
 msgstr ""
-"\n"
-"Lizenz GPLv3+: GNU GPL Version 3 oder neuer <https://gnu.org/licenses/gpl.html>.\n"
+"Lizenz GPLv3+: GNU GPL Version 3 oder neuer <%s>.\n"
 "Dies ist freie Software: Sie dürfen sie verändern und verbreiten.\n"
 "Es gibt KEINE GARANTIE, soweit diese nicht durch Gesetz vorgeschrieben\n"
 "wird.\n"
-"\n"
 
 #. TRANSLATORS: %s denotes an author name.
-#: lib/version-etc.c:102
+#: lib/version-etc.c:105
 #, c-format
 msgid "Written by %s.\n"
 msgstr "Geschrieben von %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
-#: lib/version-etc.c:106
+#: lib/version-etc.c:109
 #, c-format
 msgid "Written by %s and %s.\n"
 msgstr "Geschrieben von %s und %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
-#: lib/version-etc.c:110
+#: lib/version-etc.c:113
 #, c-format
 msgid "Written by %s, %s, and %s.\n"
 msgstr "Geschrieben von %s, %s und %s.\n"
@@ -268,7 +266,7 @@ msgstr "Geschrieben von %s, %s und %s.\n"
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:117
+#: lib/version-etc.c:120
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -280,7 +278,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:124
+#: lib/version-etc.c:127
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -292,7 +290,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:131
+#: lib/version-etc.c:134
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -304,7 +302,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:139
+#: lib/version-etc.c:142
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -316,7 +314,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:147
+#: lib/version-etc.c:150
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -330,7 +328,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:156
+#: lib/version-etc.c:159
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -344,7 +342,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:167
+#: lib/version-etc.c:170
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -359,34 +357,25 @@ msgstr ""
 #. for this package.  Please add _another line_ saying
 #. "Report translation bugs to <...>\n" with the address for translation
 #. bugs (typically your translation team's web or email address).
-#: lib/version-etc.c:245
+#: lib/version-etc.c:249
 #, c-format
-msgid ""
-"\n"
-"Report bugs to: %s\n"
-msgstr ""
-"\n"
-"Fehlerberichte an %s.\n"
-"Übersetzungsfehler an <http://translationproject.org/team/de.html>.\n"
+msgid "Report bugs to: %s\n"
+msgstr "Fehlerberichte an %s.\n"
 
-#: lib/version-etc.c:247
+#: lib/version-etc.c:251
 #, c-format
 msgid "Report %s bugs to: %s\n"
 msgstr "Melden Sie %s-Fehler an %s\n"
 
-#: lib/version-etc.c:251
+#: lib/version-etc.c:255 lib/version-etc.c:257
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "Webseite von %s: <%s>\n"
 
-#: lib/version-etc.c:253
+#: lib/version-etc.c:260
 #, c-format
-msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
-msgstr "Webseite von %s: <https://www.gnu.org/software/%s/>\n"
-
-#: lib/version-etc.c:256
-msgid "General help using GNU software: <https://www.gnu.org/gethelp/>\n"
-msgstr "Allgemeine Hilfe zu GNU-Software: <https://www.gnu.org/gethelp/>.\n"
+msgid "General help using GNU software: <%s>\n"
+msgstr "Allgemeine Hilfe zu GNU-Software: <%s>.\n"
 
 #: sed/compile.c:146
 msgid "multiple `!'s"
@@ -584,31 +573,31 @@ msgstr "Ungültiger Verweis \\%d im rechten Teil (»RHS«) des »s«-Befehls"
 msgid "regex input buffer length larger than INT_MAX"
 msgstr "Regex-Eingabepufferlänge ist größer als INT_MAX"
 
-#: sed/sed.c:36
+#: sed/sed.c:37
 msgid "Jay Fenlason"
 msgstr "Jay Fenlason"
 
-#: sed/sed.c:37
+#: sed/sed.c:38
 msgid "Tom Lord"
 msgstr "Tom Lord"
 
-#: sed/sed.c:38
+#: sed/sed.c:39
 msgid "Ken Pizzini"
 msgstr "Ken Pizzini"
 
-#: sed/sed.c:39
+#: sed/sed.c:40
 msgid "Paolo Bonzini"
 msgstr "Paolo Bonzini"
 
-#: sed/sed.c:40
+#: sed/sed.c:41
 msgid "Jim Meyering"
 msgstr "Jim Meyering"
 
-#: sed/sed.c:41
+#: sed/sed.c:42
 msgid "Assaf Gordon"
 msgstr "Assaf Gordon"
 
-#: sed/sed.c:124
+#: sed/sed.c:125
 #, c-format
 msgid ""
 "GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
@@ -617,12 +606,28 @@ msgstr ""
 "GNU-sed-Homepage: <https://www.gnu.org/software/sed/>.\n"
 "Allgemeine Hilfe zu GNU-Software: <https://www.gnu.org/gethelp/>.\n"
 
-#: sed/sed.c:130
+#: sed/sed.c:131
 #, c-format
 msgid "E-mail bug reports to: <%s>.\n"
 msgstr "Fehlerberichte bitte per E-Mail (auf englisch) an: <%s>.\n"
 
-#: sed/sed.c:138
+#: sed/sed.c:139
+msgid "This sed program was built with SELinux support."
+msgstr "Diese Version von Sed wurde mit Unterstützung für SELinux erstellt."
+
+#: sed/sed.c:141
+msgid "SELinux is enabled on this system."
+msgstr "SELinux ist auf diesem System aktiviert."
+
+#: sed/sed.c:143
+msgid "SELinux is disabled on this system."
+msgstr "SELinux ist auf diesem System deaktiviert."
+
+#: sed/sed.c:145
+msgid "This sed program was built without SELinux support."
+msgstr "Diese Version von Sed wurde ohne Unterstützung für SELinux erstellt."
+
+#: sed/sed.c:155
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... {script-only-if-no-other-script} [input-file]...\n"
@@ -631,7 +636,7 @@ msgstr ""
 "Aufruf: %s [OPTION] … {Skript-falls-kein-anderes-Skript} [Eingabedatei] …\n"
 "\n"
 
-#: sed/sed.c:142
+#: sed/sed.c:159
 #, c-format
 msgid ""
 "  -n, --quiet, --silent\n"
@@ -640,7 +645,7 @@ msgstr ""
 "  -n, --quiet, --silent\n"
 "                 verhindert die automatische Ausgabe des Arbeitspuffers.\n"
 
-#: sed/sed.c:144
+#: sed/sed.c:161
 #, c-format
 msgid ""
 "      --debug\n"
@@ -649,7 +654,7 @@ msgstr ""
 "      --debug\n"
 "                 kommentiert die Programmausführung\n"
 
-#: sed/sed.c:146
+#: sed/sed.c:163
 #, c-format
 msgid ""
 "  -e script, --expression=script\n"
@@ -658,7 +663,7 @@ msgstr ""
 "  -e skript, --expression=Skript\n"
 "                 hängt »Skript« an die auszuführenden Befehle an.\n"
 
-#: sed/sed.c:148
+#: sed/sed.c:165
 #, c-format
 msgid ""
 "  -f script-file, --file=script-file\n"
@@ -668,7 +673,7 @@ msgstr ""
 "                 hängt den Inhalt von »Skriptdatei« an die\n"
 "                 auszuführenden Befehle an.\n"
 
-#: sed/sed.c:152
+#: sed/sed.c:169
 #, c-format
 msgid ""
 "  --follow-symlinks\n"
@@ -677,7 +682,7 @@ msgstr ""
 "  --follow-symlinks\n"
 "                 folgt symbolischen Verknüpfungen bei Verwendung von -i.\n"
 
-#: sed/sed.c:155
+#: sed/sed.c:172
 #, c-format
 msgid ""
 "  -i[SUFFIX], --in-place[=SUFFIX]\n"
@@ -687,7 +692,7 @@ msgstr ""
 "                 ändert die Eingabedatei (Sicherungsdatei wird erzeugt,\n"
 "                 falls Suffix angegeben wurde)\n"
 
-#: sed/sed.c:158
+#: sed/sed.c:175
 #, c-format
 msgid ""
 "  -b, --binary\n"
@@ -697,7 +702,7 @@ msgstr ""
 "                 öffnet Dateien binär (CR+LFs werden nicht besonders\n"
 "                   behandelt).\n"
 
-#: sed/sed.c:162
+#: sed/sed.c:179
 #, c-format
 msgid ""
 "  -l N, --line-length=N\n"
@@ -707,7 +712,7 @@ msgstr ""
 "                 gibt die gewünschte Zeilenumbruchlänge für den\n"
 "                   »l«-Befehl an.\n"
 
-#: sed/sed.c:164
+#: sed/sed.c:181
 #, c-format
 msgid ""
 "  --posix\n"
@@ -716,7 +721,7 @@ msgstr ""
 "  --posix\n"
 "                 schaltet alle GNU-Funktions-Erweiterungen ab.\n"
 
-#: sed/sed.c:166
+#: sed/sed.c:183
 #, c-format
 msgid ""
 "  -E, -r, --regexp-extended\n"
@@ -727,7 +732,7 @@ msgstr ""
 "                 verwendet erweiterte reg. Ausdrücke für das Skript.\n"
 "                 (für Portabilität verwende man POSIX -E).\n"
 
-#: sed/sed.c:169
+#: sed/sed.c:186
 #, c-format
 msgid ""
 "  -s, --separate\n"
@@ -738,7 +743,7 @@ msgstr ""
 "                 nimmt an, die Dateien sind separat und nicht eine\n"
 "                 einzige lange zusammenhängende Quelle.\n"
 
-#: sed/sed.c:172
+#: sed/sed.c:189
 #, c-format
 msgid ""
 "      --sandbox\n"
@@ -748,7 +753,7 @@ msgstr ""
 "                 arbeitet im Sandbox-Modus (e/r/w-Befehle\n"
 "                   sind deaktiviert).\n"
 
-#: sed/sed.c:174
+#: sed/sed.c:191
 #, c-format
 msgid ""
 "  -u, --unbuffered\n"
@@ -759,7 +764,7 @@ msgstr ""
 "                 lädt nur kleinste Datenmengen aus den Eingabedateien\n"
 "                 und schreibt die Ausgabepuffer häufiger zurück.\n"
 
-#: sed/sed.c:177
+#: sed/sed.c:194
 #, c-format
 msgid ""
 "  -z, --null-data\n"
@@ -768,17 +773,17 @@ msgstr ""
 "  -z, --null-data\n"
 "                 trennt Zeilen durch NUL-Zeichen\n"
 
-#: sed/sed.c:179
+#: sed/sed.c:196
 #, c-format
 msgid "      --help     display this help and exit\n"
 msgstr "      --help     zeigt diese Hilfe an und beendet das Programm.\n"
 
-#: sed/sed.c:180
+#: sed/sed.c:197
 #, c-format
 msgid "      --version  output version information and exit\n"
 msgstr "      --version  zeigt die Versionsinfo an und beendet das Programm.\n"
 
-#: sed/sed.c:181
+#: sed/sed.c:198
 #, c-format
 msgid ""
 "\n"
@@ -795,11 +800,11 @@ msgstr ""
 "Falls keine Eingabedateien angegeben sind, wird von der Standardeingabe gelesen.\n"
 "\n"
 
-#: sed/sed.c:373
+#: sed/sed.c:391
 msgid "failed to set binary mode on STDIN"
 msgstr "Binärmodus für Standardeingabe konnte nicht gesetzt werden"
 
-#: sed/sed.c:375
+#: sed/sed.c:393
 msgid "failed to set binary mode on STDOUT"
 msgstr "Binärmodus für Standardausgabe konnte nicht gesetzt werden"
 

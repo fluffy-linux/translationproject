@@ -1,13 +1,14 @@
 # Bulgarian translation of sed.
-# Copyright (C) 2009, 2016, 2018 Free Software Foundation, Inc.
+# Copyright (C) 2009, 2016, 2018, 2020 Free Software Foundation, Inc.
 # This file is distributed under the same license as the sed package.
-# Alexander Shopov <ash@kambanaria.org>, 2016, 2018.
+# Alexander Shopov <ash@kambanaria.org>, 2016, 2018, 2020.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: sed 4.5.48\n"
+"Project-Id-Version: sed 4.7.13\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2018-12-12 22:13-0800\n"
-"PO-Revision-Date: 2018-12-14 15:34+0100\n"
+"POT-Creation-Date: 2020-01-05 13:50-0800\n"
+"PO-Revision-Date: 2020-01-06 15:40+0100\n"
 "Last-Translator: Alexander Shopov <ash@kambanaria.org>\n"
 "Language-Team: Bulgarian <dict@ludost.net>\n"
 "Language: bg\n"
@@ -26,39 +27,39 @@ msgstr "грешка при запис"
 msgid "preserving permissions for %s"
 msgstr "запазване на правата за „%s“"
 
-#: lib/dfa.c:970
+#: lib/dfa.c:923
 msgid "unbalanced ["
 msgstr "„[“ без еш"
 
-#: lib/dfa.c:1091
+#: lib/dfa.c:1044
 msgid "invalid character class"
 msgstr "неправилен клас знаци"
 
-#: lib/dfa.c:1217
+#: lib/dfa.c:1170
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "клас знаци се указва чрез „[[:ИМЕ:]]“, а не „[:ИМЕ:]“"
 
-#: lib/dfa.c:1284
+#: lib/dfa.c:1237
 msgid "unfinished \\ escape"
 msgstr "незавършена екранираща последователност чрез „\\“"
 
-#: lib/dfa.c:1445
+#: lib/dfa.c:1398
 msgid "invalid content of \\{\\}"
 msgstr "неправилно съдържание в „\\{\\}“"
 
-#: lib/dfa.c:1448
+#: lib/dfa.c:1401
 msgid "regular expression too big"
 msgstr "прекалено голям регулярен израз"
 
-#: lib/dfa.c:1863
+#: lib/dfa.c:1872
 msgid "unbalanced ("
 msgstr "„(“ без еш"
 
-#: lib/dfa.c:1981
+#: lib/dfa.c:1989
 msgid "no syntax specified"
 msgstr "не е зададен синтаксис"
 
-#: lib/dfa.c:1992
+#: lib/dfa.c:2000
 msgid "unbalanced )"
 msgstr "„)“ без еш"
 
@@ -202,7 +203,7 @@ msgstr "Регулярният израз е прекалено голям"
 msgid "Unmatched ) or \\)"
 msgstr "„)“ или „\\)“ без еш"
 
-#: lib/regcomp.c:688
+#: lib/regcomp.c:676
 msgid "No previous regular expression"
 msgstr "Няма предхождащ регулярен израз"
 
@@ -211,12 +212,12 @@ msgstr "Няма предхождащ регулярен израз"
 msgid "setting permissions for %s"
 msgstr "задаване на права на „%s“"
 
-#: lib/version-etc.c:74
+#: lib/version-etc.c:73
 #, c-format
 msgid "Packaged by %s (%s)\n"
 msgstr "Пакетирано от %s (%s)\n"
 
-#: lib/version-etc.c:77
+#: lib/version-etc.c:76
 #, c-format
 msgid "Packaged by %s\n"
 msgstr "Пакетирано от %s\n"
@@ -224,39 +225,38 @@ msgstr "Пакетирано от %s\n"
 #. TRANSLATORS: Translate "(C)" to the copyright symbol
 #. (C-in-a-circle), if this symbol is available in the user's
 #. locale.  Otherwise, do not translate "(C)"; leave it as-is.
-#: lib/version-etc.c:84
+#: lib/version-etc.c:83
 msgid "(C)"
 msgstr "©"
 
-#: lib/version-etc.c:86
+#. TRANSLATORS: The %s placeholder is the web address of the GPL license.
+#: lib/version-etc.c:88
+#, c-format
 msgid ""
-"\n"
-"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\n"
+"License GPLv3+: GNU GPL version 3 or later <%s>.\n"
 "This is free software: you are free to change and redistribute it.\n"
 "There is NO WARRANTY, to the extent permitted by law.\n"
-"\n"
 msgstr ""
-"\n"
 "Лиценз — Общ публичен лиценз на GNU (GNU GPL), както е публикуван от Фондацията\n"
 "за свободен софтуер — версия 3 на лиценза или (по ваше решение) по-късна версия.\n"
-"<https://gnu.org/licenses/gpl.html>\n"
+"<%s>\n"
 "Тази програма е свободен софтуер. Можете да я разпространявате и/или променяте.\n"
 "Тя се разпространява БЕЗ НИКАКВИ ГАРАНЦИИ доколкото е позволено от закона.\n"
 
 #. TRANSLATORS: %s denotes an author name.
-#: lib/version-etc.c:102
+#: lib/version-etc.c:105
 #, c-format
 msgid "Written by %s.\n"
 msgstr "Създадено от %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
-#: lib/version-etc.c:106
+#: lib/version-etc.c:109
 #, c-format
 msgid "Written by %s and %s.\n"
 msgstr "Създадено от %s и %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
-#: lib/version-etc.c:110
+#: lib/version-etc.c:113
 #, c-format
 msgid "Written by %s, %s, and %s.\n"
 msgstr "Създадено от %s, %s и %s.\n"
@@ -264,7 +264,7 @@ msgstr "Създадено от %s, %s и %s.\n"
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:117
+#: lib/version-etc.c:120
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -276,7 +276,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:124
+#: lib/version-etc.c:127
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -288,7 +288,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:131
+#: lib/version-etc.c:134
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -300,7 +300,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:139
+#: lib/version-etc.c:142
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -312,7 +312,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:147
+#: lib/version-etc.c:150
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -326,7 +326,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:156
+#: lib/version-etc.c:159
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -340,7 +340,7 @@ msgstr ""
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
 #. ca. 16 screen columns and that a screen line has ca. 80 columns.
-#: lib/version-etc.c:167
+#: lib/version-etc.c:170
 #, c-format
 msgid ""
 "Written by %s, %s, %s,\n"
@@ -355,34 +355,27 @@ msgstr ""
 #. for this package.  Please add _another line_ saying
 #. "Report translation bugs to <...>\n" with the address for translation
 #. bugs (typically your translation team's web or email address).
-#: lib/version-etc.c:245
+#: lib/version-etc.c:249
 #, c-format
-msgid ""
-"\n"
-"Report bugs to: %s\n"
+msgid "Report bugs to: %s\n"
 msgstr ""
-"\n"
 "Докладвайте грешки в програмата на адрес: %s\n"
 "Докладвайте грешки в превода на адрес: <dict@ludost.net>\n"
 
-#: lib/version-etc.c:247
+#: lib/version-etc.c:251
 #, c-format
 msgid "Report %s bugs to: %s\n"
 msgstr "Докладвайте грешки в „%s“ на адрес: %s\n"
 
-#: lib/version-etc.c:251
+#: lib/version-etc.c:255 lib/version-etc.c:257
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "Уеб страница на „%s“: <%s>\n"
 
-#: lib/version-etc.c:253
+#: lib/version-etc.c:260
 #, c-format
-msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
-msgstr "Уеб страница на „%s“: <https://www.gnu.org/software/%s/>\n"
-
-#: lib/version-etc.c:256
-msgid "General help using GNU software: <https://www.gnu.org/gethelp/>\n"
-msgstr "Обща помощ за програмите на GNU: <https://www.gnu.org/gethelp/>\n"
+msgid "General help using GNU software: <%s>\n"
+msgstr "Обща помощ за програмите на GNU: <%s>\n"
 
 #: sed/compile.c:146
 msgid "multiple `!'s"
@@ -580,31 +573,31 @@ msgstr "неправилен указател „\\%d“ в дясната ст�
 msgid "regex input buffer length larger than INT_MAX"
 msgstr "дължината на входния буфер за регулярния израз е повече от INT_MAX"
 
-#: sed/sed.c:36
+#: sed/sed.c:37
 msgid "Jay Fenlason"
 msgstr "Jay Fenlason"
 
-#: sed/sed.c:37
+#: sed/sed.c:38
 msgid "Tom Lord"
 msgstr "Tom Lord"
 
-#: sed/sed.c:38
+#: sed/sed.c:39
 msgid "Ken Pizzini"
 msgstr "Ken Pizzini"
 
-#: sed/sed.c:39
+#: sed/sed.c:40
 msgid "Paolo Bonzini"
 msgstr "Paolo Bonzini"
 
-#: sed/sed.c:40
+#: sed/sed.c:41
 msgid "Jim Meyering"
 msgstr "Jim Meyering"
 
-#: sed/sed.c:41
+#: sed/sed.c:42
 msgid "Assaf Gordon"
 msgstr "Assaf Gordon"
 
-#: sed/sed.c:124
+#: sed/sed.c:125
 #, c-format
 msgid ""
 "GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
@@ -613,12 +606,28 @@ msgstr ""
 "Уеб страница на GNU sed: <https://www.gnu.org/software/sed/>.\n"
 "Обща помощ за използването на софтуера от GNU: <http://www.gnu.org/gethelp/>.\n"
 
-#: sed/sed.c:130
+#: sed/sed.c:131
 #, c-format
 msgid "E-mail bug reports to: <%s>.\n"
 msgstr "Докладвайте грешки в програмата на адрес: %s\n"
 
-#: sed/sed.c:138
+#: sed/sed.c:139
+msgid "This sed program was built with SELinux support."
+msgstr "Този вариант на програмата „sed“ е компилиран с поддръжка на SELinux."
+
+#: sed/sed.c:141
+msgid "SELinux is enabled on this system."
+msgstr "SELinux е включен на тази система."
+
+#: sed/sed.c:143
+msgid "SELinux is disabled on this system."
+msgstr "SELinux е изключен на тази система."
+
+#: sed/sed.c:145
+msgid "This sed program was built without SELinux support."
+msgstr "Този вариант на програмата „sed“ е компилиран без поддръжка на SELinux."
+
+#: sed/sed.c:155
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... {script-only-if-no-other-script} [input-file]...\n"
@@ -627,7 +636,7 @@ msgstr ""
 "Употреба: %s [ОПЦИЯ]… {СКРИПТ_АКО_НЕ_E_ЗАДАДЕН_ИНАЧЕ} [ВХОДЕН_ФАЙЛ]…\n"
 "\n"
 
-#: sed/sed.c:142
+#: sed/sed.c:159
 #, c-format
 msgid ""
 "  -n, --quiet, --silent\n"
@@ -636,7 +645,7 @@ msgstr ""
 "  -n, --quiet, --silent\n"
 "                 без автоматичното отпечатване на буфера за напасване на шаблони\n"
 
-#: sed/sed.c:144
+#: sed/sed.c:161
 #, c-format
 msgid ""
 "      --debug\n"
@@ -645,7 +654,7 @@ msgstr ""
 "      --debug\n"
 "                 подробна информация за изпълнението\n"
 
-#: sed/sed.c:146
+#: sed/sed.c:163
 #, c-format
 msgid ""
 "  -e script, --expression=script\n"
@@ -654,7 +663,7 @@ msgstr ""
 "  -e СКРИПТ, --expression=СКРИПТ\n"
 "                 добавяне на СКРИПТа към командите за изпълнение\n"
 
-#: sed/sed.c:148
+#: sed/sed.c:165
 #, c-format
 msgid ""
 "  -f script-file, --file=script-file\n"
@@ -664,7 +673,7 @@ msgstr ""
 "                 добавяне на съдържанието на ФАЙЛа_СЪС_СКРИПТОВЕ към командите\n"
 "                 за изпълнение\n"
 
-#: sed/sed.c:152
+#: sed/sed.c:169
 #, c-format
 msgid ""
 "  --follow-symlinks\n"
@@ -673,7 +682,7 @@ msgstr ""
 "  --follow-symlinks\n"
 "                 следване на символните връзки при обработката на място\n"
 
-#: sed/sed.c:155
+#: sed/sed.c:172
 #, c-format
 msgid ""
 "  -i[SUFFIX], --in-place[=SUFFIX]\n"
@@ -683,7 +692,7 @@ msgstr ""
 "                 редактиране на файловете на място (като се прави резервно копие\n"
 "                 с това РАЗШИРЕНИЕ, ако е зададено)\n"
 
-#: sed/sed.c:158
+#: sed/sed.c:175
 #, c-format
 msgid ""
 "  -b, --binary\n"
@@ -693,7 +702,7 @@ msgstr ""
 "                 отваряне на файловете в двоичен режим (CR+LF няма специално\n"
 "                 значение)\n"
 
-#: sed/sed.c:162
+#: sed/sed.c:179
 #, c-format
 msgid ""
 "  -l N, --line-length=N\n"
@@ -702,7 +711,7 @@ msgstr ""
 "  -l N, --line-length=N\n"
 "                 желана дължина на реда, след която командата „l“ го пренася\n"
 
-#: sed/sed.c:164
+#: sed/sed.c:181
 #, c-format
 msgid ""
 "  --posix\n"
@@ -711,7 +720,7 @@ msgstr ""
 "  --posix\n"
 "                 изключване на всички разширения на GNU\n"
 
-#: sed/sed.c:166
+#: sed/sed.c:183
 #, c-format
 msgid ""
 "  -E, -r, --regexp-extended\n"
@@ -722,7 +731,7 @@ msgstr ""
 "                 използване на разширени регулярни изрази в скриптовете\n"
 "                 (за съвместимост с POSIX ползвайте „-E“)\n"
 
-#: sed/sed.c:169
+#: sed/sed.c:186
 #, c-format
 msgid ""
 "  -s, --separate\n"
@@ -732,7 +741,7 @@ msgstr ""
 "  -s, --separate\n"
 "                 обработка на файловете поотделно, а не като един обединен поток\n"
 
-#: sed/sed.c:172
+#: sed/sed.c:189
 #, c-format
 msgid ""
 "      --sandbox\n"
@@ -741,7 +750,7 @@ msgstr ""
 "  --sandbox\n"
 "                 безопасен режим (без командите „e“/„r“/„w“).\n"
 
-#: sed/sed.c:174
+#: sed/sed.c:191
 #, c-format
 msgid ""
 "  -u, --unbuffered\n"
@@ -752,7 +761,7 @@ msgstr ""
 "                 зареждане на минимално количество входни данни и често\n"
 "                 изчистване на буферите\n"
 
-#: sed/sed.c:177
+#: sed/sed.c:194
 #, c-format
 msgid ""
 "  -z, --null-data\n"
@@ -761,17 +770,17 @@ msgstr ""
 "  -z, --null-data\n"
 "                 отделяне на редовете със знака NUL\n"
 
-#: sed/sed.c:179
+#: sed/sed.c:196
 #, c-format
 msgid "      --help     display this help and exit\n"
 msgstr "      --help     извеждане на тази помощ и изход\n"
 
-#: sed/sed.c:180
+#: sed/sed.c:197
 #, c-format
 msgid "      --version  output version information and exit\n"
 msgstr "      --version  извеждане на версията на GNU sed и изход\n"
 
-#: sed/sed.c:181
+#: sed/sed.c:198
 #, c-format
 msgid ""
 "\n"
@@ -787,11 +796,11 @@ msgstr ""
 "останали аргументи се третират като имена на входни файлове.  Ако не са\n"
 "зададени такива, се чете от стандартния вход.\n"
 
-#: sed/sed.c:373
+#: sed/sed.c:391
 msgid "failed to set binary mode on STDIN"
 msgstr "неуспешно задаване на двоичен режим за стандартния вход (STDIN)"
 
-#: sed/sed.c:375
+#: sed/sed.c:393
 msgid "failed to set binary mode on STDOUT"
 msgstr "неуспешно задаване на двоичен режим за стандартния изход (STDOUT)"
 
