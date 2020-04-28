@@ -1,15 +1,15 @@
 # Swedish messages for bison.
-# Copyright © 2001-2006, 2008, 2010, 2011, 2012, 2013, 2015, 2018, 2019 Free Software Foundation, Inc.
+# Copyright © 2001-2006, 2008, 2010, 2011, 2012, 2013, 2015, 2018, 2019, 2020 Free Software Foundation, Inc.
 # This file is distributed under the same license as the bison package.
-# Göran Uddeborg <goeran@uddeborg.se>, 2001-2006, 2008, 2010, 2011, 2012, 2013, 2015, 2018, 2019.
+# Göran Uddeborg <goeran@uddeborg.se>, 2001-2006, 2008, 2010, 2011, 2012, 2013, 2015, 2018, 2019, 2020.
 #
-# $Revision: 1.109 $
+# $Revision: 1.113 $
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.4.91\n"
+"Project-Id-Version: bison 3.5.90\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2019-11-20 07:26+0100\n"
-"PO-Revision-Date: 2019-11-22 23:10+0100\n"
+"POT-Creation-Date: 2020-04-18 10:42+0200\n"
+"PO-Revision-Date: 2020-04-20 11:43+0200\n"
 "Last-Translator: Göran Uddeborg <goeran@uddeborg.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -19,74 +19,78 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/complain.c:114
+#: src/complain.c:115
 msgid "S/R conflicts (enabled by default)"
 msgstr "S/R-konflikter (aktiverat som standard)"
 
-#: src/complain.c:115
+#: src/complain.c:116
 msgid "R/R conflicts (enabled by default)"
 msgstr "R/R-konflikter (aktiverat som standard)"
 
-#: src/complain.c:116
+#: src/complain.c:117
 msgid "string aliases not attached to a symbol"
 msgstr "strängalias som inte är fästa vid en symbol"
 
-#: src/complain.c:117
+#: src/complain.c:118
 msgid "obsolete constructs"
 msgstr "föråldrade konstruktioner"
 
-#: src/complain.c:118
+#: src/complain.c:119
 #, c-format
 msgid "empty rules without %empty"
 msgstr "tomma regler utan %empty"
 
-#: src/complain.c:119
+#: src/complain.c:120
 msgid "unset or unused midrule values"
 msgstr "ej satta eller oanvända mittregelvärden"
 
-#: src/complain.c:120
+#: src/complain.c:121
 msgid "useless precedence and associativity"
 msgstr "oanvändbar precedens och associativitet"
 
-#: src/complain.c:121
+#: src/complain.c:122
 msgid "incompatibilities with POSIX Yacc"
 msgstr "inkompatibiliteter med POSIX Yacc"
 
-#: src/complain.c:122
+#: src/complain.c:123
 msgid "all other warnings (enabled by default)"
 msgstr "alla andra varningar (aktiverat som standard)"
 
-#: src/complain.c:123
+#: src/complain.c:124
 msgid "all the warnings except 'dangling-alias' and 'yacc'"
 msgstr "alla varningarna utom ”dangling-alias” och ”yacc”"
 
-#: src/complain.c:124
+#: src/complain.c:125
 msgid "turn off warnings in CATEGORY"
 msgstr "slå av varningar i KATEGORI"
 
-#: src/complain.c:125
+#: src/complain.c:126
 msgid "turn off all the warnings"
 msgstr "slå av alla varningarna"
 
-#: src/complain.c:126
+#: src/complain.c:127
 msgid "treat warnings as errors"
 msgstr "behandla varningar som fel"
 
-#: src/complain.c:151
+#: src/complain.c:152
 msgid "Warning categories include:"
 msgstr "Varningskategorierna inkluderar:"
 
-#: src/complain.c:254
+#: src/complain.c:257
 msgid "warning"
 msgstr "varning"
 
-#: src/complain.c:256
+#: src/complain.c:259
 msgid "error"
 msgstr "fel"
 
-#: src/complain.c:258
+#: src/complain.c:261
 msgid "fatal error"
 msgstr "ödesdigert fel"
+
+#: src/complain.c:452
+msgid "note"
+msgstr "notering"
 
 #: src/complain.c:545
 #, c-format
@@ -98,26 +102,49 @@ msgstr "POSIX Yacc stödjer inte %s"
 msgid "deprecated directive: %s, use %s"
 msgstr "ogiltigt direktiv: %s, använd %s"
 
-#: src/complain.c:569
+#: src/complain.c:567
 #, c-format
 msgid "duplicate directive"
 msgstr "dubblerat direktiv"
 
-#: src/complain.c:571
+#: src/complain.c:569
 #, c-format
 msgid "duplicate directive: %s"
 msgstr "dubblerat direktiv: %s"
 
-#: src/complain.c:573 src/complain.c:586 src/reader.c:136 src/symtab.c:303
-#: src/symtab.c:316 src/symtab.c:553
-#, c-format
+#: src/complain.c:570 src/complain.c:579 src/reader.c:133 src/symtab.c:317
+#: src/symtab.c:326 src/symtab.c:557
 msgid "previous declaration"
 msgstr "föregående deklaration"
 
-#: src/complain.c:583
+#: src/complain.c:578
 #, c-format
 msgid "only one %s allowed per rule"
 msgstr "endast en %s tillåts per regel"
+
+#: src/complain.c:598
+msgid "syntax error"
+msgstr "syntaxfel"
+
+#: src/complain.c:599
+msgid "unexpected %0$s"
+msgstr "oväntad %0$s"
+
+#: src/complain.c:600
+msgid "expected %1$s before %0$s"
+msgstr "%1$s förväntades före %0$s"
+
+#: src/complain.c:601
+msgid "expected %1$s or %2$s before %0$s"
+msgstr "%1$s eller %2$s förväntades före %0$s"
+
+#: src/complain.c:602
+msgid "expected %1$s or %2$s or %3$s before %0$s"
+msgstr "%1$s eller %2$s eller %3$s förväntades före %0$s"
+
+#: src/complain.c:603
+msgid "expected %1$s or %2$s or %4$s or %5$s before %0$s"
+msgstr "%1$s eller %2$s eller %4$s eller %5$s förväntades före %0$s"
 
 #: src/conflicts.c:81
 #, c-format
@@ -519,7 +546,7 @@ msgstr ""
 "// Hemsida: <%s>.\n"
 "\n"
 
-#: src/location.c:150 src/scan-gram.l:909
+#: src/location.c:150 src/scan-gram.l:924
 #, c-format
 msgid "line number overflow"
 msgstr "radnummerspill"
@@ -539,7 +566,7 @@ msgstr "bytenummerspill"
 #. language, remembering that "…" (U+2026 HORIZONTAL ELLIPSIS)
 #. sometimes misdisplays and that "..." (three ASCII periods) is a
 #. safer choice in some locales.
-#: src/location.c:250
+#: src/location.c:252
 msgid "..."
 msgstr "…"
 
@@ -552,77 +579,112 @@ msgstr "oanvändbar regel i parsern på grund av konflikter"
 msgid "fix-its can be applied.  Rerun with option '--update'."
 msgstr "fixar kan göras.  Kör om med flaggan ”--update”."
 
-#: src/muscle-tab.c:532
+#: src/muscle-tab.c:530
 #, c-format
 msgid "%%define variable %s redefined"
 msgstr "%%define-variabeln %s omdefinierad"
 
-#: src/muscle-tab.c:536 src/symtab.c:331
-#, c-format
+#: src/muscle-tab.c:533 src/symtab.c:337
 msgid "previous definition"
 msgstr "föregående definition"
 
-#: src/muscle-tab.c:595 src/muscle-tab.c:696 src/muscle-tab.c:757
+#: src/muscle-tab.c:592 src/muscle-tab.c:693 src/muscle-tab.c:752
 #, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "%s: odefinierad  %%define-variabel %s"
 
-#: src/muscle-tab.c:629
+#: src/muscle-tab.c:626
 #, c-format
 msgid "%%define variable '%s' requires '{...}' values"
 msgstr "%%define-variabeln ”%s” kräver ”{…}”-värden"
 
-#: src/muscle-tab.c:634
+#: src/muscle-tab.c:631
 #, c-format
 msgid "%%define variable '%s' requires keyword values"
 msgstr "%%define-variabeln %s kräver nyckelordsvärden"
 
-#: src/muscle-tab.c:639
+#: src/muscle-tab.c:636
 #, c-format
 msgid "%%define variable '%s' requires '\"...\"' values"
 msgstr "%%define-variabeln %s kräver ”\"…\"”-värden"
 
-#: src/muscle-tab.c:690
+#: src/muscle-tab.c:687
 #, c-format
 msgid "invalid value for %%define Boolean variable %s"
 msgstr "ogiltigt värde för boolesk %%define-variabel %s"
 
-#: src/muscle-tab.c:744
+#: src/muscle-tab.c:740
 #, c-format
 msgid "invalid value for %%define variable %s: %s"
 msgstr "ogiltigt värde för %%define-variabeln %s: %s"
 
-#: src/muscle-tab.c:749
+#: src/muscle-tab.c:744
 #, c-format
 msgid "accepted value: %s"
 msgstr "accepterat värde: %s"
 
-#: src/parse-gram.y:746
+#: src/parse-gram.y:144
+msgid "string"
+msgstr "sträng"
+
+#: src/parse-gram.y:145
+msgid "translatable string"
+msgstr "översättningsbar sträng"
+
+#: src/parse-gram.y:191
+msgid "[identifier]"
+msgstr "[identifierare]"
+
+#: src/parse-gram.y:192
+msgid "character literal"
+msgstr "teckenkonstant"
+
+#: src/parse-gram.y:194
+msgid "epilogue"
+msgstr "epilog"
+
+#: src/parse-gram.y:196
+msgid "identifier"
+msgstr "identifierare"
+
+#: src/parse-gram.y:197
+msgid "identifier:"
+msgstr "identifierare:"
+
+#: src/parse-gram.y:202
+msgid "<tag>"
+msgstr "<märke>"
+
+#: src/parse-gram.y:227
+msgid "integer literal"
+msgstr "heltalskonstant"
+
+#: src/parse-gram.y:753
 #, c-format
 msgid "character literals cannot be nonterminals"
 msgstr "teckenkonstanter kan inte vara icke-terminaler"
 
-#: src/parse-gram.y:753
+#: src/parse-gram.y:759
 #, c-format
 msgid "character literals cannot be used together with %s"
 msgstr "teckenkonstanter kan inte användas tillsammans med %s"
 
-#: src/parse-gram.y:758
+#: src/parse-gram.y:762
 #, c-format
 msgid "definition of %s"
 msgstr "definition av %s"
 
-#: src/parse-gram.y:889
+#: src/parse-gram.y:913
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "identifierare saknas i parameterdeklaration"
 
-#: src/parse-gram.y:1018
+#: src/parse-gram.y:1042
 #, c-format
 msgid "invalid version requirement: %s"
 msgstr "felaktigt versionskrav: %s"
 
-#: src/parse-gram.y:1032
+#: src/parse-gram.y:1056
 #, c-format
 msgid "require bison %s, but have %s"
 msgstr "behöver bison %s, men har %s"
@@ -685,82 +747,82 @@ msgstr "Oanvändbara regler i parser på grund av konflikter"
 msgid "multiple %s declarations"
 msgstr "flera %s-deklarationer"
 
-#: src/reader.c:129
+#: src/reader.c:128
 #, c-format
 msgid "result type clash on merge function %s: <%s> != <%s>"
 msgstr "resultattypskonflikt vid sammanslagningsfunktion %s: <%s> != <%s>"
 
-#: src/reader.c:202
+#: src/reader.c:199
 #, c-format
 msgid "duplicated symbol name for %s ignored"
 msgstr "duplicerat symbolnamn för %s ignorerat"
 
-#: src/reader.c:238
+#: src/reader.c:235
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "regel given för %s, som är ett element"
 
-#: src/reader.c:295
+#: src/reader.c:292
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "typkonflikt för standardåtgärd: <%s> <%s>"
 
-#: src/reader.c:318
+#: src/reader.c:315
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "tom regel för typad icketerminal, och ingen åtgärd"
 
-#: src/reader.c:334
+#: src/reader.c:331
 #, c-format
 msgid "unused value: $%d"
 msgstr "oanvänt värde: $%d"
 
-#: src/reader.c:336
+#: src/reader.c:333
 #, c-format
 msgid "unset value: $$"
 msgstr "ej satt värde: $$"
 
-#: src/reader.c:346
+#: src/reader.c:343
 #, c-format
 msgid "%%empty on non-empty rule"
 msgstr "%%empty på en icketom regel"
 
-#: src/reader.c:356
+#: src/reader.c:353
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "tom regel utan %%empty"
 
-#: src/reader.c:372
+#: src/reader.c:369
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "elementet för %%prec är inte definierat: %s"
 
-#: src/reader.c:377
+#: src/reader.c:374
 #, c-format
 msgid "only midrule actions can be typed: %s"
 msgstr "endast mitt-i-regeln-åtgärder kan skrivas: %s"
 
-#: src/reader.c:504 src/reader.c:526 src/reader.c:597
+#: src/reader.c:501 src/reader.c:523 src/reader.c:594
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s påverkar endast GLR-parsrar"
 
-#: src/reader.c:507
+#: src/reader.c:504
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "%s måste följas av ett positivt tal"
 
-#: src/reader.c:562
+#: src/reader.c:559
 #, c-format
 msgid "POSIX Yacc does not support typed midrule actions"
 msgstr "POSIX Yacc stödjer inte typade mitt-i-regeln-åtgärder"
 
-#: src/reader.c:666
+#: src/reader.c:663
 #, c-format
 msgid "rule is too long"
 msgstr "regeln är för lång"
 
-#: src/reader.c:779
+#: src/reader.c:776
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "inga regler i ingrammatiken"
@@ -835,62 +897,62 @@ msgstr " vid %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", kan inte nås från åtgärd mitt i regeln vid $%d"
 
-#: src/scan-code.l:423 src/scan-gram.l:831
+#: src/scan-code.l:422 src/scan-gram.l:846
 #, c-format
 msgid "integer out of range: %s"
 msgstr "heltal utanför intervall: %s"
 
-#: src/scan-code.l:498
+#: src/scan-code.l:496
 #, c-format
 msgid "invalid reference: %s"
 msgstr "ogiltig referens: %s"
 
-#: src/scan-code.l:506
+#: src/scan-code.l:503
 #, c-format
 msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
 msgstr "syntaxfel efter ”%c”, siffra, bokstav, ”_”, ”[” eller ”$” förväntades"
 
-#: src/scan-code.l:512
+#: src/scan-code.l:509
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
 msgstr "symbol inte funnen i produktion före $%d: %.*s"
 
-#: src/scan-code.l:517
+#: src/scan-code.l:514
 #, c-format
 msgid "symbol not found in production: %.*s"
 msgstr "symbol inte funnen i produktion: %.*s"
 
-#: src/scan-code.l:532
+#: src/scan-code.l:528
 #, c-format
 msgid "misleading reference: %s"
 msgstr "vilseledande referens: %s"
 
-#: src/scan-code.l:548
+#: src/scan-code.l:543
 #, c-format
 msgid "ambiguous reference: %s"
 msgstr "tvetydigt argument: %s"
 
-#: src/scan-code.l:584
+#: src/scan-code.l:579
 #, c-format
 msgid "explicit type given in untyped grammar"
 msgstr "explicit typ given i otypad grammatik"
 
-#: src/scan-code.l:639
+#: src/scan-code.l:634
 #, c-format
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ för mitt-i-regeln vid $%d av %s har ingen deklarerad typ"
 
-#: src/scan-code.l:645
+#: src/scan-code.l:640
 #, c-format
 msgid "$$ of %s has no declared type"
 msgstr "$$ för %s har ingen deklarerad typ"
 
-#: src/scan-code.l:671
+#: src/scan-code.l:666
 #, c-format
 msgid "$%s of %s has no declared type"
 msgstr "$%s för %s har ingen deklarerad typ"
 
-#: src/scan-code.l:694
+#: src/scan-code.l:689
 #, c-format
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "flera förekomster av $%d med api.value.automove"
@@ -910,69 +972,69 @@ msgstr "ogiltigt direktiv: %s"
 msgid "invalid identifier: %s"
 msgstr "ogiltig identifierare: %s"
 
-#: src/scan-gram.l:365
+#: src/scan-gram.l:366
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "ogiltigt tecken"
 msgstr[1] "ogiltiga tecken"
 
-#: src/scan-gram.l:383
+#: src/scan-gram.l:384
 #, c-format
 msgid "invalid null character"
 msgstr "ogiltigt nolltecken"
 
-#: src/scan-gram.l:437
+#: src/scan-gram.l:438
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "oväntad identifierare i namn inom klamrar: %s"
 
-#: src/scan-gram.l:459
+#: src/scan-gram.l:460
 #, c-format
 msgid "an identifier expected"
 msgstr "en identifierare förväntades"
 
-#: src/scan-gram.l:464
+#: src/scan-gram.l:465
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "ogiltigt tecken i namn i klamrar"
 msgstr[1] "ogiltiga tecken i namn i klamrar"
 
-#: src/scan-gram.l:535
+#: src/scan-gram.l:536 src/scan-gram.l:550
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "POSIX Yacc stödjer inte strängkonstanter"
 
-#: src/scan-gram.l:557
+#: src/scan-gram.l:572
 #, c-format
 msgid "empty character literal"
 msgstr "tom teckenkonstant"
 
-#: src/scan-gram.l:563
+#: src/scan-gram.l:578
 #, c-format
 msgid "extra characters in character literal"
 msgstr "extra bokstäver i teckenkonstant"
 
-#: src/scan-gram.l:612 src/scan-gram.l:622 src/scan-gram.l:640
+#: src/scan-gram.l:627 src/scan-gram.l:637 src/scan-gram.l:655
 #, c-format
 msgid "invalid number after \\-escape: %s"
 msgstr "ogiltigt tal efter \\-specialsekvens: %s"
 
-#: src/scan-gram.l:652
+#: src/scan-gram.l:667
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "ogiltigt tecken efter \\-specialsekvens: %s"
 
-#: src/scan-gram.l:824
+#: src/scan-gram.l:839
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "POSIX Yacc stödjer inte hexadecimala konstanter"
 
-#: src/scan-gram.l:962
+#: src/scan-gram.l:977
 #, c-format
 msgid "missing %s at end of file"
 msgstr "saknat %s vid filslut"
 
-#: src/scan-gram.l:973
+#: src/scan-gram.l:988
 #, c-format
 msgid "missing %s at end of line"
 msgstr "saknat %s vid radslut"
@@ -982,147 +1044,147 @@ msgstr "saknat %s vid radslut"
 msgid "unclosed %s directive in skeleton"
 msgstr "oavslutat %s-direktiv i skelettet"
 
-#: src/scan-skel.l:257
+#: src/scan-skel.l:251
 #, c-format
 msgid "too few arguments for %s directive in skeleton"
 msgstr "för få argument till %s-direktiv i skelettet"
 
-#: src/scan-skel.l:264
+#: src/scan-skel.l:258
 #, c-format
 msgid "too many arguments for %s directive in skeleton"
 msgstr "för många argument till %s-direktiv i skelettet"
 
-#: src/symtab.c:108
+#: src/symtab.c:124
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "POSIX-Yacc förbjuder bindestreck i symbolnamn: %s"
 
-#: src/symtab.c:118
+#: src/symtab.c:135
 #, c-format
 msgid "too many symbols in input grammar (limit is %d)"
 msgstr "för många symboler i ingrammatiken (gränsen är %d)"
 
-#: src/symtab.c:300
+#: src/symtab.c:316
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "%s-omdeklaration för %s"
 
-#: src/symtab.c:313
+#: src/symtab.c:325
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "%s-omdeklaration för <%s>"
 
-#: src/symtab.c:325
+#: src/symtab.c:334
 #, c-format
 msgid "symbol %s redeclared as a token"
 msgstr "symbolen %s omdeklarerad som ett element"
 
-#: src/symtab.c:326
+#: src/symtab.c:335
 #, c-format
 msgid "symbol %s redeclared as a nonterminal"
 msgstr "symbolen %s omdeklarerad som en icketerminal"
 
-#: src/symtab.c:370
+#: src/symtab.c:375
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules; did you mean %s?"
 msgstr "symbolen %s används, men är inte definierad som ett element och har inga regler; menade du %s?"
 
-#: src/symtab.c:380
+#: src/symtab.c:385
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "symbolen %s används, men är inte definierad som ett element och har inga regler"
 
-#: src/symtab.c:515
+#: src/symtab.c:521
 #, c-format
 msgid "POSIX yacc reserves %%type to nonterminals"
 msgstr "POSIX yacc reserverar %%type för icketerminaler"
 
-#: src/symtab.c:550
+#: src/symtab.c:555
 #, c-format
 msgid "symbol %s redeclared"
 msgstr "symbolen %s omdeklarerad"
 
-#: src/symtab.c:572
+#: src/symtab.c:579
 #, c-format
-msgid "nonterminals cannot be given an explicit number"
-msgstr "icketerminaler kan inte ges ett explicit nummer"
+msgid "nonterminals cannot be given a token code"
+msgstr "icketerminaler kan inte ges en elementkod"
 
-#: src/symtab.c:575
+#: src/symtab.c:582
 #, c-format
-msgid "redefining user token number of %s"
-msgstr "omdefinition av elementnummer för %s"
+msgid "redefining code of token %s"
+msgstr "omdefinition av koden för elementet %s"
 
-#: src/symtab.c:578
+#: src/symtab.c:585
 #, c-format
-msgid "user token number of %s too large"
-msgstr "användarelementnumret för %s är för stort"
+msgid "code of token %s too large"
+msgstr "koden för elementet %s är för stor"
 
-#: src/symtab.c:617
+#: src/symtab.c:624
 #, c-format
 msgid "string literal %s not attached to a symbol"
 msgstr "strängkonstanten %s är inte fäst vid en symbol"
 
-#: src/symtab.c:645
+#: src/symtab.c:652
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "oanvändbar %s för typen <%s>"
 
-#: src/symtab.c:650
+#: src/symtab.c:657
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr "typen <%s> används, men är inte associerad med någon symbol"
 
-#: src/symtab.c:695
+#: src/symtab.c:702
 #, c-format
 msgid "nonterminals cannot be given a string alias"
 msgstr "icketerminaler kan inte ges ett strängalias"
 
-#: src/symtab.c:698
+#: src/symtab.c:705
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "symbolen %s används mer än en gång som en bokstavlig sträng"
 
-#: src/symtab.c:701
+#: src/symtab.c:708
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "symbolen %s har fått mer än en bokstavlig sträng"
 
-#: src/symtab.c:736
+#: src/symtab.c:742
 #, c-format
-msgid "user token number %d redeclaration for %s"
-msgstr "omdeklaration av användarelementnummer %d för %s"
+msgid "code %d reassigned to token %s"
+msgstr "koden %d omtilldelad till elementet %s"
 
-#: src/symtab.c:740
+#: src/symtab.c:745
 #, c-format
 msgid "previous declaration for %s"
 msgstr "föregående deklaration för %s"
 
-#: src/symtab.c:1063
+#: src/symtab.c:1078
 #, c-format
 msgid "token number too large"
 msgstr "elementnumret är för stort"
 
-#: src/symtab.c:1119
+#: src/symtab.c:1134
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "startsymbolen %s är odefinierad"
 
-#: src/symtab.c:1123
+#: src/symtab.c:1138
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "startsymbolen %s är ett element"
 
-#: src/symtab.c:1294
+#: src/symtab.c:1309
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "oanvändbar precedens och associativitet för %s"
 
-#: src/symtab.c:1297
+#: src/symtab.c:1312
 #, c-format
 msgid "useless precedence for %s"
 msgstr "oanvändbar precedens för %s"
 
-#: src/symtab.c:1301
+#: src/symtab.c:1316
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "oanvändbar associativitet för %s, använd %%precedence"

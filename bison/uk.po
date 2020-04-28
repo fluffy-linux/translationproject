@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the bison package.
 #
 # Maxim V. Dziumanenko <dziumanenko@gmail.com>, 2007.
-# Yuri Chornoivan <yurchor@ukr.net>, 2012, 2013, 2018, 2019.
+# Yuri Chornoivan <yurchor@ukr.net>, 2012, 2013, 2018, 2019, 2020.
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.4.91\n"
+"Project-Id-Version: bison 3.5.90\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2019-11-20 07:26+0100\n"
-"PO-Revision-Date: 2019-11-22 14:50+0200\n"
+"POT-Creation-Date: 2020-04-18 10:42+0200\n"
+"PO-Revision-Date: 2020-04-19 13:52+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -18,76 +18,80 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2\n"
-"X-Generator: Lokalize 20.03.70\n"
+"X-Generator: Lokalize 20.07.70\n"
 
-#: src/complain.c:114
+#: src/complain.c:115
 msgid "S/R conflicts (enabled by default)"
 msgstr "Конфлікти З/В (типово увімкнено)"
 
-#: src/complain.c:115
+#: src/complain.c:116
 msgid "R/R conflicts (enabled by default)"
 msgstr "Конфлікти В/В (типово увімкнено)"
 
-#: src/complain.c:116
+#: src/complain.c:117
 msgid "string aliases not attached to a symbol"
 msgstr "альтернативи рядка не пов'язано із символом"
 
-#: src/complain.c:117
+#: src/complain.c:118
 msgid "obsolete constructs"
 msgstr "застарілі конструкції"
 
-#: src/complain.c:118
+#: src/complain.c:119
 #, c-format
 msgid "empty rules without %empty"
 msgstr "порожні правила без %empty"
 
-#: src/complain.c:119
+#: src/complain.c:120
 msgid "unset or unused midrule values"
 msgstr "невстановлені або невикористані проміжні значення"
 
-#: src/complain.c:120
+#: src/complain.c:121
 msgid "useless precedence and associativity"
 msgstr "непотрібна пріоритетність або прив’язка"
 
-#: src/complain.c:121
+#: src/complain.c:122
 msgid "incompatibilities with POSIX Yacc"
 msgstr "несумісності із Yacc з POSIX"
 
-#: src/complain.c:122
+#: src/complain.c:123
 msgid "all other warnings (enabled by default)"
 msgstr "усі інші попередження (типово увімкнено)"
 
-#: src/complain.c:123
+#: src/complain.c:124
 msgid "all the warnings except 'dangling-alias' and 'yacc'"
 msgstr "усі попередження, окрім «dangling-alias» та «yacc»"
 
-#: src/complain.c:124
+#: src/complain.c:125
 msgid "turn off warnings in CATEGORY"
 msgstr "вимкнути попередження з категорії КАТЕГОРІЯ"
 
-#: src/complain.c:125
+#: src/complain.c:126
 msgid "turn off all the warnings"
 msgstr "вимкнути усі попередження"
 
-#: src/complain.c:126
+#: src/complain.c:127
 msgid "treat warnings as errors"
 msgstr "вважати попередження помилками"
 
-#: src/complain.c:151
+#: src/complain.c:152
 msgid "Warning categories include:"
 msgstr "Категорії попереджень:"
 
-#: src/complain.c:254
+#: src/complain.c:257
 msgid "warning"
 msgstr "попередження"
 
-#: src/complain.c:256
+#: src/complain.c:259
 msgid "error"
 msgstr "помилка"
 
-#: src/complain.c:258
+#: src/complain.c:261
 msgid "fatal error"
 msgstr "критична помилка: "
+
+#: src/complain.c:452
+msgid "note"
+msgstr "примітка"
 
 #: src/complain.c:545
 #, c-format
@@ -99,26 +103,49 @@ msgstr "У Yacc POSIX не передбачено підтримки %s"
 msgid "deprecated directive: %s, use %s"
 msgstr "застаріла інструкція: %s, скористайтеся %s"
 
-#: src/complain.c:569
+#: src/complain.c:567
 #, c-format
 msgid "duplicate directive"
 msgstr "дублювання інструкції"
 
-#: src/complain.c:571
+#: src/complain.c:569
 #, c-format
 msgid "duplicate directive: %s"
 msgstr "дублювання інструкції: %s"
 
-#: src/complain.c:573 src/complain.c:586 src/reader.c:136 src/symtab.c:303
-#: src/symtab.c:316 src/symtab.c:553
-#, c-format
+#: src/complain.c:570 src/complain.c:579 src/reader.c:133 src/symtab.c:317
+#: src/symtab.c:326 src/symtab.c:557
 msgid "previous declaration"
 msgstr "попереднє оголошення"
 
-#: src/complain.c:583
+#: src/complain.c:578
 #, c-format
 msgid "only one %s allowed per rule"
 msgstr "у правилі допускається лише один %s"
+
+#: src/complain.c:598
+msgid "syntax error"
+msgstr "синтаксична помилка"
+
+#: src/complain.c:599
+msgid "unexpected %0$s"
+msgstr "неочікувана %0$s"
+
+#: src/complain.c:600
+msgid "expected %1$s before %0$s"
+msgstr "очікувалося %1$s перед %0$s"
+
+#: src/complain.c:601
+msgid "expected %1$s or %2$s before %0$s"
+msgstr "очікувалося %1$s або %2$s перед %0$s"
+
+#: src/complain.c:602
+msgid "expected %1$s or %2$s or %3$s before %0$s"
+msgstr "очікувалося %1$s, або %2$s, або %3$s перед %0$s"
+
+#: src/complain.c:603
+msgid "expected %1$s or %2$s or %4$s or %5$s before %0$s"
+msgstr "очікувалося %1$s, або %2$s, або %4$s, або %5$s перед %0$s"
 
 #: src/conflicts.c:81
 #, c-format
@@ -522,7 +549,7 @@ msgstr ""
 "// Домашня сторінка: <%s>.\n"
 "\n"
 
-#: src/location.c:150 src/scan-gram.l:909
+#: src/location.c:150 src/scan-gram.l:924
 #, c-format
 msgid "line number overflow"
 msgstr "переповнення номеру рядка"
@@ -542,7 +569,7 @@ msgstr "переповнення номеру байта"
 #. language, remembering that "…" (U+2026 HORIZONTAL ELLIPSIS)
 #. sometimes misdisplays and that "..." (three ASCII periods) is a
 #. safer choice in some locales.
-#: src/location.c:250
+#: src/location.c:252
 msgid "..."
 msgstr "..."
 
@@ -555,77 +582,112 @@ msgstr "правило є зайвим у аналізаторі через ко
 msgid "fix-its can be applied.  Rerun with option '--update'."
 msgstr "можна застосувати виправлення. Запустіть ще раз із параметром «--update»."
 
-#: src/muscle-tab.c:532
+#: src/muscle-tab.c:530
 #, c-format
 msgid "%%define variable %s redefined"
 msgstr "змінну %%define %s перевизначено"
 
-#: src/muscle-tab.c:536 src/symtab.c:331
-#, c-format
+#: src/muscle-tab.c:533 src/symtab.c:337
 msgid "previous definition"
 msgstr "попереднє визначення"
 
-#: src/muscle-tab.c:595 src/muscle-tab.c:696 src/muscle-tab.c:757
+#: src/muscle-tab.c:592 src/muscle-tab.c:693 src/muscle-tab.c:752
 #, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "%s: невизначена змінна %%define %s"
 
-#: src/muscle-tab.c:629
+#: src/muscle-tab.c:626
 #, c-format
 msgid "%%define variable '%s' requires '{...}' values"
 msgstr "змінну %%define «%s» мало бути поєднано зі значеннями «{...}»"
 
-#: src/muscle-tab.c:634
+#: src/muscle-tab.c:631
 #, c-format
 msgid "%%define variable '%s' requires keyword values"
 msgstr "змінну %%define «%s» мало бути поєднано зі значеннями ключових слів"
 
-#: src/muscle-tab.c:639
+#: src/muscle-tab.c:636
 #, c-format
 msgid "%%define variable '%s' requires '\"...\"' values"
 msgstr "змінну %%define «%s» мало бути поєднано зі значеннями «\"...\"»"
 
-#: src/muscle-tab.c:690
+#: src/muscle-tab.c:687
 #, c-format
 msgid "invalid value for %%define Boolean variable %s"
 msgstr "некоректне значення булевої змінної %%define %s"
 
-#: src/muscle-tab.c:744
+#: src/muscle-tab.c:740
 #, c-format
 msgid "invalid value for %%define variable %s: %s"
 msgstr "некоректне значення змінної %%define %s: %s"
 
-#: src/muscle-tab.c:749
+#: src/muscle-tab.c:744
 #, c-format
 msgid "accepted value: %s"
 msgstr "прийняте значення: %s"
 
-#: src/parse-gram.y:746
+#: src/parse-gram.y:144
+msgid "string"
+msgstr "рядок"
+
+#: src/parse-gram.y:145
+msgid "translatable string"
+msgstr "придатний до перекладу рядок"
+
+#: src/parse-gram.y:191
+msgid "[identifier]"
+msgstr "[ідентифікатор]"
+
+#: src/parse-gram.y:192
+msgid "character literal"
+msgstr "символьна стала"
+
+#: src/parse-gram.y:194
+msgid "epilogue"
+msgstr "епілог"
+
+#: src/parse-gram.y:196
+msgid "identifier"
+msgstr "ідентифікатор"
+
+#: src/parse-gram.y:197
+msgid "identifier:"
+msgstr "ідентифікатор:"
+
+#: src/parse-gram.y:202
+msgid "<tag>"
+msgstr "<теґ>"
+
+#: src/parse-gram.y:227
+msgid "integer literal"
+msgstr "цілочисельна стала"
+
+#: src/parse-gram.y:753
 #, c-format
 msgid "character literals cannot be nonterminals"
 msgstr "символьні літерали не можуть бути нетермінальними"
 
-#: src/parse-gram.y:753
+#: src/parse-gram.y:759
 #, c-format
 msgid "character literals cannot be used together with %s"
 msgstr "символьні літерали не можна використовувати разом із %s"
 
-#: src/parse-gram.y:758
+#: src/parse-gram.y:762
 #, c-format
 msgid "definition of %s"
 msgstr "визначення %s"
 
-#: src/parse-gram.y:889
+#: src/parse-gram.y:913
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "у описі параметра відсутній ідентифікатор"
 
-#: src/parse-gram.y:1018
+#: src/parse-gram.y:1042
 #, c-format
 msgid "invalid version requirement: %s"
 msgstr "некоректна вимога щодо версії: %s"
 
-#: src/parse-gram.y:1032
+#: src/parse-gram.y:1056
 #, c-format
 msgid "require bison %s, but have %s"
 msgstr "потрібна версія bison %s, а маємо лише %s"
@@ -688,82 +750,82 @@ msgstr "Правила є зайвими у аналізаторі через к
 msgid "multiple %s declarations"
 msgstr "багатократні описи %s"
 
-#: src/reader.c:129
+#: src/reader.c:128
 #, c-format
 msgid "result type clash on merge function %s: <%s> != <%s>"
 msgstr "конфлікт типів результатів під час об’єднання функції %s: <%s> != <%s>"
 
-#: src/reader.c:202
+#: src/reader.c:199
 #, c-format
 msgid "duplicated symbol name for %s ignored"
 msgstr "проігноровано дублікат назви символу %s"
 
-#: src/reader.c:238
+#: src/reader.c:235
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "правило задано для %s, який є лексемою"
 
-#: src/reader.c:295
+#: src/reader.c:292
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "конфлікт типів на типовій дії: <%s> != <%s>"
 
-#: src/reader.c:318
+#: src/reader.c:315
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "порожнє правило для типізованого нетермінального символу, та відсутня дія"
 
-#: src/reader.c:334
+#: src/reader.c:331
 #, c-format
 msgid "unused value: $%d"
 msgstr "не використане значення: $%d"
 
-#: src/reader.c:336
+#: src/reader.c:333
 #, c-format
 msgid "unset value: $$"
 msgstr "не встановлене значення: $$"
 
-#: src/reader.c:346
+#: src/reader.c:343
 #, c-format
 msgid "%%empty on non-empty rule"
 msgstr "%%empty у непорожньому правилі"
 
-#: src/reader.c:356
+#: src/reader.c:353
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "порожнє правило без %%empty"
 
-#: src/reader.c:372
+#: src/reader.c:369
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "елемент %%prec не визначено: %s"
 
-#: src/reader.c:377
+#: src/reader.c:374
 #, c-format
 msgid "only midrule actions can be typed: %s"
 msgstr "типізованими можуть бути лише проміжні дії: %s"
 
-#: src/reader.c:504 src/reader.c:526 src/reader.c:597
+#: src/reader.c:501 src/reader.c:523 src/reader.c:594
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s впливає лише на аналізатори GLR"
 
-#: src/reader.c:507
+#: src/reader.c:504
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "за %s повинно слідувати додатне число"
 
-#: src/reader.c:562
+#: src/reader.c:559
 #, c-format
 msgid "POSIX Yacc does not support typed midrule actions"
 msgstr "У Yacc POSIX не передбачено підтримки типізованих проміжних дій"
 
-#: src/reader.c:666
+#: src/reader.c:663
 #, c-format
 msgid "rule is too long"
 msgstr "правило надто довге"
 
-#: src/reader.c:779
+#: src/reader.c:776
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "відсутні правила у вхідній граматиці"
@@ -842,62 +904,62 @@ msgstr " у %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", доступ з дії проміжного правила неможливий у $%d"
 
-#: src/scan-code.l:423 src/scan-gram.l:831
+#: src/scan-code.l:422 src/scan-gram.l:846
 #, c-format
 msgid "integer out of range: %s"
 msgstr "вихід за межі діапазону цілого числа: %s"
 
-#: src/scan-code.l:498
+#: src/scan-code.l:496
 #, c-format
 msgid "invalid reference: %s"
 msgstr "некоректне посилання: %s"
 
-#: src/scan-code.l:506
+#: src/scan-code.l:503
 #, c-format
 msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
 msgstr "синтаксична помилка після '%c'. Мало бути вказано ціле число, літеру, '_', '[' або '$'"
 
-#: src/scan-code.l:512
+#: src/scan-code.l:509
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
 msgstr "у продукції не знайдено символу до $%d: %.*s"
 
-#: src/scan-code.l:517
+#: src/scan-code.l:514
 #, c-format
 msgid "symbol not found in production: %.*s"
 msgstr "у продукції не знайдено символу: %.*s"
 
-#: src/scan-code.l:532
+#: src/scan-code.l:528
 #, c-format
 msgid "misleading reference: %s"
 msgstr "помилкове посилання: %s"
 
-#: src/scan-code.l:548
+#: src/scan-code.l:543
 #, c-format
 msgid "ambiguous reference: %s"
 msgstr "неоднозначне посилання: %s"
 
-#: src/scan-code.l:584
+#: src/scan-code.l:579
 #, c-format
 msgid "explicit type given in untyped grammar"
 msgstr "у нетипізованій граматиці явним чином вказано тип"
 
-#: src/scan-code.l:639
+#: src/scan-code.l:634
 #, c-format
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ для проміжного правила у $%d %s немає оголошеного типу"
 
-#: src/scan-code.l:645
+#: src/scan-code.l:640
 #, c-format
 msgid "$$ of %s has no declared type"
 msgstr "$$ %s не має оголошеного типу"
 
-#: src/scan-code.l:671
+#: src/scan-code.l:666
 #, c-format
 msgid "$%s of %s has no declared type"
 msgstr "$%s %s не має оголошеного типу"
 
-#: src/scan-code.l:694
+#: src/scan-code.l:689
 #, c-format
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "декілька записів $%d із api.value.automove"
@@ -917,7 +979,7 @@ msgstr "некоректна директива: %s"
 msgid "invalid identifier: %s"
 msgstr "некоректний ідентифікатор: %s"
 
-#: src/scan-gram.l:365
+#: src/scan-gram.l:366
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "некоректні символи"
@@ -925,22 +987,22 @@ msgstr[1] "некоректні символи"
 msgstr[2] "некоректні символи"
 msgstr[3] "некоректний символ"
 
-#: src/scan-gram.l:383
+#: src/scan-gram.l:384
 #, c-format
 msgid "invalid null character"
 msgstr "неприпустимий null-символ"
 
-#: src/scan-gram.l:437
+#: src/scan-gram.l:438
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "неочікуваний ідентифікатор у назву у дужках: %s"
 
-#: src/scan-gram.l:459
+#: src/scan-gram.l:460
 #, c-format
 msgid "an identifier expected"
 msgstr "мало бути вказано ідентифікатор"
 
-#: src/scan-gram.l:464
+#: src/scan-gram.l:465
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "некоректні символи у назві у дужках"
@@ -948,42 +1010,42 @@ msgstr[1] "некоректні символи у назві у дужках"
 msgstr[2] "некоректні символи у назві у дужках"
 msgstr[3] "некоректний символ у назві у дужках"
 
-#: src/scan-gram.l:535
+#: src/scan-gram.l:536 src/scan-gram.l:550
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "У Yacc POSIX не передбачено підтримки рядкових літералів"
 
-#: src/scan-gram.l:557
+#: src/scan-gram.l:572
 #, c-format
 msgid "empty character literal"
 msgstr "порожня символьна стала"
 
-#: src/scan-gram.l:563
+#: src/scan-gram.l:578
 #, c-format
 msgid "extra characters in character literal"
 msgstr "зайві символи у символьній сталій"
 
-#: src/scan-gram.l:612 src/scan-gram.l:622 src/scan-gram.l:640
+#: src/scan-gram.l:627 src/scan-gram.l:637 src/scan-gram.l:655
 #, c-format
 msgid "invalid number after \\-escape: %s"
 msgstr "некоректне число після екранування \\: %s"
 
-#: src/scan-gram.l:652
+#: src/scan-gram.l:667
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "некоректний символ після екранування \\: %s"
 
-#: src/scan-gram.l:824
+#: src/scan-gram.l:839
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "У Yacc POSIX не передбачено підтримки шістнадцяткових літералів"
 
-#: src/scan-gram.l:962
+#: src/scan-gram.l:977
 #, c-format
 msgid "missing %s at end of file"
 msgstr "не вистачає %s наприкінці файла"
 
-#: src/scan-gram.l:973
+#: src/scan-gram.l:988
 #, c-format
 msgid "missing %s at end of line"
 msgstr "не вистачає %s наприкінці рядка"
@@ -993,150 +1055,156 @@ msgstr "не вистачає %s наприкінці рядка"
 msgid "unclosed %s directive in skeleton"
 msgstr "незавершена інструкція %s у шаблоні"
 
-#: src/scan-skel.l:257
+#: src/scan-skel.l:251
 #, c-format
 msgid "too few arguments for %s directive in skeleton"
 msgstr "занадто мало аргументів у інструкції %s шаблона"
 
-#: src/scan-skel.l:264
+#: src/scan-skel.l:258
 #, c-format
 msgid "too many arguments for %s directive in skeleton"
 msgstr "занадто багато аргументів у інструкції %s шаблона"
 
-#: src/symtab.c:108
+#: src/symtab.c:124
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "Yacc POSIX забороняє використання дефісів у назва символів: %s"
 
-#: src/symtab.c:118
+#: src/symtab.c:135
 #, c-format
 msgid "too many symbols in input grammar (limit is %d)"
 msgstr "надто багато символів (лексеми плюс нетермінали); максимально %d"
 
-#: src/symtab.c:300
+#: src/symtab.c:316
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "повторний опис %s для %s"
 
-#: src/symtab.c:313
+#: src/symtab.c:325
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "повторний опис %s для <%s>"
 
-#: src/symtab.c:325
+#: src/symtab.c:334
 #, c-format
 msgid "symbol %s redeclared as a token"
 msgstr "символ %s визначений повторно як лексема"
 
-#: src/symtab.c:326
+#: src/symtab.c:335
 #, c-format
 msgid "symbol %s redeclared as a nonterminal"
 msgstr "символ %s визначений повторно як нетермінальний"
 
-#: src/symtab.c:370
+#: src/symtab.c:375
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules; did you mean %s?"
 msgstr "символ %s використовується, але не визначений як лексема та не має правил; ви мали на увазі %s?"
 
-#: src/symtab.c:380
+#: src/symtab.c:385
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "символ %s використовується, але не визначений як лексема та не має правил"
 
-#: src/symtab.c:515
+#: src/symtab.c:521
 #, c-format
 msgid "POSIX yacc reserves %%type to nonterminals"
 msgstr "У стандарті POSIX для yacc %%type зарезервовано для нетермінальних значень"
 
-#: src/symtab.c:550
+#: src/symtab.c:555
 #, c-format
 msgid "symbol %s redeclared"
 msgstr "символ %s визначений повторно"
 
-#: src/symtab.c:572
+#: src/symtab.c:579
 #, c-format
-msgid "nonterminals cannot be given an explicit number"
-msgstr "нетермінальні записи не можна надавати як явні числа"
+msgid "nonterminals cannot be given a token code"
+msgstr "нетермінальні записи не можна надавати як код лексеми"
 
-#: src/symtab.c:575
+#: src/symtab.c:582
 #, c-format
-msgid "redefining user token number of %s"
-msgstr "перевизначення номера лексеми користувача для %s"
+msgid "redefining code of token %s"
+msgstr "перевизначення коду лексеми %s"
 
-#: src/symtab.c:578
+#: src/symtab.c:585
 #, c-format
-msgid "user token number of %s too large"
-msgstr "номер елемента користувача для %s є надто великим"
+msgid "code of token %s too large"
+msgstr "код лексеми %s є надто великим"
 
-#: src/symtab.c:617
+#: src/symtab.c:624
 #, c-format
 msgid "string literal %s not attached to a symbol"
 msgstr "рядковий літерал %s, який не пов'язано із символом"
 
-#: src/symtab.c:645
+#: src/symtab.c:652
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "непотрібне %s для типу <%s>"
 
-#: src/symtab.c:650
+#: src/symtab.c:657
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr "використано тип <%s>, але його не пов’язано з жодним символом"
 
-#: src/symtab.c:695
+#: src/symtab.c:702
 #, c-format
 msgid "nonterminals cannot be given a string alias"
 msgstr "нетермінальні записи не можна надавати як альтернативу рядка"
 
-#: src/symtab.c:698
+#: src/symtab.c:705
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "символ %s використано декілька разів як сталий рядок символів"
 
-#: src/symtab.c:701
+#: src/symtab.c:708
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "символ %s вказано декілька сталих рядків (літералів)"
 
-#: src/symtab.c:736
+#: src/symtab.c:742
 #, c-format
-msgid "user token number %d redeclaration for %s"
-msgstr "повторне оголошення елемента користувача з номером %d для %s"
+msgid "code %d reassigned to token %s"
+msgstr "код %d перепризначено до лексеми %s"
 
-#: src/symtab.c:740
+#: src/symtab.c:745
 #, c-format
 msgid "previous declaration for %s"
 msgstr "попереднє оголошення %s"
 
-#: src/symtab.c:1063
+#: src/symtab.c:1078
 #, c-format
 msgid "token number too large"
-msgstr "номер елемента є надто великим"
+msgstr "номер лексеми є надто великим"
 
-#: src/symtab.c:1119
+#: src/symtab.c:1134
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "початковий символ %s невизначений"
 
-#: src/symtab.c:1123
+#: src/symtab.c:1138
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "початковий символ %s є лексемою"
 
-#: src/symtab.c:1294
+#: src/symtab.c:1309
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "непотрібна пріоритетність або прив’язка для %s"
 
-#: src/symtab.c:1297
+#: src/symtab.c:1312
 #, c-format
 msgid "useless precedence for %s"
 msgstr "непотрібна пріоритетність для %s"
 
-#: src/symtab.c:1301
+#: src/symtab.c:1316
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "непотрібна прив’язка для %s, скористайтеся %%precedence"
+
+#~ msgid "nonterminals cannot be given an explicit number"
+#~ msgstr "нетермінальні записи не можна надавати як явні числа"
+
+#~ msgid "user token number %d redeclaration for %s"
+#~ msgstr "повторне оголошення елемента користувача з номером %d для %s"
 
 #~ msgid "deprecated directive, use %s"
 #~ msgstr "застаріла інструкція, скористайтеся %s"

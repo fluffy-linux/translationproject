@@ -1,15 +1,15 @@
 # Portuguese (Portugal) translation for the Bison Package.
 # Copyright (C) 2018 Free Software Foundation, Inc.
 # This file is distributed under the same license as the bison package.
-# Pedro Albuquerque <palbuquerque73@gmail.com>, 2018, 2019.
+# Pedro Albuquerque <pmra@protonmail.com>, 2018, 2019, 2020.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bison-3.4.91\n"
+"Project-Id-Version: bison-3.5.90\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2019-11-20 07:26+0100\n"
-"PO-Revision-Date: 2019-11-23 07:21+0000\n"
-"Last-Translator: Pedro Albuquerque <palbuquerque73@gmail.com>\n"
+"POT-Creation-Date: 2020-04-18 10:42+0200\n"
+"PO-Revision-Date: 2020-04-20 06:52+0100\n"
+"Last-Translator: Pedro Albuquerque <pmra@protonmail.com>\n"
 "Language-Team: Portuguese <translation-team-pt@lists.sourceforge.net>\n"
 "Language: pt\n"
 "MIME-Version: 1.0\n"
@@ -17,76 +17,80 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Gtranslator 2.91.7\n"
+"X-Generator: Geany / PoHelper 1.36\n"
 
-#: src/complain.c:114
+#: src/complain.c:115
 msgid "S/R conflicts (enabled by default)"
 msgstr "conflitos S/R (activa por predefinição)"
 
-#: src/complain.c:115
+#: src/complain.c:116
 msgid "R/R conflicts (enabled by default)"
 msgstr "conflitos R/R (activa por predefinição)"
 
-#: src/complain.c:116
+#: src/complain.c:117
 msgid "string aliases not attached to a symbol"
 msgstr "aliás de cadeia não anexados a um símbolo"
 
-#: src/complain.c:117
+#: src/complain.c:118
 msgid "obsolete constructs"
 msgstr "construções obsoletas"
 
-#: src/complain.c:118
+#: src/complain.c:119
 #, c-format
 msgid "empty rules without %empty"
 msgstr "regras vazias sem %empty"
 
-#: src/complain.c:119
+#: src/complain.c:120
 msgid "unset or unused midrule values"
 msgstr "valores de meia regra indefinidos ou não usados"
 
-#: src/complain.c:120
+#: src/complain.c:121
 msgid "useless precedence and associativity"
 msgstr "precedência e associatividade inúteis"
 
-#: src/complain.c:121
+#: src/complain.c:122
 msgid "incompatibilities with POSIX Yacc"
 msgstr "incompatibilidades com POSIX Yacc"
 
-#: src/complain.c:122
+#: src/complain.c:123
 msgid "all other warnings (enabled by default)"
 msgstr "todos os outros avisos (activa por predefinição)"
 
-#: src/complain.c:123
+#: src/complain.c:124
 msgid "all the warnings except 'dangling-alias' and 'yacc'"
 msgstr "todos os avisos excepto \"dangling-alias\" e \"yacc\""
 
-#: src/complain.c:124
+#: src/complain.c:125
 msgid "turn off warnings in CATEGORY"
 msgstr "desligar avisos em CATEGORIA"
 
-#: src/complain.c:125
+#: src/complain.c:126
 msgid "turn off all the warnings"
 msgstr "desligar todos os avisos"
 
-#: src/complain.c:126
+#: src/complain.c:127
 msgid "treat warnings as errors"
 msgstr "tratar avisos como erros"
 
-#: src/complain.c:151
+#: src/complain.c:152
 msgid "Warning categories include:"
 msgstr "As categorias de avisos incluem:"
 
-#: src/complain.c:254
+#: src/complain.c:257
 msgid "warning"
 msgstr "aviso"
 
-#: src/complain.c:256
+#: src/complain.c:259
 msgid "error"
 msgstr "erro"
 
-#: src/complain.c:258
+#: src/complain.c:261
 msgid "fatal error"
 msgstr "erro fatal"
+
+#: src/complain.c:452
+msgid "note"
+msgstr "nota"
 
 #: src/complain.c:545
 #, c-format
@@ -98,26 +102,49 @@ msgstr "POSIX Yacc não suporta %s"
 msgid "deprecated directive: %s, use %s"
 msgstr "directiva obsoleta: %s, use %s"
 
-#: src/complain.c:569
+#: src/complain.c:567
 #, c-format
 msgid "duplicate directive"
 msgstr "directiva duplicada"
 
-#: src/complain.c:571
+#: src/complain.c:569
 #, c-format
 msgid "duplicate directive: %s"
 msgstr "directiva duplicada: %s"
 
-#: src/complain.c:573 src/complain.c:586 src/reader.c:136 src/symtab.c:303
-#: src/symtab.c:316 src/symtab.c:553
-#, c-format
+#: src/complain.c:570 src/complain.c:579 src/reader.c:133 src/symtab.c:317
+#: src/symtab.c:326 src/symtab.c:557
 msgid "previous declaration"
 msgstr "declaração anterior"
 
-#: src/complain.c:583
+#: src/complain.c:578
 #, c-format
 msgid "only one %s allowed per rule"
 msgstr "só uma %s permitida por regra"
+
+#: src/complain.c:598
+msgid "syntax error"
+msgstr "erro de sintaxe"
+
+#: src/complain.c:599
+msgid "unexpected %0$s"
+msgstr "%0$s inesperado"
+
+#: src/complain.c:600
+msgid "expected %1$s before %0$s"
+msgstr "esperado %1$s antes de %0$s"
+
+#: src/complain.c:601
+msgid "expected %1$s or %2$s before %0$s"
+msgstr "esperado %1$s ou %2$s antes de %0$s"
+
+#: src/complain.c:602
+msgid "expected %1$s or %2$s or %3$s before %0$s"
+msgstr "esperado %1$s, %2$s ou %3$s antes de %0$s"
+
+#: src/complain.c:603
+msgid "expected %1$s or %2$s or %4$s or %5$s before %0$s"
+msgstr "esperado %1$s, %2$s, %4$s ou %5$s antes de %0$s"
 
 #: src/conflicts.c:81
 #, c-format
@@ -517,7 +544,7 @@ msgstr ""
 "// Página inicial: <%s>.\n"
 "\n"
 
-#: src/location.c:150 src/scan-gram.l:909
+#: src/location.c:150 src/scan-gram.l:924
 #, c-format
 msgid "line number overflow"
 msgstr "transporte de nº de linha"
@@ -537,7 +564,7 @@ msgstr "transporte de nº de byte"
 #. language, remembering that "…" (U+2026 HORIZONTAL ELLIPSIS)
 #. sometimes misdisplays and that "..." (three ASCII periods) is a
 #. safer choice in some locales.
-#: src/location.c:250
+#: src/location.c:252
 msgid "..."
 msgstr "..."
 
@@ -550,77 +577,112 @@ msgstr "regra inútil no analisador devidoa aconflitos"
 msgid "fix-its can be applied.  Rerun with option '--update'."
 msgstr "podem ser aplicados fix-its. Re-executar com a opção \"--update\"."
 
-#: src/muscle-tab.c:532
+#: src/muscle-tab.c:530
 #, c-format
 msgid "%%define variable %s redefined"
 msgstr "Variável %%define %s redefinida"
 
-#: src/muscle-tab.c:536 src/symtab.c:331
-#, c-format
+#: src/muscle-tab.c:533 src/symtab.c:337
 msgid "previous definition"
 msgstr "definição anterior"
 
-#: src/muscle-tab.c:595 src/muscle-tab.c:696 src/muscle-tab.c:757
+#: src/muscle-tab.c:592 src/muscle-tab.c:693 src/muscle-tab.c:752
 #, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "%s: variável %%define %s indefinida"
 
-#: src/muscle-tab.c:629
+#: src/muscle-tab.c:626
 #, c-format
 msgid "%%define variable '%s' requires '{...}' values"
 msgstr "Variável %%define \"%s\" requer valores \"{...}\""
 
-#: src/muscle-tab.c:634
+#: src/muscle-tab.c:631
 #, c-format
 msgid "%%define variable '%s' requires keyword values"
 msgstr "Variável %%define \"%s\" requer valores de palavra-chave"
 
-#: src/muscle-tab.c:639
+#: src/muscle-tab.c:636
 #, c-format
 msgid "%%define variable '%s' requires '\"...\"' values"
 msgstr "Variável %%define \"%s\" requer valores \"\"...\"\""
 
-#: src/muscle-tab.c:690
+#: src/muscle-tab.c:687
 #, c-format
 msgid "invalid value for %%define Boolean variable %s"
 msgstr "valor inválido para variável %%define %s booliana"
 
-#: src/muscle-tab.c:744
+#: src/muscle-tab.c:740
 #, c-format
 msgid "invalid value for %%define variable %s: %s"
 msgstr "valor inválido para variável %%define %s: %s"
 
-#: src/muscle-tab.c:749
+#: src/muscle-tab.c:744
 #, c-format
 msgid "accepted value: %s"
 msgstr "valor aceite: %s"
 
-#: src/parse-gram.y:746
+#: src/parse-gram.y:144
+msgid "string"
+msgstr "cadeia"
+
+#: src/parse-gram.y:145
+msgid "translatable string"
+msgstr "cadeia traduzível"
+
+#: src/parse-gram.y:191
+msgid "[identifier]"
+msgstr "[identificador]"
+
+#: src/parse-gram.y:192
+msgid "character literal"
+msgstr "literal de carácter"
+
+#: src/parse-gram.y:194
+msgid "epilogue"
+msgstr "epílogo"
+
+#: src/parse-gram.y:196
+msgid "identifier"
+msgstr "identificador"
+
+#: src/parse-gram.y:197
+msgid "identifier:"
+msgstr "identificador:"
+
+#: src/parse-gram.y:202
+msgid "<tag>"
+msgstr "<etiqueta>"
+
+#: src/parse-gram.y:227
+msgid "integer literal"
+msgstr "literal inteiro"
+
+#: src/parse-gram.y:753
 #, c-format
 msgid "character literals cannot be nonterminals"
 msgstr "literais de caracteres não podem ser não-terminais"
 
-#: src/parse-gram.y:753
+#: src/parse-gram.y:759
 #, c-format
 msgid "character literals cannot be used together with %s"
 msgstr "literais de caracteres não podem ser usados com %s"
 
-#: src/parse-gram.y:758
+#: src/parse-gram.y:762
 #, c-format
 msgid "definition of %s"
 msgstr "definição de %s"
 
-#: src/parse-gram.y:889
+#: src/parse-gram.y:913
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "identificador em falta na declaração do parâmetro"
 
-#: src/parse-gram.y:1018
+#: src/parse-gram.y:1042
 #, c-format
 msgid "invalid version requirement: %s"
 msgstr "requerimento de versão inválido: %s"
 
-#: src/parse-gram.y:1032
+#: src/parse-gram.y:1056
 #, c-format
 msgid "require bison %s, but have %s"
 msgstr "requerido bison %s, obtido %s"
@@ -683,82 +745,82 @@ msgstr "Regras inúteis no analisador devido a conflitos"
 msgid "multiple %s declarations"
 msgstr "múltiplas declarações %s"
 
-#: src/reader.c:129
+#: src/reader.c:128
 #, c-format
 msgid "result type clash on merge function %s: <%s> != <%s>"
 msgstr "choque no tipo de resultado na função de união %s: <%s> != <%s>"
 
-#: src/reader.c:202
+#: src/reader.c:199
 #, c-format
 msgid "duplicated symbol name for %s ignored"
 msgstr "nome de símbolo duplicado para %s ignorado"
 
-#: src/reader.c:238
+#: src/reader.c:235
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "regra dada para %s, que é um símbolo"
 
-#: src/reader.c:295
+#: src/reader.c:292
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "choque de tipo em acção predefinida: <%s> != <%s>"
 
-#: src/reader.c:318
+#: src/reader.c:315
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "regra vazia para não terminais digitados e sem acção"
 
-#: src/reader.c:334
+#: src/reader.c:331
 #, c-format
 msgid "unused value: $%d"
 msgstr "valor não usado: $%d"
 
-#: src/reader.c:336
+#: src/reader.c:333
 #, c-format
 msgid "unset value: $$"
 msgstr "valor não definido: $$"
 
-#: src/reader.c:346
+#: src/reader.c:343
 #, c-format
 msgid "%%empty on non-empty rule"
 msgstr "%%empty em regra não-vazia"
 
-#: src/reader.c:356
+#: src/reader.c:353
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "regra vazia sem %%empty"
 
-#: src/reader.c:372
+#: src/reader.c:369
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "símbolo para %%prec não está definido: %s"
 
-#: src/reader.c:377
+#: src/reader.c:374
 #, c-format
 msgid "only midrule actions can be typed: %s"
 msgstr "só acções na regra podem ser inseridas: %s"
 
-#: src/reader.c:504 src/reader.c:526 src/reader.c:597
+#: src/reader.c:501 src/reader.c:523 src/reader.c:594
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s só afecta analisadores GLR"
 
-#: src/reader.c:507
+#: src/reader.c:504
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "%s tem de ser seguido por um nº positivo"
 
-#: src/reader.c:562
+#: src/reader.c:559
 #, c-format
 msgid "POSIX Yacc does not support typed midrule actions"
 msgstr "POSIX Yacc não suporta inserção de acções na regra"
 
-#: src/reader.c:666
+#: src/reader.c:663
 #, c-format
 msgid "rule is too long"
 msgstr "regra muito longa"
 
-#: src/reader.c:779
+#: src/reader.c:776
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "sem regras na gramática de entrada"
@@ -834,62 +896,62 @@ msgstr " em %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", não pode ser acedido de acção a meia regra em $%d"
 
-#: src/scan-code.l:423 src/scan-gram.l:831
+#: src/scan-code.l:422 src/scan-gram.l:846
 #, c-format
 msgid "integer out of range: %s"
 msgstr "inteiro fora do intervalo: %s"
 
-#: src/scan-code.l:498
+#: src/scan-code.l:496
 #, c-format
 msgid "invalid reference: %s"
 msgstr "referência inválida: %s"
 
-#: src/scan-code.l:506
+#: src/scan-code.l:503
 #, c-format
 msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
 msgstr "erro de sintaxe após \"%c\", esperado inteiro, letra, '_', '[', ou '$'"
 
-#: src/scan-code.l:512
+#: src/scan-code.l:509
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
 msgstr "símbolo não encontrado em produção antes de $%d: %.*s"
 
-#: src/scan-code.l:517
+#: src/scan-code.l:514
 #, c-format
 msgid "symbol not found in production: %.*s"
 msgstr "símbolo não encontrado em produção: %.*s"
 
-#: src/scan-code.l:532
+#: src/scan-code.l:528
 #, c-format
 msgid "misleading reference: %s"
 msgstr "referência enganosa: %s"
 
-#: src/scan-code.l:548
+#: src/scan-code.l:543
 #, c-format
 msgid "ambiguous reference: %s"
 msgstr "referência ambígua: %s"
 
-#: src/scan-code.l:584
+#: src/scan-code.l:579
 #, c-format
 msgid "explicit type given in untyped grammar"
 msgstr "tipo explícito indicado em gramática atípica"
 
-#: src/scan-code.l:639
+#: src/scan-code.l:634
 #, c-format
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ para midrule em $%d de %s não tem tipo declarado"
 
-#: src/scan-code.l:645
+#: src/scan-code.l:640
 #, c-format
 msgid "$$ of %s has no declared type"
 msgstr "$$ de %s não tem tipo declarado"
 
-#: src/scan-code.l:671
+#: src/scan-code.l:666
 #, c-format
 msgid "$%s of %s has no declared type"
 msgstr "$%s de %s não tem tipo declarado"
 
-#: src/scan-code.l:694
+#: src/scan-code.l:689
 #, c-format
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "múltiplas ocorrências de $%d com api.value.automove"
@@ -909,69 +971,69 @@ msgstr "directiva inválida: %s"
 msgid "invalid identifier: %s"
 msgstr "identificador inválido: %s"
 
-#: src/scan-gram.l:365
+#: src/scan-gram.l:366
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "carácter inválido"
 msgstr[1] "caracteres inválidos"
 
-#: src/scan-gram.l:383
+#: src/scan-gram.l:384
 #, c-format
 msgid "invalid null character"
 msgstr "carácter nulo inválido"
 
-#: src/scan-gram.l:437
+#: src/scan-gram.l:438
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "identificador inesperado em nome entre parênteses: %s"
 
-#: src/scan-gram.l:459
+#: src/scan-gram.l:460
 #, c-format
 msgid "an identifier expected"
 msgstr "esperado um identificador"
 
-#: src/scan-gram.l:464
+#: src/scan-gram.l:465
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "carácter inválido em nome entre parênteses"
 msgstr[1] "caracteres inválidos em nome entre parênteses"
 
-#: src/scan-gram.l:535
+#: src/scan-gram.l:536 src/scan-gram.l:550
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "POSIX Yacc não suporta literais de cadeia"
 
-#: src/scan-gram.l:557
+#: src/scan-gram.l:572
 #, c-format
 msgid "empty character literal"
 msgstr "literal de carácter vazio"
 
-#: src/scan-gram.l:563
+#: src/scan-gram.l:578
 #, c-format
 msgid "extra characters in character literal"
 msgstr "caracteres extra em literal de carácter"
 
-#: src/scan-gram.l:612 src/scan-gram.l:622 src/scan-gram.l:640
+#: src/scan-gram.l:627 src/scan-gram.l:637 src/scan-gram.l:655
 #, c-format
 msgid "invalid number after \\-escape: %s"
 msgstr "número inválido após \\-escape: %s"
 
-#: src/scan-gram.l:652
+#: src/scan-gram.l:667
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "carácter inválido após \\-escape: %s"
 
-#: src/scan-gram.l:824
+#: src/scan-gram.l:839
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "POSIX Yacc não suporta literais hexadecimais"
 
-#: src/scan-gram.l:962
+#: src/scan-gram.l:977
 #, c-format
 msgid "missing %s at end of file"
 msgstr "%s em falta no fim do ficheiro"
 
-#: src/scan-gram.l:973
+#: src/scan-gram.l:988
 #, c-format
 msgid "missing %s at end of line"
 msgstr "%s em falta no fim da linha"
@@ -981,150 +1043,156 @@ msgstr "%s em falta no fim da linha"
 msgid "unclosed %s directive in skeleton"
 msgstr "directiva %s por fechar no esqueleto"
 
-#: src/scan-skel.l:257
+#: src/scan-skel.l:251
 #, c-format
 msgid "too few arguments for %s directive in skeleton"
 msgstr "poucos argumentos na directiva %s no esqueleto"
 
-#: src/scan-skel.l:264
+#: src/scan-skel.l:258
 #, c-format
 msgid "too many arguments for %s directive in skeleton"
 msgstr "muitos argumentos na directiva %s no esqueleto"
 
-#: src/symtab.c:108
+#: src/symtab.c:124
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "POSIX Yacc proíbe traços em nomes de símbolos: %s"
 
-#: src/symtab.c:118
+#: src/symtab.c:135
 #, c-format
 msgid "too many symbols in input grammar (limit is %d)"
 msgstr "muitos símbolos na gramática de entrada (limite é %d)"
 
-#: src/symtab.c:300
+#: src/symtab.c:316
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "re-declaração de %s para %s"
 
-#: src/symtab.c:313
+#: src/symtab.c:325
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "re-declaração de %s para <%s>"
 
-#: src/symtab.c:325
+#: src/symtab.c:334
 #, c-format
 msgid "symbol %s redeclared as a token"
 msgstr "símbolo %s re-declarado como síbolo"
 
-#: src/symtab.c:326
+#: src/symtab.c:335
 #, c-format
 msgid "symbol %s redeclared as a nonterminal"
 msgstr "símbolo %s re-declarado como não-terminal"
 
-#: src/symtab.c:370
+#: src/symtab.c:375
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules; did you mean %s?"
 msgstr "símbolo %s usado mas não é definido como símbolo e não tem regras; queria dizer %s?"
 
-#: src/symtab.c:380
+#: src/symtab.c:385
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "símbolo %s usado mas não é definido como símbolo  não tem regras"
 
-#: src/symtab.c:515
+#: src/symtab.c:521
 #, c-format
 msgid "POSIX yacc reserves %%type to nonterminals"
 msgstr "POSIX yacc reserva o %%tipo para não-terminais"
 
-#: src/symtab.c:550
+#: src/symtab.c:555
 #, c-format
 msgid "symbol %s redeclared"
 msgstr "símbolo %s re-declarado"
 
-#: src/symtab.c:572
+#: src/symtab.c:579
 #, c-format
-msgid "nonterminals cannot be given an explicit number"
-msgstr "não-terminais não podem receber um número explicíto"
+msgid "nonterminals cannot be given a token code"
+msgstr "não terminais não podem receber um código de símbolo"
 
-#: src/symtab.c:575
+#: src/symtab.c:582
 #, c-format
-msgid "redefining user token number of %s"
-msgstr "a redefinir número de símbolo do utilizador de %s"
+msgid "redefining code of token %s"
+msgstr "a redefinir código de símbolo %s"
 
-#: src/symtab.c:578
+#: src/symtab.c:585
 #, c-format
-msgid "user token number of %s too large"
-msgstr "número de símbolo do utilizador de %s muito grande"
+msgid "code of token %s too large"
+msgstr "código de símbolo %s muito grande"
 
-#: src/symtab.c:617
+#: src/symtab.c:624
 #, c-format
 msgid "string literal %s not attached to a symbol"
 msgstr "literal de cadeia %s não anexado a um símbolo"
 
-#: src/symtab.c:645
+#: src/symtab.c:652
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "%s inútil para tipo <%s>"
 
-#: src/symtab.c:650
+#: src/symtab.c:657
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr "tipo <%s> usado mas não está associado a nenhum símbolo"
 
-#: src/symtab.c:695
+#: src/symtab.c:702
 #, c-format
 msgid "nonterminals cannot be given a string alias"
 msgstr "não terminais não podem receber um aliás de cadeia"
 
-#: src/symtab.c:698
+#: src/symtab.c:705
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "símbolo %s usado mais de uma vez como cadeia literal"
 
-#: src/symtab.c:701
+#: src/symtab.c:708
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "símbolo %s tem mais de uma cadeia literal"
 
-#: src/symtab.c:736
+#: src/symtab.c:742
 #, c-format
-msgid "user token number %d redeclaration for %s"
-msgstr "re-declaração de número de símbolo do utilizador %d para %s"
+msgid "code %d reassigned to token %s"
+msgstr "código %d re-atribuído ao símbolo %s"
 
-#: src/symtab.c:740
+#: src/symtab.c:745
 #, c-format
 msgid "previous declaration for %s"
 msgstr "declaração anterior para %s"
 
-#: src/symtab.c:1063
+#: src/symtab.c:1078
 #, c-format
 msgid "token number too large"
 msgstr "número de símbolo muito grande"
 
-#: src/symtab.c:1119
+#: src/symtab.c:1134
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "símbolo inicial %s indefinido"
 
-#: src/symtab.c:1123
+#: src/symtab.c:1138
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "símbolo inicial %s é um símbolo"
 
-#: src/symtab.c:1294
+#: src/symtab.c:1309
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "precedência e associatividade inúteis para %s"
 
-#: src/symtab.c:1297
+#: src/symtab.c:1312
 #, c-format
 msgid "useless precedence for %s"
 msgstr "precedência inútil para %s"
 
-#: src/symtab.c:1301
+#: src/symtab.c:1316
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "associatividade inútil para %s, use %%precedência"
+
+#~ msgid "nonterminals cannot be given an explicit number"
+#~ msgstr "não-terminais não podem receber um número explicíto"
+
+#~ msgid "user token number %d redeclaration for %s"
+#~ msgstr "re-declaração de número de símbolo do utilizador %d para %s"
 
 #~ msgid "deprecated directive, use %s"
 #~ msgstr "directiva obsoleta, use %s"
