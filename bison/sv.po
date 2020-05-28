@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the bison package.
 # Göran Uddeborg <goeran@uddeborg.se>, 2001-2006, 2008, 2010, 2011, 2012, 2013, 2015, 2018, 2019, 2020.
 #
-# $Revision: 1.113 $
+# $Revision: 1.115 $
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.5.90\n"
+"Project-Id-Version: bison 3.5.91\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2020-04-18 10:42+0200\n"
-"PO-Revision-Date: 2020-04-20 11:43+0200\n"
+"POT-Creation-Date: 2020-04-29 08:49+0200\n"
+"PO-Revision-Date: 2020-04-30 21:16+0200\n"
 "Last-Translator: Göran Uddeborg <goeran@uddeborg.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -18,6 +18,65 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: examples/c/bistromathic/parse.y:105 examples/java/calc/Calc.y:50
+msgid "number"
+msgstr "tal"
+
+#: examples/c/bistromathic/parse.y:107
+msgid "function"
+msgstr "funktion"
+
+#: examples/c/bistromathic/parse.y:108
+msgid "variable"
+msgstr "variabel"
+
+#: examples/c/bistromathic/parse.y:319
+msgid "%@: syntax error"
+msgstr "%@: syntaxfel"
+
+#: examples/c/bistromathic/parse.y:320
+msgid "%@: syntax error: unexpected %u"
+msgstr "%@: syntaxfel: oväntat %u"
+
+#. TRANSLATORS: '%@' is a location in a file, '%u' is an
+#. "unexpected token", and '%0e', '%1e'... are expected tokens
+#. at this point.
+#.
+#. For instance on the expression "1 + * 2", you'd get
+#.
+#. 1.5: syntax error: expected - or ( or number or function or variable before *
+#: examples/c/bistromathic/parse.y:328
+msgid "%@: syntax error: expected %0e before %u"
+msgstr "%@: syntaxfel: %0e förväntades före %u"
+
+#: examples/c/bistromathic/parse.y:329
+msgid "%@: syntax error: expected %0e or %1e before %u"
+msgstr "%@: syntaxfel: %0e eller %1e förväntades före %u"
+
+#: examples/c/bistromathic/parse.y:330
+msgid "%@: syntax error: expected %0e or %1e or %2e before %u"
+msgstr "%@: syntaxfel: %0e eller %1e eller %2e förväntades före %u"
+
+#: examples/c/bistromathic/parse.y:331
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e before %u"
+msgstr "%@: syntaxfel: %0e eller %1e eller %2e eller %3e förväntades före %u"
+
+#: examples/c/bistromathic/parse.y:332
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e before %u"
+msgstr "%@: syntaxfel: %0e eller %1e eller %2e eller %3e eller %4e förväntades före %u"
+
+#: examples/c/bistromathic/parse.y:333
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e before %u"
+msgstr "%@: syntaxfel: %0e eller %1e eller %2e eller %3e eller %4e eller %5e förväntades före %u"
+
+#: examples/c/bistromathic/parse.y:334
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e or %6e before %u"
+msgstr "%@: syntaxfel: %0e eller %1e eller %2e eller %3e eller %4e eller %5e eller %6e förväntades före %u"
+
+#: examples/java/calc/Calc.y:48
+msgid "end of line"
+msgstr "radslut"
 
 #: src/complain.c:115
 msgid "S/R conflicts (enabled by default)"
@@ -143,8 +202,8 @@ msgid "expected %1$s or %2$s or %3$s before %0$s"
 msgstr "%1$s eller %2$s eller %3$s förväntades före %0$s"
 
 #: src/complain.c:603
-msgid "expected %1$s or %2$s or %4$s or %5$s before %0$s"
-msgstr "%1$s eller %2$s eller %4$s eller %5$s förväntades före %0$s"
+msgid "expected %1$s or %2$s or %3$s or %4$s before %0$s"
+msgstr "%1$s eller %2$s eller %3$s eller %4$s förväntades före %0$s"
 
 #: src/conflicts.c:81
 #, c-format
@@ -546,7 +605,15 @@ msgstr ""
 "// Hemsida: <%s>.\n"
 "\n"
 
-#: src/location.c:150 src/scan-gram.l:924
+#: src/i18n-strings.c:35
+msgid "end of file"
+msgstr "filslut"
+
+#: src/i18n-strings.c:36
+msgid "invalid token"
+msgstr "felatigt element"
+
+#: src/location.c:150 src/scan-gram.l:945
 #, c-format
 msgid "line number overflow"
 msgstr "radnummerspill"
@@ -897,7 +964,7 @@ msgstr " vid %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", kan inte nås från åtgärd mitt i regeln vid $%d"
 
-#: src/scan-code.l:422 src/scan-gram.l:846
+#: src/scan-code.l:422 src/scan-gram.l:867
 #, c-format
 msgid "integer out of range: %s"
 msgstr "heltal utanför intervall: %s"
@@ -957,84 +1024,84 @@ msgstr "$%s för %s har ingen deklarerad typ"
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "flera förekomster av $%d med api.value.automove"
 
-#: src/scan-gram.l:198
+#: src/scan-gram.l:95
+#, c-format
+msgid "invalid number after \\-escape: %s"
+msgstr "ogiltigt tal efter \\-specialsekvens: %s"
+
+#: src/scan-gram.l:215
 #, c-format
 msgid "stray ',' treated as white space"
 msgstr "vilsekommet ”,” hanterat som blank"
 
-#: src/scan-gram.l:292
+#: src/scan-gram.l:309
 #, c-format
 msgid "invalid directive: %s"
 msgstr "ogiltigt direktiv: %s"
 
-#: src/scan-gram.l:313
+#: src/scan-gram.l:331
 #, c-format
 msgid "invalid identifier: %s"
 msgstr "ogiltig identifierare: %s"
 
-#: src/scan-gram.l:366
+#: src/scan-gram.l:385
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "ogiltigt tecken"
 msgstr[1] "ogiltiga tecken"
 
-#: src/scan-gram.l:384
+#: src/scan-gram.l:405
 #, c-format
 msgid "invalid null character"
 msgstr "ogiltigt nolltecken"
 
-#: src/scan-gram.l:438
+#: src/scan-gram.l:462
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "oväntad identifierare i namn inom klamrar: %s"
 
-#: src/scan-gram.l:460
+#: src/scan-gram.l:486
 #, c-format
 msgid "an identifier expected"
 msgstr "en identifierare förväntades"
 
-#: src/scan-gram.l:465
+#: src/scan-gram.l:493
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "ogiltigt tecken i namn i klamrar"
 msgstr[1] "ogiltiga tecken i namn i klamrar"
 
-#: src/scan-gram.l:536 src/scan-gram.l:550
+#: src/scan-gram.l:565 src/scan-gram.l:579
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "POSIX Yacc stödjer inte strängkonstanter"
 
-#: src/scan-gram.l:572
+#: src/scan-gram.l:601
 #, c-format
 msgid "empty character literal"
 msgstr "tom teckenkonstant"
 
-#: src/scan-gram.l:578
+#: src/scan-gram.l:607
 #, c-format
 msgid "extra characters in character literal"
 msgstr "extra bokstäver i teckenkonstant"
 
-#: src/scan-gram.l:627 src/scan-gram.l:637 src/scan-gram.l:655
-#, c-format
-msgid "invalid number after \\-escape: %s"
-msgstr "ogiltigt tal efter \\-specialsekvens: %s"
-
-#: src/scan-gram.l:667
+#: src/scan-gram.l:687
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "ogiltigt tecken efter \\-specialsekvens: %s"
 
-#: src/scan-gram.l:839
+#: src/scan-gram.l:860
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "POSIX Yacc stödjer inte hexadecimala konstanter"
 
-#: src/scan-gram.l:977
+#: src/scan-gram.l:998
 #, c-format
 msgid "missing %s at end of file"
 msgstr "saknat %s vid filslut"
 
-#: src/scan-gram.l:988
+#: src/scan-gram.l:1009
 #, c-format
 msgid "missing %s at end of line"
 msgstr "saknat %s vid radslut"
@@ -1164,27 +1231,27 @@ msgstr "föregående deklaration för %s"
 msgid "token number too large"
 msgstr "elementnumret är för stort"
 
-#: src/symtab.c:1134
+#: src/symtab.c:1149
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "startsymbolen %s är odefinierad"
 
-#: src/symtab.c:1138
+#: src/symtab.c:1153
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "startsymbolen %s är ett element"
 
-#: src/symtab.c:1309
+#: src/symtab.c:1336
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "oanvändbar precedens och associativitet för %s"
 
-#: src/symtab.c:1312
+#: src/symtab.c:1339
 #, c-format
 msgid "useless precedence for %s"
 msgstr "oanvändbar precedens för %s"
 
-#: src/symtab.c:1316
+#: src/symtab.c:1343
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "oanvändbar associativitet för %s, använd %%precedence"

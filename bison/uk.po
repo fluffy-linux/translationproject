@@ -6,10 +6,10 @@
 # Yuri Chornoivan <yurchor@ukr.net>, 2012, 2013, 2018, 2019, 2020.
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.5.90\n"
+"Project-Id-Version: bison 3.5.91\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2020-04-18 10:42+0200\n"
-"PO-Revision-Date: 2020-04-19 13:52+0300\n"
+"POT-Creation-Date: 2020-04-29 08:49+0200\n"
+"PO-Revision-Date: 2020-04-30 11:24+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -19,6 +19,65 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2\n"
 "X-Generator: Lokalize 20.07.70\n"
+
+#: examples/c/bistromathic/parse.y:105 examples/java/calc/Calc.y:50
+msgid "number"
+msgstr "число"
+
+#: examples/c/bistromathic/parse.y:107
+msgid "function"
+msgstr "функція"
+
+#: examples/c/bistromathic/parse.y:108
+msgid "variable"
+msgstr "змінна"
+
+#: examples/c/bistromathic/parse.y:319
+msgid "%@: syntax error"
+msgstr "%@: синтаксична помилка"
+
+#: examples/c/bistromathic/parse.y:320
+msgid "%@: syntax error: unexpected %u"
+msgstr "%@: синтаксична помилка: неочікуване %u"
+
+#. TRANSLATORS: '%@' is a location in a file, '%u' is an
+#. "unexpected token", and '%0e', '%1e'... are expected tokens
+#. at this point.
+#.
+#. For instance on the expression "1 + * 2", you'd get
+#.
+#. 1.5: syntax error: expected - or ( or number or function or variable before *
+#: examples/c/bistromathic/parse.y:328
+msgid "%@: syntax error: expected %0e before %u"
+msgstr "%@: синтаксична помилка: мало бути %0e перед %u"
+
+#: examples/c/bistromathic/parse.y:329
+msgid "%@: syntax error: expected %0e or %1e before %u"
+msgstr "%@: синтаксична помилка: мало бути %0e або %1e перед %u"
+
+#: examples/c/bistromathic/parse.y:330
+msgid "%@: syntax error: expected %0e or %1e or %2e before %u"
+msgstr "%@: синтаксична помилка: мало бути %0e, або %1e, або %2e перед %u"
+
+#: examples/c/bistromathic/parse.y:331
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e before %u"
+msgstr "%@: синтаксична помилка: мало бути %0e, або %1e, або %2e, або %3e перед %u"
+
+#: examples/c/bistromathic/parse.y:332
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e before %u"
+msgstr "%@: синтаксична помилка: мало бути %0e, або %1e, або %2e, або %3e, або %4e перед %u"
+
+#: examples/c/bistromathic/parse.y:333
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e before %u"
+msgstr "%@: синтаксична помилка: мало бути %0e, або %1e, або %2e, або %3e, або %4e, або %5e перед %u"
+
+#: examples/c/bistromathic/parse.y:334
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e or %6e before %u"
+msgstr "%@: синтаксична помилка: мало бути %0e, або %1e, або %2e, або %3e, або %4e, або %5e, або %6e перед %u"
+
+#: examples/java/calc/Calc.y:48
+msgid "end of line"
+msgstr "кінець рядка"
 
 #: src/complain.c:115
 msgid "S/R conflicts (enabled by default)"
@@ -144,8 +203,8 @@ msgid "expected %1$s or %2$s or %3$s before %0$s"
 msgstr "очікувалося %1$s, або %2$s, або %3$s перед %0$s"
 
 #: src/complain.c:603
-msgid "expected %1$s or %2$s or %4$s or %5$s before %0$s"
-msgstr "очікувалося %1$s, або %2$s, або %4$s, або %5$s перед %0$s"
+msgid "expected %1$s or %2$s or %3$s or %4$s before %0$s"
+msgstr "очікувалося %1$s, або %2$s, або %3$s, або %4$s перед %0$s"
 
 #: src/conflicts.c:81
 #, c-format
@@ -549,7 +608,15 @@ msgstr ""
 "// Домашня сторінка: <%s>.\n"
 "\n"
 
-#: src/location.c:150 src/scan-gram.l:924
+#: src/i18n-strings.c:35
+msgid "end of file"
+msgstr "кінець файла"
+
+#: src/i18n-strings.c:36
+msgid "invalid token"
+msgstr "некоректна лексема"
+
+#: src/location.c:150 src/scan-gram.l:945
 #, c-format
 msgid "line number overflow"
 msgstr "переповнення номеру рядка"
@@ -904,7 +971,7 @@ msgstr " у %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", доступ з дії проміжного правила неможливий у $%d"
 
-#: src/scan-code.l:422 src/scan-gram.l:846
+#: src/scan-code.l:422 src/scan-gram.l:867
 #, c-format
 msgid "integer out of range: %s"
 msgstr "вихід за межі діапазону цілого числа: %s"
@@ -964,22 +1031,27 @@ msgstr "$%s %s не має оголошеного типу"
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "декілька записів $%d із api.value.automove"
 
-#: src/scan-gram.l:198
+#: src/scan-gram.l:95
+#, c-format
+msgid "invalid number after \\-escape: %s"
+msgstr "некоректне число після екранування \\: %s"
+
+#: src/scan-gram.l:215
 #, c-format
 msgid "stray ',' treated as white space"
 msgstr "зайва кома, вважатиметься пробілом"
 
-#: src/scan-gram.l:292
+#: src/scan-gram.l:309
 #, c-format
 msgid "invalid directive: %s"
 msgstr "некоректна директива: %s"
 
-#: src/scan-gram.l:313
+#: src/scan-gram.l:331
 #, c-format
 msgid "invalid identifier: %s"
 msgstr "некоректний ідентифікатор: %s"
 
-#: src/scan-gram.l:366
+#: src/scan-gram.l:385
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "некоректні символи"
@@ -987,22 +1059,22 @@ msgstr[1] "некоректні символи"
 msgstr[2] "некоректні символи"
 msgstr[3] "некоректний символ"
 
-#: src/scan-gram.l:384
+#: src/scan-gram.l:405
 #, c-format
 msgid "invalid null character"
 msgstr "неприпустимий null-символ"
 
-#: src/scan-gram.l:438
+#: src/scan-gram.l:462
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "неочікуваний ідентифікатор у назву у дужках: %s"
 
-#: src/scan-gram.l:460
+#: src/scan-gram.l:486
 #, c-format
 msgid "an identifier expected"
 msgstr "мало бути вказано ідентифікатор"
 
-#: src/scan-gram.l:465
+#: src/scan-gram.l:493
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "некоректні символи у назві у дужках"
@@ -1010,42 +1082,37 @@ msgstr[1] "некоректні символи у назві у дужках"
 msgstr[2] "некоректні символи у назві у дужках"
 msgstr[3] "некоректний символ у назві у дужках"
 
-#: src/scan-gram.l:536 src/scan-gram.l:550
+#: src/scan-gram.l:565 src/scan-gram.l:579
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "У Yacc POSIX не передбачено підтримки рядкових літералів"
 
-#: src/scan-gram.l:572
+#: src/scan-gram.l:601
 #, c-format
 msgid "empty character literal"
 msgstr "порожня символьна стала"
 
-#: src/scan-gram.l:578
+#: src/scan-gram.l:607
 #, c-format
 msgid "extra characters in character literal"
 msgstr "зайві символи у символьній сталій"
 
-#: src/scan-gram.l:627 src/scan-gram.l:637 src/scan-gram.l:655
-#, c-format
-msgid "invalid number after \\-escape: %s"
-msgstr "некоректне число після екранування \\: %s"
-
-#: src/scan-gram.l:667
+#: src/scan-gram.l:687
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "некоректний символ після екранування \\: %s"
 
-#: src/scan-gram.l:839
+#: src/scan-gram.l:860
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "У Yacc POSIX не передбачено підтримки шістнадцяткових літералів"
 
-#: src/scan-gram.l:977
+#: src/scan-gram.l:998
 #, c-format
 msgid "missing %s at end of file"
 msgstr "не вистачає %s наприкінці файла"
 
-#: src/scan-gram.l:988
+#: src/scan-gram.l:1009
 #, c-format
 msgid "missing %s at end of line"
 msgstr "не вистачає %s наприкінці рядка"
@@ -1175,324 +1242,27 @@ msgstr "попереднє оголошення %s"
 msgid "token number too large"
 msgstr "номер лексеми є надто великим"
 
-#: src/symtab.c:1134
+#: src/symtab.c:1149
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "початковий символ %s невизначений"
 
-#: src/symtab.c:1138
+#: src/symtab.c:1153
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "початковий символ %s є лексемою"
 
-#: src/symtab.c:1309
+#: src/symtab.c:1336
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "непотрібна пріоритетність або прив’язка для %s"
 
-#: src/symtab.c:1312
+#: src/symtab.c:1339
 #, c-format
 msgid "useless precedence for %s"
 msgstr "непотрібна пріоритетність для %s"
 
-#: src/symtab.c:1316
+#: src/symtab.c:1343
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "непотрібна прив’язка для %s, скористайтеся %%precedence"
-
-#~ msgid "nonterminals cannot be given an explicit number"
-#~ msgstr "нетермінальні записи не можна надавати як явні числа"
-
-#~ msgid "user token number %d redeclaration for %s"
-#~ msgstr "повторне оголошення елемента користувача з номером %d для %s"
-
-#~ msgid "deprecated directive, use %s"
-#~ msgstr "застаріла інструкція, скористайтеся %s"
-
-#~ msgid ""
-#~ "Warning categories include:\n"
-#~ "  'conflicts-sr'      S/R conflicts (enabled by default)\n"
-#~ "  'conflicts-rr'      R/R conflicts (enabled by default)\n"
-#~ "  'deprecated'        obsolete constructs\n"
-#~ "  'empty-rule'        empty rules without %empty\n"
-#~ "  'midrule-values'    unset or unused midrule values\n"
-#~ "  'precedence'        useless precedence and associativity\n"
-#~ "  'yacc'              incompatibilities with POSIX Yacc\n"
-#~ "  'other'             all other warnings (enabled by default)\n"
-#~ "  'all'               all the warnings except 'yacc'\n"
-#~ "  'no-CATEGORY'       turn off warnings in CATEGORY\n"
-#~ "  'none'              turn off all the warnings\n"
-#~ "  'error[=CATEGORY]'  treat warnings as errors\n"
-#~ msgstr ""
-#~ "Категорії попереджень:\n"
-#~ "  «conflicts-sr»    S/R-конфлікти (типово увімкнено)\n"
-#~ "  «conflicts-rr»    R/R conflicts (типово увімкнено)\n"
-#~ "  «deprecated»      застарілі конструкції\n"
-#~ "  «empty-rule»      порожні правила без %empty\n"
-#~ "  «midrule-values»  невстановлені або невикористані проміжні значення\n"
-#~ "  «precedence»      непотрібні пріоритетності та прив’язки\n"
-#~ "  «yacc»            несумісності з Yacc POSIX\n"
-#~ "  «other»           всі інші попередження (типово увімкнено)\n"
-#~ "  «all»             всі попередження\n"
-#~ "  «no-КАТЕГОРІЯ»    вимкнути попередження з КАТЕГОРІЇ\n"
-#~ "  «none»            вимкнути всі попередження\n"
-#~ "  «error»           вважати попередження помилками\n"
-#~ "\n"
-
-#~ msgid ""
-#~ "THINGS is a list of comma separated words that can include:\n"
-#~ "  'state'        describe the states\n"
-#~ "  'itemset'      complete the core item sets with their closure\n"
-#~ "  'lookahead'    explicitly associate lookahead tokens to items\n"
-#~ "  'solved'       describe shift/reduce conflicts solving\n"
-#~ "  'all'          include all the above information\n"
-#~ "  'none'         disable the report\n"
-#~ msgstr ""
-#~ "THINGS - список розділених комою слів, які можуть включати:\n"
-#~ "  «state»        описує стани\n"
-#~ "  «itemset»      завершити набір елементів ядра та закрити їх\n"
-#~ "  «lookahead»    явна прив'язати ознаки lookahead до елементів\n"
-#~ "  «solved»       описати вирішення конфліктів зсуву/виводу\n"
-#~ "  «all»          включати всю наведену вище інформацію\n"
-#~ "  «none»         вимкнути звіт\n"
-
-#~ msgid ""
-#~ "FEATURES is a list of comma separated words that can include:\n"
-#~ "  'caret', 'diagnostics-show-caret'\n"
-#~ "    show errors with carets\n"
-#~ "  'fixit', 'diagnostics-parseable-fixits'\n"
-#~ "    show machine-readable fixes\n"
-#~ "  'syntax-only'\n"
-#~ "    do not generate any file\n"
-#~ "  'all'\n"
-#~ "    all of the above\n"
-#~ "  'none'\n"
-#~ "    disable all of the above\n"
-#~ "  "
-#~ msgstr ""
-#~ "МОЖЛИВОСТІ — список слів, відокремлених комами. Можливі слова:\n"
-#~ "  «caret», «diagnostics-show-caret»\n"
-#~ "    показати помилки, пов’язані з символами ^\n"
-#~ "  «fixit», «diagnostics-parseable-fixits»\n"
-#~ "    показати придатні до читання комп'ютером виправлення\n"
-#~ "  'syntax-only'\n"
-#~ "    не створювати файла результатів\n"
-#~ "  «all»\n"
-#~ "    всі, які вказано вище\n"
-#~ "  «none»\n"
-#~ "    вимкнути всі вказані вище\n"
-#~ "  "
-
-#~ msgid "invalid argument %s for %s"
-#~ msgstr "неприпустимий аргумент %s для %s"
-
-#~ msgid "ambiguous argument %s for %s"
-#~ msgstr "неоднозначний аргумент %s для %s"
-
-#~ msgid "Valid arguments are:"
-#~ msgstr "Допустимі аргументи:"
-
-#~ msgid "write error"
-#~ msgstr "помилка запису"
-
-#~ msgid "Unknown system error"
-#~ msgstr "Невідома системна помилка"
-
-#~ msgid "%s: option '%s%s' is ambiguous\n"
-#~ msgstr "%s: параметр «%s%s» не є однозначним\n"
-
-#~ msgid "%s: option '%s%s' is ambiguous; possibilities:"
-#~ msgstr "%s: неоднозначний параметр «%s%s»; можливі варіанти:"
-
-#~ msgid "%s: unrecognized option '%s%s'\n"
-#~ msgstr "%s: невідомий параметр «%s%s»\n"
-
-#~ msgid "%s: option '%s%s' doesn't allow an argument\n"
-#~ msgstr "%s: додавання аргументів до параметра «%s%s» не передбачено\n"
-
-#~ msgid "%s: option '%s%s' requires an argument\n"
-#~ msgstr "%s: до параметра «%s%s» слід додати аргумент\n"
-
-#~ msgid "%s: invalid option -- '%c'\n"
-#~ msgstr "%s: некоректний параметр — «%c»\n"
-
-#~ msgid "%s: option requires an argument -- '%c'\n"
-#~ msgstr "%s: до параметра слід додати аргумент — «%c»\n"
-
-#~ msgid "memory exhausted"
-#~ msgstr "пам'ять вичерпано"
-
-#~ msgid "cannot create pipe"
-#~ msgstr "не вдалося створити канал"
-
-#~ msgid "%s subprocess failed"
-#~ msgstr "Помилка підпроцесу %s"
-
-#~ msgid "`"
-#~ msgstr "`"
-
-#~ msgid "'"
-#~ msgstr "'"
-
-#~ msgid "Execution times (seconds)"
-#~ msgstr "Час виконання (у секундах)"
-
-#~ msgid "CPU user"
-#~ msgstr "Користувач процесора"
-
-#~ msgid "CPU system"
-#~ msgstr "Система процесора"
-
-#~ msgid "wall clock"
-#~ msgstr "настінний годинник"
-
-#~ msgid "_open_osfhandle failed"
-#~ msgstr "Помилка _open_osfhandle"
-
-#~ msgid "cannot restore fd %d: dup2 failed"
-#~ msgstr "Не вдалося відновити fd %d: помилка dup2"
-
-#~ msgid "%s subprocess"
-#~ msgstr "Підпроцес %s"
-
-#~ msgid "%s subprocess got fatal signal %d"
-#~ msgstr "Підпроцесом %s отримано сигнал щодо аварійного завершення %d"
-
-#~ msgid "symbol %s redefined"
-#~ msgstr "повторне визначення символу %s"
-
-#~ msgid "removing of '%s' failed"
-#~ msgstr "спроба вилучення «%s» зазнала невдачі"
-
-#~ msgid "creation of a temporary file failed"
-#~ msgstr "спроба створення тимчасового файла зазнала невдачі"
-
-#~ msgid "saving stdin failed"
-#~ msgstr "спроба збереження stdin зазнала невдачі"
-
-#~ msgid "saving stdout failed"
-#~ msgstr "спроба збереження stdout зазнала невдачі"
-
-#~ msgid "opening of tmpfile failed"
-#~ msgstr "спроба відкриття файла тимчасових даних зазнала невдачі"
-
-#~ msgid "redirecting bison's stdout to the temporary file failed"
-#~ msgstr "спроба переспрямовування стандартного виведення bison до тимчасового файла зазнала невдачі"
-
-#~ msgid "redirecting m4's stdin from the temporary file failed"
-#~ msgstr "спроба переспрямовування стандартного джерела даних m4 з тимчасового файла зазнала невдачі"
-
-#~ msgid "opening of a temporary file failed"
-#~ msgstr "не вдалося відкрити файл тимчасових даних"
-
-#~ msgid "redirecting m4's stdout to a temporary file failed"
-#~ msgstr "спроба переспрямовування стандартного виведення m4 до тимчасового файла зазнала невдачі"
-
-#~ msgid "subsidiary program '%s' interrupted"
-#~ msgstr "виконання допоміжної програми '%s' перервано"
-
-#~ msgid "subsidiary program '%s' not found"
-#~ msgstr "не вдалося знайти допоміжну програму '%s'"
-
-#~ msgid "redirecting bison's stdin from the temporary file failed"
-#~ msgstr "спроба переспрямовування стандартного джерела даних bison з тимчасового файла зазнала невдачі"
-
-#~ msgid "%u bitset_allocs, %u freed (%.2f%%).\n"
-#~ msgstr "%u bitset_allocs, %u звільнено (%.2f%%).\n"
-
-#~ msgid "%u bitset_sets, %u cached (%.2f%%)\n"
-#~ msgstr "%u bitset_sets, %u кешовано (%.2f%%)\n"
-
-#~ msgid "%u bitset_resets, %u cached (%.2f%%)\n"
-#~ msgstr "%u bitset_resets, %u кешовано (%.2f%%)\n"
-
-#~ msgid "%u bitset_tests, %u cached (%.2f%%)\n"
-#~ msgstr "%u bitset_tests, %u кешовано (%.2f%%)\n"
-
-#~ msgid "%u bitset_lists\n"
-#~ msgstr "%u bitset_lists\n"
-
-#~ msgid "count log histogram\n"
-#~ msgstr "гістограма журналу лічильників\n"
-
-#~ msgid "size log histogram\n"
-#~ msgstr "гістограма журналу розміру\n"
-
-#~ msgid "density histogram\n"
-#~ msgstr "гістограма щільності\n"
-
-#~ msgid ""
-#~ "Bitset statistics:\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Статистика бітових полів:\n"
-#~ "\n"
-
-#~ msgid "Accumulated runs = %u\n"
-#~ msgstr "Акумульовані запуски = %u\n"
-
-#~ msgid "cannot read stats file"
-#~ msgstr "не вдалося прочитати файл статистичних даних"
-
-#~ msgid "bad stats file size\n"
-#~ msgstr "помилковий розмір файла статистичних даних\n"
-
-#~ msgid "cannot write stats file"
-#~ msgstr "не вдалося записати файл статистичних даних."
-
-#~ msgid "cannot open stats file for writing"
-#~ msgstr "не вдалося відкрити файл статистичних даних для запису"
-
-#~ msgid " TOTAL                 :"
-#~ msgstr " ЗАГАЛОМ               :"
-
-#~ msgid "time in %s: %ld.%06ld (%ld%%)\n"
-#~ msgstr "час у %s: %ld.%06ld (%ld%%)\n"
-
-#~ msgid " type %d is %s\n"
-#~ msgstr " тип %d є %s\n"
-
-#~ msgid "invalid $ value: $%d"
-#~ msgstr "некоректне $ значення: $%d"
-
-#~ msgid "%s: option '--%s' doesn't allow an argument\n"
-#~ msgstr "%s: додавання аргументів до параметра «--%s» не передбачено\n"
-
-#~ msgid "%s: unrecognized option '--%s'\n"
-#~ msgstr "%s: невідомий параметр «--%s»\n"
-
-#~ msgid "%s: option '-W %s' doesn't allow an argument\n"
-#~ msgstr "%s: додавання аргументів до параметра «-W %s» не передбачено\n"
-
-#~ msgid "%s: option '-W %s' requires an argument\n"
-#~ msgstr "%s: до параметра «-W %s» слід додати аргумент\n"
-
-#~ msgid "empty"
-#~ msgstr "порожній"
-
-#~ msgid "a ';' might be needed at the end of action code"
-#~ msgstr "наприкінці коду дії можливо потрібен символ ';'"
-
-#~ msgid "future versions of Bison will not add the ';'"
-#~ msgstr "у майбутніх версіях Bison символ ';' не додаватиметься"
-
-#~ msgid "use of YYFAIL, which is deprecated and will be removed"
-#~ msgstr "використання YYFAIL. Вважається застарілим, буде вилучено у наступних версіях."
-
-#~ msgid "redeclaration for default tagged %%destructor"
-#~ msgstr "повторне оголошення типового %%destructor з міткою"
-
-#~ msgid "redeclaration for default tagless %%destructor"
-#~ msgstr "повторне оголошення типового %%destructor без мітки"
-
-#~ msgid "redeclaration for default tagged %%printer"
-#~ msgstr "повторне оголошення типового %%printer з міткою"
-
-#~ msgid "redeclaration for default tagless %%printer"
-#~ msgstr "повторне оголошення типового %%printer без мітки"
-
-#~ msgid "state %d"
-#~ msgstr "стан %d"
-
-#~ msgid "stray '@'"
-#~ msgstr "зайвий символ '@'"

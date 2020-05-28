@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bison-3.5.90\n"
+"Project-Id-Version: bison-3.5.91\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2020-04-18 10:42+0200\n"
-"PO-Revision-Date: 2020-04-20 06:52+0100\n"
+"POT-Creation-Date: 2020-04-29 08:49+0200\n"
+"PO-Revision-Date: 2020-05-01 08:57+0100\n"
 "Last-Translator: Pedro Albuquerque <pmra@protonmail.com>\n"
 "Language-Team: Portuguese <translation-team-pt@lists.sourceforge.net>\n"
 "Language: pt\n"
@@ -18,6 +18,65 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Geany / PoHelper 1.36\n"
+
+#: examples/c/bistromathic/parse.y:105 examples/java/calc/Calc.y:50
+msgid "number"
+msgstr "número"
+
+#: examples/c/bistromathic/parse.y:107
+msgid "function"
+msgstr "função"
+
+#: examples/c/bistromathic/parse.y:108
+msgid "variable"
+msgstr "variável"
+
+#: examples/c/bistromathic/parse.y:319
+msgid "%@: syntax error"
+msgstr "%@: erro de sintaxe"
+
+#: examples/c/bistromathic/parse.y:320
+msgid "%@: syntax error: unexpected %u"
+msgstr "%@: erro de sintaxe: %u inesperado"
+
+#. TRANSLATORS: '%@' is a location in a file, '%u' is an
+#. "unexpected token", and '%0e', '%1e'... are expected tokens
+#. at this point.
+#.
+#. For instance on the expression "1 + * 2", you'd get
+#.
+#. 1.5: syntax error: expected - or ( or number or function or variable before *
+#: examples/c/bistromathic/parse.y:328
+msgid "%@: syntax error: expected %0e before %u"
+msgstr "%@: erro de sintaxe: esperado %0e antes de %u"
+
+#: examples/c/bistromathic/parse.y:329
+msgid "%@: syntax error: expected %0e or %1e before %u"
+msgstr "%@: erro de sintaxe: esperado %0e ou %1e antes de %u"
+
+#: examples/c/bistromathic/parse.y:330
+msgid "%@: syntax error: expected %0e or %1e or %2e before %u"
+msgstr "%@: erro de sintaxe: esperado %0e, %1e ou %2e antes de %u"
+
+#: examples/c/bistromathic/parse.y:331
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e before %u"
+msgstr "%@: erro de sintaxe: esperado %0e, %1e, %2e ou %3e antes de %u"
+
+#: examples/c/bistromathic/parse.y:332
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e before %u"
+msgstr "%@: erro de sintaxe: esperado %0e, %1e, %2e, %3e ou %4e antes de %u"
+
+#: examples/c/bistromathic/parse.y:333
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e before %u"
+msgstr "%@: erro de sintaxe: esperado %0e, %1e, %2e, %3e, %4e ou %5e antes de %u"
+
+#: examples/c/bistromathic/parse.y:334
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e or %6e before %u"
+msgstr "%@: erro de sintaxe: esperado %0e, %1e, %2e, %3e, %4e, %5e ou %6e antes de %u"
+
+#: examples/java/calc/Calc.y:48
+msgid "end of line"
+msgstr "fim de linha"
 
 #: src/complain.c:115
 msgid "S/R conflicts (enabled by default)"
@@ -143,8 +202,8 @@ msgid "expected %1$s or %2$s or %3$s before %0$s"
 msgstr "esperado %1$s, %2$s ou %3$s antes de %0$s"
 
 #: src/complain.c:603
-msgid "expected %1$s or %2$s or %4$s or %5$s before %0$s"
-msgstr "esperado %1$s, %2$s, %4$s ou %5$s antes de %0$s"
+msgid "expected %1$s or %2$s or %3$s or %4$s before %0$s"
+msgstr "esperado %1$s, %2$s, %3$s ou %4$s antes de %0$s"
 
 #: src/conflicts.c:81
 #, c-format
@@ -544,7 +603,15 @@ msgstr ""
 "// Página inicial: <%s>.\n"
 "\n"
 
-#: src/location.c:150 src/scan-gram.l:924
+#: src/i18n-strings.c:35
+msgid "end of file"
+msgstr "fim de ficheiro"
+
+#: src/i18n-strings.c:36
+msgid "invalid token"
+msgstr "símbolo inválido"
+
+#: src/location.c:150 src/scan-gram.l:945
 #, c-format
 msgid "line number overflow"
 msgstr "transporte de nº de linha"
@@ -896,7 +963,7 @@ msgstr " em %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", não pode ser acedido de acção a meia regra em $%d"
 
-#: src/scan-code.l:422 src/scan-gram.l:846
+#: src/scan-code.l:422 src/scan-gram.l:867
 #, c-format
 msgid "integer out of range: %s"
 msgstr "inteiro fora do intervalo: %s"
@@ -956,84 +1023,84 @@ msgstr "$%s de %s não tem tipo declarado"
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "múltiplas ocorrências de $%d com api.value.automove"
 
-#: src/scan-gram.l:198
+#: src/scan-gram.l:95
+#, c-format
+msgid "invalid number after \\-escape: %s"
+msgstr "número inválido após \\-escape: %s"
+
+#: src/scan-gram.l:215
 #, c-format
 msgid "stray ',' treated as white space"
 msgstr "\",\" extraviada tratada como espaço"
 
-#: src/scan-gram.l:292
+#: src/scan-gram.l:309
 #, c-format
 msgid "invalid directive: %s"
 msgstr "directiva inválida: %s"
 
-#: src/scan-gram.l:313
+#: src/scan-gram.l:331
 #, c-format
 msgid "invalid identifier: %s"
 msgstr "identificador inválido: %s"
 
-#: src/scan-gram.l:366
+#: src/scan-gram.l:385
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "carácter inválido"
 msgstr[1] "caracteres inválidos"
 
-#: src/scan-gram.l:384
+#: src/scan-gram.l:405
 #, c-format
 msgid "invalid null character"
 msgstr "carácter nulo inválido"
 
-#: src/scan-gram.l:438
+#: src/scan-gram.l:462
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "identificador inesperado em nome entre parênteses: %s"
 
-#: src/scan-gram.l:460
+#: src/scan-gram.l:486
 #, c-format
 msgid "an identifier expected"
 msgstr "esperado um identificador"
 
-#: src/scan-gram.l:465
+#: src/scan-gram.l:493
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "carácter inválido em nome entre parênteses"
 msgstr[1] "caracteres inválidos em nome entre parênteses"
 
-#: src/scan-gram.l:536 src/scan-gram.l:550
+#: src/scan-gram.l:565 src/scan-gram.l:579
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "POSIX Yacc não suporta literais de cadeia"
 
-#: src/scan-gram.l:572
+#: src/scan-gram.l:601
 #, c-format
 msgid "empty character literal"
 msgstr "literal de carácter vazio"
 
-#: src/scan-gram.l:578
+#: src/scan-gram.l:607
 #, c-format
 msgid "extra characters in character literal"
 msgstr "caracteres extra em literal de carácter"
 
-#: src/scan-gram.l:627 src/scan-gram.l:637 src/scan-gram.l:655
-#, c-format
-msgid "invalid number after \\-escape: %s"
-msgstr "número inválido após \\-escape: %s"
-
-#: src/scan-gram.l:667
+#: src/scan-gram.l:687
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "carácter inválido após \\-escape: %s"
 
-#: src/scan-gram.l:839
+#: src/scan-gram.l:860
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "POSIX Yacc não suporta literais hexadecimais"
 
-#: src/scan-gram.l:977
+#: src/scan-gram.l:998
 #, c-format
 msgid "missing %s at end of file"
 msgstr "%s em falta no fim do ficheiro"
 
-#: src/scan-gram.l:988
+#: src/scan-gram.l:1009
 #, c-format
 msgid "missing %s at end of line"
 msgstr "%s em falta no fim da linha"
@@ -1163,27 +1230,27 @@ msgstr "declaração anterior para %s"
 msgid "token number too large"
 msgstr "número de símbolo muito grande"
 
-#: src/symtab.c:1134
+#: src/symtab.c:1149
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "símbolo inicial %s indefinido"
 
-#: src/symtab.c:1138
+#: src/symtab.c:1153
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "símbolo inicial %s é um símbolo"
 
-#: src/symtab.c:1309
+#: src/symtab.c:1336
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "precedência e associatividade inúteis para %s"
 
-#: src/symtab.c:1312
+#: src/symtab.c:1339
 #, c-format
 msgid "useless precedence for %s"
 msgstr "precedência inútil para %s"
 
-#: src/symtab.c:1316
+#: src/symtab.c:1343
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "associatividade inútil para %s, use %%precedência"

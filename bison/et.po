@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 3.5.90\n"
+"Project-Id-Version: bison 3.5.91\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2020-04-18 10:42+0200\n"
-"PO-Revision-Date: 2020-04-19 14:48+0300\n"
+"POT-Creation-Date: 2020-04-29 08:49+0200\n"
+"PO-Revision-Date: 2020-04-30 17:26+0300\n"
 "Last-Translator: Toomas Soome <tsoome@me.com>\n"
 "Language-Team: Estonian <linux-ee@lists.eenet.ee>\n"
 "Language: et\n"
@@ -17,6 +17,65 @@ msgstr ""
 "Content-Transfer-Encoding: 8-bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: examples/c/bistromathic/parse.y:105 examples/java/calc/Calc.y:50
+msgid "number"
+msgstr "number"
+
+#: examples/c/bistromathic/parse.y:107
+msgid "function"
+msgstr "funktsioon"
+
+#: examples/c/bistromathic/parse.y:108
+msgid "variable"
+msgstr "muutuja"
+
+#: examples/c/bistromathic/parse.y:319
+msgid "%@: syntax error"
+msgstr "%@: süntaksi viga"
+
+#: examples/c/bistromathic/parse.y:320
+msgid "%@: syntax error: unexpected %u"
+msgstr "%@: süntaksi viga: ootamatu %u"
+
+#. TRANSLATORS: '%@' is a location in a file, '%u' is an
+#. "unexpected token", and '%0e', '%1e'... are expected tokens
+#. at this point.
+#.
+#. For instance on the expression "1 + * 2", you'd get
+#.
+#. 1.5: syntax error: expected - or ( or number or function or variable before *
+#: examples/c/bistromathic/parse.y:328
+msgid "%@: syntax error: expected %0e before %u"
+msgstr "%@: süntaksi viga: oodati %0e %u ees"
+
+#: examples/c/bistromathic/parse.y:329
+msgid "%@: syntax error: expected %0e or %1e before %u"
+msgstr "%@: süntaksi viga: oodati %0e või %1e %u ees"
+
+#: examples/c/bistromathic/parse.y:330
+msgid "%@: syntax error: expected %0e or %1e or %2e before %u"
+msgstr "%@: süntaksi viga: oodati %0e või %1e või %2e %u ees"
+
+#: examples/c/bistromathic/parse.y:331
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e before %u"
+msgstr "%@: süntaksi viga: oodati %0e või %1e või %2e või %3e %u ees"
+
+#: examples/c/bistromathic/parse.y:332
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e before %u"
+msgstr "%@: süntaksi viga: oodati %0e või %1e või %2e või %3e või %4e %u ees"
+
+#: examples/c/bistromathic/parse.y:333
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e before %u"
+msgstr "%@: süntaksi viga: oodati %0e või %1e või %2e või %3e või %4e või %5e %u ees"
+
+#: examples/c/bistromathic/parse.y:334
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e or %6e before %u"
+msgstr "%@: süntaksi viga: oodati %0e või %1e või %2e või %3e või %4e või %5e või %6e %u ees"
+
+#: examples/java/calc/Calc.y:48
+msgid "end of line"
+msgstr "rea lõpp"
 
 #: src/complain.c:115
 msgid "S/R conflicts (enabled by default)"
@@ -131,19 +190,19 @@ msgstr "ootamatu %0$s"
 
 #: src/complain.c:600
 msgid "expected %1$s before %0$s"
-msgstr "oodati %1$s enne %0$s"
+msgstr "oodati %1$s %0$s ees"
 
 #: src/complain.c:601
 msgid "expected %1$s or %2$s before %0$s"
-msgstr "oodati %1$s või %2$s enne %0$s"
+msgstr "oodati %1$s või %2$s %0$s ees"
 
 #: src/complain.c:602
 msgid "expected %1$s or %2$s or %3$s before %0$s"
-msgstr "oodati %1$s või %2$s või %3$s enne %0$s"
+msgstr "oodati %1$s või %2$s või %3$s %0$s ees"
 
 #: src/complain.c:603
-msgid "expected %1$s or %2$s or %4$s or %5$s before %0$s"
-msgstr "oodati %1$s või %2$s või %4$s või %5$s enne %0$s"
+msgid "expected %1$s or %2$s or %3$s or %4$s before %0$s"
+msgstr "oodati %1$s või %2$s või %3$s või %4$s %0$s ees"
 
 #: src/conflicts.c:81
 #, c-format
@@ -543,7 +602,15 @@ msgstr ""
 "// Koduleht: <%s>.\n"
 "\n"
 
-#: src/location.c:150 src/scan-gram.l:924
+#: src/i18n-strings.c:35
+msgid "end of file"
+msgstr "faili lõpp"
+
+#: src/i18n-strings.c:36
+msgid "invalid token"
+msgstr "vigane sümbol"
+
+#: src/location.c:150 src/scan-gram.l:945
 #, c-format
 msgid "line number overflow"
 msgstr "rea numbri ületäitumine"
@@ -894,7 +961,7 @@ msgstr " kohal %s"
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", ei saa vahereegli tegevusel kasutada kohal $%d"
 
-#: src/scan-code.l:422 src/scan-gram.l:846
+#: src/scan-code.l:422 src/scan-gram.l:867
 #, c-format
 msgid "integer out of range: %s"
 msgstr "number piiridest väljas: %s"
@@ -954,84 +1021,84 @@ msgstr "$%s märgil '%s' ei oma deklareeritud tüüpi"
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "api.value.automove omab mitut $%d"
 
-#: src/scan-gram.l:198
+#: src/scan-gram.l:95
+#, c-format
+msgid "invalid number after \\-escape: %s"
+msgstr "vigane number peale \\-jada: %s"
+
+#: src/scan-gram.l:215
 #, c-format
 msgid "stray ',' treated as white space"
 msgstr "käsitlen juhuslikku ',' kui tühikut"
 
-#: src/scan-gram.l:292
+#: src/scan-gram.l:309
 #, c-format
 msgid "invalid directive: %s"
 msgstr "vigane juhus: %s"
 
-#: src/scan-gram.l:313
+#: src/scan-gram.l:331
 #, c-format
 msgid "invalid identifier: %s"
 msgstr "vigane identifikaator: %s"
 
-#: src/scan-gram.l:366
+#: src/scan-gram.l:385
 msgid "invalid character"
 msgid_plural "invalid characters"
 msgstr[0] "vigane sümbol"
 msgstr[1] "vigased sümbolid"
 
-#: src/scan-gram.l:384
+#: src/scan-gram.l:405
 #, c-format
 msgid "invalid null character"
 msgstr "vigane null sümbol"
 
-#: src/scan-gram.l:438
+#: src/scan-gram.l:462
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "nurksulgudes nimes on eeotamatu identifikaator: %s"
 
-#: src/scan-gram.l:460
+#: src/scan-gram.l:486
 #, c-format
 msgid "an identifier expected"
 msgstr "oodati identifikaatorit"
 
-#: src/scan-gram.l:465
+#: src/scan-gram.l:493
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "vigane sümbol sulgudega nimes"
 msgstr[1] "vigased sümbolid sulgudega nimes"
 
-#: src/scan-gram.l:536 src/scan-gram.l:550
+#: src/scan-gram.l:565 src/scan-gram.l:579
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "POSIX Yacc ei toeta sõne literaale"
 
-#: src/scan-gram.l:572
+#: src/scan-gram.l:601
 #, c-format
 msgid "empty character literal"
 msgstr "tühi sümbol literaal"
 
-#: src/scan-gram.l:578
+#: src/scan-gram.l:607
 #, c-format
 msgid "extra characters in character literal"
 msgstr "liigsed sümbolid sümbol literaalis"
 
-#: src/scan-gram.l:627 src/scan-gram.l:637 src/scan-gram.l:655
-#, c-format
-msgid "invalid number after \\-escape: %s"
-msgstr "vigane number peale \\-jada: %s"
-
-#: src/scan-gram.l:667
+#: src/scan-gram.l:687
 #, c-format
 msgid "invalid character after \\-escape: %s"
 msgstr "vigane sümbol peale \\-jada: %s"
 
-#: src/scan-gram.l:839
+#: src/scan-gram.l:860
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "POSIX Yacc ei toeta kuueteistkümnend literaale"
 
-#: src/scan-gram.l:977
+#: src/scan-gram.l:998
 #, c-format
 msgid "missing %s at end of file"
 msgstr "faili lõpus puudub %s"
 
-#: src/scan-gram.l:988
+#: src/scan-gram.l:1009
 #, c-format
 msgid "missing %s at end of line"
 msgstr "rea lõpus puudub %s"
@@ -1161,27 +1228,27 @@ msgstr "%s eelmine deklaratsioon"
 msgid "token number too large"
 msgstr "märgi number on liiga suur"
 
-#: src/symtab.c:1134
+#: src/symtab.c:1149
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "stardisümbol %s ei ole defineeritud"
 
-#: src/symtab.c:1138
+#: src/symtab.c:1153
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "stardisümbol %s on märk"
 
-#: src/symtab.c:1309
+#: src/symtab.c:1336
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "%s jaoks kasutu järjekord ja assotsiatiivsus"
 
-#: src/symtab.c:1312
+#: src/symtab.c:1339
 #, c-format
 msgid "useless precedence for %s"
 msgstr "%s jaoks kasutu järjekord"
 
-#: src/symtab.c:1316
+#: src/symtab.c:1343
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "%s jaoks kasutu assotsiatiivsus, kasutage %%precedence"
