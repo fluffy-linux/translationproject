@@ -8,10 +8,10 @@
 # pan93412 <pan93412@gmail.com>, 2018, 2019, 2020.
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.4.31\n"
+"Project-Id-Version: grep 3.5.16\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2020-09-18 21:18-0700\n"
-"PO-Revision-Date: 2020-09-19 22:02+0800\n"
+"POT-Creation-Date: 2020-11-03 23:21-0800\n"
+"PO-Revision-Date: 2020-11-04 18:18+0800\n"
 "Last-Translator: Yi-Jyun Pan <pan93412@gmail.com>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@lists.linux.org.tw>\n"
 "Language: zh_TW\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 2.4\n"
+"X-Generator: Poedit 2.4.1\n"
 
 #: lib/argmatch.c:132
 #, c-format
@@ -36,11 +36,11 @@ msgstr "%2$s 的引數 %1$s 不明確"
 msgid "Valid arguments are:"
 msgstr "有效的引數為："
 
-#: lib/c-stack.c:209 lib/c-stack.c:302
+#: lib/c-stack.c:225 lib/c-stack.c:338
 msgid "program error"
 msgstr "程式錯誤"
 
-#: lib/c-stack.c:210 lib/c-stack.c:303
+#: lib/c-stack.c:226 lib/c-stack.c:339
 msgid "stack overflow"
 msgstr "堆疊超出容量"
 
@@ -48,39 +48,39 @@ msgstr "堆疊超出容量"
 msgid "write error"
 msgstr "寫入發生錯誤"
 
-#: lib/dfa.c:955
+#: lib/dfa.c:954
 msgid "unbalanced ["
 msgstr "不對稱的 ["
 
-#: lib/dfa.c:1076
+#: lib/dfa.c:1075
 msgid "invalid character class"
 msgstr "無效的字元類別"
 
-#: lib/dfa.c:1202
+#: lib/dfa.c:1201
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "字元類別的語法為 [[:space:]], 非 [:space:]"
 
-#: lib/dfa.c:1269
+#: lib/dfa.c:1268
 msgid "unfinished \\ escape"
 msgstr "不完整的 \\ 逸出"
 
-#: lib/dfa.c:1430
+#: lib/dfa.c:1429
 msgid "invalid content of \\{\\}"
 msgstr "\\{\\} 的內容無效"
 
-#: lib/dfa.c:1433
+#: lib/dfa.c:1432
 msgid "regular expression too big"
 msgstr "正規表示式過長"
 
-#: lib/dfa.c:1917
+#: lib/dfa.c:1916
 msgid "unbalanced ("
 msgstr "不對稱的 ("
 
-#: lib/dfa.c:2034
+#: lib/dfa.c:2033
 msgid "no syntax specified"
 msgstr "沒有指定的語法"
 
-#: lib/dfa.c:2045
+#: lib/dfa.c:2044
 msgid "unbalanced )"
 msgstr "不對稱的 )"
 
@@ -124,7 +124,6 @@ msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: 選項需要一個引數 -- \"%c\"\n"
 
 #: lib/obstack.c:338 lib/obstack.c:340 lib/xalloc-die.c:34
-#: src/pcresearch.c:306
 msgid "memory exhausted"
 msgstr "記憶體用盡"
 
@@ -651,24 +650,19 @@ msgstr "--disable-perl-regexp 組建不支援 Perl 比對"
 msgid "invalid matcher %s"
 msgstr "無效的配對選項 %s"
 
-#: src/grep.c:2537
-#, c-format
-msgid "warning: GREP_OPTIONS is deprecated; please use an alias or script"
-msgstr "警告：已經廢除 GREP_OPTIONS；請使用別名或文稿"
-
-#: src/grep.c:2564
+#: src/grep.c:2541
 msgid "unknown devices method"
 msgstr "未知的裝置方法"
 
-#: src/grep.c:2712
+#: src/grep.c:2689
 msgid "invalid max count"
 msgstr "無效的最大計次"
 
-#: src/grep.c:2770
+#: src/grep.c:2747
 msgid "unknown binary-files type"
 msgstr "未知的二進位檔案類別"
 
-#: src/grep.c:2855
+#: src/grep.c:2832
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
@@ -696,22 +690,33 @@ msgstr "內部錯誤 (不應該出現這個錯誤)"
 msgid "exceeded PCRE's line length limit"
 msgstr "已超過 PCRE 的字數上限"
 
-#: src/pcresearch.c:310
-msgid "exhausted PCRE JIT stack"
-msgstr "已耗盡 PCRE JIT 堆疊"
-
-#: src/pcresearch.c:314
-msgid "exceeded PCRE's backtracking limit"
-msgstr "已超過 PCRE 的回溯上限"
-
-#: src/pcresearch.c:317
-msgid "exceeded PCRE's recursion limit"
-msgstr "超過 PCRE 的遞迴上限"
-
-#: src/pcresearch.c:324
+#: src/pcresearch.c:306
 #, c-format
-msgid "internal PCRE error: %d"
-msgstr "內部 PCRE 錯誤: %d"
+msgid "%s: memory exhausted"
+msgstr "%s：已用盡記憶體"
+
+#: src/pcresearch.c:310
+#, c-format
+msgid "%s: exhausted PCRE JIT stack"
+msgstr "%s：已用盡 PCRE JIT 堆疊"
+
+#: src/pcresearch.c:315
+#, c-format
+msgid "%s: exceeded PCRE's backtracking limit"
+msgstr "%s：已超過 PCRE 的回溯上限"
+
+#: src/pcresearch.c:319
+#, c-format
+msgid "%s: exceeded PCRE's recursion limit"
+msgstr "%s：超過 PCRE 的遞迴上限"
+
+#: src/pcresearch.c:327
+#, c-format
+msgid "%s: internal PCRE error: %d"
+msgstr "%s：內部 PCRE 錯誤: %d"
+
+#~ msgid "warning: GREP_OPTIONS is deprecated; please use an alias or script"
+#~ msgstr "警告：已經廢除 GREP_OPTIONS；請使用別名或文稿"
 
 #~ msgid "warning: %s: %s"
 #~ msgstr "警告: %s: %s"
