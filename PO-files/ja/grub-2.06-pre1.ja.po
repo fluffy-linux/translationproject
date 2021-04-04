@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: grub 2.06-pre1\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
 "POT-Creation-Date: 2021-03-12 18:43+0100\n"
-"PO-Revision-Date: 2021-03-19 22:22+0900\n"
+"PO-Revision-Date: 2021-04-04 14:29+0900\n"
 "Last-Translator: Hiroshi Takekawa <sian@big.or.jp>\n"
 "Language-Team: Japanese <translation-team-ja@lists.sourceforge.net>\n"
 "Language: ja\n"
@@ -221,7 +221,7 @@ msgstr "デバイス一覧を出力する。"
 #: grub-core/loader/xnu.c:1446 grub-core/loader/xnu.c:1472
 #: grub-core/video/readers/jpeg.c:838 grub-core/video/readers/png.c:1132
 msgid "filename expected"
-msgstr ""
+msgstr "ファイル名が必要です"
 
 #. TRANSLATORS: "embed" is a verb (command description).  "
 #: grub-core/commands/blocklist.c:154 grub-core/commands/cat.c:163
@@ -284,11 +284,11 @@ msgstr "オペレーティングシステムを起動します。"
 #: grub-core/commands/boottime.c:36
 #: grub-core/commands/i386/coreboot/cb_timestamps.c:108
 msgid "No boot time statistics is available\n"
-msgstr ""
+msgstr "起動時間の統計が利用できません\n"
 
 #: grub-core/commands/boottime.c:59
 msgid "Show boot time statistics."
-msgstr ""
+msgstr "起動時間統計を表示する"
 
 #: grub-core/commands/cacheinfo.c:40
 #, c-format
@@ -844,18 +844,16 @@ msgstr "coreboot tables を表示する。"
 #. TRANSLATORS: "(default)" at the end means that this option is used if
 #. no argument is specified.
 #: grub-core/commands/i386/cpuid.c:36
-#, fuzzy
 msgid "Check if CPU supports 64-bit (long) mode (default)."
-msgstr "ロングモードフラグを確認する（既定値）"
+msgstr "64ビット (long) モードをサポートしているか確認する（既定値）。"
 
 #: grub-core/commands/i386/cpuid.c:37
-#, fuzzy
 msgid "Check if CPU supports Physical Address Extension."
-msgstr "ロングモードフラグを確認する（既定値）"
+msgstr "物理アドレス拡張をサポートしているか確認する（既定値）。"
 
 #: grub-core/commands/i386/cpuid.c:119
 msgid "Check for CPU features."
-msgstr "CPUの仕様を確認する"
+msgstr "CPUの仕様を確認する。"
 
 #. TRANSLATORS: In this file "mapping" refers to a change GRUB makes so if
 #. your language doesn't have an equivalent of "mapping" you can
@@ -1195,9 +1193,9 @@ msgstr "キー修飾子の状態をチェックする"
 #: grub-core/commands/legacycfg.c:565 grub-core/commands/legacycfg.c:578
 #: grub-core/commands/time.c:43 grub-core/script/function.c:119
 #: util/grub-file.c:100 util/grub-fstest.c:57 util/grub-mount.c:69
-#, fuzzy, c-format
+#, c-format
 msgid "can't find command `%s'"
-msgstr "  COMMAND   対象のコマンド (任意)\n"
+msgstr "コマンド `%s' が見つかりません"
 
 #: grub-core/commands/legacycfg.c:832 grub-core/normal/auth.c:225
 #: util/grub-mkpasswd-pbkdf2.c:139
@@ -1215,14 +1213,12 @@ msgid "Parse legacy config in new context"
 msgstr ""
 
 #: grub-core/commands/legacycfg.c:866
-#, fuzzy
 msgid "Parse legacy config in same context taking only menu entries"
-msgstr "コンテキストを変えずメニューエントリのみを使って別の設定ファイルを読み込みます。"
+msgstr "コンテキストを変えずメニューエントリのみを使ってレガシー設定ファイルを読み込みます。"
 
 #: grub-core/commands/legacycfg.c:871
-#, fuzzy
 msgid "Parse legacy config in new context taking only menu entries"
-msgstr "コンテキストを変えずメニューエントリのみを使って別の設定ファイルを読み込みます。"
+msgstr "コンテキストを変えてメニューエントリのみを使ってレガシー設定ファイルを読み込みます。"
 
 #: grub-core/commands/legacycfg.c:875
 msgid "[--no-mem-option] [--type=TYPE] FILE [ARG ...]"
@@ -1884,14 +1880,13 @@ msgid "[-f|-l|-u|-s|-n] [--hint HINT [--hint HINT] ...] NAME"
 msgstr "[-f|-l|-u|-s|-n] [--hint HINT [--hint HINT] ...] NAME"
 
 #: grub-core/commands/search_wrap.c:209
-#, fuzzy
 msgid "Search devices by file, filesystem label or filesystem UUID. If --set is specified, the first device found is set to a variable. If no variable name is specified, `root' is used."
-msgstr "デバイスをラベル名で探す。VARIABLE が指定されれば、最初に見つかったデバイスが変数にセットされます。"
+msgstr "デバイスをファイル、ファイルシステムラベル、ファイルシステムUUIDで探します。--set が指定されれば、最初に見つかったデバイスが変数にセットされます。変数名がない場合は root を使用します。"
 
 #: grub-core/commands/setpci.c:132
-#, fuzzy, c-format
+#, c-format
 msgid "Register %x of %x:%02x.%x is %x\n"
-msgstr "%s、%s は何?"
+msgstr "レジスタ %x (%x:%02x.%x) は %x\n"
 
 #: grub-core/commands/setpci.c:332
 msgid "[-s POSITION] [-d DEVICE] [-v VAR] REGISTER[=VALUE[:MASK]]"
@@ -2063,14 +2058,12 @@ msgid "Execute syslinux config in new context"
 msgstr ""
 
 #: grub-core/commands/syslinuxcfg.c:201
-#, fuzzy
 msgid "Execute syslinux config in same context taking only menu entries"
-msgstr "コンテキストを変えずメニューエントリのみを使って別の設定ファイルを読み込みます。"
+msgstr "コンテキストを変えずメニューエントリのみを使って syslinux 設定ファイルを実行"
 
 #: grub-core/commands/syslinuxcfg.c:207
-#, fuzzy
 msgid "Execute syslinux config in new context taking only menu entries"
-msgstr "コンテキストを変えずメニューエントリのみを使って別の設定ファイルを読み込みます。"
+msgstr "コンテキストを変えてメニューエントリのみを使って syslinux 設定ファイルを実行"
 
 #: grub-core/commands/terminal.c:90
 msgid "no terminal specified"
@@ -2082,36 +2075,32 @@ msgid "terminal `%s' isn't found"
 msgstr ""
 
 #: grub-core/commands/terminal.c:244
-#, fuzzy
 msgid "Active input terminals:"
-msgstr "中国語インプットメソッド (gcin) を有効にする"
+msgstr "アクティブな入力ターミナル:"
 
 #: grub-core/commands/terminal.c:245
-#, fuzzy
 msgid "Available input terminals:"
-msgstr "E: X サーバーが使用できなければいけません。"
+msgstr "利用可能な入力ターミナル:"
 
 #: grub-core/commands/terminal.c:261
-#, fuzzy
 msgid "Active output terminals:"
-msgstr "                          出力をエミュレートする (デフォルト %s)\n"
+msgstr "アクティブな出力ターミナル:"
 
 #: grub-core/commands/terminal.c:262
-#, fuzzy
 msgid "Available output terminals:"
-msgstr "                          出力をエミュレートする (デフォルト %s)\n"
+msgstr "利用可能な出力ターミナル:"
 
 #: grub-core/commands/terminal.c:271 grub-core/commands/terminal.c:276
 msgid "[--append|--remove] [TERMINAL1] [TERMINAL2] ..."
-msgstr ""
+msgstr "[--append|--remove] [TERMINAL1] [TERMINAL2] ..."
 
 #: grub-core/commands/terminal.c:273
 msgid "List or select an input terminal."
-msgstr ""
+msgstr "入力ターミナル一覧を出力または選択。"
 
 #: grub-core/commands/terminal.c:278
 msgid "List or select an output terminal."
-msgstr ""
+msgstr "出力ターミナル一覧を出力または選択。"
 
 #: grub-core/commands/test.c:444
 msgid "EXPRESSION ]"
@@ -2267,24 +2256,24 @@ msgid "  EDID version: %u.%u\n"
 msgstr "  EDID バージョン: %u.%u\n"
 
 #: grub-core/commands/videoinfo.c:120
-#, fuzzy, c-format
+#, c-format
 msgid "    Preferred mode: %ux%u\n"
-msgstr "エミュレーションモード名がありません"
+msgstr "    好ましいモード: %ux%u\n"
 
 #: grub-core/commands/videoinfo.c:123
 msgid "    No preferred mode available\n"
-msgstr ""
+msgstr "    特に好ましいモードはありません\n"
 
 #: grub-core/commands/videoinfo.c:146 grub-core/video/video.c:490
 #: grub-core/video/video.c:498 grub-core/video/video.c:509
 #: grub-core/video/video.c:520 grub-core/video/video.c:528
-#, fuzzy, c-format
+#, c-format
 msgid "invalid video mode specification `%s'"
-msgstr "無効なルートデバイス `%s' です"
+msgstr "無効なビデオモード `%s' です"
 
 #: grub-core/commands/videoinfo.c:168
 msgid "List of supported video modes:"
-msgstr ""
+msgstr "サポートしているビデオモード一覧"
 
 #: grub-core/commands/videoinfo.c:169
 msgid "Legend: mask/position=red/green/blue/reserved"
@@ -2346,9 +2335,8 @@ msgid "[-l] GRUBUUID [VARNAME]"
 msgstr ""
 
 #: grub-core/commands/xnu_uuid.c:111
-#, fuzzy
 msgid "Transform 64-bit UUID to format suitable for XNU. If -l is given keep it lowercase as done by blkid."
-msgstr "64ビットUUIDからXNUに適した形式に変換する"
+msgstr "64ビットUUIDからXNUに適した形式に変換する。-l が指定されると小文字が blkid のように保存されます。"
 
 #: grub-core/disk/arc/arcdisk.c:248 grub-core/disk/efi/efidisk.c:603
 #: grub-core/disk/i386/pc/biosdisk.c:498 grub-core/disk/i386/pc/biosdisk.c:543
@@ -2421,7 +2409,6 @@ msgid "SOURCE|-u UUID|-a|-b"
 msgstr "SOURCE|-u UUID|-a|-b"
 
 #: grub-core/disk/cryptodisk.c:1321
-#, fuzzy
 msgid "Mount a crypto device."
 msgstr "crypto デバイスをマウント。"
 
@@ -2446,14 +2433,12 @@ msgid "no media in `%s'"
 msgstr ""
 
 #: grub-core/disk/geli.c:75
-#, fuzzy
 msgid "Couldn't load sha256"
-msgstr "%s/linux シンボリックリンクを作成できませんでした!"
+msgstr "SHA256 をロードできませんでした"
 
 #: grub-core/disk/geli.c:85
-#, fuzzy
 msgid "Couldn't load sha512"
-msgstr "%s/linux シンボリックリンクを作成できませんでした!"
+msgstr "SHA512 をロードできませんでした"
 
 #: grub-core/disk/geli.c:216 grub-core/disk/geli.c:220
 msgid "couldn't read ELI metadata"
@@ -2469,9 +2454,9 @@ msgstr ""
 
 #: grub-core/disk/geli.c:441 grub-core/disk/luks.c:190
 #: grub-core/disk/luks2.c:587
-#, fuzzy, c-format
+#, c-format
 msgid "Enter passphrase for %s%s%s (%s): "
-msgstr "-- カーネルのバイナリパッケージ:"
+msgstr "%s%s%s (%s) に対するパスフレーズを入力してください: "
 
 #. TRANSLATORS: It's a cryptographic key slot: one element of an array
 #. where each element is either empty or holds a key.
@@ -2488,9 +2473,8 @@ msgstr ""
 
 #: grub-core/disk/i386/pc/biosdisk.c:491 grub-core/disk/i386/pc/biosdisk.c:611
 #: grub-core/disk/scsi.c:726
-#, fuzzy
 msgid "cannot write to CD-ROM"
-msgstr "%s: CD-ROM 速度を %d倍速に設定しています\n"
+msgstr "CD-ROM に書き込めません"
 
 #: grub-core/disk/i386/pc/biosdisk.c:662
 msgid "Native disk drivers are in use. Refusing to use firmware disk interface."
@@ -2515,21 +2499,18 @@ msgstr ""
 #. TRANSLATORS: The disk is simply removed from the list of available ones,
 #. not wiped, avoid to scare user.
 #: grub-core/disk/loopback.c:45
-#, fuzzy
 msgid "Delete the specified loopback drive."
 msgstr "ループバックデバイスのエントリーを削除する"
 
 #: grub-core/disk/loopback.c:229
-#, fuzzy
 msgid "[-d] DEVICENAME FILE."
-msgstr "ファイルの選択"
+msgstr "[-d] DEVICENAME FILE."
 
 #. TRANSLATORS: The file itself is not destroyed
 #. or transformed into drive.
 #: grub-core/disk/loopback.c:232
-#, fuzzy
 msgid "Make a virtual drive from a file."
-msgstr "ファイルデバイスを一つ作る"
+msgstr "バーチャルドライブをファイルから作る"
 
 #. TRANSLATORS: It's a cryptographic key slot: one element of an array
 #. where each element is either empty or holds a key.
@@ -2559,9 +2540,8 @@ msgstr ""
 
 #: grub-core/efiemu/loadcore.c:200 grub-core/efiemu/loadcore.c:237
 #: grub-core/loader/i386/bsdXX.c:317 util/grub-mkimagexx.c:2358
-#, fuzzy
 msgid "no symbol table"
-msgstr "アクセス可能な表のタイトル"
+msgstr "シンボルテーブル無し"
 
 #: grub-core/efiemu/loadcore.c:346 grub-core/kern/dl.c:618
 #: grub-core/loader/ia64/efi/linux.c:345 grub-core/loader/mips/linux.c:248
@@ -2584,9 +2564,9 @@ msgid "Unload EFI emulator."
 msgstr "EFI エミュレーターをアンロードする。"
 
 #: grub-core/efiemu/symbols.c:92 grub-core/kern/dl.c:376
-#, fuzzy, c-format
+#, c-format
 msgid "symbol `%s' not found"
-msgstr "%s はディレクトリではありません!"
+msgstr "シンボル `%s' が見つかりません"
 
 #: grub-core/font/font_cmd.c:52
 msgid "Loaded fonts:"
@@ -2620,15 +2600,13 @@ msgstr ""
 #: grub-core/fs/minix.c:414 grub-core/fs/minix.c:562
 #: grub-core/fs/reiserfs.c:732 grub-core/fs/ufs.c:531 grub-core/fs/ufs.c:671
 #: grub-core/fs/zfs/zfs.c:2842 grub-core/fs/zfs/zfs.c:4275
-#, fuzzy
 msgid "not a directory"
-msgstr "%s はディレクトリではありません!"
+msgstr "ディレクトリではありません!"
 
 #: grub-core/fs/btrfs.c:2083 grub-core/fs/fshelp.c:307 grub-core/fs/jfs.c:846
 #: grub-core/fs/zfs/zfs.c:3829
-#, fuzzy
 msgid "not a regular file"
-msgstr "<b>ファイルの共有 (FTP)</b>"
+msgstr "通常のファイルではありません"
 
 #: grub-core/fs/btrfs.c:2177 grub-core/fs/zfs/zfs.c:4361
 #: grub-core/partmap/msdos.c:404
@@ -2643,38 +2621,34 @@ msgstr ""
 #: grub-core/script/lexer.c:179 grub-core/video/bitmap.c:145
 #: grub-core/video/readers/png.c:307 grub-core/video/readers/png.c:312
 #: include/grub/buffer.h:79 include/grub/misc.h:287 include/grub/misc.h:296
-#, fuzzy
 msgid "overflow is detected"
-msgstr "%s はディレクトリではありません!"
+msgstr "オーバーフローが検出されました"
 
 #: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:630 grub-core/fs/ufs.c:661
 #: grub-core/fs/ufs.c:757 grub-core/kern/fs.c:170 grub-core/kern/fs.c:182
-#, fuzzy, c-format
+#, c-format
 msgid "invalid file name `%s'"
-msgstr "認識できないエミュレーション名 `%s' です"
+msgstr "不正なファイル名 `%s' です"
 
 #: grub-core/fs/fshelp.c:373
 msgid "blocksize too large"
 msgstr ""
 
 #: grub-core/fs/zfs/zfs.c:457
-#, fuzzy
 msgid "checksum verification failed"
-msgstr "%s: SCSI イジェクト失敗\n"
+msgstr "チェックサムによる検証に失敗しました"
 
 #: grub-core/fs/zfs/zfs.c:1472
 msgid "couldn't find a necessary member device of multi-device filesystem"
 msgstr ""
 
 #: grub-core/fs/zfs/zfscrypt.c:297
-#, fuzzy
 msgid "no decryption key available"
-msgstr "証明書に秘密鍵がありません"
+msgstr "復号鍵がありません"
 
 #: grub-core/fs/zfs/zfscrypt.c:309
-#, fuzzy
 msgid "MAC verification failed"
-msgstr "%s: SCSI イジェクト失敗\n"
+msgstr "MAC による検証に失敗しました"
 
 #: grub-core/fs/zfs/zfscrypt.c:418
 msgid "Assume input is raw."
@@ -2690,45 +2664,38 @@ msgstr ""
 
 #: grub-core/fs/zfs/zfscrypt.c:442 util/grub-fstest.c:553
 #: util/grub-mount.c:483
-#, fuzzy
 msgid "Enter ZFS password: "
-msgstr "パスワードを入力してください: "
+msgstr "ZFS パスワードを入力してください: "
 
 #: grub-core/fs/zfs/zfscrypt.c:481
-#, fuzzy
 msgid "[-h|-p|-r] [FILE]"
-msgstr "<b>ファイル:</b>"
+msgstr "[-h|-p|-r] [FILE]"
 
 #: grub-core/fs/zfs/zfscrypt.c:482
 msgid "Import ZFS wrapping key stored in FILE."
 msgstr ""
 
 #: grub-core/fs/zfs/zfsinfo.c:51
-#, fuzzy
 msgid "Virtual device is removed"
-msgstr "%s: `%s' はマルチパーティションデバイスではありません\n"
+msgstr "バーチャルデバイスは削除されました"
 
 #: grub-core/fs/zfs/zfsinfo.c:57
-#, fuzzy
 msgid "Virtual device is faulted"
-msgstr "%s: `%s' はマルチパーティションデバイスではありません\n"
+msgstr "仮想デバイスに欠陥があります"
 
 #: grub-core/fs/zfs/zfsinfo.c:63
-#, fuzzy
 msgid "Virtual device is offline"
-msgstr "%s: `%s' はマルチパーティションデバイスではありません\n"
+msgstr "仮想デバイスがオフラインです"
 
 #. TRANSLATORS: degraded doesn't mean broken but that some of
 #. component are missing but virtual device as whole is still usable.
 #: grub-core/fs/zfs/zfsinfo.c:70
-#, fuzzy
 msgid "Virtual device is degraded"
-msgstr "%s: `%s' はマルチパーティションデバイスではありません\n"
+msgstr "仮想デバイスが退化(degraded)しています"
 
 #: grub-core/fs/zfs/zfsinfo.c:73
-#, fuzzy
 msgid "Virtual device is online"
-msgstr "%s: `%s' はマルチパーティションデバイスではありません\n"
+msgstr "仮想デバイスがオンラインです"
 
 #: grub-core/fs/zfs/zfsinfo.c:89
 msgid "Incorrect virtual device: no type available"
@@ -2744,34 +2711,31 @@ msgid "Leaf virtual device (file or disk)"
 msgstr ""
 
 #: grub-core/fs/zfs/zfsinfo.c:113
-#, fuzzy
 msgid "Bootpath: unavailable\n"
-msgstr "音声デバイスが利用できません"
+msgstr "Bootpath: 利用できません\n"
 
 #: grub-core/fs/zfs/zfsinfo.c:115
 #, c-format
 msgid "Bootpath: %s\n"
-msgstr ""
+msgstr "ブートパス: %s\n"
 
 #: grub-core/fs/zfs/zfsinfo.c:120
-#, fuzzy
 msgid "Path: unavailable"
-msgstr "音声デバイスが利用できません"
+msgstr "パス: 使用できません"
 
 #: grub-core/fs/zfs/zfsinfo.c:122
 #, c-format
 msgid "Path: %s\n"
-msgstr ""
+msgstr "Path: %s\n"
 
 #: grub-core/fs/zfs/zfsinfo.c:127
-#, fuzzy
 msgid "Devid: unavailable"
-msgstr "音声デバイスが利用できません"
+msgstr "Devid: 利用できません"
 
 #: grub-core/fs/zfs/zfsinfo.c:129
-#, fuzzy, c-format
+#, c-format
 msgid "Devid: %s\n"
-msgstr "デバイス %s:"
+msgstr "Devid: %s\n"
 
 #: grub-core/fs/zfs/zfsinfo.c:148
 msgid "This VDEV is a mirror"
@@ -2796,17 +2760,17 @@ msgstr ""
 #. only the element isn't.
 #.
 #: grub-core/fs/zfs/zfsinfo.c:177
-#, fuzzy, c-format
+#, c-format
 msgid "VDEV element number %d isn't correct\n"
-msgstr "アクセス可能な HyperText リンクの数"
+msgstr "VDEV 要素ナンバー %d が正しくありません\n"
 
 #. TRANSLATORS: it's the element carying the number %d, not
 #. total element number. This is used in enumeration
 #. "Element number 1", "Element number 2", ...
 #: grub-core/fs/zfs/zfsinfo.c:184
-#, fuzzy, c-format
+#, c-format
 msgid "VDEV element number %d:\n"
-msgstr "アクセス可能な HyperText リンクの数"
+msgstr "VDEV 要素番号r %d:\n"
 
 #: grub-core/fs/zfs/zfsinfo.c:193
 #, c-format
@@ -2841,28 +2805,25 @@ msgid "Pool state: uninitialized"
 msgstr ""
 
 #: grub-core/fs/zfs/zfsinfo.c:260
-#, fuzzy
 msgid "Pool state: unavailable"
-msgstr "音声デバイスが利用できません"
+msgstr "Pool state: 使用不可"
 
 #: grub-core/fs/zfs/zfsinfo.c:261
 msgid "Pool state: potentially active"
 msgstr ""
 
 #: grub-core/fs/zfs/zfsinfo.c:306
-#, fuzzy
 msgid "Pool name: unavailable"
-msgstr "音声デバイスが利用できません"
+msgstr "Pool name: 使用不可"
 
 #: grub-core/fs/zfs/zfsinfo.c:308
-#, fuzzy, c-format
+#, c-format
 msgid "Pool name: %s\n"
-msgstr "(名前無し)"
+msgstr "Pool name: %s\n"
 
 #: grub-core/fs/zfs/zfsinfo.c:313
-#, fuzzy
 msgid "Pool GUID: unavailable"
-msgstr "音声デバイスが利用できません"
+msgstr "Pool GUID: 利用できません"
 
 #: grub-core/fs/zfs/zfsinfo.c:315
 #, c-format
@@ -2874,9 +2835,8 @@ msgid "Unable to retrieve pool state"
 msgstr ""
 
 #: grub-core/fs/zfs/zfsinfo.c:322
-#, fuzzy
 msgid "Unrecognized pool state"
-msgstr "認識できないエミュレーション名 `%s' です"
+msgstr "認識できない pool state です"
 
 #. TRANSLATORS: There are undetermined number of virtual devices
 #. in a device tree, not just one.
@@ -2917,18 +2877,16 @@ msgstr ""
 #. into GDB.
 #.
 #: grub-core/gdb/gdb.c:93
-#, fuzzy
 msgid "Break into GDB"
-msgstr "キーボードをウィンドウへ埋め込めるようにするかどうか"
+msgstr "breakpointからGDBに入れるようにする"
 
 #: grub-core/gdb/gdb.c:95
 msgid "Stop GDB stub"
 msgstr ""
 
 #: grub-core/gettext/gettext.c:85
-#, fuzzy
 msgid "premature end of file"
-msgstr "コメント内でファイル終端 (EOF) に達しました"
+msgstr "途中でファイル終端 (EOF) に達しました"
 
 #. TRANSLATORS: It refers to passing the string through gettext.
 #. So it's "translate" in the same meaning as in what you're
@@ -2939,14 +2897,12 @@ msgid "Translates the string with the current settings."
 msgstr ""
 
 #: grub-core/gfxmenu/gui_label.c:186 grub-core/normal/menu_text.c:184
-#, fuzzy
 msgid "Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line. ESC to return previous menu."
-msgstr "Enter キーで選択した OS を起動します。  'e' で 起動コマンド の 編集画面 になります。 'c' で コマンドライン を開きます。 ESC で 前の画面に 戻ります。\n"
+msgstr "Enter キーで選択した OS を起動します。'e' で起動コマンドの編集画面になります。'c' でコマンドラインを開きます。ESC で前の画面に戻ります。"
 
 #: grub-core/gfxmenu/gui_label.c:190 grub-core/normal/menu_text.c:192
-#, fuzzy
 msgid "Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line."
-msgstr "Enter キーで選択した OS を起動します。  'e' で 起動コマンド の 編集画面 になります。 'c' で コマンドライン を開きます。\n"
+msgstr "Enter キーで選択した OS を起動します。'e' で起動コマンドの編集画面 になります。'c' でコマンドラインを開きます。"
 
 #: grub-core/gfxmenu/gui_label.c:194
 msgid "enter: boot, `e': options, `c': cmd-line"
@@ -2975,17 +2931,14 @@ msgid "%ds"
 msgstr ""
 
 #: grub-core/gfxmenu/view.c:103
-#, fuzzy
 msgid "GRUB Boot Menu"
-msgstr "チェック・メニュー項目"
+msgstr "GRUB ブートメニュー"
 
 #: grub-core/hello/hello.c:36
-#, fuzzy
 msgid "Hello World"
-msgstr "\"Hello World\"と表示する。"
+msgstr "Hello World"
 
 #: grub-core/hello/hello.c:45
-#, fuzzy
 msgid "Say `Hello World'."
 msgstr "\"Hello World\"と表示する。"
 
@@ -3000,9 +2953,8 @@ msgid "unsupported gzip format"
 msgstr ""
 
 #: grub-core/io/lzopio.c:507
-#, fuzzy
 msgid "lzop file corrupted"
-msgstr "<b>ファイルの共有 (FTP)</b>"
+msgstr "lzop ファイルが破損しています"
 
 #: grub-core/io/xzio.c:278
 msgid "xz file corrupted or unsupported block options"
@@ -3022,9 +2974,8 @@ msgid "invalid arch-dependent ELF magic"
 msgstr ""
 
 #: grub-core/kern/buffer.c:71
-#, fuzzy
 msgid "requested buffer size is too large"
-msgstr "`%s' のサイズが大きすぎます"
+msgstr "リクエストバッファサイズが大きすぎます"
 
 #: grub-core/kern/buffer.c:112
 msgid "new read is position beyond the end of the written data"
@@ -3051,18 +3002,17 @@ msgid "[ARG]"
 msgstr "[ARG]"
 
 #: grub-core/kern/corecmd.c:186
-#, fuzzy
 msgid "List devices or files."
-msgstr "信頼のデバイスよりファイル送信を許可"
+msgstr "デバイスやファイルを表示。"
 
 #: grub-core/kern/corecmd.c:188
 msgid "Insert a module."
-msgstr ""
+msgstr "モジュールを追加。"
 
 #: grub-core/kern/disk.c:236 grub-core/net/net.c:1395
-#, fuzzy, c-format
+#, c-format
 msgid "disk `%s' not found"
-msgstr "%s はディレクトリではありません!"
+msgstr "ディスク %s が見つかりません"
 
 #: grub-core/kern/disk_common.c:27
 msgid "attempt to read or write outside of partition"
@@ -3094,9 +3044,9 @@ msgstr ""
 #: grub-core/kern/emu/hostdisk.c:342 util/editenv.c:66 util/grub-editenv.c:203
 #: util/grub-fstest.c:191 util/grub-mkfont.c:796 util/misc.c:114
 #: util/misc.c:129 util/setup.c:791
-#, fuzzy, c-format
+#, c-format
 msgid "cannot write to `%s': %s"
-msgstr "  VALUE     設定する値\n"
+msgstr "`%s' に書き込めません: %s"
 
 #. TRANSLATORS: Only one entry is ignored. However the suggestion
 #. is to correct/delete the whole file.
@@ -3123,21 +3073,19 @@ msgid "the drive name `%s' in device.map is incorrect. Using %s instead. Please 
 msgstr ""
 
 #: grub-core/kern/emu/hostfs.c:76 grub-core/kern/emu/hostfs.c:109
-#, fuzzy, c-format
+#, c-format
 msgid "can't open `%s': %s"
-msgstr "%s: `%s' がオープンできません\n"
+msgstr "`%s' がオープンできません: %s"
 
 #: grub-core/kern/emu/main.c:99 util/grub-fstest.c:516 util/grub-mount.c:452
-#, fuzzy
 msgid "DEVICE_NAME"
-msgstr "%s: デバイス名は `%s' です\n"
+msgstr "DEVICE_NAME"
 
 #: grub-core/kern/emu/main.c:99 grub-core/loader/i386/bsd.c:137
 #: grub-core/loader/i386/bsd.c:170 util/grub-fstest.c:516
 #: util/grub-mount.c:452
-#, fuzzy
 msgid "Set root device."
-msgstr "%(service)s on %(device)s"
+msgstr "ルートデバイスを設定。"
 
 #. TRANSLATORS: There are many devices in device map.
 #: grub-core/kern/emu/main.c:102 util/grub-probe.c:733 util/grub-setup.c:85
@@ -3161,13 +3109,12 @@ msgstr ""
 #: util/grub-mklayout.c:56 util/grub-mount.c:458 util/grub-probe.c:735
 #: util/grub-render-label.c:74 util/grub-script-check.c:52
 #: util/grub-setup.c:90 util/grub-syslinux2cfg.c:78
-#, fuzzy
 msgid "print verbose messages."
-msgstr "  -D                      アセンブラデバッグメッセージを生成する\n"
+msgstr "冗長なメッセージを出力する"
 
 #: grub-core/kern/emu/main.c:109
 msgid "SECS"
-msgstr ""
+msgstr "SECS"
 
 #: grub-core/kern/emu/main.c:109
 msgid "wait until a debugger will attach"
@@ -3176,14 +3123,13 @@ msgstr ""
 #: grub-core/kern/emu/main.c:171 util/grub-macbless.c:143
 #: util/grub-mkrelpath.c:61 util/grub-probe.c:874 util/grub-script-check.c:75
 #: util/grub-setup.c:203
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown extra argument `%s'."
-msgstr "%s: --auto/-a オプションに対して不当な引数\n"
+msgstr "不明な追加引数 '%s'。"
 
 #: grub-core/kern/emu/main.c:185
-#, fuzzy
 msgid "GRUB emulator."
-msgstr "EFI エミュレーターをアンロードする。"
+msgstr "GRUB エミュレーター。"
 
 #: grub-core/kern/emu/main.c:213 util/grub-editenv.c:268
 #: util/grub-glue-efi.c:110 util/grub-macbless.c:173 util/grub-mkfont.c:1177
@@ -3202,7 +3148,7 @@ msgid "Run `gdb %s %d', and set ARGS.HOLD to zero.\n"
 msgstr ""
 
 #: grub-core/kern/emu/misc.c:48
-#, fuzzy, c-format
+#, c-format
 msgid "%s: warning:"
 msgstr "%s: 警告:"
 
@@ -3218,23 +3164,21 @@ msgid "%s: error:"
 msgstr "%s: エラー:"
 
 #: grub-core/kern/emu/misc.c:188
-#, fuzzy, c-format
+#, c-format
 msgid "file `%s' is too big"
-msgstr "コアイメージが大きすぎます"
+msgstr "ファイル '%s' は大きすぎます"
 
 #: grub-core/kern/fs.c:120
 msgid "unknown filesystem"
-msgstr ""
+msgstr "不明なファイルシステム"
 
 #: grub-core/kern/mips/arc/init.c:273 grub-core/kern/mips/loongson/init.c:301
-#, fuzzy
 msgid "Shutdown failed"
-msgstr "%s: `%s' のアンマウントに失敗\n"
+msgstr "シャットダウンに失敗しました"
 
 #: grub-core/kern/mips/arc/init.c:285
-#, fuzzy
 msgid "Exit failed"
-msgstr "%s: `%s' のアンマウントに失敗\n"
+msgstr "終了に失敗しました"
 
 #: grub-core/kern/partition.c:51 grub-core/partmap/bsdlabel.c:108
 #, c-format
@@ -3242,9 +3186,9 @@ msgid "Discarding improperly nested partition (%s,%s,%s%d)"
 msgstr ""
 
 #: grub-core/kern/rescue_parser.c:73 util/grub-editenv.c:298
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown command `%s'.\n"
-msgstr "  COMMAND   対象のコマンド (任意)\n"
+msgstr "`%s' は不明なコマンドです。\n"
 
 #: grub-core/kern/verifiers.c:120
 #, c-format
@@ -3269,9 +3213,9 @@ msgid "missing mandatory option for `%s'"
 msgstr ""
 
 #: grub-core/lib/arg.c:404
-#, fuzzy, c-format
+#, c-format
 msgid "the argument `%s' requires an integer"
-msgstr "%s: --auto/-a オプションに対して不当な引数\n"
+msgstr "`%s' の引数は整数でなければいけません"
 
 #: grub-core/lib/arg.c:427
 #, c-format
@@ -3321,18 +3265,17 @@ msgstr ""
 #: grub-core/lib/legacy_parse.c:844 grub-core/video/colors.c:296
 #: grub-core/video/colors.c:305 grub-core/video/colors.c:311
 #: grub-core/video/colors.c:327 util/render-label.c:84 util/render-label.c:98
-#, fuzzy, c-format
+#, c-format
 msgid "invalid color specification `%s'"
-msgstr "%s: --auto/-a オプションに対して不当な引数\n"
+msgstr "`%s' は不正な色の指定です"
 
 #: grub-core/lib/mips/arc/reboot.c:32 grub-core/lib/mips/loongson/reboot.c:61
-#, fuzzy
 msgid "Reboot failed"
-msgstr "%s: `%s' のアンマウントに失敗\n"
+msgstr "リブートに失敗しました"
 
 #: grub-core/lib/random.c:113
 msgid "[LENGTH]"
-msgstr ""
+msgstr "[LENGTH]"
 
 #: grub-core/lib/random.c:114
 msgid "Hexdump random data."
@@ -3343,14 +3286,12 @@ msgid "device tree must be supplied (see `devicetree' command)"
 msgstr ""
 
 #: grub-core/loader/arm/linux.c:334
-#, fuzzy
 msgid "invalid zImage"
-msgstr "%s: --auto/-a オプションに対して不当な引数\n"
+msgstr "不正な zImage"
 
 #: grub-core/loader/arm/linux.c:450 grub-core/loader/efi/fdt.c:148
-#, fuzzy
 msgid "invalid device tree"
-msgstr "無効なデバイス `%s' です。\n"
+msgstr "無効なデバイスツリーです"
 
 #: grub-core/loader/arm/linux.c:493 grub-core/loader/arm64/linux.c:383
 #: grub-core/loader/i386/linux.c:1131 grub-core/loader/i386/pc/linux.c:483
@@ -3374,9 +3315,8 @@ msgstr "initrdをロードする"
 
 #. TRANSLATORS: DTB stands for device tree blob.
 #: grub-core/loader/arm/linux.c:498 grub-core/loader/efi/fdt.c:173
-#, fuzzy
 msgid "Load DTB file."
-msgstr "XNUイメージをロードする"
+msgstr "DTBファイルをロードする。"
 
 #: grub-core/loader/arm64/linux.c:59
 msgid "plain image kernel not supported - rebuild with CONFIG_(U)EFI_STUB enabled"
@@ -3384,26 +3324,23 @@ msgstr ""
 
 #: grub-core/loader/arm64/xen_boot.c:156
 msgid "failed to get FDT"
-msgstr ""
+msgstr "FDT を取得できませんでした"
 
 #: grub-core/loader/arm64/xen_boot.c:418
-#, fuzzy
 msgid "you need to load the Xen Hypervisor first"
-msgstr "まずカーネルをロードする必要があります"
+msgstr "Xen Hypervisor を先にロードする必要があります"
 
 #: grub-core/loader/arm64/xen_boot.c:516
 msgid "Load a xen hypervisor."
 msgstr ""
 
 #: grub-core/loader/arm64/xen_boot.c:519
-#, fuzzy
 msgid "Load a xen module."
-msgstr "現在のカーネル用にモジュールパッケージをコンパイル"
+msgstr "xen モジュールをロード"
 
 #: grub-core/loader/efi/appleloader.c:231
-#, fuzzy
 msgid "[OPTS]"
-msgstr "[OPTIONS] DISK"
+msgstr "[OPTS]"
 
 #. TRANSLATORS: This command is used on EFI to
 #. switch to BIOS mode and boot the OS requiring
@@ -3471,12 +3408,11 @@ msgstr ""
 
 #: grub-core/loader/i386/bsd.c:133 grub-core/loader/i386/bsd.c:161
 msgid "Don't reboot, just halt."
-msgstr ""
+msgstr "リブートせず停止する。"
 
 #: grub-core/loader/i386/bsd.c:134 grub-core/loader/i386/bsd.c:162
-#, fuzzy
 msgid "Change configured devices."
-msgstr "信頼のデバイスよりファイル送信を許可"
+msgstr "設定するデバイスを変更する。"
 
 #. TRANSLATORS: "com" is static and not to be translated. It refers to
 #. serial ports e.g. com1.
@@ -3502,7 +3438,6 @@ msgid "Boot with debug messages."
 msgstr "デバッグメッセージを表示して起動する"
 
 #: grub-core/loader/i386/bsd.c:169
-#, fuzzy
 msgid "Suppress normal output (warnings remain)."
 msgstr "通常の出力を抑える(警告のみ)"
 
@@ -3514,25 +3449,21 @@ msgid "[ADDR|comUNIT][,SPEED]"
 msgstr "[ADDR|comUNIT][,SPEED]"
 
 #: grub-core/loader/i386/bsd.c:490 grub-core/loader/i386/bsd.c:556
-#, fuzzy
 msgid "name"
-msgstr "(名前無し)"
+msgstr "名前"
 
 #: grub-core/loader/i386/bsd.c:490 grub-core/loader/i386/bsd.c:556
-#, fuzzy
 msgid "addr"
-msgstr "使用法: %s [option(s)] [addr(s)]\n"
+msgstr "アドレス"
 
 #: grub-core/loader/i386/bsd.c:491 grub-core/loader/i386/bsd.c:557
-#, fuzzy
 msgid "size"
-msgstr "現在のサイズ:"
+msgstr "サイズ"
 
 #: grub-core/loader/i386/bsd.c:1153 grub-core/loader/i386/linux.c:467
 #: grub-core/loader/i386/xnu.c:1030
-#, fuzzy
 msgid "Booting in blind mode"
-msgstr "  -M,--mri                MRI 互換モードでアセンブルを行う\n"
+msgstr "blind モードで起動します"
 
 #: grub-core/loader/i386/bsd.c:2144
 msgid "Load kernel of FreeBSD."
@@ -3555,9 +3486,8 @@ msgid "Load FreeBSD kernel module."
 msgstr "FreeBSDのカーネルモジュールをロードする"
 
 #: grub-core/loader/i386/bsd.c:2160
-#, fuzzy
 msgid "Load NetBSD kernel module."
-msgstr "現在のカーネル用にモジュールパッケージをコンパイル"
+msgstr "NetBSD カーネルモジュールをロードする。"
 
 #: grub-core/loader/i386/bsd.c:2163
 msgid "Load NetBSD kernel module (ELF)."
@@ -3570,18 +3500,16 @@ msgstr "FreeBSDのカーネルモジュールをロードする(ELF)"
 #. TRANSLATORS: ramdisk isn't identifier,
 #. it can be translated.
 #: grub-core/loader/i386/bsd.c:2172
-#, fuzzy
 msgid "Load kOpenBSD ramdisk."
-msgstr "OpenBSDのカーネルをロードする"
+msgstr "kOpenBSD ramdisk をロードする。"
 
 #. TRANSLATORS: "payload" is a term used
 #. by coreboot and must be translated in
 #. sync with coreboot. If unsure,
 #. let it untranslated.
 #: grub-core/loader/i386/coreboot/chainloader.c:510
-#, fuzzy
 msgid "Load another coreboot payload"
-msgstr "他のブートローダーをロードする"
+msgstr "coreboot payload をロードする"
 
 #: grub-core/loader/i386/linux.c:882
 msgid "Legacy `ask' parameter no longer supported."
@@ -3601,9 +3529,8 @@ msgid "%s is deprecated. VGA mode %d isn't recognized. Use set gfxpayload=WIDTHx
 msgstr ""
 
 #: grub-core/loader/i386/pc/chainloader.c:302
-#, fuzzy
 msgid "[--force|--bpb] FILE"
-msgstr "<b>ファイルの共有 (FTP)</b>"
+msgstr "[--force|--bpb] FILE"
 
 #: grub-core/loader/i386/pc/freedos.c:148 util/setup.c:297
 #, c-format
@@ -3611,9 +3538,8 @@ msgid "the size of `%s' is too large"
 msgstr "`%s' のサイズが大きすぎます"
 
 #: grub-core/loader/i386/pc/freedos.c:183
-#, fuzzy
 msgid "Load FreeDOS kernel.sys."
-msgstr "FreeBSDのカーネルモジュールをロードする"
+msgstr "FreeBSD の kernel.sys ロードする。"
 
 #: grub-core/loader/i386/pc/ntldr.c:155
 msgid "Load NTLDR or BootMGR."
@@ -3634,19 +3560,16 @@ msgid "GRUBDEVICE=PLAN9DEVICE"
 msgstr ""
 
 #: grub-core/loader/i386/pc/plan9.c:599
-#, fuzzy
 msgid "KERNEL ARGS"
-msgstr "-- カーネルのバイナリパッケージ:"
+msgstr "KERNEL ARGS"
 
 #: grub-core/loader/i386/pc/plan9.c:599
-#, fuzzy
 msgid "Load Plan9 kernel."
-msgstr "-- カーネルのバイナリパッケージ:"
+msgstr "Plan9 カーネルをロードする。"
 
 #: grub-core/loader/i386/pc/pxechainloader.c:161
-#, fuzzy
 msgid "Load a PXE image."
-msgstr "XNUイメージをロードする"
+msgstr "PXEイメージをロードする"
 
 #: grub-core/loader/i386/pc/truecrypt.c:226
 msgid "Load Truecrypt ISO."
@@ -3657,14 +3580,12 @@ msgid "initrd already loaded"
 msgstr ""
 
 #: grub-core/loader/i386/xen.c:976
-#, fuzzy
 msgid "Load module."
-msgstr "モジュールを削除する"
+msgstr "モジュールをロードする。"
 
 #: grub-core/loader/i386/xnu.c:1003
-#, fuzzy
 msgid "Press any key to launch xnu"
-msgstr "続けるには何かキーを押してください..."
+msgstr "xnu を起動するには何かキーを押してください"
 
 #. TRANSLATORS: `device-properties'
 #. is a variable name,
@@ -3682,9 +3603,8 @@ msgid "FPSWA protocol wasn't able to find the interface"
 msgstr ""
 
 #: grub-core/loader/ia64/efi/linux.c:580
-#, fuzzy
 msgid "No FPSWA found"
-msgstr "  -W  --no-warn           警告を抑止する\n"
+msgstr "FPSWA が見つかりません"
 
 #: grub-core/loader/ia64/efi/linux.c:582
 #, c-format
@@ -3692,14 +3612,12 @@ msgid "FPSWA revision: %x\n"
 msgstr ""
 
 #: grub-core/loader/ia64/efi/linux.c:591
-#, fuzzy
 msgid "FILE [ARGS...]"
-msgstr "ファイルの選択"
+msgstr "FILE [ARGS...]"
 
 #: grub-core/loader/ia64/efi/linux.c:597
-#, fuzzy
 msgid "Display FPSWA version."
-msgstr "GNU アセンブラ バージョン %s (%s)、BFD バージョン %s を使用\n"
+msgstr "FPSWA バージョンを表示する。"
 
 #: grub-core/loader/multiboot.c:248
 msgid "WARNING: no console will be available to OS"
@@ -3714,9 +3632,8 @@ msgid "Load a multiboot 2 module."
 msgstr "multiboot 2のモジュールをロードする"
 
 #: grub-core/loader/multiboot.c:456
-#, fuzzy
 msgid "Load a multiboot kernel."
-msgstr "-- カーネルのバイナリパッケージ:"
+msgstr "multiboot カーネルをロードする。"
 
 #: grub-core/loader/multiboot.c:459
 msgid "Load a multiboot module."
@@ -3724,16 +3641,15 @@ msgstr ""
 
 #: grub-core/loader/riscv/linux.c:30 grub-core/loader/riscv/linux.c:40
 msgid "Linux not supported yet"
-msgstr ""
+msgstr "Linux はまだサポートされていません"
 
 #: grub-core/loader/xnu.c:674
 msgid "missing p-list filename"
 msgstr ""
 
 #: grub-core/loader/xnu.c:1435 grub-core/term/gfxterm_background.c:45
-#, fuzzy
 msgid "Background image mode."
-msgstr "エミュレーションモード名がありません"
+msgstr "背景モード。"
 
 #. TRANSLATORS: This refers to background image mode (stretched or
 #. in left-top corner). Note that GRUB will accept only original
@@ -3770,9 +3686,8 @@ msgstr ""
 #. GNU/Linux runlevels.
 #.
 #: grub-core/loader/xnu.c:1515
-#, fuzzy
 msgid "DIRECTORY [OSBundleRequired]"
-msgstr "フォルダー・ペイン"
+msgstr "DIRECTORY [OSBundleRequired]"
 
 #. TRANSLATORS: There are many extensions
 #. in extension directory.
@@ -3803,18 +3718,16 @@ msgid "Declare memory regions as faulty (badram)."
 msgstr ""
 
 #: grub-core/mmap/mmap.c:544
-#, fuzzy
 msgid "FROM[K|M|G] TO[K|M|G]"
-msgstr "<b>接続：</b>"
+msgstr "FROM[K|M|G] TO[K|M|G]"
 
 #: grub-core/mmap/mmap.c:545
 msgid "Remove any memory regions in specified range."
 msgstr ""
 
 #: grub-core/net/bootp.c:689
-#, fuzzy
 msgid "four arguments expected"
-msgstr "%s: 引数が多すぎます\n"
+msgstr "引数は4つです"
 
 #: grub-core/net/bootp.c:697 grub-core/net/net.c:1160
 #, c-format
@@ -3822,24 +3735,21 @@ msgid "unrecognised network interface `%s'"
 msgstr ""
 
 #: grub-core/net/bootp.c:700
-#, fuzzy
 msgid "no DHCP info found"
-msgstr "<b>DHCPサーバがインストールされていません</b>"
+msgstr "DHCP 情報が見つかりません"
 
 #: grub-core/net/bootp.c:710
-#, fuzzy
 msgid "no DHCP options found"
-msgstr "<b>DHCPサーバがインストールされていません</b>"
+msgstr "DHCP オプションが見つかりません"
 
 #: grub-core/net/bootp.c:718
-#, fuzzy
 msgid "invalid DHCP option code"
-msgstr "<b>DHCPサーバがインストールされていません</b>"
+msgstr "不正な DHCP オプションです"
 
 #: grub-core/net/bootp.c:722
-#, fuzzy, c-format
+#, c-format
 msgid "no DHCP option %u found"
-msgstr "<b>DHCPサーバがインストールされていません</b>"
+msgstr "DHCP オプション %u が見つかりません"
 
 #: grub-core/net/bootp.c:779
 #, c-format
