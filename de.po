@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the grub package.
 #
 # Mario Blättermann <mario.blaettermann@gmail.com>, 2010-2013, 2017, 2019, 2021.
-# Christian Kirbach <christian.kirbach@gmail.com>, 2021
+# Christian Kirbach <christian.kirbach@gmail.com>, 2021.
 msgid ""
 msgstr ""
-"Project-Id-Version: grub-2.06-pre1\n"
+"Project-Id-Version: grub-2.06-pre2\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
-"POT-Creation-Date: 2021-03-12 18:43+0100\n"
-"PO-Revision-Date: 2021-03-23 11:21+0100\n"
-"Last-Translator: Christian Kirbach <christian.kirbach@gmail.com>\n"
+"POT-Creation-Date: 2021-05-10 16:14+0200\n"
+"PO-Revision-Date: 2021-05-10 19:50+0200\n"
+"Last-Translator: Mario Blättermann <mario.blaettermann@gmail.com>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 2.4.1\n"
+"X-Generator: Lokalize 21.04.0\n"
 
 #: grub-core/bus/usb/serial/ftdi.c:145 grub-core/bus/usb/serial/pl2303.c:158
 #: grub-core/term/ieee1275/escc.c:169 grub-core/term/ns8250.c:202
@@ -148,8 +148,8 @@ msgstr "Host-ACPI-Tabellen und durch Argumente angegebene Tabellen laden."
 msgid "error: %s.\n"
 msgstr "Fehler: %s.\n"
 
-#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:140
-#: grub-core/kern/efi/mm.c:153 grub-core/kern/emu/misc.c:95
+#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:144
+#: grub-core/kern/efi/mm.c:157 grub-core/kern/emu/misc.c:95
 #: grub-core/kern/emu/misc.c:107 grub-core/kern/emu/misc.c:117
 #: grub-core/kern/emu/misc.c:146 grub-core/kern/emu/mm.c:34
 #: grub-core/kern/emu/mm.c:44 grub-core/kern/emu/mm.c:73
@@ -979,7 +979,7 @@ msgstr "Ungültiges Tempo in %s"
 #: grub-core/fs/btrfs.c:1746 grub-core/fs/btrfs.c:1775
 #: grub-core/fs/btrfs.c:1819 grub-core/fs/btrfs.c:1902
 #: grub-core/fs/btrfs.c:1926 grub-core/fs/fshelp.c:257 grub-core/fs/jfs.c:707
-#: grub-core/fs/minix.c:426 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2090
+#: grub-core/fs/minix.c:428 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2090
 #: grub-core/fs/zfs/zfs.c:2102 grub-core/fs/zfs/zfs.c:2308
 #: grub-core/net/http.c:120
 #, c-format
@@ -2524,9 +2524,10 @@ msgstr "Ein virtuelles Gerät aus einer Datei erstellen."
 #. TRANSLATORS: It's a cryptographic key slot: one element of an array
 #. where each element is either empty or holds a key.
 #.
-#: grub-core/disk/luks2.c:739
-msgid "Slot \"%"
-msgstr "Slot \"%"
+#: grub-core/disk/luks2.c:741
+#, c-format
+msgid "Slot \"%s\" opened\n"
+msgstr "Slot »%s« geöffnet\n"
 
 #: grub-core/efiemu/i386/loadcore32.c:111 grub-core/kern/arm/dl.c:256
 #: grub-core/kern/i386/dl.c:75 grub-core/kern/mips/dl.c:258
@@ -2541,11 +2542,12 @@ msgstr "Slot \"%"
 msgid "relocation 0x%x is not implemented yet"
 msgstr "Neuzuweisung 0x%x ist noch nicht implementiert"
 
-#: grub-core/efiemu/i386/loadcore64.c:125 grub-core/kern/arm64/dl.c:187
-#: grub-core/kern/ia64/dl.c:140 grub-core/kern/riscv/dl.c:334
-#: grub-core/kern/sparc64/dl.c:180 grub-core/kern/x86_64/dl.c:110
-msgid "relocation 0x%"
-msgstr ""
+#: grub-core/efiemu/i386/loadcore64.c:130 grub-core/kern/arm64/dl.c:192
+#: grub-core/kern/ia64/dl.c:145 grub-core/kern/riscv/dl.c:339
+#: grub-core/kern/sparc64/dl.c:185 grub-core/kern/x86_64/dl.c:115
+#, c-format
+msgid "relocation 0x%s is not implemented yet"
+msgstr "Neuzuweisung 0x%s ist noch nicht implementiert"
 
 #: grub-core/efiemu/loadcore.c:200 grub-core/efiemu/loadcore.c:237
 #: grub-core/loader/i386/bsdXX.c:317 util/grub-mkimagexx.c:2358
@@ -2595,18 +2597,18 @@ msgstr "Die geladenen Schriften auflisten."
 
 #: grub-core/fs/archelp.c:216 grub-core/fs/archelp.c:278
 #: grub-core/fs/btrfs.c:1835 grub-core/fs/fshelp.c:227 grub-core/fs/jfs.c:747
-#: grub-core/fs/minix.c:369 grub-core/fs/ufs.c:454
+#: grub-core/fs/minix.c:371 grub-core/fs/ufs.c:454
 msgid "too deep nesting of symlinks"
 msgstr "Zu tief verschachtelte symbolische Verknüpfungen"
 
-#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:270
+#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:272
 #: grub-core/kern/file.c:156
 msgid "attempt to read past the end of file"
 msgstr "Versuch, hinter dem Ende der Datei zu lesen"
 
 #: grub-core/fs/btrfs.c:1718 grub-core/fs/btrfs.c:1977
 #: grub-core/fs/fshelp.c:189 grub-core/fs/fshelp.c:309 grub-core/fs/jfs.c:442
-#: grub-core/fs/minix.c:414 grub-core/fs/minix.c:562
+#: grub-core/fs/minix.c:416 grub-core/fs/minix.c:578
 #: grub-core/fs/reiserfs.c:732 grub-core/fs/ufs.c:531 grub-core/fs/ufs.c:671
 #: grub-core/fs/zfs/zfs.c:2842 grub-core/fs/zfs/zfs.c:4275
 msgid "not a directory"
@@ -2629,11 +2631,12 @@ msgstr "Ihre Datei core.img ist ungewöhnlich groß. Sie würde nicht in den Ein
 #: grub-core/loader/linux.c:139 grub-core/loader/linux.c:248
 #: grub-core/script/lexer.c:179 grub-core/video/bitmap.c:145
 #: grub-core/video/readers/png.c:307 grub-core/video/readers/png.c:312
-#: include/grub/buffer.h:79 include/grub/misc.h:287 include/grub/misc.h:296
+#: include/grub/buffer.h:79 include/grub/buffer.h:117 include/grub/misc.h:287
+#: include/grub/misc.h:296
 msgid "overflow is detected"
 msgstr "Überlauf wurde erkannt"
 
-#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:630 grub-core/fs/ufs.c:661
+#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:646 grub-core/fs/ufs.c:661
 #: grub-core/fs/ufs.c:757 grub-core/kern/fs.c:170 grub-core/kern/fs.c:182
 #, c-format
 msgid "invalid file name `%s'"
@@ -3033,9 +3036,10 @@ msgstr "Versuch, außerhalb der Partition zu lesen oder zu schreiben"
 msgid "invalid arch-independent ELF magic"
 msgstr "Ungültiges ELF-Magic (architekturunabhängig)"
 
-#: grub-core/kern/efi/mm.c:130
-msgid "invalid memory address (0x%"
-msgstr "ungültige Speicheradresse (0x%"
+#: grub-core/kern/efi/mm.c:136
+#, c-format
+msgid "invalid memory address (0x%s > 0x%s)"
+msgstr "ungültige Speicheradresse (0x%s > 0x%s)"
 
 #: grub-core/kern/efi/sb.c:148
 msgid "shim_lock protocol not found"
@@ -4873,11 +4877,11 @@ msgid "terminal %s isn't found or it's not handled by terminfo"
 msgstr "Terminal %s wurde nicht gefunden oder wird von terminfo nicht berücksichtigt"
 
 #: grub-core/term/terminfo.c:788
-msgid "[[-a|-u|-v] [-g WxH] TERM [TYPE]]"
-msgstr "[[-a|-u|-v] [-g BxH] TERM [TYP]]"
+msgid "[[-a|-u|-v] [-g WxH] [TERM] [TYPE]]"
+msgstr "[[-a|-u|-v] [-g BxH] [TERM] [TYP]]"
 
 #: grub-core/term/terminfo.c:789
-msgid "Set terminfo type of TERM  to TYPE.\n"
+msgid "Set terminfo type of TERM to TYPE.\n"
 msgstr "terminfo-Typ von TERM auf TYP setzen.\n"
 
 #. TRANSLATORS: this is the BLOCK-argument, not
@@ -4906,10 +4910,6 @@ msgstr "              Gesamtspeicher: %d KiB\n"
 #: grub-core/video/video.c:596 grub-core/video/video.c:762
 msgid "no suitable video mode found"
 msgstr "Kein passender Videomodus gefunden"
-
-#: include/grub/buffer.h:117
-msgid "overflow is detected."
-msgstr "Überlauf wurde erkannt."
 
 #: include/grub/buffer.h:123
 msgid "peek out of range"
@@ -6673,7 +6673,7 @@ msgstr "Zur Erkennung anderer bootfähiger Partitionen wird os-prober nicht ausg
 
 #: util/grub.d/30_os-prober.in:39
 #, c-format
-msgid "os-prober will be executed to detect other bootable partitions.\\nIt's output will be used to detect bootable binaries on them and create new boot entries."
+msgid "os-prober will be executed to detect other bootable partitions.\\nIts output will be used to detect bootable binaries on them and create new boot entries."
 msgstr "Zur Erkennung anderer bootfähiger Partitionen wird os-prober ausgeführt.\\nDessen Ausgabe wird zur Erkennung bootfähiger Programmdateien und Erzeugen neuer Boot-Einträge verwendet."
 
 #: util/grub.d/30_os-prober.in:147
@@ -6691,135 +6691,3 @@ msgstr "%s wird von grub-mkconfig noch nicht unterstützt.\\n"
 #, c-format
 msgid "Adding boot menu entry for UEFI Firmware Settings ...\\n"
 msgstr "Bootmenü-Eintrag für UEFI-Firmware-Einstellungen wird hinzugefügt …\\n"
-
-#~ msgid "module cannot be loaded in UEFI secure boot mode: %s"
-#~ msgstr "Modul kann im sicheren UEFI-Bootmodus nicht geladen werden: %s"
-
-#~ msgid "cannot boot due to dangerous module in memory: %s"
-#~ msgstr "Wegen eines gefährlichen Moduls im Speicher kann nicht gebootet werden: %s"
-
-#~ msgid "ARGP_HELP_FMT: %s value is less than or equal to %s"
-#~ msgstr "ARGP_HELP_FMT: Wert %s ist kleiner oder gleich %s"
-
-#~ msgid "%.*s: ARGP_HELP_FMT parameter requires a value"
-#~ msgstr "%.*s: Parameter für ARGP_HELP_FMT benötigt einen Wert"
-
-#~ msgid "%.*s: Unknown ARGP_HELP_FMT parameter"
-#~ msgstr "%.*s: Unbekannter Parameter für ARGP_HELP_FMT"
-
-#~ msgid "Garbage in ARGP_HELP_FMT: %s"
-#~ msgstr "Unsinn in ARGP_HELP_FMT: %s"
-
-#~ msgid "Mandatory or optional arguments to long options are also mandatory or optional for any corresponding short options."
-#~ msgstr "Erforderliche oder optionale Argumente für lange Optionen sind ebenso erforderlich bzw. optional für die entsprechenden Kurzoptionen."
-
-#~ msgid "  or: "
-#~ msgstr "  oder: "
-
-#~ msgid " [OPTION...]"
-#~ msgstr " [OPTIONEN …]"
-
-#~ msgid "Try '%s --help' or '%s --usage' for more information.\n"
-#~ msgstr "Rufen Sie »%s --help« oder »%s --usage« auf, um weitere Informationen zu erhalten.\n"
-
-#~ msgid "Report bugs to %s.\n"
-#~ msgstr "Berichten Sie Fehler an %s.\n"
-
-#~ msgid "Unknown system error"
-#~ msgstr "Unbekannter Systemfehler"
-
-#~ msgid "give this help list"
-#~ msgstr "Diese Hilfe anzeigen"
-
-#~ msgid "give a short usage message"
-#~ msgstr "Eine kurze Hilfemeldung ausgeben"
-
-#~ msgid "set the program name"
-#~ msgstr "Programmname festlegen"
-
-#~ msgid "hang for SECS seconds (default 3600)"
-#~ msgstr "für SEK Sekunden hängenbleiben (Voreinst.: 3600)"
-
-#~ msgid "print program version"
-#~ msgstr "Programmversion ausgeben"
-
-#~ msgid "(PROGRAM ERROR) No version known!?"
-#~ msgstr "(PROGRAMMFEHLER) Keine Version bekannt!?"
-
-#~ msgid "%s: Too many arguments\n"
-#~ msgstr "%s: Zu viele Argumente\n"
-
-#~ msgid "(PROGRAM ERROR) Option should have been recognized!?"
-#~ msgstr "(PROGRAMMFEHLER) Option hätte erkannt werden müssen!?"
-
-#~ msgid "%s: option '%s%s' is ambiguous\n"
-#~ msgstr "%s: Option »%s%s« ist nicht eindeutig\n"
-
-#~ msgid "%s: option '%s%s' is ambiguous; possibilities:"
-#~ msgstr "%s: Option »%s%s« ist mehrdeutig; Möglichkeiten:"
-
-#~ msgid "%s: unrecognized option '%s%s'\n"
-#~ msgstr "%s: Unbekannte Option »%s%s«\n"
-
-#~ msgid "%s: option '%s%s' doesn't allow an argument\n"
-#~ msgstr "%s: Option »%s%s« erlaubt kein Argument\n"
-
-#~ msgid "%s: option '%s%s' requires an argument\n"
-#~ msgstr "%s: Option »%s%s« erwartet ein Argument\n"
-
-#~ msgid "%s: invalid option -- '%c'\n"
-#~ msgstr "%s: Ungültige Option -- »%c«\n"
-
-#~ msgid "failed to return to initial working directory"
-#~ msgstr "Rückkehr zum initialen Arbeitsverzeichnis ist fehlgeschlagen"
-
-#~ msgid "Invalid regular expression"
-#~ msgstr "Ungültiger regulärer Ausdruck"
-
-#~ msgid "Invalid collation character"
-#~ msgstr "Ungültiges Sortierzeichen"
-
-#~ msgid "Invalid character class name"
-#~ msgstr "Ungültiger Zeichenklassenname"
-
-#~ msgid "Trailing backslash"
-#~ msgstr "Angehängter Backslash"
-
-#~ msgid "Invalid back reference"
-#~ msgstr "Ungültige Rückreferenz"
-
-#~ msgid "Unmatched [, [^, [:, [., or [="
-#~ msgstr "Kein Gegenstück für [, [^, [:, [. oder [="
-
-#~ msgid "Unmatched ( or \\("
-#~ msgstr "Kein Gegenstück für ( oder \\("
-
-#~ msgid "Unmatched \\{"
-#~ msgstr "Kein Gegenstück für \\{"
-
-#~ msgid "Invalid content of \\{\\}"
-#~ msgstr "Ungültiger Inhalt von \\{\\}"
-
-#~ msgid "Invalid range end"
-#~ msgstr "Ungültiges Bereichsende"
-
-#~ msgid "Memory exhausted"
-#~ msgstr "Speicher ausgeschöpft"
-
-#~ msgid "Invalid preceding regular expression"
-#~ msgstr "Ungültiger vorhergehender regulärer Ausdruck"
-
-#~ msgid "Premature end of regular expression"
-#~ msgstr "Vorzeitiges Ende des regulären Ausdrucks"
-
-#~ msgid "Regular expression too big"
-#~ msgstr "Regulärer Ausdruck ist zu groß"
-
-#~ msgid "Unmatched ) or \\)"
-#~ msgstr "Nicht übereinstimmende ) oder \\)"
-
-#~ msgid "unknown regexp error"
-#~ msgstr "Unbekannter regexp-Fehler"
-
-#~ msgid "No previous regular expression"
-#~ msgstr "Kein vorhergehender regulärer Ausdruck"

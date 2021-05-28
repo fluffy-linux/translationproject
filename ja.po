@@ -5,10 +5,10 @@
 # Hiroshi Takekawa <sian@big.or.jp>, <sian.ht@gmail.com>, 2021.
 msgid ""
 msgstr ""
-"Project-Id-Version: grub 2.06-pre1\n"
+"Project-Id-Version: grub 2.06-pre2\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
-"POT-Creation-Date: 2021-03-12 18:43+0100\n"
-"PO-Revision-Date: 2021-04-04 14:29+0900\n"
+"POT-Creation-Date: 2021-05-10 16:14+0200\n"
+"PO-Revision-Date: 2021-05-16 23:17+0900\n"
 "Last-Translator: Hiroshi Takekawa <sian@big.or.jp>\n"
 "Language-Team: Japanese <translation-team-ja@lists.sourceforge.net>\n"
 "Language: ja\n"
@@ -146,8 +146,8 @@ msgstr "引数で指定されたテーブルとホスト ACPI テーブルをロ
 msgid "error: %s.\n"
 msgstr "エラー: %s。\n"
 
-#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:140
-#: grub-core/kern/efi/mm.c:153 grub-core/kern/emu/misc.c:95
+#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:144
+#: grub-core/kern/efi/mm.c:157 grub-core/kern/emu/misc.c:95
 #: grub-core/kern/emu/misc.c:107 grub-core/kern/emu/misc.c:117
 #: grub-core/kern/emu/misc.c:146 grub-core/kern/emu/mm.c:34
 #: grub-core/kern/emu/mm.c:44 grub-core/kern/emu/mm.c:73
@@ -973,7 +973,7 @@ msgstr "%s に不正なテンポ"
 #: grub-core/fs/btrfs.c:1746 grub-core/fs/btrfs.c:1775
 #: grub-core/fs/btrfs.c:1819 grub-core/fs/btrfs.c:1902
 #: grub-core/fs/btrfs.c:1926 grub-core/fs/fshelp.c:257 grub-core/fs/jfs.c:707
-#: grub-core/fs/minix.c:426 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2090
+#: grub-core/fs/minix.c:428 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2090
 #: grub-core/fs/zfs/zfs.c:2102 grub-core/fs/zfs/zfs.c:2308
 #: grub-core/net/http.c:120
 #, c-format
@@ -2515,8 +2515,9 @@ msgstr "バーチャルドライブをファイルから作る"
 #. TRANSLATORS: It's a cryptographic key slot: one element of an array
 #. where each element is either empty or holds a key.
 #.
-#: grub-core/disk/luks2.c:739
-msgid "Slot \"%"
+#: grub-core/disk/luks2.c:741
+#, c-format
+msgid "Slot \"%s\" opened\n"
 msgstr ""
 
 #: grub-core/efiemu/i386/loadcore32.c:111 grub-core/kern/arm/dl.c:256
@@ -2532,10 +2533,11 @@ msgstr ""
 msgid "relocation 0x%x is not implemented yet"
 msgstr ""
 
-#: grub-core/efiemu/i386/loadcore64.c:125 grub-core/kern/arm64/dl.c:187
-#: grub-core/kern/ia64/dl.c:140 grub-core/kern/riscv/dl.c:334
-#: grub-core/kern/sparc64/dl.c:180 grub-core/kern/x86_64/dl.c:110
-msgid "relocation 0x%"
+#: grub-core/efiemu/i386/loadcore64.c:130 grub-core/kern/arm64/dl.c:192
+#: grub-core/kern/ia64/dl.c:145 grub-core/kern/riscv/dl.c:339
+#: grub-core/kern/sparc64/dl.c:185 grub-core/kern/x86_64/dl.c:115
+#, c-format
+msgid "relocation 0x%s is not implemented yet"
 msgstr ""
 
 #: grub-core/efiemu/loadcore.c:200 grub-core/efiemu/loadcore.c:237
@@ -2586,18 +2588,18 @@ msgstr ""
 
 #: grub-core/fs/archelp.c:216 grub-core/fs/archelp.c:278
 #: grub-core/fs/btrfs.c:1835 grub-core/fs/fshelp.c:227 grub-core/fs/jfs.c:747
-#: grub-core/fs/minix.c:369 grub-core/fs/ufs.c:454
+#: grub-core/fs/minix.c:371 grub-core/fs/ufs.c:454
 msgid "too deep nesting of symlinks"
 msgstr ""
 
-#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:270
+#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:272
 #: grub-core/kern/file.c:156
 msgid "attempt to read past the end of file"
 msgstr ""
 
 #: grub-core/fs/btrfs.c:1718 grub-core/fs/btrfs.c:1977
 #: grub-core/fs/fshelp.c:189 grub-core/fs/fshelp.c:309 grub-core/fs/jfs.c:442
-#: grub-core/fs/minix.c:414 grub-core/fs/minix.c:562
+#: grub-core/fs/minix.c:416 grub-core/fs/minix.c:578
 #: grub-core/fs/reiserfs.c:732 grub-core/fs/ufs.c:531 grub-core/fs/ufs.c:671
 #: grub-core/fs/zfs/zfs.c:2842 grub-core/fs/zfs/zfs.c:4275
 msgid "not a directory"
@@ -2620,11 +2622,12 @@ msgstr ""
 #: grub-core/loader/linux.c:139 grub-core/loader/linux.c:248
 #: grub-core/script/lexer.c:179 grub-core/video/bitmap.c:145
 #: grub-core/video/readers/png.c:307 grub-core/video/readers/png.c:312
-#: include/grub/buffer.h:79 include/grub/misc.h:287 include/grub/misc.h:296
+#: include/grub/buffer.h:79 include/grub/buffer.h:117 include/grub/misc.h:287
+#: include/grub/misc.h:296
 msgid "overflow is detected"
 msgstr "オーバーフローが検出されました"
 
-#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:630 grub-core/fs/ufs.c:661
+#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:646 grub-core/fs/ufs.c:661
 #: grub-core/fs/ufs.c:757 grub-core/kern/fs.c:170 grub-core/kern/fs.c:182
 #, c-format
 msgid "invalid file name `%s'"
@@ -3024,8 +3027,9 @@ msgstr ""
 msgid "invalid arch-independent ELF magic"
 msgstr ""
 
-#: grub-core/kern/efi/mm.c:130
-msgid "invalid memory address (0x%"
+#: grub-core/kern/efi/mm.c:136
+#, c-format
+msgid "invalid memory address (0x%s > 0x%s)"
 msgstr ""
 
 #: grub-core/kern/efi/sb.c:148
@@ -3761,9 +3765,9 @@ msgid "no network card found"
 msgstr ""
 
 #: grub-core/net/bootp.c:895 grub-core/net/net.c:394
-#, fuzzy, c-format
+#, c-format
 msgid "couldn't autoconfigure %s"
-msgstr "%s/linux シンボリックリンクを作成できませんでした!"
+msgstr "%s を自動構成できませんでした"
 
 #: grub-core/net/bootp.c:909 grub-core/net/bootp.c:912
 msgid "[CARD]"
@@ -3786,9 +3790,8 @@ msgid "retrieve DHCP option and save it into VAR. If VAR is - then print the val
 msgstr ""
 
 #: grub-core/net/dns.c:466
-#, fuzzy
 msgid "no DNS servers configured"
-msgstr "<b>DHCPサーバがインストールされていません</b>"
+msgstr "DNS サーバが一つも設定されていません"
 
 #: grub-core/net/dns.c:529
 msgid "domain name component is too long"
@@ -3831,19 +3834,16 @@ msgid "DNSSERVER"
 msgstr ""
 
 #: grub-core/net/dns.c:770
-#, fuzzy
 msgid "Add a DNS server"
-msgstr "CDDBサーバ名"
+msgstr "DNS サーバを追加"
 
 #: grub-core/net/dns.c:773
-#, fuzzy
 msgid "Remove a DNS server"
-msgstr "CDDBサーバ名"
+msgstr "DNS サーバを削除"
 
 #: grub-core/net/dns.c:775
-#, fuzzy
 msgid "List DNS servers"
-msgstr "<b>DHCPサーバがインストールされていません</b>"
+msgstr "DNS サーバの一覧"
 
 #: grub-core/net/drivers/efi/efinet.c:49 grub-core/net/drivers/efi/efinet.c:65
 #: grub-core/net/drivers/efi/efinet.c:77 grub-core/net/drivers/emu/emunet.c:62
@@ -3867,21 +3867,20 @@ msgid "free-mem failed"
 msgstr ""
 
 #: grub-core/net/http.c:105
-#, fuzzy
 msgid "unsupported HTTP response"
-msgstr "HTTP サーバへ接続中..."
+msgstr "サポートしていない HTTP レスポンス"
 
 #. TRANSLATORS: GRUB HTTP code is pretty young. So even perfectly
 #. valid answers like 403 will trigger this very generic message.
 #: grub-core/net/http.c:126
-#, fuzzy, c-format
+#, c-format
 msgid "unsupported HTTP error %d: %s"
-msgstr "libnotify の初期化に失敗しました"
+msgstr "サポートしていない HTTP エラー %d: %s"
 
 #: grub-core/net/http.c:429 grub-core/net/tftp.c:396
-#, fuzzy, c-format
+#, c-format
 msgid "time out opening `%s'"
-msgstr "`%s' を開けません"
+msgstr "`%s' をオープンしようとしてタイムアウト"
 
 #: grub-core/net/net.c:184
 msgid "timeout: could not resolve hardware address"
@@ -3909,9 +3908,8 @@ msgid "route loop detected"
 msgstr ""
 
 #: grub-core/net/net.c:705
-#, fuzzy
 msgid "address not found"
-msgstr "%s はディレクトリではありません!"
+msgstr "アドレスが見つかみません"
 
 #: grub-core/net/net.c:709
 msgid "you can't delete this address"
@@ -3923,19 +3921,17 @@ msgid "Unsupported hw address type %d\n"
 msgstr ""
 
 #: grub-core/net/net.c:818
-#, fuzzy, c-format
+#, c-format
 msgid "Unsupported address type %d\n"
-msgstr "IM $IM_CONFIG_XINPUTRC_TYPE $IM_CONFIG_XINPUTRC を削除。"
+msgstr "アドレスタイプ %d はサポートしていません\n"
 
 #: grub-core/net/net.c:1022 grub-core/net/net.c:1136
-#, fuzzy
 msgid "three arguments expected"
-msgstr "%s: 引数が多すぎます\n"
+msgstr "引数は3つです"
 
 #: grub-core/net/net.c:1028
-#, fuzzy
 msgid "card not found"
-msgstr "%s はディレクトリではありません!"
+msgstr "ネットワークカードが見つかりません"
 
 #. TRANSLATORS: it refers to the network address.
 #: grub-core/net/net.c:1172
@@ -3943,14 +3939,13 @@ msgid "temporary"
 msgstr ""
 
 #: grub-core/net/net.c:1195
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown address type %d\n"
-msgstr "IM $IM_CONFIG_XINPUTRC_TYPE $IM_CONFIG_XINPUTRC を削除。"
+msgstr "不明なアドレスタイプです %d\n"
 
 #: grub-core/net/net.c:1303
-#, fuzzy
 msgid "no server is specified"
-msgstr "存在しない設定ファイルが指定された。"
+msgstr "サーバが指定されていません"
 
 #: grub-core/net/net.c:1642
 #, c-format
@@ -3964,9 +3959,8 @@ msgid "SHORTNAME CARD ADDRESS [HWADDRESS]"
 msgstr ""
 
 #: grub-core/net/net.c:1900
-#, fuzzy
 msgid "Add a network address."
-msgstr "<b>機器の追加に失敗しました</b>"
+msgstr "ネットワークアドレスを追加。"
 
 #: grub-core/net/net.c:1903
 msgid "[CARD [HWADDRESS]]"
@@ -3977,14 +3971,12 @@ msgid "Perform an IPV6 autoconfiguration"
 msgstr ""
 
 #: grub-core/net/net.c:1907 grub-core/net/net.c:1914
-#, fuzzy
 msgid "SHORTNAME"
-msgstr "VARNAME"
+msgstr "SHORTNAME"
 
 #: grub-core/net/net.c:1908
-#, fuzzy
 msgid "Delete a network address."
-msgstr "シリアルポートのアドレスを設定します"
+msgstr "ネットワークアドレスを削除。"
 
 #. TRANSLATORS: "gw" is a keyword.
 #: grub-core/net/net.c:1911
@@ -3992,9 +3984,8 @@ msgid "SHORTNAME NET [INTERFACE| gw GATEWAY]"
 msgstr ""
 
 #: grub-core/net/net.c:1912
-#, fuzzy
 msgid "Add a network route."
-msgstr "<b>機器の追加に失敗しました</b>"
+msgstr "ネットワークルートを追加。"
 
 #: grub-core/net/net.c:1915
 msgid "Delete a network route."
@@ -4013,14 +4004,12 @@ msgid "list network addresses"
 msgstr ""
 
 #: grub-core/net/tcp.c:681
-#, fuzzy
 msgid "connection refused"
-msgstr "接続を拒否されました:"
+msgstr "接続を拒否されました"
 
 #: grub-core/net/tcp.c:684
-#, fuzzy
 msgid "connection timeout"
-msgstr "接続を拒否されました:"
+msgstr "接続がタイムアウトしました"
 
 #: grub-core/normal/auth.c:220
 msgid "Enter username: "
@@ -4085,9 +4074,8 @@ msgid "Export variables."
 msgstr ""
 
 #: grub-core/normal/dyncmd.c:187
-#, fuzzy
 msgid "module isn't loaded"
-msgstr "ロードされませんでした"
+msgstr "モジュールがロードされていません"
 
 #: grub-core/normal/main.c:212
 #, fuzzy, c-format
@@ -4902,11 +4890,11 @@ msgstr ""
 
 #: grub-core/term/terminfo.c:788
 #, fuzzy
-msgid "[[-a|-u|-v] [-g WxH] TERM [TYPE]]"
+msgid "[[-a|-u|-v] [-g WxH] [TERM] [TYPE]]"
 msgstr "IM $IM_CONFIG_XINPUTRC_TYPE $IM_CONFIG_XINPUTRC を削除。"
 
 #: grub-core/term/terminfo.c:789
-msgid "Set terminfo type of TERM  to TYPE.\n"
+msgid "Set terminfo type of TERM to TYPE.\n"
 msgstr ""
 
 #. TRANSLATORS: this is the BLOCK-argument, not
@@ -4935,11 +4923,6 @@ msgstr ""
 #: grub-core/video/video.c:596 grub-core/video/video.c:762
 msgid "no suitable video mode found"
 msgstr ""
-
-#: include/grub/buffer.h:117
-#, fuzzy
-msgid "overflow is detected."
-msgstr "%s はディレクトリではありません!"
 
 #: include/grub/buffer.h:123
 #, fuzzy
@@ -6750,7 +6733,7 @@ msgstr ""
 
 #: util/grub.d/30_os-prober.in:39
 #, c-format
-msgid "os-prober will be executed to detect other bootable partitions.\\nIt's output will be used to detect bootable binaries on them and create new boot entries."
+msgid "os-prober will be executed to detect other bootable partitions.\\nIts output will be used to detect bootable binaries on them and create new boot entries."
 msgstr ""
 
 #: util/grub.d/30_os-prober.in:147
@@ -6768,3 +6751,7 @@ msgstr ""
 #, c-format
 msgid "Adding boot menu entry for UEFI Firmware Settings ...\\n"
 msgstr ""
+
+#, fuzzy
+#~ msgid "overflow is detected."
+#~ msgstr "%s はディレクトリではありません!"

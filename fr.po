@@ -11,10 +11,10 @@
 # message.
 msgid ""
 msgstr ""
-"Project-Id-Version: grub 2.06-pre1\n"
+"Project-Id-Version: grub 2.06-pre2\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
-"POT-Creation-Date: 2021-03-12 18:43+0100\n"
-"PO-Revision-Date: 2021-03-13 15:51+0100\n"
+"POT-Creation-Date: 2021-05-10 16:14+0200\n"
+"PO-Revision-Date: 2021-05-12 09:45+0200\n"
 "Last-Translator: Frédéric Marchal <fmarchal@perso.be>\n"
 "Language-Team: French <traduc@traduc.org>\n"
 "Language: fr\n"
@@ -152,8 +152,8 @@ msgstr "Charger les tables ACPI de l'hôte et les tables indiquées par les argu
 msgid "error: %s.\n"
 msgstr "erreur : %s.\n"
 
-#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:140
-#: grub-core/kern/efi/mm.c:153 grub-core/kern/emu/misc.c:95
+#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:144
+#: grub-core/kern/efi/mm.c:157 grub-core/kern/emu/misc.c:95
 #: grub-core/kern/emu/misc.c:107 grub-core/kern/emu/misc.c:117
 #: grub-core/kern/emu/misc.c:146 grub-core/kern/emu/mm.c:34
 #: grub-core/kern/emu/mm.c:44 grub-core/kern/emu/mm.c:73
@@ -983,7 +983,7 @@ msgstr "Temporisation incorrecte dans %s"
 #: grub-core/fs/btrfs.c:1746 grub-core/fs/btrfs.c:1775
 #: grub-core/fs/btrfs.c:1819 grub-core/fs/btrfs.c:1902
 #: grub-core/fs/btrfs.c:1926 grub-core/fs/fshelp.c:257 grub-core/fs/jfs.c:707
-#: grub-core/fs/minix.c:426 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2090
+#: grub-core/fs/minix.c:428 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2090
 #: grub-core/fs/zfs/zfs.c:2102 grub-core/fs/zfs/zfs.c:2308
 #: grub-core/net/http.c:120
 #, c-format
@@ -2528,9 +2528,10 @@ msgstr "Faire un disque virtuel à partir d'un fichier."
 #. TRANSLATORS: It's a cryptographic key slot: one element of an array
 #. where each element is either empty or holds a key.
 #.
-#: grub-core/disk/luks2.c:739
-msgid "Slot \"%"
-msgstr "Emplacement \"%"
+#: grub-core/disk/luks2.c:741
+#, c-format
+msgid "Slot \"%s\" opened\n"
+msgstr "Emplacement de clé « %s » ouvert\n"
 
 #: grub-core/efiemu/i386/loadcore32.c:111 grub-core/kern/arm/dl.c:256
 #: grub-core/kern/i386/dl.c:75 grub-core/kern/mips/dl.c:258
@@ -2545,11 +2546,12 @@ msgstr "Emplacement \"%"
 msgid "relocation 0x%x is not implemented yet"
 msgstr "la délocalisation 0x%x n'est pas encore implémentée"
 
-#: grub-core/efiemu/i386/loadcore64.c:125 grub-core/kern/arm64/dl.c:187
-#: grub-core/kern/ia64/dl.c:140 grub-core/kern/riscv/dl.c:334
-#: grub-core/kern/sparc64/dl.c:180 grub-core/kern/x86_64/dl.c:110
-msgid "relocation 0x%"
-msgstr "délocalisation 0x%"
+#: grub-core/efiemu/i386/loadcore64.c:130 grub-core/kern/arm64/dl.c:192
+#: grub-core/kern/ia64/dl.c:145 grub-core/kern/riscv/dl.c:339
+#: grub-core/kern/sparc64/dl.c:185 grub-core/kern/x86_64/dl.c:115
+#, c-format
+msgid "relocation 0x%s is not implemented yet"
+msgstr "la délocalisation 0x%s n'est pas encore implémentée"
 
 #: grub-core/efiemu/loadcore.c:200 grub-core/efiemu/loadcore.c:237
 #: grub-core/loader/i386/bsdXX.c:317 util/grub-mkimagexx.c:2358
@@ -2599,18 +2601,18 @@ msgstr "Afficher les polices chargées."
 
 #: grub-core/fs/archelp.c:216 grub-core/fs/archelp.c:278
 #: grub-core/fs/btrfs.c:1835 grub-core/fs/fshelp.c:227 grub-core/fs/jfs.c:747
-#: grub-core/fs/minix.c:369 grub-core/fs/ufs.c:454
+#: grub-core/fs/minix.c:371 grub-core/fs/ufs.c:454
 msgid "too deep nesting of symlinks"
 msgstr "trop de niveaux de liens symboliques"
 
-#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:270
+#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:272
 #: grub-core/kern/file.c:156
 msgid "attempt to read past the end of file"
 msgstr "tentative de lecture après la fin du fichier"
 
 #: grub-core/fs/btrfs.c:1718 grub-core/fs/btrfs.c:1977
 #: grub-core/fs/fshelp.c:189 grub-core/fs/fshelp.c:309 grub-core/fs/jfs.c:442
-#: grub-core/fs/minix.c:414 grub-core/fs/minix.c:562
+#: grub-core/fs/minix.c:416 grub-core/fs/minix.c:578
 #: grub-core/fs/reiserfs.c:732 grub-core/fs/ufs.c:531 grub-core/fs/ufs.c:671
 #: grub-core/fs/zfs/zfs.c:2842 grub-core/fs/zfs/zfs.c:4275
 msgid "not a directory"
@@ -2633,11 +2635,12 @@ msgstr "core.img est exceptionnellement grand. Il ne tiendra pas dans la zone d'
 #: grub-core/loader/linux.c:139 grub-core/loader/linux.c:248
 #: grub-core/script/lexer.c:179 grub-core/video/bitmap.c:145
 #: grub-core/video/readers/png.c:307 grub-core/video/readers/png.c:312
-#: include/grub/buffer.h:79 include/grub/misc.h:287 include/grub/misc.h:296
+#: include/grub/buffer.h:79 include/grub/buffer.h:117 include/grub/misc.h:287
+#: include/grub/misc.h:296
 msgid "overflow is detected"
 msgstr "un dépassement est détectée"
 
-#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:630 grub-core/fs/ufs.c:661
+#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:646 grub-core/fs/ufs.c:661
 #: grub-core/fs/ufs.c:757 grub-core/kern/fs.c:170 grub-core/kern/fs.c:182
 #, c-format
 msgid "invalid file name `%s'"
@@ -3037,9 +3040,10 @@ msgstr "tentative de lecture ou d'écriture en dehors de la partition"
 msgid "invalid arch-independent ELF magic"
 msgstr "numéro magique ELF indépendant de l'architecture incorrect"
 
-#: grub-core/kern/efi/mm.c:130
-msgid "invalid memory address (0x%"
-msgstr "adresse mémoire invalide (0x%"
+#: grub-core/kern/efi/mm.c:136
+#, c-format
+msgid "invalid memory address (0x%s > 0x%s)"
+msgstr "adresse mémoire invalide (0x%s > 0x%s)"
 
 #: grub-core/kern/efi/sb.c:148
 msgid "shim_lock protocol not found"
@@ -4879,11 +4883,11 @@ msgid "terminal %s isn't found or it's not handled by terminfo"
 msgstr "Le terminal %s est indisponible ou n'est pas pris en charge par terminfo"
 
 #: grub-core/term/terminfo.c:788
-msgid "[[-a|-u|-v] [-g WxH] TERM [TYPE]]"
-msgstr "[[-a|-u|-v] [-g LARGxHAUT] TERMINAL [TYPE]]"
+msgid "[[-a|-u|-v] [-g WxH] [TERM] [TYPE]]"
+msgstr "[[-a|-u|-v] [-g LARGxHAUT] [TERMINAL] [TYPE]]"
 
 #: grub-core/term/terminfo.c:789
-msgid "Set terminfo type of TERM  to TYPE.\n"
+msgid "Set terminfo type of TERM to TYPE.\n"
 msgstr "Définir le type de terminfo du TERMINAL à TYPE.\n"
 
 #. TRANSLATORS: this is the BLOCK-argument, not
@@ -4912,10 +4916,6 @@ msgstr "              mémoire totale : %d Kio\n"
 #: grub-core/video/video.c:596 grub-core/video/video.c:762
 msgid "no suitable video mode found"
 msgstr "aucun mode vidéo approprié disponible"
-
-#: include/grub/buffer.h:117
-msgid "overflow is detected."
-msgstr "un dépassement est détecté."
 
 #: include/grub/buffer.h:123
 msgid "peek out of range"
@@ -6683,7 +6683,7 @@ msgstr "le sondeur de systèmes d'exploitation ne sera pas exécuté pour détec
 
 #: util/grub.d/30_os-prober.in:39
 #, c-format
-msgid "os-prober will be executed to detect other bootable partitions.\\nIt's output will be used to detect bootable binaries on them and create new boot entries."
+msgid "os-prober will be executed to detect other bootable partitions.\\nIts output will be used to detect bootable binaries on them and create new boot entries."
 msgstr "le sondeur de systèmes d'exploitation sera exécuté pour détecter d'autres partitions amorçables.\\nSa sortie sera utilisée pour détecter les binaires amorçables qu'elles contiennent et créer de nouvelles entrées d'amorçage."
 
 #: util/grub.d/30_os-prober.in:147
@@ -6701,6 +6701,15 @@ msgstr "%s n'est pas encore pris en charge par grub-mkconfig.\\n"
 #, c-format
 msgid "Adding boot menu entry for UEFI Firmware Settings ...\\n"
 msgstr "Ajout de l'entrée du menu d'amorçage pour les paramètres du firmware UEFI …\\n"
+
+#~ msgid "Slot \"%"
+#~ msgstr "Emplacement \"%"
+
+#~ msgid "relocation 0x%"
+#~ msgstr "délocalisation 0x%"
+
+#~ msgid "overflow is detected."
+#~ msgstr "un dépassement est détecté."
 
 #~ msgid "module cannot be loaded in UEFI secure boot mode: %s"
 #~ msgstr "le module ne peut pas être chargé dans le mode de démarrage sécurisé par UEFI : %s"
