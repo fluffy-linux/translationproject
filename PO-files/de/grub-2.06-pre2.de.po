@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: grub-2.06-pre2\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
 "POT-Creation-Date: 2021-05-10 16:14+0200\n"
-"PO-Revision-Date: 2021-05-10 19:50+0200\n"
-"Last-Translator: Mario Blättermann <mario.blaettermann@gmail.com>\n"
+"PO-Revision-Date: 2021-12-01 22:19+0100\n"
+"Last-Translator: Christian Kirbach <christian.kirbach@gmail.com>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 21.04.0\n"
+"X-Generator: Poedit 3.0\n"
 
 #: grub-core/bus/usb/serial/ftdi.c:145 grub-core/bus/usb/serial/pl2303.c:158
 #: grub-core/term/ieee1275/escc.c:169 grub-core/term/ns8250.c:202
@@ -83,7 +83,7 @@ msgstr "Ersteller-Revision von RSDP, XSDT und RSDT festlegen."
 #. TRANSLATORS: "hangs" here is a noun, not a verb.
 #: grub-core/commands/acpi.c:59
 msgid "Don't update EBDA. May fix failures or hangs on some BIOSes but makes it ineffective with OS not receiving RSDP from GRUB."
-msgstr "EBDA nicht aktualisieren. Könnte Fehler oder Hänger in manchen BIOS-Versionen beseitigen, ist aber nicht effektiv bei Betriebssystemen, die kein RSDP von GRUB empfangen. "
+msgstr "EBDA nicht aktualisieren. Könnte Fehler oder Hänger in manchen BIOS-Versionen beseitigen, ist aber nicht effektiv bei Betriebssystemen, die kein RSDP von GRUB empfangen."
 
 #: grub-core/commands/acpi.c:651 grub-core/commands/acpi.c:668
 #: grub-core/commands/i386/pc/play.c:105 grub-core/commands/keylayouts.c:230
@@ -1206,7 +1206,7 @@ msgstr "Befehl »%s« konnte nicht gefunden werden"
 #: grub-core/commands/legacycfg.c:832 grub-core/normal/auth.c:225
 #: util/grub-mkpasswd-pbkdf2.c:139
 msgid "Enter password: "
-msgstr "Passwort eingeben:"
+msgstr "Passwort eingeben: "
 
 #. TRANSLATORS: "legacy config" means
 #. "config as used by grub-legacy".
@@ -2207,7 +2207,7 @@ msgstr "USB-Unterstützung überprüfen."
 
 #: grub-core/commands/videoinfo.c:61
 msgid "Text-only "
-msgstr "Nur Text"
+msgstr "Nur Text "
 
 #. TRANSLATORS: "Direct color" is a mode when the color components
 #. are written dirrectly into memory.
@@ -2253,7 +2253,7 @@ msgstr "Schwarzweiß "
 
 #: grub-core/commands/videoinfo.c:97
 msgid "Unknown video mode "
-msgstr "Unbekannter Videomodus"
+msgstr "Unbekannter Videomodus "
 
 #: grub-core/commands/videoinfo.c:111
 msgid "  EDID checksum invalid"
@@ -2581,7 +2581,7 @@ msgstr "Symbol »%s« nicht gefunden"
 
 #: grub-core/font/font_cmd.c:52
 msgid "Loaded fonts:"
-msgstr "Geladene Schriften"
+msgstr "Geladene Schriften:"
 
 #: grub-core/font/font_cmd.c:74
 msgid "FILE..."
@@ -2677,7 +2677,7 @@ msgstr "Eingabe wird als Kennwort angenommen."
 #: grub-core/fs/zfs/zfscrypt.c:442 util/grub-fstest.c:553
 #: util/grub-mount.c:483
 msgid "Enter ZFS password: "
-msgstr "ZFS-Passwort eingeben:"
+msgstr "ZFS-Passwort eingeben: "
 
 #: grub-core/fs/zfs/zfscrypt.c:481
 msgid "[-h|-p|-r] [FILE]"
@@ -4022,7 +4022,7 @@ msgstr "Verbindungsabbruch wegen Zeitüberschreitung"
 
 #: grub-core/normal/auth.c:220
 msgid "Enter username: "
-msgstr "Benutzername eingeben:"
+msgstr "Benutzername eingeben: "
 
 #: grub-core/normal/auth.c:269
 msgid "[USERLIST]"
@@ -5546,7 +5546,7 @@ msgstr "Keine Hinweise für Ihr Betriebssystem verfügbar. Verringerte Leistung 
 #. a command would be executed but due to an option was skipped.
 #: util/grub-install.c:1710
 msgid "NOT RUNNING: "
-msgstr "NICHT GESTARTET:"
+msgstr "NICHT GESTARTET: "
 
 #: util/grub-install.c:1817
 msgid "the chosen partition is not a PReP partition"
@@ -5903,7 +5903,7 @@ msgstr "Passwort konnte nicht gelesen werden"
 
 #: util/grub-mkpasswd-pbkdf2.c:146
 msgid "Reenter password: "
-msgstr "Passwort erneut eingeben:"
+msgstr "Passwort erneut eingeben: "
 
 #: util/grub-mkpasswd-pbkdf2.c:160
 msgid "passwords don't match"
@@ -6410,6 +6410,11 @@ msgid ""
 "character (>) with no extra spaces. Depending on your shell some characters including > may need escaping. More information about this is available\n"
 "in the GRUB Manual in the section about the 'default' command. "
 msgstr ""
+"MENÜEINTRAG ist eine Zahl, ein Titel eines Menüeintrags oder der Bezeichner eines Menüeintrags. Bitte beachten Sie,\n"
+"dass Menüeinträge in Untermenüs oder Unteruntermenüs die Angabe der Untermenükomponenten\n"
+"und dann der Menüeintragkomponente erfordern. Titel sollten mit »>« ohne zusätzliche Leerzeichen getrennt werden.\n"
+"Abhängig von Ihrer Befehlszeile benötigen Zeichen wie »>« eine Maskierung. Weitere Informationen dazu finden Sie\n"
+"im GRUB-Handbuch im Abschnitt über den »default«-Befehl. "
 
 #: util/grub-reboot.in:62
 msgid "NOTE: In cases where GRUB cannot write to the environment block, such as when it is stored on an MDRAID or LVM device, the chosen boot menu entry will remain the default even after reboot. "
