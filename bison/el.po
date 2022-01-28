@@ -2,13 +2,13 @@
 # Copyright (C) 2008 Free Software Foundation, Inc.
 # This file is distributed under the same license as the bison package.
 #
-# Lefteris Dimitroulakis <ledimitro@gmail.com>, 2008, 2013, 2019, 2020, 2021.
+# Lefteris Dimitroulakis <ledimitro@gmail.com>, 2008, 2013, 2019, 2020, 2021, 2022.
 msgid ""
 msgstr ""
-"Project-Id-Version: bison-3.6.93\n"
+"Project-Id-Version: bison-3.7.90\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2020-07-20 07:39+0200\n"
-"PO-Revision-Date: 2021-01-12 00:43+0200\n"
+"POT-Creation-Date: 2021-08-13 08:22+0200\n"
+"PO-Revision-Date: 2022-01-06 20:24+0200\n"
 "Last-Translator: Lefteris Dimitroulakis <ledimitro@gmail.com>\n"
 "Language-Team: Greek <team@lists.gnome.gr>\n"
 "Language: el\n"
@@ -17,25 +17,34 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=( n !=1);\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 2.3\n"
 
-#: examples/c/bistromathic/parse.y:148 examples/java/calc/Calc.y:77
+#: examples/c/bistromathic/parse.y:152 examples/java/calc/Calc.y:83
 msgid "number"
 msgstr "αριθμός"
 
-#: examples/c/bistromathic/parse.y:150
+#: examples/c/bistromathic/parse.y:154
 msgid "function"
 msgstr "συνάρτηση"
 
-#: examples/c/bistromathic/parse.y:151
+#: examples/c/bistromathic/parse.y:155
 msgid "variable"
 msgstr "μεταβλητή"
 
-#: examples/c/bistromathic/parse.y:365
+#: examples/c/bistromathic/parse.y:194
+msgid "error: division by zero"
+msgstr "error: διαίρεση δια του μηδενός"
+
+#: examples/c/bistromathic/parse.y:372
+#, c-format
+msgid "syntax error: invalid character: %c"
+msgstr "syntax error: μη έγκυρος χαρακτήρας: %c"
+
+#: examples/c/bistromathic/parse.y:389
 msgid "%@: syntax error"
 msgstr "%@: συντακτικό σφάλμα"
 
-#: examples/c/bistromathic/parse.y:366
+#: examples/c/bistromathic/parse.y:390
 msgid "%@: syntax error: unexpected %u"
 msgstr "%@: συντακτικό σφάλμα: μη αναμενόμενο %u"
 
@@ -46,47 +55,47 @@ msgstr "%@: συντακτικό σφάλμα: μη αναμενόμενο %u"
 #. For instance on the expression "1 + * 2", you'd get
 #.
 #. 1.5: syntax error: expected - or ( or number or function or variable before *
-#: examples/c/bistromathic/parse.y:374
+#: examples/c/bistromathic/parse.y:398
 msgid "%@: syntax error: expected %0e before %u"
 msgstr "%@: συντακτικό σφάλμα: αναμενόταν %0e πριν από %u"
 
-#: examples/c/bistromathic/parse.y:375
+#: examples/c/bistromathic/parse.y:399
 msgid "%@: syntax error: expected %0e or %1e before %u"
 msgstr "%@: συντακτικό σφάλμα: αναμενόταν %0e ή %1e πριν το %u"
 
-#: examples/c/bistromathic/parse.y:376
+#: examples/c/bistromathic/parse.y:400
 msgid "%@: syntax error: expected %0e or %1e or %2e before %u"
 msgstr "%@: συντακτικό σφάλμα: αναμενόταν %0e ή %1e ή %2e πριν από %u"
 
-#: examples/c/bistromathic/parse.y:377
+#: examples/c/bistromathic/parse.y:401
 msgid "%@: syntax error: expected %0e or %1e or %2e or %3e before %u"
 msgstr "%@: συντακτικό σφάλμα: αναμενόταν %0e ή %1e ή %2e ή %3e πριν από %u"
 
-#: examples/c/bistromathic/parse.y:378
+#: examples/c/bistromathic/parse.y:402
 msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e before %u"
 msgstr "%@: συντακτικό σφάλμα: αναμενόταν %0e ή %1e ή %2e ή %3e ή %4e πριν από %u"
 
-#: examples/c/bistromathic/parse.y:379
+#: examples/c/bistromathic/parse.y:403
 msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e before %u"
 msgstr "%@: συντακτικό σφάλμα: αναμενόταν %0e ή %1e ή %2e ή %3e ή %4e ή %5e πριν από %u"
 
-#: examples/c/bistromathic/parse.y:380
+#: examples/c/bistromathic/parse.y:404
 msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e etc., before %u"
 msgstr "%@: συντακτικό σφάλμα: αναμενόταν %0e ή %1e ή %2e ή %3e ή %4e ή %5e κλπ., πριν από %u"
 
-#: examples/java/calc/Calc.y:75
+#: examples/java/calc/Calc.y:81
 msgid "end of line"
 msgstr "πέρας γραμμής"
 
 #: src/complain.c:153
 msgid "S/R conflicts (enabled by default)"
-msgstr "συγκρούσεις S/R (ενεργοποίηση εκ προεπιλογής)"
+msgstr "Συγκρούσεις S/R (ενεργοποίηση εκ προεπιλογής)"
 
 #: src/complain.c:154
 msgid "R/R conflicts (enabled by default)"
-msgstr "συγκρούσεις R/R (ενεργοποίηση εκ προεπιλογής)"
+msgstr "Συγκρούσεις R/R (ενεργοποίηση εκ προεπιλογής)"
 
-#: src/complain.c:155 src/getargs.c:213
+#: src/complain.c:155 src/getargs.c:214
 msgid "generate conflict counterexamples"
 msgstr "παραγωγή αντιπαραδειγμάτων συγκρούσεως"
 
@@ -175,8 +184,8 @@ msgstr "ταυτόσημη οδηγία"
 msgid "duplicate directive: %s"
 msgstr "ταυτόσημη οδηγία: %s"
 
-#: src/complain.c:619 src/complain.c:628 src/reader.c:133 src/symtab.c:324
-#: src/symtab.c:333 src/symtab.c:564
+#: src/complain.c:619 src/complain.c:628 src/reader.c:156 src/symtab.c:330
+#: src/symtab.c:339 src/symtab.c:569
 msgid "previous declaration"
 msgstr "προηγούμενη δήλωση"
 
@@ -259,100 +268,99 @@ msgstr "reduce/reduce συγκρούσεις για κανόνα %d: βρέθη�
 msgid "%%expect-rr applies only to GLR parsers"
 msgstr "%%expect-rr έχει εφαρμογή μόνο σε συντακτικούς αναλυτές GLR"
 
-#: src/conflicts.c:704
+#: src/conflicts.c:705
 #, c-format
 msgid "shift/reduce conflicts: %d found, %d expected"
 msgstr "shift/reduce συγκρούσεις: βρέθηκαν %d, αναμενόταν %d"
 
-#: src/conflicts.c:712
+#: src/conflicts.c:714
 #, c-format
 msgid "%d shift/reduce conflict"
 msgid_plural "%d shift/reduce conflicts"
 msgstr[0] "%d σύγκρουση ολίσθηση/ελάττωση"
 msgstr[1] "ανέμενα %d συγκρούσεις ολίσθηση/ελάττωση"
 
-#: src/conflicts.c:732
+#: src/conflicts.c:734
 #, c-format
 msgid "reduce/reduce conflicts: %d found, %d expected"
 msgstr "reduce/reduce συγκρούσεις: βρέθηκαν %d, αναμενόταν %d"
 
-#: src/conflicts.c:740
+#: src/conflicts.c:743
 #, c-format
 msgid "%d reduce/reduce conflict"
 msgid_plural "%d reduce/reduce conflicts"
 msgstr[0] "%d σύγκρουση ελάττωση/ελάττωση"
 msgstr[1] "%d συγκρούσεις ελάττωση/ελάττωση"
 
-#: src/conflicts.c:752
-#, c-format
+#: src/conflicts.c:755
 msgid "rerun with option '-Wcounterexamples' to generate conflict counterexamples"
 msgstr "επανεκτέλεση με την επιλογή «-Wcounterexamples» για παραγωγή αντιπαραδειγμάτων συγκρούσεως"
 
-#: src/counterexample.c:126 src/counterexample.c:128
+#: src/counterexample.c:122 src/counterexample.c:124
 msgid "Example"
 msgstr "Παράδειγμα"
 
-#: src/counterexample.c:126
+#: src/counterexample.c:122
 msgid "First example"
 msgstr "Πρώτο παράδειγμα"
 
-#: src/counterexample.c:128
+#: src/counterexample.c:124
 msgid "Second example"
 msgstr "Δεύτερο παράδειγμα"
 
-#: src/counterexample.c:130
+#: src/counterexample.c:126
 msgid "Shift derivation"
 msgstr "Παραγωγή ολίσθησης"
 
-#: src/counterexample.c:130
+#: src/counterexample.c:126
 msgid "First reduce derivation"
 msgstr "Πρώτη ελάττωση"
 
-#: src/counterexample.c:132
+#: src/counterexample.c:128
 msgid "Reduce derivation"
 msgstr "Παραγωγή ελάττωσης"
 
-#: src/counterexample.c:132
+#: src/counterexample.c:128
 msgid "Second reduce derivation"
 msgstr "Δεύτερη παραγωγή ελάττωσης"
 
-#: src/counterexample.c:1283 src/counterexample.c:1287
+#: src/counterexample.c:1293 src/counterexample.c:1297
 #, c-format
 msgid "shift/reduce conflict on token %s"
 msgstr "σύγκρουση ολίσθηση/ελάττωση στη λεκτική μονάδα %s"
 
-#: src/counterexample.c:1288 src/counterexample.c:1330
+#: src/counterexample.c:1298 src/counterexample.c:1340
 msgid ":"
 msgstr ":"
 
-#: src/counterexample.c:1318 src/counterexample.c:1326
+#: src/counterexample.c:1328 src/counterexample.c:1336
 #, c-format
 msgid "reduce/reduce conflict on token %s"
 msgid_plural "reduce/reduce conflict on tokens %s"
 msgstr[0] "σύγκρουση ελάττωση/ελάττωση στη λεκτική μονάδα %s"
 msgstr[1] "reduce/reduce conflict on tokens %s"
 
-#: src/files.c:139
+#: src/files.c:144
 #, c-format
 msgid "%s: cannot open"
 msgstr "%s: αδυναμία ανοίγματος"
 
-#: src/files.c:155
+#: src/files.c:160
 #, c-format
 msgid "input/output error"
 msgstr "σφάλμα εισόδου/εξόδου"
 
-#: src/files.c:158
+#: src/files.c:163
 #, c-format
 msgid "cannot close file"
 msgstr "δεν μπορώ να κλείσω το αρχείο"
 
-#: src/files.c:456
+#: src/files.c:510
 #, c-format
 msgid "refusing to overwrite the input file %s"
 msgstr "άρνηση εγγραφής πάνω στο αρχείο εισόδου %s"
 
-#: src/files.c:464
+#: src/files.c:518
 #, c-format
 msgid "conflicting outputs to file %s"
 msgstr "αντικρουόμενες έξοδοι στο αρχείο %s"
@@ -362,95 +370,95 @@ msgstr "αντικρουόμενες έξοδοι στο αρχείο %s"
 msgid "%s: cannot backup"
 msgstr "%s: αδυναμία δημιουργίας αντιγράφου ασφαλείας"
 
-#: src/getargs.c:173
+#: src/getargs.c:174
 msgid "colorize the output"
 msgstr "χρωματισμός εξόδου"
 
-#: src/getargs.c:174
+#: src/getargs.c:175
 msgid "don't colorize the output"
 msgstr "μη χρωματισμός εξόδου"
 
-#: src/getargs.c:175
+#: src/getargs.c:176
 msgid "colorize if the output device is a tty"
 msgstr "χρωματισμός αν η συσκευή εξόδου είναι tty"
 
 #. TRANSLATORS: Use the same translation for WHEN as in the
 #. --color=WHEN help message.
-#: src/getargs.c:196
+#: src/getargs.c:197
 msgid "WHEN can be one of the following:"
 msgstr "ΠΌΤΕ μπορεί νάναι ένα από τα παρακάτω:"
 
-#: src/getargs.c:209
+#: src/getargs.c:210
 msgid "describe the states"
 msgstr "περιγραφή των καταστάσεων"
 
-#: src/getargs.c:210
+#: src/getargs.c:211
 msgid "complete the core item sets with their closure"
 msgstr "συμπληρώστε με το κλείσιμό τους τα σύνολα των βασικών στοιχείων"
 
-#: src/getargs.c:211
+#: src/getargs.c:212
 msgid "explicitly associate lookahead tokens to items"
 msgstr "συσχετίστε σαφώς τις λεκτικές μονάδες lookahead με τα στοιχεία"
 
-#: src/getargs.c:212
+#: src/getargs.c:213
 msgid "describe shift/reduce conflicts solving"
 msgstr "περιγράφει τη λύση των συγκρούσεων με ολίσθηση/ελάττωση"
 
-#: src/getargs.c:214
+#: src/getargs.c:215
 msgid "include all the above information"
 msgstr "να συμπεριληφθεί όλη η παραπάνω πληροφορία"
 
-#: src/getargs.c:215
+#: src/getargs.c:216
 msgid "disable the report"
 msgstr "απενεργοποίηση της αναφοράς"
 
 #. TRANSLATORS: Use the same translation for THINGS as in the
 #. --report=THINGS help message.
-#: src/getargs.c:238
+#: src/getargs.c:239
 msgid "THINGS is a list of comma separated words that can include:"
 msgstr "THINGS είναι μια λίστα λέξεων χωρισμένων με κόμματα που μπορεί να περιλαμβάνει:"
 
-#: src/getargs.c:301
+#: src/getargs.c:302
 msgid "TRACES is a list of comma separated words that can include:"
 msgstr "TRACES είναι μια λίστα λέξεων χωρισμένων με κόμματα που μπορεί να περιλαμβάνει:"
 
-#: src/getargs.c:313
+#: src/getargs.c:314
 msgid "show errors with carets"
 msgstr "εμφάνισε τα σφάλματα με carets"
 
-#: src/getargs.c:314
+#: src/getargs.c:315
 msgid "show machine-readable fixes"
 msgstr "εμφάνισε διορθώσεις machine-readable"
 
-#: src/getargs.c:315
+#: src/getargs.c:316
 msgid "do not generate any file"
 msgstr "μη δημιουργήσεις αρχείο"
 
-#: src/getargs.c:316
+#: src/getargs.c:317
 msgid "all of the above"
 msgstr "όλα τα παραπάνω"
 
-#: src/getargs.c:317
+#: src/getargs.c:318
 msgid "disable all of the above"
 msgstr "απενεργοποίηση όλων των παραπάνω"
 
 #. TRANSLATORS: Use the same translation for FEATURES as in the
 #. --feature=FEATURES help message.
-#: src/getargs.c:339
+#: src/getargs.c:340
 msgid "FEATURES is a list of comma separated words that can include:"
 msgstr "FEATURES είναι μια λίστα λέξεων χωρισμένες απο κόμματα που μπορεί να περιλαμβάνει:"
 
-#: src/getargs.c:354
+#: src/getargs.c:355
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Δοκίμασε «%s --help» για περισσότερες πληροφορίες.\n"
 
-#: src/getargs.c:363
+#: src/getargs.c:364
 #, c-format
 msgid "Usage: %s [OPTION]... FILE\n"
 msgstr "Χρήση: %s [ΕΠΙΛΟΓΗ]... ΑΡΧΕΙΟ\n"
 
-#: src/getargs.c:364
+#: src/getargs.c:365
 msgid ""
 "Generate a deterministic LR or generalized LR (GLR) parser employing\n"
 "LALR(1), IELR(1), or canonical LR(1) parser tables.\n"
@@ -460,15 +468,15 @@ msgstr ""
 "με την χρήση πινάκων LALR(1), IELR(1), ή canonical LR(1) .\n"
 "\n"
 
-#: src/getargs.c:370
+#: src/getargs.c:371
 msgid "Mandatory arguments to long options are mandatory for short options too.\n"
 msgstr "Υποχρεωτικά ορίσματα σε μακρές επιλογές είναι υποχρεωτικά επίσης και στις κοντές.\n"
 
-#: src/getargs.c:373
+#: src/getargs.c:374
 msgid "The same is true for optional arguments.\n"
 msgstr "Το ίδιο ισχύει και για τα μη υποχρεωτικά ορίσματα.\n"
 
-#: src/getargs.c:378
+#: src/getargs.c:379
 msgid ""
 "Operation Modes:\n"
 "  -h, --help                 display this help and exit\n"
@@ -490,7 +498,7 @@ msgstr ""
 "  -f, --feature[=FEATURES]  ενεργοποίηση διαφόρων features\n"
 "\n"
 
-#: src/getargs.c:394
+#: src/getargs.c:395
 msgid ""
 "Diagnostics:\n"
 "  -W, --warnings[=CATEGORY]  report the warnings falling in CATEGORY\n"
@@ -504,7 +512,7 @@ msgstr ""
 "      --style=FILE           specify the CSS FILE for colorizer diagnostics\n"
 "\n"
 
-#: src/getargs.c:408
+#: src/getargs.c:409
 #, c-format
 msgid ""
 "Tuning the Parser:\n"
@@ -534,10 +542,10 @@ msgstr ""
 "  -l, --no-lines            μη δημιουργήσεις οδηγίες '#line'\n"
 "  -k, --token-table      να συμπεριληφθεί πίνακας με ονόματα λεκτικών μονάδων\n"
 
-#: src/getargs.c:427
+#: src/getargs.c:426
 msgid ""
 "Output Files:\n"
-"      --defines[=FILE]          also produce a header file\n"
+"  -H, --header=[FILE]           also produce a header file\n"
 "  -d                            likewise but cannot specify FILE (for POSIX Yacc)\n"
 "  -r, --report=THINGS           also produce details on the automaton\n"
 "      --report-file=FILE        write report to FILE\n"
@@ -545,6 +553,7 @@ msgid ""
 "  -b, --file-prefix=PREFIX      specify a PREFIX for output files\n"
 "  -o, --output=FILE             leave output to FILE\n"
 "  -g, --graph[=FILE]            also output a graph of the automaton\n"
+"      --html[=FILE]             also output an HTML report of the automaton\n"
 "  -x, --xml[=FILE]              also output an XML report of the automaton\n"
 "  -M, --file-prefix-map=OLD=NEW replace prefix OLD with NEW when writing file paths\n"
 "                                in output files\n"
@@ -561,7 +570,6 @@ msgstr ""
 "  -x, --xml[=ΑΡΧΕΙΟ]           αναφορά από το αυτόματο σε μορφή XML\n"
 "  -M, --file-prefix-map=OLD=NEW αντικατάσταση προθέματος OLD από το NEW όταν γράφει τη διαδρομή αρχείου\n"
 "                                στο αρχείο εξοδου\n"
-"\n"
 
 #: src/getargs.c:446
 #, c-format
@@ -574,37 +582,31 @@ msgid "%s home page: <%s>.\n"
 msgstr "%s home page: <%s>.\n"
 
 #: src/getargs.c:448
-msgid "General help using GNU software: <http://www.gnu.org/gethelp/>.\n"
+msgid "General help using GNU software: <https://www.gnu.org/gethelp/>.\n"
 msgstr "Γενική βοήθεια χρήσης του λογισμικού GNU: <http://www.gnu.org/gethelp/>.\n"
 
-#. TRANSLATORS: Replace LANG_CODE in this URL with your language
-#. code <http://translationproject.org/team/LANG_CODE.html> to
-#. form one of the URLs at http://translationproject.org/team/.
+#. TRANSLATORS: Replace LANG_CODE in this URL with your language code to
+#. form one of the URLs at https://translationproject.org/team/.
 #. Otherwise, replace the entire URL with your translation team's
 #. email address.
-#: src/getargs.c:463
-msgid "Report translation bugs to <http://translationproject.org/team/>.\n"
+#: src/getargs.c:462
+msgid "Report translation bugs to <https://translationproject.org/team/>.\n"
 msgstr "Αναφορά σφαλμάτων μετάφρασης <http://translationproject.org/team/>.\n"
 
-#: src/getargs.c:466
+#: src/getargs.c:465
 msgid "For complete documentation, run: info bison.\n"
 msgstr "Για πλήρη τεκμηρίωση δώσε: info bison.\n"
 
-#: src/getargs.c:482
-#, c-format
-msgid "bison (GNU Bison) %s"
-msgstr "bison (GNU Bison) %s"
-
-#: src/getargs.c:484
+#: src/getargs.c:483
 msgid "Written by Robert Corbett and Richard Stallman.\n"
 msgstr "Γράφτηκε από τους Robert Corbett και Richard Stallman.\n"
 
-#: src/getargs.c:488
+#: src/getargs.c:487
 #, c-format
 msgid "Copyright (C) %d Free Software Foundation, Inc.\n"
 msgstr "Copyright (C) %d Free Software Foundation, Inc.\n"
 
-#: src/getargs.c:491
+#: src/getargs.c:490
 msgid ""
 "This is free software; see the source for copying conditions.  There is NO\n"
 "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
@@ -612,41 +614,41 @@ msgstr ""
 "This is free software; see the source for copying conditions.  There is NO\n"
 "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
 
-#: src/getargs.c:513
+#: src/getargs.c:512
 #, c-format
 msgid "multiple skeleton declarations are invalid"
 msgstr "πολλαπλές δηλώσεις σκελετού είναι μη έγκυρες"
 
-#: src/getargs.c:530
+#: src/getargs.c:529
 #, c-format
 msgid "%s: invalid language"
 msgstr "%s: μη έγκυρη γλώσσα"
 
-#: src/getargs.c:533
+#: src/getargs.c:532
 msgid "multiple language declarations are invalid"
 msgstr "πολλαπλές δηλώσεις γλώσσας είναι μη έγκυρες"
 
-#: src/getargs.c:736
+#: src/getargs.c:749
 #, c-format
 msgid "invalid argument for %s: %s"
 msgstr "μη έγκυρο όρισμα για %s: %s"
 
-#: src/getargs.c:844
+#: src/getargs.c:857
 #, c-format
 msgid "deprecated option: %s, use %s"
 msgstr "μη έγκυρη επιλογή: %s, χρησιμοποίησε %s"
 
-#: src/getargs.c:878
+#: src/getargs.c:891
 #, c-format
 msgid "missing operand"
 msgstr "τελεστέος που λείπει"
 
-#: src/getargs.c:880
+#: src/getargs.c:893
 #, c-format
 msgid "extra operand %s"
 msgstr "επί πλέον τελεστέος %s"
 
-#: src/gram.c:208
+#: src/gram.c:222
 msgid "Grammar"
 msgstr "Γραμματική"
 
@@ -671,17 +673,17 @@ msgstr "πέρας αρχείου"
 msgid "invalid token"
 msgstr "μη έγκυρη λεκτική μονάδα"
 
-#: src/location.c:150 src/scan-gram.l:948
+#: src/location.c:138 src/scan-gram.l:957
 #, c-format
 msgid "line number overflow"
 msgstr "υπερχείλιση αριθμού γραμμών"
 
-#: src/location.c:152
+#: src/location.c:140
 #, c-format
 msgid "column number overflow"
 msgstr "υπερχείλιση αριθμού στηλών"
 
-#: src/location.c:155
+#: src/location.c:143
 #, c-format
 msgid "byte number overflow"
 msgstr "υπερχείλιση αριθμού byte"
@@ -691,263 +693,273 @@ msgstr "υπερχείλιση αριθμού byte"
 #. language, remembering that "…" (U+2026 HORIZONTAL ELLIPSIS)
 #. sometimes misdisplays and that "..." (three ASCII periods) is a
 #. safer choice in some locales.
-#: src/location.c:252
+#: src/location.c:242
 msgid "..."
 msgstr "..."
 
-#: src/main.c:162
+#: src/main.c:166
 msgid "rule useless in parser due to conflicts"
 msgstr "ο κανόνας είναι άχρηστος στον αναλυτή λόγω συγκρούσεων"
 
-#: src/main.c:256
+#: src/main.c:268
 #, c-format
 msgid "fix-its can be applied.  Rerun with option '--update'."
 msgstr "fix-its μπορεί να εφαρμοστεί.  Ξανατρέξετο με την επιλογή '--update'."
 
-#: src/muscle-tab.c:530
+#: src/muscle-tab.c:527
 #, c-format
 msgid "%%define variable %s redefined"
 msgstr "%%define μεταβλητή %s ξαναορίστηκε"
 
-#: src/muscle-tab.c:533 src/symtab.c:344
+#: src/muscle-tab.c:530 src/symtab.c:350
 msgid "previous definition"
 msgstr "προηγούμενος ορισμός"
 
-#: src/muscle-tab.c:592 src/muscle-tab.c:693 src/muscle-tab.c:752
+#: src/muscle-tab.c:589 src/muscle-tab.c:690 src/muscle-tab.c:749
 #, c-format
 msgid "%s: undefined %%define variable %s"
 msgstr "%s: μη ορισμένη %%define μεταβλητή %s"
 
-#: src/muscle-tab.c:626
+#: src/muscle-tab.c:623
 #, c-format
 msgid "%%define variable '%s' requires '{...}' values"
 msgstr "%%define variable '%s' απαιτεί '{...}' values"
 
-#: src/muscle-tab.c:631
+#: src/muscle-tab.c:628
 #, c-format
 msgid "%%define variable '%s' requires keyword values"
 msgstr "%%define variable '%s' απαιτεί keyword values"
 
-#: src/muscle-tab.c:636
+#: src/muscle-tab.c:633
 #, c-format
 msgid "%%define variable '%s' requires '\"...\"' values"
 msgstr "%%define variable '%s' απαιτεί '\"...\"' values"
 
-#: src/muscle-tab.c:687
+#: src/muscle-tab.c:684
 #, c-format
 msgid "invalid value for %%define Boolean variable %s"
 msgstr "invalid value for %%define Boolean variable %s"
 
-#: src/muscle-tab.c:740
+#: src/muscle-tab.c:737
 #, c-format
 msgid "invalid value for %%define variable %s: %s"
 msgstr "μη έγκυρη τιμή για %%καθόρισε τη μεταβλητή %s: %s"
 
-#: src/muscle-tab.c:744
+#: src/muscle-tab.c:741
 #, c-format
 msgid "accepted value: %s"
 msgstr "αποδεκτή τιμή: %s"
 
-#: src/parse-gram.y:169
+#: src/parse-gram.y:168
 msgid "string"
 msgstr "αλφαριθμητικό"
 
-#: src/parse-gram.y:170
+#: src/parse-gram.y:169
 msgid "translatable string"
 msgstr "μεταφράσιμο αλφαριθμητικό"
 
-#: src/parse-gram.y:216
+#: src/parse-gram.y:214
 msgid "[identifier]"
 msgstr "[αναγνωριστής]"
 
-#: src/parse-gram.y:217
+#: src/parse-gram.y:215
 msgid "character literal"
 msgstr "κυριολεκτικός χαρακτήρας"
 
-#: src/parse-gram.y:219
+#: src/parse-gram.y:217
 msgid "epilogue"
 msgstr "επίλογος"
 
-#: src/parse-gram.y:221
+#: src/parse-gram.y:219
 msgid "identifier"
 msgstr "αναγνωριστής"
 
-#: src/parse-gram.y:222
+#: src/parse-gram.y:220
 msgid "identifier:"
 msgstr "αναγνωριστής:"
 
-#: src/parse-gram.y:227
+#: src/parse-gram.y:225
 msgid "<tag>"
 msgstr "<tag>"
 
-#: src/parse-gram.y:252
+#: src/parse-gram.y:250
 msgid "integer literal"
 msgstr "κυριολεκτικός ακέραιος"
 
-#: src/parse-gram.y:774
+#: src/parse-gram.y:780
 #, c-format
 msgid "character literals cannot be nonterminals"
 msgstr "character literals δεν μπορεί να είναι nonterminals"
 
-#: src/parse-gram.y:780
+#: src/parse-gram.y:786
 #, c-format
 msgid "character literals cannot be used together with %s"
 msgstr "character literals δεν μπορούν να χρησιμοποιηθούν μαζί με %s"
 
-#: src/parse-gram.y:783
+#: src/parse-gram.y:789
 #, c-format
 msgid "definition of %s"
 msgstr "ορισμός του %s"
 
-#: src/parse-gram.y:934
+#: src/parse-gram.y:940
 #, c-format
 msgid "missing identifier in parameter declaration"
 msgstr "το όνομα λείπει στη δήλωση παραμέτρου"
 
-#: src/parse-gram.y:1083
+#: src/parse-gram.y:1062
 #, c-format
 msgid "invalid version requirement: %s"
 msgstr "αίτηση μη έγκυρης έκδοσης: %s"
 
-#: src/parse-gram.y:1094
+#: src/parse-gram.y:1073
 #, c-format
 msgid "require bison %s, but have %s"
 msgstr "απαιτεί bison %s, αλλά διαθέτει %s"
 
-#: src/print-graph.c:62 src/print.c:350
+#: src/print-graph.c:62 src/print.c:352
 #, c-format
 msgid "State %d"
 msgstr "Κατάσταση %d"
 
-#: src/print.c:141
+#: src/print-xml.c:574
+#, c-format
+msgid "%s failed with status %d"
+msgstr "%s αποτυχία με κατάσταση %d"
+
+#: src/print.c:143
 #, c-format
 msgid "shift, and go to state %d\n"
 msgstr "ολίσθηση, και μετάβαση στη κατάσταση %d\n"
 
-#: src/print.c:143
+#: src/print.c:145
 #, c-format
 msgid "go to state %d\n"
 msgstr "πήγαινε στην κατάσταση %d\n"
 
-#: src/print.c:178
+#: src/print.c:180
 msgid "error (nonassociative)\n"
 msgstr "σφάλμα (μη προσεταιριστικό)\n"
 
-#: src/print.c:200
-#, c-format
-msgid "reduce using rule %d (%s)"
-msgstr "ελάττωση με χρήση του κανόνα %d (%s)"
-
-#: src/print.c:203
+#: src/print.c:202
 #, c-format
 msgid "accept"
 msgstr "αποδοχή"
 
-#: src/print.c:240 src/print.c:314
+#: src/print.c:204
+#, c-format
+msgid "reduce using rule %d (%s)"
+msgstr "ελάττωση με χρήση του κανόνα %d (%s)"
+
+#: src/print.c:242 src/print.c:316
 msgid "$default"
 msgstr "$default"
 
-#: src/print.c:376
+#: src/print.c:378
 msgid "Terminals, with rules where they appear"
 msgstr "Τερματικά σύμβολα, με κανόνες όπου εμφανίζονται"
 
-#: src/print.c:403
+#: src/print.c:405
 msgid "Nonterminals, with rules where they appear"
 msgstr "Μη τερματικά σύμβολα, με κανόνες όπου εμφανίζονται"
 
-#: src/print.c:429
+#: src/print.c:431
 msgid "on left:"
 msgstr "στα αριστερά:"
 
-#: src/print.c:438
+#: src/print.c:440
 msgid "on right:"
 msgstr "στα δεξιά:"
 
-#: src/print.c:460
+#: src/print.c:462
 msgid "Rules useless in parser due to conflicts"
 msgstr "Κανόνες άχρηστοι στον αναλυτή λόγω συγκρούσεων"
 
-#: src/reader.c:60
-#, c-format
-msgid "multiple %s declarations"
-msgstr "πολλαπλές δηλώσεις του %s"
-
-#: src/reader.c:128
+#: src/reader.c:151
 #, c-format
 msgid "result type clash on merge function %s: <%s> != <%s>"
 msgstr "σύγκρουση παραγόμενου τύπου στη συνάρτηση συγχώνευσης %s: <%s> != <%s>"
 
-#: src/reader.c:199
+#: src/reader.c:226
 #, c-format
 msgid "duplicated symbol name for %s ignored"
 msgstr "διπλό όνομα συμβόλου για %s αγνοήθηκε"
 
-#: src/reader.c:235
+#: src/reader.c:262
 #, c-format
 msgid "rule given for %s, which is a token"
 msgstr "κανόνας δοσμένος για %s, που είναι λεκτική μονάδα"
 
-#: src/reader.c:292
+#: src/reader.c:321
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
 msgstr "σύγκρουση τύπων στην προεπιλεγμένη ενέργεια: <%s> != <%s>"
 
-#: src/reader.c:315
+#: src/reader.c:345
 #, c-format
 msgid "empty rule for typed nonterminal, and no action"
 msgstr "κενός κανόνας για μη τερματικό σύμβολο με τύπο, και ουδεμία ενέργεια"
 
-#: src/reader.c:331
+#: src/reader.c:389
 #, c-format
 msgid "unused value: $%d"
 msgstr "μη χρησιμοποιούμενη τιμή: $%d"
 
-#: src/reader.c:333
+#: src/reader.c:391
 #, c-format
 msgid "unset value: $$"
 msgstr "μη καθορισμένη τιμή: $$"
 
-#: src/reader.c:343
+#: src/reader.c:401
 #, c-format
 msgid "%%empty on non-empty rule"
 msgstr "%%κενός ή μη κενός κανόνας"
 
-#: src/reader.c:353
+#: src/reader.c:411
 #, c-format
 msgid "empty rule without %%empty"
 msgstr "κενός κανόνας χωρίς κενό %%"
 
-#: src/reader.c:369
+#: src/reader.c:427
 #, c-format
 msgid "token for %%prec is not defined: %s"
 msgstr "λεκτική μονάδα για %%prec δεν είναικαθορισμένη: %s"
 
-#: src/reader.c:374
+#: src/reader.c:432
 #, c-format
 msgid "only midrule actions can be typed: %s"
 msgstr "only midrule actions can be typed: %s"
 
-#: src/reader.c:501 src/reader.c:523 src/reader.c:594
+#: src/reader.c:559 src/reader.c:581 src/reader.c:652
 #, c-format
 msgid "%s affects only GLR parsers"
 msgstr "%s επηρεάζει μόνο αναλυτές GLR"
 
-#: src/reader.c:504
+#: src/reader.c:562
 #, c-format
 msgid "%s must be followed by positive number"
 msgstr "%s πρέπει να ακολουθείται από θετικό αριθμό"
 
-#: src/reader.c:559
+#: src/reader.c:617
 #, c-format
 msgid "POSIX Yacc does not support typed midrule actions"
 msgstr "Το POSIX Yacc δεν υποστηρίζει typed midrule actions"
 
-#: src/reader.c:663
+#: src/reader.c:717
 #, c-format
 msgid "rule is too long"
 msgstr "κανόνας πολύ μεγάλος"
 
-#: src/reader.c:775
+#: src/reader.c:923
+#, c-format
+msgid "the start symbol %s is undefined"
+msgstr "το σύμβολο εκκίνησης %s δεν είναι καθορισμένο"
+
+#: src/reader.c:933
+#, c-format
+msgid "the start symbol %s is a token"
+msgstr "το σύμβολο εκκίνησης  %s είναι λεκτική μονάδα"
+
+#: src/reader.c:951
 #, c-format
 msgid "no rules in the input grammar"
 msgstr "γραμματική εισόδου χωρίς κανόνες"
@@ -956,138 +968,138 @@ msgstr "γραμματική εισόδου χωρίς κανόνες"
 msgid "rule useless in grammar"
 msgstr "άχρηστος κανόνας στη γραμματική"
 
-#: src/reduce.c:280
+#: src/reduce.c:281
 #, c-format
 msgid "nonterminal useless in grammar: %s"
 msgstr "μη τερματικό σύμβολο άχρηστο στη γραμματική: %s"
 
-#: src/reduce.c:321
+#: src/reduce.c:322
 msgid "Nonterminals useless in grammar"
 msgstr "Μη τερματικά σύμβολα άχρηστα στη γραμματική"
 
-#: src/reduce.c:333
+#: src/reduce.c:334
 msgid "Terminals unused in grammar"
 msgstr "Τερματικά σύμβολα μη χρησιμοποιούμενα στη γραμματική"
 
-#: src/reduce.c:342
+#: src/reduce.c:343
 msgid "Rules useless in grammar"
 msgstr "Άχρηστοι κανόνες στη γραμματική"
 
-#: src/reduce.c:355
+#: src/reduce.c:356
 #, c-format
 msgid "%d nonterminal useless in grammar"
 msgid_plural "%d nonterminals useless in grammar"
 msgstr[0] "μη τερματικό σύμβολο %d άχρηστο στη γραμματική"
 msgstr[1] "μη τερματικά σύμβολα %d άχρηστα στη γραμματική"
 
-#: src/reduce.c:360
+#: src/reduce.c:361
 #, c-format
 msgid "%d rule useless in grammar"
 msgid_plural "%d rules useless in grammar"
 msgstr[0] "ο κανόνας %d είναι άχρηστος στη γραμματική"
 msgstr[1] "οι κανόνες %d είναι άχρηστοι στη γραμματική"
 
-#: src/reduce.c:386
+#: src/reduce.c:392
 #, c-format
 msgid "start symbol %s does not derive any sentence"
 msgstr "το αρχικό σύμβολο %s δεν παράγει καμιά πρόταση"
 
-#: src/scan-code.l:158
+#: src/scan-code.l:160
 #, c-format
 msgid "stray '%s'"
 msgstr "stray '%s'"
 
-#: src/scan-code.l:330
+#: src/scan-code.l:332
 #, c-format
 msgid "refers to: %c%s at %s"
 msgstr "refers to: %c%s at %s"
 
-#: src/scan-code.l:354
+#: src/scan-code.l:356
 #, c-format
 msgid "possibly meant: %c"
 msgstr "πιθανή σημασία: %c"
 
-#: src/scan-code.l:363
+#: src/scan-code.l:365
 #, c-format
 msgid ", hiding %c"
 msgstr ", απόκρυψη %c"
 
-#: src/scan-code.l:371
+#: src/scan-code.l:373
 #, c-format
 msgid " at %s"
 msgstr " σε%s"
 
-#: src/scan-code.l:375
+#: src/scan-code.l:377
 #, c-format
 msgid ", cannot be accessed from midrule action at $%d"
 msgstr ", cannot be accessed from midrule action at $%d"
 
-#: src/scan-code.l:422 src/scan-gram.l:870
+#: src/scan-code.l:416 src/scan-gram.l:879
 #, c-format
 msgid "integer out of range: %s"
 msgstr "ακέραιος εκτός ορίων: %s"
 
-#: src/scan-code.l:496
+#: src/scan-code.l:505
 #, c-format
 msgid "invalid reference: %s"
 msgstr "μη έγκυρη αναφορά: %s"
 
-#: src/scan-code.l:503
+#: src/scan-code.l:512
 #, c-format
 msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
 msgstr "συντακτικό σφάλμα μετά «%c», αναμενόταν ακέραιος, γράμμα, «_», «[», ή «$»"
 
-#: src/scan-code.l:509
+#: src/scan-code.l:518
 #, c-format
 msgid "symbol not found in production before $%d: %.*s"
 msgstr "σύμβολο δεν βρέθηκε στην παραγωγή πριν $%d: %.*s"
 
-#: src/scan-code.l:514
+#: src/scan-code.l:523
 #, c-format
 msgid "symbol not found in production: %.*s"
 msgstr "σύμβολο δεν βρέθηκε στην παραγωγή: %.*s"
 
-#: src/scan-code.l:528
+#: src/scan-code.l:537
 #, c-format
 msgid "misleading reference: %s"
 msgstr "παραπλανητική αναφορά: %s"
 
-#: src/scan-code.l:543
+#: src/scan-code.l:552
 #, c-format
 msgid "ambiguous reference: %s"
 msgstr "διφορούμενη αναφορά: %s"
 
-#: src/scan-code.l:579
+#: src/scan-code.l:588
 #, c-format
 msgid "explicit type given in untyped grammar"
 msgstr "ρητή δήλωση τύπου δόθηκε σε γραμματική χωρίς τύπους"
 
-#: src/scan-code.l:634
+#: src/scan-code.l:643
 #, c-format
 msgid "$$ for the midrule at $%d of %s has no declared type"
 msgstr "$$ για την midrule στο $%d του «%s» δεν έχει δηλωμένο τύπο"
 
-#: src/scan-code.l:640
+#: src/scan-code.l:649
 #, c-format
 msgid "$$ of %s has no declared type"
 msgstr "$$ του «%s» δεν έχει δηλωμένο τύπο"
 
-#: src/scan-code.l:666
+#: src/scan-code.l:675
 #, c-format
 msgid "$%s of %s has no declared type"
 msgstr "$%s του %s δεν έχει δηλωμένο τύπο"
 
-#: src/scan-code.l:689
+#: src/scan-code.l:698
 #, c-format
 msgid "multiple occurrences of $%d with api.value.automove"
 msgstr "πολλαπλές παρουσίες $%d με api.value.automove"
 
-#: src/scan-gram.l:94
+#: src/scan-gram.l:93
 #, c-format
 msgid "invalid number after \\-escape: %s"
 msgstr "μη έγκυρος μηδενικός χαρακτήρας: %s"
 
-#: src/scan-gram.l:215
+#: src/scan-gram.l:214
 #, c-format
 msgid "stray ',' treated as white space"
 msgstr "μοναχικό « , » θεωρήθηκε ως λευκό διάστημα"
@@ -1113,33 +1125,33 @@ msgstr[1] "μη έγκυροι χαρακτήρες: %s"
 msgid "invalid null character"
 msgstr "μη έγκυρος μηδενικός χαρακτήρας"
 
-#: src/scan-gram.l:462
+#: src/scan-gram.l:463
 #, c-format
 msgid "unexpected identifier in bracketed name: %s"
 msgstr "μη αναμενόμενο identifier στο όνομα εντός αγκυλών: %s"
 
-#: src/scan-gram.l:486
+#: src/scan-gram.l:487
 #, c-format
 msgid "an identifier expected"
 msgstr "αναμενόταν identifier"
 
-#: src/scan-gram.l:493
+#: src/scan-gram.l:494
 msgid "invalid character in bracketed name"
 msgid_plural "invalid characters in bracketed name"
 msgstr[0] "μη έγκυρος χαρακτήρας: %s"
 msgstr[1] "μη έγκυροι χαρακτήρες: %s"
 
-#: src/scan-gram.l:566 src/scan-gram.l:579
+#: src/scan-gram.l:567 src/scan-gram.l:582
 #, c-format
 msgid "POSIX Yacc does not support string literals"
 msgstr "Το POSIX Yacc δεν υποστηρίζει string literals"
 
-#: src/scan-gram.l:606
+#: src/scan-gram.l:605
 #, c-format
 msgid "empty character literal"
 msgstr "κενό character literal"
 
-#: src/scan-gram.l:612
+#: src/scan-gram.l:611
 #, c-format
 msgid "extra characters in character literal"
 msgstr "έξτρα χαρακτήρες σε character literal"
@@ -1149,141 +1161,136 @@ msgstr "έξτρα χαρακτήρες σε character literal"
 msgid "invalid character after \\-escape: %s"
 msgstr "μη έγκυρος χαρακτήρας: %s"
 
-#: src/scan-gram.l:863
+#: src/scan-gram.l:872
 #, c-format
 msgid "POSIX Yacc does not support hexadecimal literals"
 msgstr "Το POSIX Yacc δεν υποστηρίζει δεκαεξαδικά literals"
 
-#: src/scan-gram.l:1001
+#: src/scan-gram.l:1010
 #, c-format
 msgid "missing %s at end of file"
 msgstr "στο τέλος του αρχείου λείπει «%s»"
 
-#: src/scan-gram.l:1012
+#: src/scan-gram.l:1021
 #, c-format
 msgid "missing %s at end of line"
 msgstr "στο τέλος της γραμμής λείπει «%s»"
 
-#: src/scan-skel.l:141
+#: src/scan-skel.l:158
 #, c-format
 msgid "unclosed %s directive in skeleton"
 msgstr "unclosed %s οδηγία στο σκελετό"
 
-#: src/scan-skel.l:252
+#: src/scan-skel.l:269
 #, c-format
 msgid "too few arguments for %s directive in skeleton"
 msgstr "πολύ λίγα ορίσματα για την οδηγία %s στο σκελετό"
 
-#: src/scan-skel.l:259
+#: src/scan-skel.l:276
 #, c-format
 msgid "too many arguments for %s directive in skeleton"
 msgstr "πάρα πολλά ορίσματα για την οδηγία %s στο σκελετό"
 
-#: src/symtab.c:131
+#: src/symtab.c:129
 #, c-format
 msgid "POSIX Yacc forbids dashes in symbol names: %s"
 msgstr "POSIX Yacc απαγορεύει τις παύλες στα ονόματα συμβόλων: %s"
 
-#: src/symtab.c:142
-#, c-format
-msgid "too many symbols in input grammar (limit is %d)"
-msgstr "πάρα πολλά σύμβολα στη γραμματική εισόδου (το όριο είναι %d)"
-
-#: src/symtab.c:323
+#: src/symtab.c:329
 #, c-format
 msgid "%s redeclaration for %s"
 msgstr "δήλωση ξανά του %s για %s"
 
-#: src/symtab.c:332
+#: src/symtab.c:338
 #, c-format
 msgid "%s redeclaration for <%s>"
 msgstr "δήλωση ξανά του %s για <%s>"
 
-#: src/symtab.c:341
+#: src/symtab.c:347
 #, c-format
 msgid "symbol %s redeclared as a token"
 msgstr "το σύμβολο %s ξαναδηλώθηκε ως λεκτική μονάδα"
 
-#: src/symtab.c:342
+#: src/symtab.c:348
 #, c-format
 msgid "symbol %s redeclared as a nonterminal"
 msgstr "το σύμβολο %s ξαναδηλώθηκε ως nonterminal"
 
-#: src/symtab.c:382
+#: src/symtab.c:388
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules; did you mean %s?"
 msgstr ""
 "το σύμβολο %s χρησιμοποιείται, αλλά δεν ορίζεται ως λεκτική μονάδα και δεν διαθέτει κανόνες.\n"
 "μήπως εννοείς %s;"
 
-#: src/symtab.c:392
+#: src/symtab.c:398
 #, c-format
 msgid "symbol %s is used, but is not defined as a token and has no rules"
 msgstr "το σύμβολο %s χρησιμοποιείται, αλλά δεν καθορίζεται ως λεκτική μονάδα και δεν διαθέτει κανόνες"
 
-#: src/symtab.c:528
+#: src/symtab.c:537
 #, c-format
 msgid "POSIX yacc reserves %%type to nonterminals"
 msgstr "POSIX yacc διατηρεί %%type για nonterminals"
 
-#: src/symtab.c:562
+#: src/symtab.c:567
 #, c-format
 msgid "symbol %s redeclared"
 msgstr "το σύμβολο %s ξαναδηλώθηκε"
 
-#: src/symtab.c:586
+#: src/symtab.c:591
 #, c-format
 msgid "nonterminals cannot be given a token code"
 msgstr "nonterminals δεν μπορούν να δεχτούν κωδικό λεκτικής μονάδας"
 
-#: src/symtab.c:589
+#: src/symtab.c:594
 #, c-format
 msgid "redefining code of token %s"
 msgstr "ορισμός ξανά του κωδικού της λεκτικής μονάδας %s"
 
-#: src/symtab.c:592
+#: src/symtab.c:597
 #, c-format
 msgid "code of token %s too large"
 msgstr "κωδικός λεκτικής μονάδας %s πολύ μεγάλος"
 
-#: src/symtab.c:631
+#: src/symtab.c:634
 #, c-format
 msgid "string literal %s not attached to a symbol"
 msgstr "string literal %s μη συνδεδεμένο σε σύμβολο"
 
-#: src/symtab.c:659
+#: src/symtab.c:662
 #, c-format
 msgid "useless %s for type <%s>"
 msgstr "άχρηστο %s για τύπο <%s>"
 
-#: src/symtab.c:664
+#: src/symtab.c:667
 #, c-format
 msgid "type <%s> is used, but is not associated to any symbol"
 msgstr ""
 "το σύμβολο %s χρησιμοποιείται, αλλά δεν καθορίζεται ως λεκτική μονάδα και δεν\n"
 " διαθέτει κανόνες"
 
-#: src/symtab.c:709
+#: src/symtab.c:712
 #, c-format
 msgid "nonterminals cannot be given a string alias"
 msgstr "nonterminals cannot be given a string alias"
 
-#: src/symtab.c:712
+#: src/symtab.c:715
 #, c-format
 msgid "symbol %s used more than once as a literal string"
 msgstr "το σύμβολο «%s» χρησιμοποιήθηκε περισσότερες από μια φορές ως κυριολεκτικό αλφαριθμητικό"
 
-#: src/symtab.c:715
+#: src/symtab.c:718
 #, c-format
 msgid "symbol %s given more than one literal string"
 msgstr "το σύμβολο «%s» έδωσε περισσότερα του ενός κυριολεκτικά αλφαριθμητικά"
 
-#: src/symtab.c:749
+#: src/symtab.c:752
 #, c-format
 msgid "code %d reassigned to token %s"
 msgstr "ο κωδικός %d ξαναδόθηκε στη λεκτική μονάδα %s"
 
-#: src/symtab.c:752
+#: src/symtab.c:755
 #, c-format
 msgid "previous declaration for %s"
 msgstr "προηγούμενη δήλωση για %s"
@@ -1293,27 +1300,17 @@ msgstr "προηγούμενη δήλωση για %s"
 msgid "token number too large"
 msgstr "αριθμός λεκτικής μονάδας πολύ μεγάλος"
 
-#: src/symtab.c:1154
-#, c-format
-msgid "the start symbol %s is undefined"
-msgstr "το σύμβολο εκκίνησης %s δεν είναι καθορισμένο"
-
-#: src/symtab.c:1158
-#, c-format
-msgid "the start symbol %s is a token"
-msgstr "το σύμβολο εκκίνησης  %s είναι λεκτική μονάδα"
-
-#: src/symtab.c:1341
+#: src/symtab.c:1332
 #, c-format
 msgid "useless precedence and associativity for %s"
 msgstr "άχρηστη προτεραιότητα και προσεταιριστικότητα για %s"
 
-#: src/symtab.c:1344
+#: src/symtab.c:1335
 #, c-format
 msgid "useless precedence for %s"
 msgstr "άχρηστη προτεραιότητα για %s"
 
-#: src/symtab.c:1348
+#: src/symtab.c:1339
 #, c-format
 msgid "useless associativity for %s, use %%precedence"
 msgstr "άχρηστη προσεταιριστικότητα για %s, χρήση προτεραιότητας %%"
