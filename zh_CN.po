@@ -5,15 +5,15 @@
 # Xin Ye <alyex.ye@gmail.com>, 2009.
 # Eleanor Chen <chenyueg@gmail.com>, 2010.
 # Aron Xu <happyaron.xu@gmail.com>, 2009, 2010, 2011.
-# Boyuan Yang <073plan@gmail.com>, 2018, 2019, 2021.
+# Boyuan Yang <073plan@gmail.com>, 2018, 2019, 2021, 2022.
 # wwj402 <wwj402@gmail.com>, 2018.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grub 2.06-pre1\n"
+"Project-Id-Version: grub 2.06-pre2\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
-"POT-Creation-Date: 2021-03-12 18:43+0100\n"
-"PO-Revision-Date: 2021-03-13 22:11-0500\n"
+"POT-Creation-Date: 2021-05-10 16:14+0200\n"
+"PO-Revision-Date: 2022-01-30 13:12-0500\n"
 "Last-Translator: Boyuan Yang <073plan@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 2.4.3\n"
 
 #: grub-core/bus/usb/serial/ftdi.c:145 grub-core/bus/usb/serial/pl2303.c:158
 #: grub-core/term/ieee1275/escc.c:169 grub-core/term/ns8250.c:202
@@ -151,8 +151,8 @@ msgstr "载入 ACPI 主机表和用户指定的表。"
 msgid "error: %s.\n"
 msgstr "错误: %s。\n"
 
-#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:140
-#: grub-core/kern/efi/mm.c:153 grub-core/kern/emu/misc.c:95
+#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:144
+#: grub-core/kern/efi/mm.c:157 grub-core/kern/emu/misc.c:95
 #: grub-core/kern/emu/misc.c:107 grub-core/kern/emu/misc.c:117
 #: grub-core/kern/emu/misc.c:146 grub-core/kern/emu/mm.c:34
 #: grub-core/kern/emu/mm.c:44 grub-core/kern/emu/mm.c:73
@@ -982,7 +982,7 @@ msgstr "%s 中的无效节奏速度（tempo）"
 #: grub-core/fs/btrfs.c:1746 grub-core/fs/btrfs.c:1775
 #: grub-core/fs/btrfs.c:1819 grub-core/fs/btrfs.c:1902
 #: grub-core/fs/btrfs.c:1926 grub-core/fs/fshelp.c:257 grub-core/fs/jfs.c:707
-#: grub-core/fs/minix.c:426 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2090
+#: grub-core/fs/minix.c:428 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2090
 #: grub-core/fs/zfs/zfs.c:2102 grub-core/fs/zfs/zfs.c:2308
 #: grub-core/net/http.c:120
 #, c-format
@@ -2559,8 +2559,9 @@ msgstr ""
 #. TRANSLATORS: It's a cryptographic key slot: one element of an array
 #. where each element is either empty or holds a key.
 #.
-#: grub-core/disk/luks2.c:739
-msgid "Slot \"%"
+#: grub-core/disk/luks2.c:741
+#, c-format
+msgid "Slot \"%s\" opened\n"
 msgstr ""
 
 #: grub-core/efiemu/i386/loadcore32.c:111 grub-core/kern/arm/dl.c:256
@@ -2576,11 +2577,13 @@ msgstr ""
 msgid "relocation 0x%x is not implemented yet"
 msgstr "重定位 0x%x 尚未实现"
 
-#: grub-core/efiemu/i386/loadcore64.c:125 grub-core/kern/arm64/dl.c:187
-#: grub-core/kern/ia64/dl.c:140 grub-core/kern/riscv/dl.c:334
-#: grub-core/kern/sparc64/dl.c:180 grub-core/kern/x86_64/dl.c:110
-msgid "relocation 0x%"
-msgstr ""
+#: grub-core/efiemu/i386/loadcore64.c:130 grub-core/kern/arm64/dl.c:192
+#: grub-core/kern/ia64/dl.c:145 grub-core/kern/riscv/dl.c:339
+#: grub-core/kern/sparc64/dl.c:185 grub-core/kern/x86_64/dl.c:115
+#, fuzzy, c-format
+#| msgid "relocation 0x%x is not implemented yet"
+msgid "relocation 0x%s is not implemented yet"
+msgstr "重定位 0x%x 尚未实现"
 
 #: grub-core/efiemu/loadcore.c:200 grub-core/efiemu/loadcore.c:237
 #: grub-core/loader/i386/bsdXX.c:317 util/grub-mkimagexx.c:2358
@@ -2630,18 +2633,18 @@ msgstr "列出已加载的字库。"
 
 #: grub-core/fs/archelp.c:216 grub-core/fs/archelp.c:278
 #: grub-core/fs/btrfs.c:1835 grub-core/fs/fshelp.c:227 grub-core/fs/jfs.c:747
-#: grub-core/fs/minix.c:369 grub-core/fs/ufs.c:454
+#: grub-core/fs/minix.c:371 grub-core/fs/ufs.c:454
 msgid "too deep nesting of symlinks"
 msgstr "太多层符号链接嵌套"
 
-#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:270
+#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:272
 #: grub-core/kern/file.c:156
 msgid "attempt to read past the end of file"
 msgstr "尝试越过文件结束位置进行读取"
 
 #: grub-core/fs/btrfs.c:1718 grub-core/fs/btrfs.c:1977
 #: grub-core/fs/fshelp.c:189 grub-core/fs/fshelp.c:309 grub-core/fs/jfs.c:442
-#: grub-core/fs/minix.c:414 grub-core/fs/minix.c:562
+#: grub-core/fs/minix.c:416 grub-core/fs/minix.c:578
 #: grub-core/fs/reiserfs.c:732 grub-core/fs/ufs.c:531 grub-core/fs/ufs.c:671
 #: grub-core/fs/zfs/zfs.c:2842 grub-core/fs/zfs/zfs.c:4275
 msgid "not a directory"
@@ -2664,11 +2667,12 @@ msgstr "您的 core.img 过大，无法装入嵌入区域"
 #: grub-core/loader/linux.c:139 grub-core/loader/linux.c:248
 #: grub-core/script/lexer.c:179 grub-core/video/bitmap.c:145
 #: grub-core/video/readers/png.c:307 grub-core/video/readers/png.c:312
-#: include/grub/buffer.h:79 include/grub/misc.h:287 include/grub/misc.h:296
+#: include/grub/buffer.h:79 include/grub/buffer.h:117 include/grub/misc.h:287
+#: include/grub/misc.h:296
 msgid "overflow is detected"
 msgstr "探测到溢出"
 
-#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:630 grub-core/fs/ufs.c:661
+#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:646 grub-core/fs/ufs.c:661
 #: grub-core/fs/ufs.c:757 grub-core/kern/fs.c:170 grub-core/kern/fs.c:182
 #, c-format
 msgid "invalid file name `%s'"
@@ -3076,10 +3080,10 @@ msgstr "尝试在分区之外进行读取或写入操作"
 msgid "invalid arch-independent ELF magic"
 msgstr "无效的架构无关 ELF 魔数"
 
-#: grub-core/kern/efi/mm.c:130
-#, fuzzy
+#: grub-core/kern/efi/mm.c:136
+#, fuzzy, c-format
 #| msgid "unresolvable address %s"
-msgid "invalid memory address (0x%"
+msgid "invalid memory address (0x%s > 0x%s)"
 msgstr "无法解析的地址 %s"
 
 #: grub-core/kern/efi/sb.c:148
@@ -3701,16 +3705,12 @@ msgid "Load a multiboot module."
 msgstr "载入 multiboot 模块。"
 
 #: grub-core/loader/riscv/linux.c:30 grub-core/loader/riscv/linux.c:40
-#, fuzzy
-#| msgid "List of supported video modes:"
 msgid "Linux not supported yet"
-msgstr "支持的视频模式列表："
+msgstr "尚未支持 Linux"
 
 #: grub-core/loader/xnu.c:674
-#, fuzzy
-#| msgid "Missing input file\n"
 msgid "missing p-list filename"
-msgstr "缺少输入文件\n"
+msgstr "缺少 p-list 文件名"
 
 #: grub-core/loader/xnu.c:1435 grub-core/term/gfxterm_background.c:45
 msgid "Background image mode."
@@ -3812,10 +3812,8 @@ msgid "no DHCP options found"
 msgstr "未找到 DHCP 选项"
 
 #: grub-core/net/bootp.c:718
-#, fuzzy
-#| msgid "no DHCP options found"
 msgid "invalid DHCP option code"
-msgstr "未找到 DHCP 选项"
+msgstr "无效的 DHCP 选项编码"
 
 #: grub-core/net/bootp.c:722
 #, c-format
@@ -3923,7 +3921,7 @@ msgstr "无法发送网络封包"
 #: grub-core/net/drivers/ieee1275/ofnet.c:326
 #: grub-core/net/drivers/ieee1275/ofnet.c:359
 msgid "interpret is not supported"
-msgstr ""
+msgstr "不支持 interpret"
 
 #: grub-core/net/drivers/ieee1275/ofnet.c:336
 msgid "alloc-mem failed"
@@ -4369,22 +4367,22 @@ msgstr "您的平台没有可用的压缩选项"
 #: grub-core/osdep/basic/no_platform.c:30
 #: grub-core/osdep/windows/platform.c:418
 msgid "no IEEE1275 routines are available for your platform"
-msgstr ""
+msgstr "您的平台没有可用的 IEEE1275 routines"
 
 #: grub-core/osdep/basic/no_platform.c:38
 msgid "no EFI routines are available for your platform"
-msgstr ""
+msgstr "您的平台没有可用的 EFI routines"
 
 #: grub-core/osdep/basic/no_platform.c:45
 #: grub-core/osdep/windows/platform.c:425
 msgid "no SGI routines are available for your platform"
-msgstr ""
+msgstr "您的平台没有可用的 SGI routines"
 
 #. TRANSLATORS: The OS itself may very well have a random
 #. number generator but GRUB doesn't know how to access it.
 #: grub-core/osdep/basic/random.c:42
 msgid "no random number generator is available for your OS"
-msgstr ""
+msgstr "您的操作系统没有可用的随机数发生器"
 
 #: grub-core/osdep/devmapper/getroot.c:81
 msgid "Failed to create `device-mapper' tree"
@@ -4533,10 +4531,9 @@ msgstr "ioctl GET_DISK_INFO 错误：%s"
 #: grub-core/osdep/linux/hostdisk.c:126 grub-core/osdep/unix/getroot.c:253
 #: grub-core/osdep/unix/getroot.c:642 grub-core/osdep/unix/platform.c:92
 #: grub-core/osdep/unix/platform.c:100
-#, fuzzy, c-format
-#| msgid "Unable to open directory %s\n"
+#, c-format
 msgid "Unable to open stream from %s: %s"
-msgstr "无法打开目录 %s\n"
+msgstr "无法从 %s: %s 打开流"
 
 #: grub-core/osdep/linux/getroot.c:1046
 #, c-format
@@ -4908,10 +4905,8 @@ msgstr "UTF-8"
 #. Used on some terminals. Normal UTF-8 is refered as
 #. "logically-ordered UTF-8" by opposition.
 #: grub-core/term/terminfo.c:680
-#, fuzzy
-#| msgid "Terminal is visually-ordered UTF-8."
 msgid "visually-ordered UTF-8"
-msgstr "终端使用按可视性排序的 UTF-8。"
+msgstr "可视性排序的 UTF-8"
 
 #: grub-core/term/terminfo.c:683
 msgid "Unknown encoding"
@@ -4953,11 +4948,15 @@ msgid "terminal %s isn't found or it's not handled by terminfo"
 msgstr "终端 %s 未找到或未被 terminfo 管理"
 
 #: grub-core/term/terminfo.c:788
-msgid "[[-a|-u|-v] [-g WxH] TERM [TYPE]]"
+#, fuzzy
+#| msgid "[[-a|-u|-v] [-g WxH] TERM [TYPE]]"
+msgid "[[-a|-u|-v] [-g WxH] [TERM] [TYPE]]"
 msgstr "[[-a|-u|-v] [-g WxH] 终端 [类型]]"
 
 #: grub-core/term/terminfo.c:789
-msgid "Set terminfo type of TERM  to TYPE.\n"
+#, fuzzy
+#| msgid "Set terminfo type of TERM  to TYPE.\n"
+msgid "Set terminfo type of TERM to TYPE.\n"
 msgstr "设置指定终端的 terminfo 为指定的类型。\n"
 
 #. TRANSLATORS: this is the BLOCK-argument, not
@@ -4986,10 +4985,6 @@ msgstr "              总计内存：%d KiB\n"
 #: grub-core/video/video.c:596 grub-core/video/video.c:762
 msgid "no suitable video mode found"
 msgstr ""
-
-#: include/grub/buffer.h:117
-msgid "overflow is detected."
-msgstr "探测到溢出。"
 
 #: include/grub/buffer.h:123
 #, fuzzy
@@ -5247,10 +5242,8 @@ msgid "Copy FILE to local file LOCAL."
 msgstr "复制文件到本地位置。"
 
 #: util/grub-fstest.c:509
-#, fuzzy
-#| msgid "crc FILE"
 msgid "cat FILE"
-msgstr "crc 文件"
+msgstr "cat 文件"
 
 #: util/grub-fstest.c:509
 msgid "Copy FILE to standard output."
@@ -5380,10 +5373,8 @@ msgid "set input filename for 64-bit part."
 msgstr ""
 
 #: util/grub-glue-efi.c:57 util/grub-mklayout.c:55 util/grub-render-label.c:71
-#, fuzzy
-#| msgid "Set output file name"
 msgid "set output filename. Default is STDOUT"
-msgstr "设置输出文件名"
+msgstr "设置输出文件名。默认为 STDOUT"
 
 #: util/grub-glue-efi.c:94 util/grub-mklayout.c:476
 #: util/grub-mkpasswd-pbkdf2.c:86 util/grub-render-label.c:131
@@ -5589,10 +5580,8 @@ msgid "Installing for %s platform.\n"
 msgstr "正在为 %s 平台进行安装。\n"
 
 #: util/grub-install.c:947
-#, fuzzy
-#| msgid "No device is specified.\n"
 msgid "install device isn't specified"
-msgstr "没有指定设备。\n"
+msgstr "未指定安装设备"
 
 #: util/grub-install.c:1065
 msgid "cannot find EFI directory"
@@ -5665,10 +5654,8 @@ msgid "efibootmgr failed to register the boot entry: %s"
 msgstr ""
 
 #: util/grub-install.c:1929
-#, fuzzy
-#| msgid "No device is specified.\n"
 msgid "EFI bootloader id isn't specified."
-msgstr "没有指定设备。\n"
+msgstr "未指定 EFI bootloader id。"
 
 #: util/grub-install.c:1963
 msgid "WARNING: no platform-specific install was performed"
@@ -5862,10 +5849,8 @@ msgid "can't set %dx%d font size: Freetype error %d: %s"
 msgstr "无法设置 %dx%d 字体大小：Freetype 错误 %d：%s"
 
 #: util/grub-mkimage.c:67
-#, fuzzy
-#| msgid "Unable to open directory %s\n"
 msgid "set prefix directory"
-msgstr "无法打开目录 %s\n"
+msgstr ""
 
 #. TRANSLATORS: "memdisk" here isn't an identifier, it can be translated.
 #. "embed" is a verb (command description).  "
@@ -6744,10 +6729,9 @@ msgid "(on %s)"
 msgstr "(在 %s)"
 
 #: util/grub.d/20_linux_xen.in:112
-#, fuzzy, c-format
-#| msgid "APM enabled\n"
+#, c-format
 msgid "%s (XSM enabled)"
-msgstr "APM 已启用\n"
+msgstr "%s（XSM 已启用）"
 
 #: util/grub.d/20_linux_xen.in:120
 #, c-format
@@ -6794,7 +6778,7 @@ msgstr ""
 
 #: util/grub.d/30_os-prober.in:39
 #, c-format
-msgid "os-prober will be executed to detect other bootable partitions.\\nIt's output will be used to detect bootable binaries on them and create new boot entries."
+msgid "os-prober will be executed to detect other bootable partitions.\\nIts output will be used to detect bootable binaries on them and create new boot entries."
 msgstr ""
 
 #: util/grub.d/30_os-prober.in:147
@@ -6812,6 +6796,9 @@ msgstr "grub-mkconfig 尚未支持 %s。\\n"
 #, c-format
 msgid "Adding boot menu entry for UEFI Firmware Settings ...\\n"
 msgstr ""
+
+#~ msgid "overflow is detected."
+#~ msgstr "探测到溢出。"
 
 #~ msgid "module cannot be loaded in UEFI secure boot mode: %s"
 #~ msgstr "模块在 UEFI 安全启动模式下无法加载：%s"
