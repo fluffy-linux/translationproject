@@ -1,22 +1,23 @@
 # Mensajes en español para GNU findutils.
-# Copyright (C) 1996, 2001, 2004, 2014 Free Software Foundation, Inc.
+# Copyright (C) 1996, 2001, 2004, 2014, 2022 Free Software Foundation, Inc.
 # This file is distributed under the same license as the findutils package.
 # Iñaky Pérez González <inaky@peloncho.fis.ucm.es>, 1996.
 # Santiago Vila Doncel <sanvila@unex.es>, 2001, 2004, 2014.
+# Cristian Othón Martínez Vera <cfuga@cfuga.mx>, 2022.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: GNU findutils 4.5.13\n"
+"Project-Id-Version: GNU findutils 4.5.15\n"
 "Report-Msgid-Bugs-To: bug-findutils@gnu.org\n"
-"POT-Creation-Date: 2014-07-16 07:27+0100\n"
-"PO-Revision-Date: 2014-07-20 20:59+0200\n"
-"Last-Translator: Santiago Vila Doncel <sanvila@unex.es>\n"
+"POT-Creation-Date: 2015-12-18 14:45+0000\n"
+"PO-Revision-Date: 2022-04-07 10:19-0500\n"
+"Last-Translator: Cristian Othón Martínez Vera <cfuga@cfuga.mx>\n"
 "Language-Team: Spanish <es@tp.org.es>\n"
 "Language: es\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: find/exec.c:136
@@ -31,8 +32,8 @@ msgstr "No se puede cerrar la entrada estándar"
 
 #: find/exec.c:285
 #, c-format
-msgid "Failed to change directory"
-msgstr "Fallo al cambiar de directorio"
+msgid "Failed to change directory: %s"
+msgstr "Fallo al cambiar de directorio: %s"
 
 # FIXME: ¿¿¿??? ¡¡¿¿Y cómo leches traduzco yo esto??!!  IPG
 #        Después de que me hayan llamado de todo por intentar traducir
@@ -74,7 +75,7 @@ msgstr "Fallo al cambiar de directorio"
 # Al fin y al cabo es la coletilla que tengo yo al final de mi
 # comentario, ¿no? Me parece lo mismo, má o meno, pero por no meternos
 # en darle caña y acabar ya esto de una vez :) ...
-#: find/exec.c:312 xargs/xargs.c:1229
+#: find/exec.c:312 xargs/xargs.c:1241
 #, c-format
 msgid "cannot fork"
 msgstr "falló la llamada al sistema `fork()'"
@@ -91,11 +92,11 @@ msgstr "%s terminado por la señal %d"
 
 #: find/find.c:203 find/ftsfind.c:677
 #, c-format
-msgid "Failed initialise shared-file hash table"
-msgstr ""
+msgid "Failed to initialize shared-file hash table"
+msgstr "Fallo al inicializar la tabla de dispersión de fichero compartido"
 
 #: find/find.c:219 find/ftsfind.c:693 locate/bigram.c:105 locate/code.c:174
-#: locate/frcode.c:233 locate/locate.c:1568 xargs/xargs.c:392
+#: locate/frcode.c:233 locate/locate.c:1581 xargs/xargs.c:401
 #, c-format
 msgid "The atexit library function failed"
 msgstr "La función de biblioteca atexit() falló"
@@ -161,7 +162,7 @@ msgstr[1] "Se ha detectado un bucle en el sistema de ficheros; %s tiene el mismo
 msgid "warning: not following the symbolic link %s"
 msgstr "atención: no se sigue el enlace simbólico %s"
 
-#: find/find.c:1480
+#: find/find.c:1482
 #, c-format
 msgid "WARNING: Hard link count is wrong for %s (saw only st_nlink=%<PRIuMAX> but we already saw %<PRIuMAX> subdirectories): this may be a bug in your file system driver.  Automatically turning on find's -noleaf option.  Earlier results may have failed to include directories that should have been searched."
 msgstr "ATENCIÓN: La cuenta de enlaces duros para %s es errónea (st_nlink=%<PRIuMAX> pero ya se han visto %<PRIuMAX> subdirectorios): esto puede ser un `bug' en el controlador del sistema de ficheros. Se activa automáticamente la opción -noleaf de find. Los resultados anteriores pueden no haber incluído directorios que deberían haberse explorado."
@@ -198,7 +199,7 @@ msgstr "fallo al restaurar el directorio de trabajo inicial después de examinar
 #: find/parser.c:452
 #, c-format
 msgid "The -delete action automatically turns on -depth, but -prune does nothing when -depth is in effect.  If you want to carry on anyway, just explicitly use the -depth option."
-msgstr ""
+msgstr "La acción -delete activa automáticamente -depth, pero -prune no hace nada cuando -depth está en efecto.  Si quiere continuar de cualquier forma, utilice explícitamente la opción -depth."
 
 #: find/parser.c:599
 #, c-format
@@ -219,17 +220,17 @@ msgstr ""
 #: find/parser.c:1179
 #, c-format
 msgid "%s is not the name of an existing group and it does not look like a numeric group ID because it has the unexpected suffix %s"
-msgstr ""
+msgstr "%s no es el nombre de un grupo existente y no parece como un ID numérico de grupo porque tiene el sufijo inesperado %s"
 
 #: find/parser.c:1194
 #, c-format
 msgid "%s is not the name of an existing group"
-msgstr ""
+msgstr "%s no es el nombre de un grupo existente"
 
 #: find/parser.c:1200
 #, c-format
 msgid "argument to -group is empty, but should be a group name"
-msgstr ""
+msgstr "el argumento para -group está vacío, pero debería ser un nombre de grupo"
 
 # sugerencia: si no se dan -> si no hay otros. sv
 #
@@ -413,17 +414,17 @@ msgstr "No soy capaz de intepretar %s como una fecha o una hora"
 msgid "Cannot obtain birth time of file %s"
 msgstr "No se puede obtener la fecha de creación del fichero %s"
 
-#: find/parser.c:1895
+#: find/parser.c:1831
 #, c-format
 msgid "warning: -%s %s will not match anything because it ends with /."
 msgstr "atención: -%s %s no encajará con nada porque termina con /."
 
-#: find/parser.c:1992
+#: find/parser.c:1928
 #, c-format
 msgid "invalid mode %s"
 msgstr "modo inválido %s"
 
-#: find/parser.c:2010
+#: find/parser.c:1946
 #, c-format
 msgid "warning: you have specified a mode pattern %s (which is equivalent to /000). The meaning of -perm /000 has now been changed to be consistent with -perm -000; that is, while it used to match no files, it now matches all files."
 msgstr "atención: ha especificado un patrón de modo %s (que equivale a /000). El significado de -perm /000 ha cambiado para que sea consistente con -perm -000; esto es, cuando antes no coincidía con ningún fichero, ahora coincide con todos los ficheros."
@@ -438,125 +439,125 @@ msgstr "atención: ha especificado un patrón de modo %s (que equivale a /000). 
 #
 # find . -size ""
 #
-#: find/parser.c:2210
+#: find/parser.c:2147
 #, c-format
 msgid "invalid null argument to -size"
 msgstr "argumento nulo inválido para la opción -size"
 
-#: find/parser.c:2260
+#: find/parser.c:2197
 #, c-format
 msgid "invalid -size type `%c'"
 msgstr "tipo dado a -size inválido `%c'"
 
-#: find/parser.c:2270
+#: find/parser.c:2207
 #, c-format
 msgid "Invalid argument `%s%s' to -size"
 msgstr "Argumento `%s%s' inválido para la opción -size"
 
-#: find/parser.c:2452
+#: find/parser.c:2389
 msgid "The -show-control-chars option takes a single argument which must be 'literal' or 'safe'"
 msgstr "La opción -show-control-chars tiene un único argumento que debe ser 'literal' o 'safe'"
 
-#: find/parser.c:2566
+#: find/parser.c:2503
 #, c-format
 msgid "Invalid argument %s to -used"
 msgstr "Argumento %s inválido para -used"
 
-#: find/parser.c:2607
+#: find/parser.c:2544
 #, c-format
 msgid "%s is not the name of a known user"
 msgstr "%s no es el nombre de ningún usuario conocido"
 
-#: find/parser.c:2614
+#: find/parser.c:2551
 #, c-format
 msgid "The argument to -user should not be empty"
 msgstr "El argumento para la opción -user no debe ser vacío"
 
-#: find/parser.c:2639
+#: find/parser.c:2576
 #, c-format
 msgid "Features enabled: "
 msgstr "Características activadas: "
 
-#: find/parser.c:2716
+#: find/parser.c:2653
 #, c-format
 msgid "invalid predicate -context: SELinux is not enabled."
 msgstr "predicado -context inválido: SELinux no está activo."
 
-#: find/parser.c:2780
+#: find/parser.c:2717
 #, c-format
 msgid "Arguments to -type should contain only one letter"
-msgstr ""
+msgstr "Los argumentos para -type solamente deben tener una sola letra"
 
-#: find/parser.c:2809
+#: find/parser.c:2746
 #, c-format
 msgid "-type %c is not supported because symbolic links are not supported on the platform find was compiled on."
-msgstr ""
+msgstr "no se admite -type %c porque no se admiten los enlaces simbólicos en la plataforma donde se compiló find."
 
-#: find/parser.c:2820
+#: find/parser.c:2757
 #, c-format
 msgid "-type %c is not supported because FIFOs are not supported on the platform find was compiled on."
-msgstr ""
+msgstr "no se admite -type %c porque no se admiten los FIFOs en la plataforma donde se compiló find."
 
-#: find/parser.c:2831
+#: find/parser.c:2768
 #, c-format
 msgid "-type %c is not supported because named sockets are not supported on the platform find was compiled on."
-msgstr ""
+msgstr "no se admite -type %c porque no se admiten los `sockets' nombrados en la plataforma donde se compiló find."
 
-#: find/parser.c:2842
+#: find/parser.c:2779
 #, c-format
 msgid "-type %c is not supported because Solaris doors are not supported on the platform find was compiled on."
-msgstr ""
+msgstr "no se admite -type %c porque no se admiten las puertas Solaris en la plataforma donde se compiló find."
 
-#: find/parser.c:2849
+#: find/parser.c:2786
 #, c-format
 msgid "Unknown argument to -type: %c"
 msgstr "Argumento desconocido para -type: %c"
 
-#: find/parser.c:2923
+#: find/parser.c:2860
 #, c-format
 msgid "The current directory is included in the PATH environment variable, which is insecure in combination with the %s action of find.  Please remove the current directory from your $PATH (that is, remove \".\", doubled colons, or leading or trailing colons)"
 msgstr "El directorio actual está incluído en la variable de entorno PATH, lo que es inseguro en combinación con la acción %s de find. Por favor elimine el directorio actual de su $PATH (esto es, borre \".\", dos puntos repetidos, o los dos puntos iniciales o finales)"
 
-#: find/parser.c:2935
+#: find/parser.c:2872
 #, c-format
 msgid "The relative path %s is included in the PATH environment variable, which is insecure in combination with the %s action of find.  Please remove that entry from $PATH"
 msgstr "La ruta relativa %s está incluída en la variable de entorno PATH, lo que es inseguro en combinación con la acción %s de find. Por favor elimine esa entrada del $PATH"
 
-#: find/parser.c:3044
+#: find/parser.c:2981
 #, c-format
 msgid "You may not use {} within the utility name for -execdir and -okdir, because this is a potential security problem."
 msgstr "No se puede usar {} dentro de la utilidad nombre para -execdir y -okdir, porque esto es un potencial problema de seguridad."
 
-#: find/parser.c:3070
+#: find/parser.c:3007
 #, c-format
 msgid "Only one instance of {} is supported with -exec%s ... +"
 msgstr "Solamente se permite {} una vez con -exec%s ... +"
 
-#: find/parser.c:3080
+#: find/parser.c:3017
 #, c-format
 msgid "In %s the %s must appear by itself, but you specified %s"
-msgstr ""
+msgstr "En %s %s debe aparecer por sí solo, pero especificó %s"
 
-#: find/parser.c:3100
+#: find/parser.c:3037
 #, c-format
 msgid "The environment is too large for exec()."
 msgstr "El entorno es demasiado grande para exec()."
 
-#: find/parser.c:3269
+#: find/parser.c:3206
 #, c-format
 msgid "arithmetic overflow while converting %s days to a number of seconds"
-msgstr ""
+msgstr "desbordamiento aritmético al convertir %s días a un número de segundos"
 
-#: find/parser.c:3293
+#: find/parser.c:3230
 #, c-format
 msgid "arithmetic overflow when trying to calculate the end of today"
-msgstr ""
+msgstr "desbordamiento aritmético al tratar de calcular el fin de hoy"
 
-#: find/parser.c:3452
+#: find/parser.c:3389
 msgid "standard error"
 msgstr "salida de error estándar"
 
-#: find/parser.c:3457
+#: find/parser.c:3394
 msgid "standard output"
 msgstr "salida estándar"
 
@@ -570,20 +571,20 @@ msgstr "no se puede borrar %s"
 msgid "WARNING: cannot determine birth time of file %s"
 msgstr "ATENCIÓN: No se puede determinar la fecha de creación del fichero %s"
 
-#: find/pred.c:782
+#: find/pred.c:766
 #, c-format
 msgid "< %s ... %s > ? "
 msgstr "< %s ... %s > ? "
 
-#: find/pred.c:784
+#: find/pred.c:768
 #, c-format
 msgid "Failed to write prompt for -ok"
-msgstr ""
+msgstr "Fallo al escribir el `prompt' para -ok"
 
-#: find/pred.c:1208 find/print.c:1234
+#: find/pred.c:1192 find/print.c:1239
 #, c-format
 msgid "getfilecon failed: %s"
-msgstr ""
+msgstr "fallo getfilecon: %s"
 
 #: find/print.c:346
 #, c-format
@@ -736,7 +737,7 @@ msgstr "oh, oh -- ¡tipo de expresión (%d) inválido!"
 #: find/tree.c:1120
 #, c-format
 msgid "warning: there is no entry in the predicate evaluation cost table for predicate %s; please report this as a bug"
-msgstr ""
+msgstr "aviso: no hay una entrada en la tabla de evaluación de costos de predicados para el predicado %s; por favor reporte esto como un error"
 
 #: find/tree.c:1294
 #, c-format
@@ -783,11 +784,6 @@ msgstr "predicado extra inesperado"
 msgid "oops -- invalid default insertion of and!"
 msgstr "oh, oh -- ¡inserción por defecto de `and' inválida!"
 
-#  ¿Cómo traducir "path"? Me inclino por ahora por camino, pero quizá sería
-#  más mejor que bueno poner directorio o algo así. IPG
-#  ¡Olé! Gracias a tos los de es@li.org que me habeis dado "ruta de acceso".
-#  No se qué significado tendría mi vida sin vuestra ayuda ;), snif ... :~)
-#  IPG
 #: find/util.c:175
 #, c-format
 msgid "Usage: %s [-H] [-L] [-P] [-Olevel] [-D "
@@ -805,13 +801,13 @@ msgstr "] [ruta-de-acceso...] [expresión]\n"
 
 #: find/util.c:459
 #, c-format
-msgid "failed to save initial working directory"
-msgstr "fallo al guardar el directorio de trabajo inicial"
+msgid "failed to save initial working directory: %s"
+msgstr "fallo al guardar el directorio de trabajo inicial: %s"
 
 #: find/util.c:476
 #, c-format
-msgid "failed to restore initial working directory"
-msgstr "fallo al restaurar el directorio de trabajo inicial"
+msgid "failed to restore initial working directory: %s"
+msgstr "fallo al restaurar el directorio de trabajo inicial: %s"
 
 #: find/util.c:824
 #, c-format
@@ -1219,7 +1215,7 @@ msgstr "La variable de entorno %s no tiene como valor un número decimal válido
 #: lib/fdleak.c:377
 #, c-format
 msgid "File descriptor %d will leak; please report this as a bug, remembering to include a detailed description of the simplest way to reproduce this problem."
-msgstr ""
+msgstr "El descriptor de fichero %d tendrá una fuga; por favor reporte esto como un error, y recuerde incluir una descripción detallada de la forma más simple para reproducir este problema."
 
 #: lib/findutils-version.c:55
 msgid "Eric B. Decker"
@@ -1233,10 +1229,10 @@ msgstr "James Youngman"
 msgid "Kevin Dalley"
 msgstr "Kevin Dalley"
 
-#: lib/listfile.c:272
+#: lib/listfile.c:452
 #, c-format
-msgid "Failed to write output"
-msgstr "Fallo al escribir el resultado"
+msgid "Failed to write output (at stage %d)"
+msgstr "Fallo al escribir el resultado (en la etapa %d)"
 
 #: lib/regextype.c:110
 #, c-format
@@ -1262,8 +1258,8 @@ msgstr ""
 "Modo de empleo: %s [--version | --help]\n"
 "o bien  %s bigramas_más_comunes < lista-de-ficheros > base-de-datos-de-locate\n"
 
-#: locate/code.c:135 locate/frcode.c:162 locate/locate.c:1381
-#: xargs/xargs.c:1660
+#: locate/code.c:135 locate/frcode.c:162 locate/locate.c:1394
+#: xargs/xargs.c:1673
 msgid ""
 "\n"
 "Report bugs to <bug-findutils@gnu.org>.\n"
@@ -1284,65 +1280,70 @@ msgstr "Debe especificar un nivel de seguridad como entero decimal."
 #: locate/frcode.c:188
 #, c-format
 msgid "Security level %s is outside the convertible range."
-msgstr ""
+msgstr "El nivel de seguridad %s está fuera del rango convertible."
 
 #: locate/frcode.c:196
 #, c-format
 msgid "Security level %s has unexpected suffix %s."
-msgstr ""
+msgstr "El nivel de seguridad %s tiene el sufijo inesperado %s."
 
 #: locate/frcode.c:257
 #, c-format
 msgid "slocate security level %ld is unsupported."
-msgstr ""
+msgstr "No se admite el nivel de seguridad de slocate %ld."
 
 #: locate/frcode.c:295
 #, c-format
 msgid "Failed to write to standard output"
-msgstr ""
+msgstr "Fallo al escribir a la salida estándar"
 
-#: locate/locate.c:139
+#: locate/locate.c:131
 msgid "days"
 msgstr "días"
 
-#: locate/locate.c:186
+#: locate/locate.c:178
 #, c-format
 msgid "The argument for option --max-database-age must not be empty"
 msgstr "El argumento para la opción --max-database-age no debe ser vacío"
 
-#: locate/locate.c:202 locate/locate.c:209
+#: locate/locate.c:194 locate/locate.c:201
 #, c-format
 msgid "Invalid argument %s for option --max-database-age"
 msgstr "Argumento %s inválido para la opción --max-database-age"
 
-#: locate/locate.c:459
+#: locate/locate.c:451
 #, c-format
 msgid "locate database %s contains a filename longer than locate can handle"
 msgstr "la base de datos de locate %s contiene un nombre de fichero más largo de lo que locate puede manejar"
 
-#: locate/locate.c:569 locate/locate.c:588
+#: locate/locate.c:561 locate/locate.c:580
 #, c-format
 msgid "locate database %s is corrupt or invalid"
 msgstr "la base de datos de locate %s está corrupta o es inválida"
 
-#: locate/locate.c:860
+#: locate/locate.c:865
+#, c-format
+msgid "Database was last modified at %s.%09ld"
+msgstr "La base de datos fue modificada por última vez el %s.%09ld"
+
+#: locate/locate.c:873
 #, c-format
 msgid "Locate database size: %s byte\n"
 msgid_plural "Locate database size: %s bytes\n"
 msgstr[0] "Tamaño de la base de datos de locate: %s byte\n"
 msgstr[1] "Tamaño de la base de datos de locate: %s bytes\n"
 
-#: locate/locate.c:867
+#: locate/locate.c:879
 #, c-format
 msgid "Matching Filenames: %s\n"
 msgstr "Nombres de ficheros que encajan: %s\n"
 
-#: locate/locate.c:868
+#: locate/locate.c:880
 #, c-format
 msgid "All Filenames: %s\n"
 msgstr "Todos los nombres de ficheros: %s\n"
 
-#: locate/locate.c:874
+#: locate/locate.c:886
 #, c-format
 msgid ""
 "File names have a cumulative length of %s bytes.\n"
@@ -1352,72 +1353,79 @@ msgid ""
 "\t%s contain newline characters, \n"
 "\tand %s contain characters with the high bit set.\n"
 msgstr ""
+"Los nombres de fichero tienen una longitud acumulada de %s bytes.\n"
+"De esos nombres de fichero,\n"
+"\n"
+"\t%s contienen espacios en blanco, \n"
+"\t%s contienen caracteres de línea nueva, \n"
+"\ty %s contiene caracteres con el bit alto activo.\n"
 
-#: locate/locate.c:888
+#: locate/locate.c:900
 #, c-format
 msgid "Some filenames may have been filtered out, so we cannot compute the compression ratio.\n"
 msgstr "Algunos nombres de ficheros pueden haber sido filtrados, así que no se puede calcular la tasa de compresión.\n"
 
-#: locate/locate.c:901
+#: locate/locate.c:913
 #, c-format
 msgid "Compression ratio %4.2f%% (higher is better)\n"
 msgstr "Razón de compresión %4.2f%% (más alto significa mejor)\n"
 
-#: locate/locate.c:908
+#: locate/locate.c:920
 #, c-format
 msgid "Compression ratio is undefined\n"
 msgstr "La razón de compresión es indefinida\n"
 
-#: locate/locate.c:963
+#: locate/locate.c:975
 #, c-format
 msgid "locate database %s looks like an slocate database but it seems to have security level %c, which GNU findutils does not currently support"
 msgstr "la base de datos de locate %s parece una base de datos de slocate pero tiene nivel de seguridad %c, que no está actualmente soportado por GNU findutils"
 
-#: locate/locate.c:1075
+#: locate/locate.c:1088
 #, c-format
 msgid "%s is an slocate database.  Support for these is new, expect problems for now."
 msgstr "%s es una base de datos de slocate. El soporte para estas bases de datos es nuevo, puede que tenga problemas por ahora."
 
-#: locate/locate.c:1089
+#: locate/locate.c:1102
 #, c-format
 msgid "%s is an slocate database of unsupported security level %d; skipping it."
 msgstr "%s es una base de datos de slocate con nivel de seguridad %d no soportado; descartada."
 
-#: locate/locate.c:1106
+#: locate/locate.c:1119
 #, c-format
 msgid "You specified the -E option, but that option cannot be used with slocate-format databases with a non-zero security level.  No results will be generated for this database.\n"
 msgstr "Ha especificado la opción -E, pero esa opción no se puede usar con bases de datos en formato slocate que tengan un nivel de seguridad distinto de cero. No se generarán resultados para esta base de datos.\n"
 
-#: locate/locate.c:1117
+#: locate/locate.c:1130
 #, c-format
 msgid "%s is an slocate database.  Turning on the '-e' option."
 msgstr "%s es una base de datos de slocate. Se activa la opción '-e'."
 
-#: locate/locate.c:1155
+#: locate/locate.c:1168
 #, c-format
 msgid "Old-format locate database %s is too short to be valid"
 msgstr "La base de datos de locate en formato antiguo %s es demasiado corta para ser válida"
 
-#: locate/locate.c:1307
+#: locate/locate.c:1320
 #, c-format
 msgid "Database %s is in the %s format.\n"
 msgstr "La base de datos %s está en el formato %s.\n"
 
-#: locate/locate.c:1334
+#: locate/locate.c:1347
 msgid "The database has little-endian machine-word encoding.\n"
 msgstr "La base de datos tiene una codificación little-endian.\n"
 
-#: locate/locate.c:1336
+#: locate/locate.c:1349
 msgid "The database has big-endian machine-word encoding.\n"
 msgstr "La base de datos tiene una codificación big-endian.\n"
 
 # Traducción libre, pero el significado es ese. sv
-#: locate/locate.c:1349
+# Traducción no tan libre, pero conserva el espíritu. cfuga
+#: locate/locate.c:1362
 #, c-format
 msgid "The database machine-word encoding order is not obvious.\n"
-msgstr "No se sabe si la base de datos es little-endian o big-endian.\n"
+msgstr "No se sabe si el orden de codificación de la base de datos es little-endian o big-endian.\n"
 
-#: locate/locate.c:1372
+#: locate/locate.c:1385
 #, c-format
 msgid ""
 "Usage: %s [-d path | --database=path] [-e | -E | --[non-]existing]\n"
@@ -1436,33 +1444,33 @@ msgstr ""
 "   [--max-database-age D] [-version] [--help]\n"
 "   expr-reg...\n"
 
-#: locate/locate.c:1435
+#: locate/locate.c:1448
 msgid "failed to drop group privileges"
 msgstr "fallo al abandonar los privilegios de grupo"
 
-#: locate/locate.c:1453
+#: locate/locate.c:1466
 msgid "failed to drop setuid privileges"
 msgstr "fallo al abandonar los privilegios setuid"
 
-#: locate/locate.c:1467
+#: locate/locate.c:1480
 msgid "Failed to fully drop privileges"
 msgstr "Fallo al abandonar todos los privilegios"
 
-#: locate/locate.c:1485
+#: locate/locate.c:1498
 msgid "failed to drop setgid privileges"
 msgstr "fallo al abandonar los privilegios setgid"
 
-#: locate/locate.c:1763
+#: locate/locate.c:1778
 #, c-format
 msgid "warning: the locate database can only be read from stdin once."
 msgstr "atención: la base de datos de locate solamente se puede leer una vez de la entrada estándar."
 
-#: locate/locate.c:1833
+#: locate/locate.c:1851
 #, c-format
 msgid "time system call failed"
-msgstr ""
+msgstr "fallo en la llamada a sistema time"
 
-#: locate/locate.c:1844
+#: locate/locate.c:1862
 #, c-format
 msgid "warning: database %s is more than %d %s old (actual age is %.1f %s)"
 msgstr "atención: la base de datos %s tiene una antigüedad de más de %d %s (la edad real es %.1f %s)"
@@ -1482,182 +1490,189 @@ msgstr "fin de fichero inesperado en %s"
 msgid "error reading a word from %s"
 msgstr "error al leer una palabra de %s"
 
-#: xargs/xargs.c:252
+#: xargs/xargs.c:261
 #, c-format
 msgid "Invalid escape sequence %s in input delimiter specification."
 msgstr "Secuencia de escape %s inválida en la especificación del delimitador de entrada."
 
-#: xargs/xargs.c:270
+#: xargs/xargs.c:279
 #, c-format
 msgid "Invalid escape sequence %s in input delimiter specification; character values must not exceed %lx."
 msgstr "Secuencia de escape %s inválida en la especificación del delimitador de entrada; los valores de los caracteres no deben superar %lx."
 
-#: xargs/xargs.c:276
+#: xargs/xargs.c:285
 #, c-format
 msgid "Invalid escape sequence %s in input delimiter specification; character values must not exceed %lo."
 msgstr "Secuencia de escape %s inválida en la especificación del delimitador de entrada; los valores de los caracteres no deben superar %lo."
 
-#: xargs/xargs.c:285
+#: xargs/xargs.c:294
 #, c-format
 msgid "Invalid escape sequence %s in input delimiter specification; trailing characters %s not recognised."
 msgstr "Secuencia de escape %s inválida en la especificación del delimitador de entrada; no se reconocen los caracteres finales %s."
 
-#: xargs/xargs.c:330
+#: xargs/xargs.c:339
 #, c-format
 msgid "Invalid input delimiter specification %s: the delimiter must be either a single character or an escape sequence starting with \\."
 msgstr "Especificación del delimitador de entrada %s inválido: el delimitador debe ser o bien un único carácter o una secuencia de escape que comience por \\."
 
-#: xargs/xargs.c:347
+#: xargs/xargs.c:356
 #, c-format
 msgid "environment is too large for exec"
 msgstr "el entorno es demasiado grande para exec"
 
-#: xargs/xargs.c:559
+#: xargs/xargs.c:568
 #, c-format
 msgid "warning: value %ld for -s option is too large, using %ld instead"
 msgstr "atención: el valor %ld para la opción -s es demasiado grande, se utilizará %ld en su lugar"
 
-#: xargs/xargs.c:606
+#: xargs/xargs.c:615
 #, c-format
 msgid "option --%s may not be set to a value which includes `='"
-msgstr ""
+msgstr "la opción --%s no se puede establecer a un valor que incluye `='"
 
-#: xargs/xargs.c:618
+#: xargs/xargs.c:627
 #, c-format
 msgid "failed to unset environment variable %s"
 msgstr "fallo al borrar la variable de entorno %s"
 
-#: xargs/xargs.c:632
+#: xargs/xargs.c:641
 #, c-format
 msgid "warning: the -E option has no effect if -0 or -d is used.\n"
 msgstr "atención: la opción -E no tiene ningún efecto si se utiliza -0 o -d.\n"
 
-#: xargs/xargs.c:654
+#: xargs/xargs.c:663
 #, c-format
 msgid "Cannot set SIGUSR1 signal handler"
-msgstr ""
+msgstr "No se puede establecer el manejador de señal SIGUSR1"
 
-#: xargs/xargs.c:660
+#: xargs/xargs.c:669
 #, c-format
 msgid "Cannot set SIGUSR2 signal handler"
-msgstr ""
+msgstr "No se puede establecere el manejador de señal SIGUSR2"
 
-#: xargs/xargs.c:676
+#: xargs/xargs.c:685
 #, c-format
 msgid "Cannot open input file %s"
 msgstr "No se puede abrir el fichero de entrada %s"
 
-#: xargs/xargs.c:695
+#: xargs/xargs.c:704
 #, c-format
 msgid "Your environment variables take up %<PRIuMAX> bytes\n"
 msgstr "Las variables de entorno ocupan <%<PRIuMAX> bytes\n"
 
-#: xargs/xargs.c:698
+#: xargs/xargs.c:707
 #, c-format
 msgid "POSIX upper limit on argument length (this system): %<PRIuMAX>\n"
 msgstr "Límite superior POSIX sobre la longitud del argumento (este sistema): %<PRIuMAX>\n"
 
-#: xargs/xargs.c:701
+#: xargs/xargs.c:710
 #, c-format
 msgid "POSIX smallest allowable upper limit on argument length (all systems): %<PRIuMAX>\n"
 msgstr "Límites superior más pequeño permitido por POSIX sobre la longitud del argumento (todos los sistemas): %<PRIuMAX>\n"
 
-#: xargs/xargs.c:704
+#: xargs/xargs.c:713
 #, c-format
 msgid "Maximum length of command we could actually use: %<PRIuMAX>\n"
 msgstr "Máxima longitud de orden que se podría usar realmente: %<PRIuMAX>\n"
 
-#: xargs/xargs.c:707
+#: xargs/xargs.c:716
 #, c-format
 msgid "Size of command buffer we are actually using: %<PRIuMAX>\n"
 msgstr "Tamaño del búfer de órdenes que se está usando realmente: %<PRIuMAX>\n"
 
-#: xargs/xargs.c:713
+#: xargs/xargs.c:719
+#, c-format
+msgid "Maximum parallelism (--max-procs must be no greater): %<PRIuMAX>\n"
+msgstr "Paralelismo máximo (--max-procs no debe ser mayor): %<PRIuMAX>\n"
+
+#: xargs/xargs.c:725
 #, c-format
 msgid ""
 "\n"
 "Execution of xargs will continue now, and it will try to read its input and run commands; if this is not what you wanted to happen, please type the end-of-file keystroke.\n"
 msgstr ""
+"\n"
+"La ejecución de xargs continuará ahora, e intentará leer su entrada y ejecutar órdenes; si esto no es lo que quiere que suceda, por favor ingrese la combinación de teclas para fin-de-fichero.\n"
 
-#: xargs/xargs.c:721
+#: xargs/xargs.c:733
 #, c-format
 msgid "Warning: %s will be run at least once.  If you do not want that to happen, then press the interrupt keystroke.\n"
-msgstr ""
+msgstr "Aviso: %s se ejecutará por lo menos una vez.  Si esto no es lo que quiere que suceda, por favor ingrese la combinación de teclas para interrupción.\n"
 
-#: xargs/xargs.c:849 xargs/xargs.c:942
+#: xargs/xargs.c:861 xargs/xargs.c:954
 #, c-format
 msgid "unmatched %s quote; by default quotes are special to xargs unless you use the -0 option"
 msgstr ""
 "comilla %s desemparejada; por omisión las comillas son especiales para xargs\n"
 "a menos que utilice la opción -0"
 
-#: xargs/xargs.c:850 xargs/xargs.c:943
+#: xargs/xargs.c:862 xargs/xargs.c:955
 msgid "double"
 msgstr "doble"
 
-#: xargs/xargs.c:850 xargs/xargs.c:943
+#: xargs/xargs.c:862 xargs/xargs.c:955
 msgid "single"
 msgstr "simple"
 
-#: xargs/xargs.c:962
+#: xargs/xargs.c:974
 #, c-format
 msgid "WARNING: a NUL character occurred in the input.  It cannot be passed through in the argument list.  Did you mean to use the --null option?"
-msgstr ""
+msgstr "AVISO: apareció un carácter NUL en la entrada.  No se puede pasar a través de la lista de argumentos.  ¿Quería utilizar la opción --null?"
 
-#: xargs/xargs.c:972 xargs/xargs.c:1037
+#: xargs/xargs.c:984 xargs/xargs.c:1049
 #, c-format
 msgid "argument line too long"
 msgstr "línea de argumentos demasiado larga"
 
-#: xargs/xargs.c:1056 xargs/xargs.c:1073
+#: xargs/xargs.c:1068 xargs/xargs.c:1085
 #, c-format
 msgid "Failed to write to stderr"
-msgstr ""
+msgstr "Fallo al escribir a la salida de error estándar"
 
-#: xargs/xargs.c:1069
+#: xargs/xargs.c:1081
 #, c-format
 msgid "failed to open /dev/tty for reading"
-msgstr ""
+msgstr "fallo al abrir /dev/tty para lectura"
 
-#: xargs/xargs.c:1079
+#: xargs/xargs.c:1091
 #, c-format
 msgid "Failed to read from stdin"
-msgstr ""
+msgstr "Fallo al leer de la entrada estándar"
 
-#: xargs/xargs.c:1116
+#: xargs/xargs.c:1128
 #, c-format
 msgid "unable to allocate memory"
-msgstr ""
+msgstr "no se puede reservar memoria"
 
-#: xargs/xargs.c:1131
+#: xargs/xargs.c:1143
 #, c-format
 msgid "failed to set environment variable %s"
 msgstr "fallo al establecer la variable de entorno %s"
 
-#: xargs/xargs.c:1218
+#: xargs/xargs.c:1230
 #, c-format
 msgid "could not create pipe before fork"
-msgstr ""
+msgstr "no se puede crear la tubería antes de fork"
 
-#: xargs/xargs.c:1289
+#: xargs/xargs.c:1301
 #, c-format
 msgid "errno-buffer safe_read failed in xargs_do_exec (this is probably a bug, please report it)"
-msgstr ""
+msgstr "fallo en el búfer-errno safe_read en xargs_do_exec (esto es probablemente un error, por favor repórtelo)"
 
-#: xargs/xargs.c:1342
+#: xargs/xargs.c:1354
 #, c-format
 msgid "read returned unexpected value %zu; this is probably a bug, please report it"
-msgstr ""
+msgstr "la lectura regresó el valor inesperado %zu; esto es probablemente un error, por favor repórtelo"
 
-#: xargs/xargs.c:1435
+#: xargs/xargs.c:1447
 #, c-format
 msgid "error waiting for child process"
 msgstr "error esperando al proceso hijo"
 
-#: xargs/xargs.c:1468
+#: xargs/xargs.c:1480
 #, c-format
 msgid "WARNING: Lost track of %lu child processes"
-msgstr ""
+msgstr "AVISO: Se perdió rastro de %lu procesos hijos"
 
 # Pregunta (no es por crear polémica): ¿"status" o "estado"? sv
 #
@@ -1676,22 +1691,22 @@ msgstr ""
 # Me quedo con la duda de cómo se llama eso en español.
 # Esperemos que lo vea otro. sv
 #
-#: xargs/xargs.c:1487
+#: xargs/xargs.c:1499
 #, c-format
 msgid "%s: exited with status 255; aborting"
 msgstr "%s: acabó con status 255; abortando"
 
-#: xargs/xargs.c:1490
+#: xargs/xargs.c:1502
 #, c-format
 msgid "%s: stopped by signal %d"
 msgstr "%s: interrumpido por la señal %d"
 
-#: xargs/xargs.c:1493
+#: xargs/xargs.c:1505
 #, c-format
 msgid "%s: terminated by signal %d"
 msgstr "%s: terminado por la señal %d"
 
-#: xargs/xargs.c:1577
+#: xargs/xargs.c:1590
 #, c-format
 msgid "%s: invalid number for -%c option\n"
 msgstr "%s: número inválido para la opción -%c\n"
@@ -1700,130 +1715,170 @@ msgstr "%s: número inválido para la opción -%c\n"
 # queda mucho mejor. Si a alguien no le gusta, que me lo diga ;). IPG
 # Me parece acertado y lo digo :-) sv
 # falen ... :) ... ipg
-#: xargs/xargs.c:1584
+#: xargs/xargs.c:1597
 #, c-format
 msgid "%s: value for -%c option should be >= %ld\n"
 msgstr "%s: el valor para la opción -%c debería ser mayor o igual que %ld\n"
 
-#: xargs/xargs.c:1598
+#: xargs/xargs.c:1611
 #, c-format
-msgid "%s: value for -%c option should be < %ld\n"
-msgstr "%s: el valor para la opción -%c debería ser menor que %ld\n"
+msgid "%s: value for -%c option should be <= %ld\n"
+msgstr "%s: el valor para la opción -%c debería ser menor o igual que %ld\n"
 
-#: xargs/xargs.c:1617
+#: xargs/xargs.c:1630
 #, c-format
 msgid "Usage: %s [OPTION]... COMMAND [INITIAL-ARGS]...\n"
-msgstr ""
+msgstr "Modo de empleo: %s [OPCIÓN]... ORDEN [ARGUMENTOS-INICIALES]\n"
 
-#: xargs/xargs.c:1622
+#: xargs/xargs.c:1635
 msgid ""
 "Run COMMAND with arguments INITIAL-ARGS and more arguments read from input.\n"
 "\n"
 msgstr ""
+"Ejecuta la ORDEN con ARGUMENTOS-INICIALES y con más argumentos leídos de la entrada.\n"
+"\n"
 
-#: xargs/xargs.c:1624
+#: xargs/xargs.c:1637
 msgid ""
 "Mandatory and optional arguments to long options are also\n"
 "mandatory or optional for the corresponding short option.\n"
 msgstr ""
+"Los argumentos obligatorios y opcionales para las opciones largas también\n"
+"son obligatorios u opcionales para la opción corta correspondiente.\n"
 
-#: xargs/xargs.c:1626
+#: xargs/xargs.c:1639
 msgid ""
 "  -0, --null                   items are separated by a null, not whitespace;\n"
 "                                 disables quote and backslash processing and\n"
 "                                 logical EOF processing\n"
 msgstr ""
+"  -0, --null                   los elementos están separados por null, no por\n"
+"                                 espacios en blanco; desactiva el procesamiento\n"
+"                                 de comillas y barras invertidas y\n"
+"                                 el procesamiento del fin de fichero lógico\n"
 
-#: xargs/xargs.c:1629
+#: xargs/xargs.c:1642
 msgid "  -a, --arg-file=FILE          read arguments from FILE, not standard input\n"
 msgstr ""
+"  -a, --arg-file=FICHERO       lee argumentos del FICHERO, no de la\n"
+"                                        entrada estándar\n"
 
-#: xargs/xargs.c:1630
+#: xargs/xargs.c:1643
 msgid ""
 "  -d, --delimiter=CHARACTER    items in input stream are separated by CHARACTER,\n"
 "                                 not by whitespace; disables quote and backslash\n"
 "                                 processing and logical EOF processing\n"
 msgstr ""
+"  -d, --delimiter=CARÁCTER     los elementos en el flujo de entrada se separan\n"
+"                                 con el CARÁCTER, no con espacio en blanco;\n"
+"                                 desactiva el procesamiento de comillas y\n"
+"                                 barras invertida y el procesamiento de\n"
+"                                 fin-de-fichero lógico\n"
 
-#: xargs/xargs.c:1633
+#: xargs/xargs.c:1646
 msgid ""
 "  -E END                       set logical EOF string; if END occurs as a line\n"
 "                                 of input, the rest of the input is ignored\n"
 "                                 (ignored if -0 or -d was specified)\n"
 msgstr ""
+"  -E FIN                       define la cadena de fin-de-fichero lógico;\n"
+"                                 si FIN aparece como una línea de entrada,\n"
+"                                 se descarta el resto de la entrada\n"
+"                                 (se descarta si se especifica -0 o -d)\n"
 
-#: xargs/xargs.c:1636
+#: xargs/xargs.c:1649
 msgid ""
 "  -e, --eof[=END]              equivalent to -E END if END is specified;\n"
 "                                 otherwise, there is no end-of-file string\n"
 msgstr ""
+"  -e, --eof[=FIN]              equivalente a -E FIN si se especifica END;\n"
+"                                 de otra forma, no hay cadena de fin-de-fichero\n"
 
-#: xargs/xargs.c:1638
+#: xargs/xargs.c:1651
 msgid "  -I R                         same as --replace=R\n"
-msgstr ""
+msgstr "  -I R                         igual que --replace=R\n"
 
-#: xargs/xargs.c:1639
+#: xargs/xargs.c:1652
 msgid ""
 "  -i, --replace[=R]            replace R in INITIAL-ARGS with names read\n"
 "                                 from standard input; if R is unspecified,\n"
 "                                 assume {}\n"
 msgstr ""
+"  -i, --replace[=R]            reemplaza R en ARGUMENTOS-INICIALES con nombres\n"
+"                                 leídos de la entrada estándar; si no se\n"
+"                                 especifica R, se asume {}\n"
 
-#: xargs/xargs.c:1642
+#: xargs/xargs.c:1655
 msgid ""
 "  -L, --max-lines=MAX-LINES    use at most MAX-LINES non-blank input lines per\n"
 "                                 command line\n"
 msgstr ""
+"  -L, --max-lines=MAX-LÍNEAS   usa como máximo MAX-LÍNEAS línea de entrada\n"
+"                                 que no estén vacías por cada línea de órdenes\n"
 
-#: xargs/xargs.c:1644
+#: xargs/xargs.c:1657
 msgid ""
 "  -l[MAX-LINES]                similar to -L but defaults to at most one non-\n"
 "                                 blank input line if MAX-LINES is not specified\n"
 msgstr ""
+"   -l[MAX-LÍNEAS]               similar a -L pero requiere por lo menos una\n"
+"                                  línea de entrada que no esté vacía si no se\n"
+"                                  especifica MAX-LÍNEAS\n"
 
-#: xargs/xargs.c:1646
+#: xargs/xargs.c:1659
 msgid "  -n, --max-args=MAX-ARGS      use at most MAX-ARGS arguments per command line\n"
 msgstr ""
+"  -n, --max-args=MAX-ARGS      usa como máximo MAX-ARGS argumentos\n"
+"                                        por cada línea de órdenes\n"
 
-#: xargs/xargs.c:1647
+#: xargs/xargs.c:1660
 msgid "  -P, --max-procs=MAX-PROCS    run at most MAX-PROCS processes at a time\n"
 msgstr ""
+"  -P, --max-procs=MAX-PROCS    ejecuta como máximo MAX-PROCS procesos\n"
+"                                        al mismo tiempo\n"
 
-#: xargs/xargs.c:1648
+#: xargs/xargs.c:1661
 msgid "  -p, --interactive            prompt before running commands\n"
-msgstr ""
+msgstr "  -p, --interactive            pregunta antes de ejecutar órdenes\n"
 
-#: xargs/xargs.c:1649
+#: xargs/xargs.c:1662
 msgid "      --process-slot-var=VAR   set environment variable VAR in child processes\n"
 msgstr ""
+"      --process-slot-var=VAR   define la variable de ambiente VAR en los\n"
+"                                        procesos hijos\n"
 
-#: xargs/xargs.c:1650
+#: xargs/xargs.c:1663
 msgid ""
 "  -r, --no-run-if-empty        if there are no arguments, then do not run COMMAND;\n"
 "                                 if this option is not given, COMMAND will be\n"
 "                                 run at least once\n"
 msgstr ""
+"  -r, --no-run-if-empty        si no hay argumentos, entonces no ejecuta la ORDEN;\n"
+"                                 si no se da esta opoción, la ORDEN se ejecutará\n"
+"                                 por lo menos una vez\n"
 
-#: xargs/xargs.c:1653
+#: xargs/xargs.c:1666
 msgid "  -s, --max-chars=MAX-CHARS    limit length of command line to MAX-CHARS\n"
 msgstr ""
+"  -s, --max-chars=MAX-CARS     límita la longitud de la línea de órdenes\n"
+"                                        a MAX-CARS\n"
 
-#: xargs/xargs.c:1654
+#: xargs/xargs.c:1667
 msgid "      --show-limits            show limits on command-line length\n"
-msgstr ""
+msgstr "      --show-limits            muestra los límites en la longitud de órdenes de línea\n"
 
-#: xargs/xargs.c:1655
+#: xargs/xargs.c:1668
 msgid "  -t, --verbose                print commands before executing them\n"
-msgstr ""
+msgstr "  -t, --verbose                muestra las órdenes antes de ejecutarlas\n"
 
-#: xargs/xargs.c:1656
+#: xargs/xargs.c:1669
 msgid "  -x, --exit                   exit if the size (see -s) is exceeded\n"
-msgstr ""
+msgstr "  -x, --exit                   termina si se excede el tamaño (vea -s)\n"
 
-#: xargs/xargs.c:1658
+#: xargs/xargs.c:1671
 msgid "      --help                   display this help and exit\n"
-msgstr ""
+msgstr "      --help                   muestra esta ayuda y termina\n"
 
-#: xargs/xargs.c:1659
+#: xargs/xargs.c:1672
 msgid "      --version                output version information and exit\n"
-msgstr ""
+msgstr "      --version                muestra la información de versión y termina\n"
