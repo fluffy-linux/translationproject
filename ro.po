@@ -4,20 +4,23 @@
 #
 # Eugen Hoanca <eugenh@urban-grafx.ro>, 2003.
 # Florentina Mușat <florentina.musat.28@gmail.com>, 2020.
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022.
+#
 # Traducere făcută de FM, pentru versiunea grep 3.3.42.
 # Actualizare a mesajelor, de la fișierul „grep-3.6.27.pot”.
 # Actualizare a algoritmului formelor de plural (de la „null” la „trei”).
 # NU și a mesajelor traduse (acestea au rămas neschimbate).
 # Eliminare a mesajelor ce-au dispărut în ultima versiune.
 # Actualizări realizate de Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 15.01.2022.
-# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022.
+# Actualizare a traducerii pentru versiunea 3.6.27, făcută de R-GC.
+# Actualizare a traducerii pentru versiunea 3.7.62, făcută de R-GC.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.6.27\n"
+"Project-Id-Version: grep 3.7.62\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2021-08-08 09:59-0700\n"
-"PO-Revision-Date: 2022-02-27 10:51+0100\n"
+"POT-Creation-Date: 2022-04-24 17:23-0700\n"
+"PO-Revision-Date: 2022-04-26 13:56+0200\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
 "Language: ro\n"
@@ -28,17 +31,17 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "X-Generator: Poedit 3.0.1\n"
 
-#: lib/argmatch.c:132
+#: lib/argmatch.c:147
 #, c-format
 msgid "invalid argument %s for %s"
 msgstr "argument nevalid %s pentru %s"
 
-#: lib/argmatch.c:133
+#: lib/argmatch.c:148
 #, c-format
 msgid "ambiguous argument %s for %s"
 msgstr "argument ambiguu %s pentru %s"
 
-#: lib/argmatch.c:152 lib/argmatch.h:223
+#: lib/argmatch.c:167 lib/argmatch.h:238
 msgid "Valid arguments are:"
 msgstr "Argumentele valide sunt:"
 
@@ -50,7 +53,7 @@ msgstr "eroare de program"
 msgid "stack overflow"
 msgstr "debordare de stivă"
 
-#: lib/closeout.c:122 src/grep.c:1342
+#: lib/closeout.c:122 src/grep.c:1347
 msgid "write error"
 msgstr "eroare de scriere"
 
@@ -185,75 +188,75 @@ msgstr "„"
 msgid "'"
 msgstr "”"
 
-#: lib/regcomp.c:135
+#: lib/regcomp.c:122
 msgid "Success"
 msgstr "Succes"
 
-#: lib/regcomp.c:138
+#: lib/regcomp.c:125
 msgid "No match"
 msgstr "Nu există potrivire"
 
-#: lib/regcomp.c:141
+#: lib/regcomp.c:128
 msgid "Invalid regular expression"
 msgstr "Expresie regulată nevalidă"
 
-#: lib/regcomp.c:144
+#: lib/regcomp.c:131
 msgid "Invalid collation character"
 msgstr "Caracter de colaționare nevalid"
 
-#: lib/regcomp.c:147
+#: lib/regcomp.c:134
 msgid "Invalid character class name"
 msgstr "Nume de clasă de caracter nevalid"
 
-#: lib/regcomp.c:150
+#: lib/regcomp.c:137
 msgid "Trailing backslash"
 msgstr "Bară oblică inversă la sfârșit"
 
-#: lib/regcomp.c:153
+#: lib/regcomp.c:140
 msgid "Invalid back reference"
 msgstr "Referință anterioară nevalidă"
 
-#: lib/regcomp.c:156
+#: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
 msgstr "[, [^, [:, [., sau [= fără pereche"
 
-#: lib/regcomp.c:159
+#: lib/regcomp.c:146
 msgid "Unmatched ( or \\("
 msgstr "( sau \\( fără pereche"
 
-#: lib/regcomp.c:162
+#: lib/regcomp.c:149
 msgid "Unmatched \\{"
 msgstr "\\{ fără pereche"
 
-#: lib/regcomp.c:165
+#: lib/regcomp.c:152
 msgid "Invalid content of \\{\\}"
 msgstr "Conținut nevalid al \\{\\}"
 
-#: lib/regcomp.c:168
+#: lib/regcomp.c:155
 msgid "Invalid range end"
 msgstr "Sfârșit de interval nevalid"
 
-#: lib/regcomp.c:171
+#: lib/regcomp.c:158
 msgid "Memory exhausted"
 msgstr "Memorie epuizată"
 
-#: lib/regcomp.c:174
+#: lib/regcomp.c:161
 msgid "Invalid preceding regular expression"
 msgstr "Expresie regulată precedentă nevalidă"
 
-#: lib/regcomp.c:177
+#: lib/regcomp.c:164
 msgid "Premature end of regular expression"
 msgstr "Sfârșit prematur al expresiei regulate"
 
-#: lib/regcomp.c:180
+#: lib/regcomp.c:167
 msgid "Regular expression too big"
 msgstr "Expresie regulată prea lungă"
 
-#: lib/regcomp.c:183
+#: lib/regcomp.c:170
 msgid "Unmatched ) or \\)"
 msgstr ") sau \\) fără pereche"
 
-#: lib/regcomp.c:676
+#: lib/regcomp.c:650
 msgid "No previous regular expression"
 msgstr "Nu există o expresie regulată anterioară"
 
@@ -418,15 +421,15 @@ msgstr "%s pagina principală: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Ajutor general utilizând software GNU: <%s>\n"
 
-#: src/grep.c:649
+#: src/grep.c:657
 msgid "(standard input)"
 msgstr "(intrare standard)"
 
-#: src/grep.c:829
+#: src/grep.c:838
 msgid "invalid context length argument"
 msgstr "argument de lungime a contextului nevalid"
 
-#: src/grep.c:894
+#: src/grep.c:903
 msgid "input is too large to count"
 msgstr "intrarea(input) este prea mare pentru a fi numărată"
 
@@ -434,37 +437,37 @@ msgstr "intrarea(input) este prea mare pentru a fi numărată"
 # o traducere alternativă, ar fi:
 # „%s: coincidență/potrivire în fișierul binar”
 # * Opinii / Idei ?
-#: src/grep.c:1647
+#: src/grep.c:1652
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: fișierul binar conține textul căutat"
 
-#: src/grep.c:1685
+#: src/grep.c:1690
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: avertisment: buclă recursivă de directoare"
 
-#: src/grep.c:1905
+#: src/grep.c:1910
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: fișierul de intrare este de asemenea și ieșirea"
 
-#: src/grep.c:1967 src/grep.c:1974
+#: src/grep.c:1972 src/grep.c:1979
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Utilizare: %s [OPȚIUNE]... MODELE [FIȘIER]...\n"
 
-#: src/grep.c:1969
+#: src/grep.c:1974
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Încercați «%s --help» pentru mai multe informații.\n"
 
-#: src/grep.c:1975
+#: src/grep.c:1980
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Caută pentru MODELE în fiecare FIȘIER.\n"
 
-#: src/grep.c:1976
+#: src/grep.c:1981
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -477,7 +480,7 @@ msgstr ""
 "\n"
 "Selectarea modelelor și interpretarea:\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1986
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -490,7 +493,7 @@ msgstr ""
 "  -G, --basic-regexp        MODELELE sunt expresii regulate de bază\n"
 "  -P, --perl-regexp         MODELELE sunt expresii regulate PERL\n"
 
-#: src/grep.c:1987
+#: src/grep.c:1992
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -509,7 +512,7 @@ msgstr ""
 "  -x, --line-regexp         potrivește doar linii întregi\n"
 "  -z, --null-data           o linie de date se termină în octetul 0, nu în linie nouă\n"
 
-#: src/grep.c:1995
+#: src/grep.c:2000
 #, c-format
 msgid ""
 "\n"
@@ -526,7 +529,7 @@ msgstr ""
 "  -V, --version             afișează informațiile de versiune și iese\n"
 "      --help                afișează acest text de ajutor și iese\n"
 
-#: src/grep.c:2002
+#: src/grep.c:2007
 #, c-format
 msgid ""
 "\n"
@@ -571,7 +574,7 @@ msgstr ""
 # bash
 # bash
 # bash
-#: src/grep.c:2013
+#: src/grep.c:2018
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -591,7 +594,7 @@ msgstr ""
 # „→ aici ar fi bine să păstrăm comenzile în ghilimele și traducerile în afara lor, de ex: «„read” (citire)»”,
 # această parte a mesajului, a devenit:
 # „ACȚIUNE este „read”(citire) sau „skip”(omite)”, și următoarele părți din mesaj, urmînd aceași modificare.
-#: src/grep.c:2020
+#: src/grep.c:2025
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -610,7 +613,7 @@ msgstr ""
 "  -r, --recursive           echivalentă cu --directories=recurse(recursiv)\n"
 "  -R, --dereference-recursive  similară, dar urmărește toate legăturile simbolice\n"
 
-#: src/grep.c:2029
+#: src/grep.c:2034
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -623,7 +626,7 @@ msgstr ""
 "      --exclude-from=FIȘIER omite fișierele care se potrivesc oricărui model de la FIȘIER\n"
 "      --exclude-dir=GLOB    omite directoarele care se potrivesc cu GLOB\n"
 
-#: src/grep.c:2036
+#: src/grep.c:2041
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -638,7 +641,7 @@ msgstr ""
 "  -T, --initial-tab         face ca tabulatoarele să fie aliniate (dacă este nevoie)\n"
 "  -Z, --null                imprimă octetul 0 după numele de FIȘIER\n"
 
-#: src/grep.c:2042
+#: src/grep.c:2047
 #, c-format
 msgid ""
 "\n"
@@ -653,7 +656,7 @@ msgstr ""
 "  -A, --after-context=NUMĂR imprimă NUMĂRul de linii după context\n"
 "  -C, --context=NUMĂR       imprimă acest NUMĂR de linii ale contextului\n"
 
-#: src/grep.c:2049
+#: src/grep.c:2054
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -674,7 +677,7 @@ msgstr ""
 "  -U, --binary              nu elimină caracterele CR la EOL (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2058
+#: src/grep.c:2063
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -687,37 +690,37 @@ msgstr ""
 "Starea de ieșire este 0 dacă orice linie este selectată, 1 în caz contrar; dacă\n"
 "apare orice eroare și opțiunea -q nu este specificată, starea de ieșire este 2.\n"
 
-#: src/grep.c:2100
+#: src/grep.c:2105
 msgid "conflicting matchers specified"
 msgstr "s-au specificat potriviri contradictorii"
 
-#: src/grep.c:2107
+#: src/grep.c:2112
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Potrivirea Perl nu este suportată într-o construcție --disable-perl-regexp"
 
-#: src/grep.c:2109
+#: src/grep.c:2114
 #, c-format
 msgid "invalid matcher %s"
 msgstr "model potrivire nevalid %s"
 
-#: src/grep.c:2544
+#: src/grep.c:2535
 msgid "unknown devices method"
 msgstr "metodă necunoscută pentru dispozitive"
 
-#: src/grep.c:2586
+#: src/grep.c:2577
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "avertisment: --unix-byte-offsets (-u) este învechit"
 
-#: src/grep.c:2692
+#: src/grep.c:2689
 msgid "invalid max count"
 msgstr "numărare maximă nevalidă"
 
-#: src/grep.c:2750
+#: src/grep.c:2747
 msgid "unknown binary-files type"
 msgstr "tip de fișiere binare necunoscut"
 
-#: src/grep.c:2835
+#: src/grep.c:2832
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
@@ -725,47 +728,60 @@ msgstr ""
 "Scris de Mike Haertel și alții; consultați\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 
-#: src/pcresearch.c:85
-msgid "failed to allocate memory for the PCRE JIT stack"
-msgstr "nu s-a putut aloca memorie pentru stiva PCRE JIT"
-
-#: src/pcresearch.c:137
+#: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "-P suportă doar localizări unioctet și UTF-8"
 
-#: src/pcresearch.c:143
+#: src/pcresearch.c:162
 msgid "the -P option only supports a single pattern"
 msgstr "opțiunea -P suportă doar un singur model"
 
-#: src/pcresearch.c:187
-msgid "internal error (should never happen)"
-msgstr "eroare internă (nu ar trebui să se întâmple niciodată)"
+#: src/pcresearch.c:215
+#, c-format
+msgid "JIT internal error: %d"
+msgstr "eroare internă JIT: %d"
 
-#: src/pcresearch.c:230
+#: src/pcresearch.c:252
 msgid "exceeded PCRE's line length limit"
 msgstr "s-a depășit limita de lungime a liniei PCRE"
 
-#: src/pcresearch.c:306
+#: src/pcresearch.c:330
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: memorie epuizată"
 
-#: src/pcresearch.c:310
+#: src/pcresearch.c:333
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: s-a epuizat stiva PCRE JIT"
 
-#: src/pcresearch.c:315
+#: src/pcresearch.c:337
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: limita de referință inversă a PCRE a fost depășită"
 
-#: src/pcresearch.c:319
+#: src/pcresearch.c:342
 #, c-format
-msgid "%s: exceeded PCRE's recursion limit"
-msgstr "%s: limita de recursivitate a PCRE a fost depășită"
+msgid "%s: exceeded PCRE's nested backtracking limit"
+msgstr "%s: limita de referință inversă suprapusă a PCRE a fost depășită"
 
-#: src/pcresearch.c:327
+#: src/pcresearch.c:346
+#, c-format
+msgid "%s: PCRE detected recurse loop"
+msgstr "%s: PCRE a detectat o buclă recursivă"
+
+#: src/pcresearch.c:351
+#, c-format
+msgid "%s: exceeded PCRE's heap limit"
+msgstr "%s: limita de stivă a PCRE a fost depășită"
+
+#: src/pcresearch.c:360
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: eroare PCRE internă: %d"
+
+#~ msgid "failed to allocate memory for the PCRE JIT stack"
+#~ msgstr "nu s-a putut aloca memorie pentru stiva PCRE JIT"
+
+#~ msgid "internal error (should never happen)"
+#~ msgstr "eroare internă (nu ar trebui să se întâmple niciodată)"

@@ -1,14 +1,15 @@
 # Bulgarian translation of GNU grep po-file.
-# Copyright (C) 2002, 2015, 2016, 2017, 2018, 2019, 2020, 2021 Free Software Foundation, Inc.
+# Copyright (C) 2002, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022 Free Software Foundation, Inc.
 # This file is distributed under the same license as the grep package.
 # Pavel Mihaylov <avatarbg@bulgaria.com>, 2002.
-# Alexander Shopov <ash@kambanaria.org>, 2015, 2016, 2017, 2018, 2019, 2020, 2021.
+# Alexander Shopov <ash@kambanaria.org>, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.6.27\n"
+"Project-Id-Version: grep 3.7.62\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2021-08-08 09:59-0700\n"
-"PO-Revision-Date: 2021-08-09 16:17+0300\n"
+"POT-Creation-Date: 2022-04-24 17:23-0700\n"
+"PO-Revision-Date: 2022-04-26 15:05+0200\n"
 "Last-Translator: Alexander Shopov <ash@kambanaria.org>\n"
 "Language-Team: Bulgarian <dict@ludost.net>\n"
 "Language: bg\n"
@@ -18,17 +19,17 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/argmatch.c:132
+#: lib/argmatch.c:147
 #, c-format
 msgid "invalid argument %s for %s"
 msgstr "аргументът „%s“ на опцията „%s“ е неправилен"
 
-#: lib/argmatch.c:133
+#: lib/argmatch.c:148
 #, c-format
 msgid "ambiguous argument %s for %s"
 msgstr "аргументът „%s“ на опцията „%s“ не е еднозначен"
 
-#: lib/argmatch.c:152 lib/argmatch.h:223
+#: lib/argmatch.c:167 lib/argmatch.h:238
 msgid "Valid arguments are:"
 msgstr "Възможните аргументи са:"
 
@@ -40,7 +41,7 @@ msgstr "програмна грешка"
 msgid "stack overflow"
 msgstr "препълване на стека"
 
-#: lib/closeout.c:122 src/grep.c:1342
+#: lib/closeout.c:122 src/grep.c:1347
 msgid "write error"
 msgstr "грешка при запис"
 
@@ -167,75 +168,75 @@ msgstr "„"
 msgid "'"
 msgstr "“"
 
-#: lib/regcomp.c:135
+#: lib/regcomp.c:122
 msgid "Success"
 msgstr "Успех"
 
-#: lib/regcomp.c:138
+#: lib/regcomp.c:125
 msgid "No match"
 msgstr "Няма съвпадения"
 
-#: lib/regcomp.c:141
+#: lib/regcomp.c:128
 msgid "Invalid regular expression"
 msgstr "Неправилен регулярен израз"
 
-#: lib/regcomp.c:144
+#: lib/regcomp.c:131
 msgid "Invalid collation character"
 msgstr "Неправилен знак за подредба"
 
-#: lib/regcomp.c:147
+#: lib/regcomp.c:134
 msgid "Invalid character class name"
 msgstr "Неправилно име на клас знаци"
 
-#: lib/regcomp.c:150
+#: lib/regcomp.c:137
 msgid "Trailing backslash"
 msgstr "Самотна „\\“ накрая"
 
-#: lib/regcomp.c:153
+#: lib/regcomp.c:140
 msgid "Invalid back reference"
 msgstr "Неправилна препратка към съвпадение"
 
-#: lib/regcomp.c:156
+#: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
 msgstr "„[“, „[^“, „[:“, „[.“ или „[=“ без еш"
 
-#: lib/regcomp.c:159
+#: lib/regcomp.c:146
 msgid "Unmatched ( or \\("
 msgstr "„(“ или „\\(“ без еш"
 
-#: lib/regcomp.c:162
+#: lib/regcomp.c:149
 msgid "Unmatched \\{"
 msgstr "„\\{“ без еш"
 
-#: lib/regcomp.c:165
+#: lib/regcomp.c:152
 msgid "Invalid content of \\{\\}"
 msgstr "Неправилно съдържание в „\\{\\}“"
 
-#: lib/regcomp.c:168
+#: lib/regcomp.c:155
 msgid "Invalid range end"
 msgstr "Неправилен край на диапазон"
 
-#: lib/regcomp.c:171
+#: lib/regcomp.c:158
 msgid "Memory exhausted"
 msgstr "Паметта свърши"
 
-#: lib/regcomp.c:174
+#: lib/regcomp.c:161
 msgid "Invalid preceding regular expression"
 msgstr "Предхождащият регулярен израз е неправилен"
 
-#: lib/regcomp.c:177
+#: lib/regcomp.c:164
 msgid "Premature end of regular expression"
 msgstr "Ранен край на регулярен израз"
 
-#: lib/regcomp.c:180
+#: lib/regcomp.c:167
 msgid "Regular expression too big"
 msgstr "Регулярният израз е прекалено голям"
 
-#: lib/regcomp.c:183
+#: lib/regcomp.c:170
 msgid "Unmatched ) or \\)"
 msgstr "„)“ или „\\)“ без еш"
 
-#: lib/regcomp.c:676
+#: lib/regcomp.c:650
 msgid "No previous regular expression"
 msgstr "Няма предхождащ регулярен израз"
 
@@ -404,49 +405,49 @@ msgstr "Уеб страница на „%s“: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Обща помощ за програмите на GNU: <%s>\n"
 
-#: src/grep.c:649
+#: src/grep.c:657
 msgid "(standard input)"
 msgstr "(стандартен вход)"
 
-#: src/grep.c:829
+#: src/grep.c:838
 msgid "invalid context length argument"
 msgstr "неправилен размер на контекста"
 
-#: src/grep.c:894
+#: src/grep.c:903
 msgid "input is too large to count"
 msgstr "входните данни са прекалено големи, за да бъдат преброени"
 
-#: src/grep.c:1647
+#: src/grep.c:1652
 #, c-format
 msgid "%s: binary file matches"
 msgstr "„%s“: двоичният файл напасва"
 
-#: src/grep.c:1685
+#: src/grep.c:1690
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "„%s“: зацикляне при рекурсивна обработка на директориите"
 
-#: src/grep.c:1905
+#: src/grep.c:1910
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "„%s“: входният файл е и изходен"
 
-#: src/grep.c:1967 src/grep.c:1974
+#: src/grep.c:1972 src/grep.c:1979
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Употреба: %s [ОПЦИЯ]… ШАБЛОН… [ФАЙЛ]…\n"
 
-#: src/grep.c:1969
+#: src/grep.c:1974
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "За повече информация изпълнете „%s --help“.\n"
 
-#: src/grep.c:1975
+#: src/grep.c:1980
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Търсене на текст, напасващ с ШАБЛОНите във всеки зададен ФАЙЛ.\n"
 
-#: src/grep.c:1976
+#: src/grep.c:1981
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -459,7 +460,7 @@ msgstr ""
 "\n"
 "Избор на шаблона и интерпретация:\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1986
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -472,7 +473,7 @@ msgstr ""
 "  -G, --basic-regexp        ШАБЛОНите са основни регулярни изрази (стандартно)\n"
 "  -P, --perl-regexp         ШАБЛОНите са регулярни изрази на Perl\n"
 
-#: src/grep.c:1987
+#: src/grep.c:1992
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -491,7 +492,7 @@ msgstr ""
 "  -x, --line-regexp         съвпадане само с цели редове\n"
 "  -z, --null-data           редовете завършват с NULL, а не със знак за нов ред\n"
 
-#: src/grep.c:1995
+#: src/grep.c:2000
 #, c-format
 msgid ""
 "\n"
@@ -508,7 +509,7 @@ msgstr ""
 "  -V, --version             извеждане на информация за версията и изход\n"
 "      --help                извеждане на помощна информация и изход\n"
 
-#: src/grep.c:2002
+#: src/grep.c:2007
 #, c-format
 msgid ""
 "\n"
@@ -531,7 +532,7 @@ msgstr ""
 "  -h, --no-filename         без извеждане на името на файла за всяко съвпадение\n"
 "      --label=ЕТИКЕТ        използване на ЕТИКЕТ като име за стандартния вход\n"
 
-#: src/grep.c:2013
+#: src/grep.c:2018
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -547,7 +548,7 @@ msgstr ""
 "                            или „without-match“ (без съвпадение).\n"
 "  -a, --text                същото като „--binary-files=text“\n"
 
-#: src/grep.c:2020
+#: src/grep.c:2025
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -568,7 +569,7 @@ msgstr ""
 "                            „skip“ (пропускане)\n"
 "  -R, -r, --recursive       същото като „--directories=recurse“\n"
 
-#: src/grep.c:2029
+#: src/grep.c:2034
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -588,7 +589,7 @@ msgstr ""
 "                            пропускане на директории с имена, напасващи\n"
 "                            ШАБЛОНа_ЗА_ИМЕ\n"
 
-#: src/grep.c:2036
+#: src/grep.c:2041
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -603,7 +604,7 @@ msgstr ""
 "  -T, --initial-tab         подравняване на табулациите при необходимост\n"
 "  -Z, --null                извеждане на знак NULL след всяко име на файл\n"
 
-#: src/grep.c:2042
+#: src/grep.c:2047
 #, c-format
 msgid ""
 "\n"
@@ -619,7 +620,7 @@ msgstr ""
 "  -C, --context=БРОЙ        извеждане на този БРОЙ предхождащи и следващи\n"
 "                            редове\n"
 
-#: src/grep.c:2049
+#: src/grep.c:2054
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -642,7 +643,7 @@ msgstr ""
 "  -U, --binary              знаците „CR“ в края на реда да се запазват\n"
 "                            (DOS/Windows)\n"
 
-#: src/grep.c:2058
+#: src/grep.c:2063
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -655,39 +656,39 @@ msgstr ""
 "Изходният код на grep е 0 при поне един напаснат ред и 1 във всички останали\n"
 "случаи.  Ако не е зададена опцията „-q“ и възникне грешка, изходният код е 2.\n"
 
-#: src/grep.c:2100
+#: src/grep.c:2105
 msgid "conflicting matchers specified"
 msgstr "зададените изрази за съвпадение са в конфликт"
 
-#: src/grep.c:2107
+#: src/grep.c:2112
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr ""
 "Липсва поддръжка на шаблони по Perl — текущата команда е компилирана с\n"
 "опцията „--disable-perl-regexp“."
 
-#: src/grep.c:2109
+#: src/grep.c:2114
 #, c-format
 msgid "invalid matcher %s"
 msgstr "неправилен израз „%s“"
 
-#: src/grep.c:2544
+#: src/grep.c:2535
 msgid "unknown devices method"
 msgstr "неизвестен метод за обработка на специалните файлове"
 
-#: src/grep.c:2586
+#: src/grep.c:2577
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: опцията „--unix-byte-offsets“ („-u“) е остаряла"
 
-#: src/grep.c:2692
+#: src/grep.c:2689
 msgid "invalid max count"
 msgstr "неправилен максимален брой"
 
-#: src/grep.c:2750
+#: src/grep.c:2747
 msgid "unknown binary-files type"
 msgstr "непознат вид двоичен файл"
 
-#: src/grep.c:2835
+#: src/grep.c:2832
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
@@ -695,47 +696,54 @@ msgstr ""
 "Създадено от Mike Haertel и др., вижте\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 
-#: src/pcresearch.c:85
-msgid "failed to allocate memory for the PCRE JIT stack"
-msgstr "неуспешно заделяне на памет за стека за изпълнение на шаблоните за „PCRE“"
-
-#: src/pcresearch.c:137
+#: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "опцията „-P“ изисква локалът да е с еднобайтово кодиране или UTF-8"
 
-#: src/pcresearch.c:143
+#: src/pcresearch.c:162
 msgid "the -P option only supports a single pattern"
 msgstr "опцията „-P“ поддържа само един шаблон"
 
-#: src/pcresearch.c:187
-msgid "internal error (should never happen)"
-msgstr "вътрешна грешка, която не трябва да възниква — молим да я докладвате"
+#: src/pcresearch.c:215
+#, c-format
+msgid "JIT internal error: %d"
+msgstr "вътрешна грешка на „JIT“: %d"
 
-#: src/pcresearch.c:230
+#: src/pcresearch.c:252
 msgid "exceeded PCRE's line length limit"
 msgstr "максималният размер на реда за „PCRE“ е превишен"
 
-#: src/pcresearch.c:306
+#: src/pcresearch.c:330
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: паметта е изчерпана"
 
-#: src/pcresearch.c:310
+#: src/pcresearch.c:333
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: паметта за стека за изпълнение на шаблоните за „PCRE“ свърши"
 
-#: src/pcresearch.c:315
+#: src/pcresearch.c:337
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: максималният брой връщания при рекурсия на „PCRE“ е превишен"
 
-#: src/pcresearch.c:319
+#: src/pcresearch.c:342
 #, c-format
-msgid "%s: exceeded PCRE's recursion limit"
-msgstr "%s: превишен е максимумът за рекурсия на „PCRE“"
+msgid "%s: exceeded PCRE's nested backtracking limit"
+msgstr "%s: максималният брой вложени връщания при рекурсия на „PCRE“ е превишен"
 
-#: src/pcresearch.c:327
+#: src/pcresearch.c:346
+#, c-format
+msgid "%s: PCRE detected recurse loop"
+msgstr "%s: „PCRE“ засече цикъл в рекурсията"
+
+#: src/pcresearch.c:351
+#, c-format
+msgid "%s: exceeded PCRE's heap limit"
+msgstr "%s: превишен е максимумът на паметта за „PCRE“"
+
+#: src/pcresearch.c:360
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: вътрешна грешка на „PCRE“: %d"

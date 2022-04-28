@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the grep package.
 # Tedi Heriyanto <tedi_h@gmx.net>, 1999, 2000, 2001, 2002.
 # Arif E. Nugroho <arif_endro@yahoo.com>, 2008, 2009, 2010, 2011, 2012, 2013, 2014.
-# Andika Triwidada <andika@gmail.com>, 2018, 2020, 2021.
+# Andika Triwidada <andika@gmail.com>, 2018, 2020-2022.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.6.27\n"
+"Project-Id-Version: grep 3.7.62\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2021-08-08 09:59-0700\n"
-"PO-Revision-Date: 2021-08-10 10:35+0700\n"
+"POT-Creation-Date: 2022-04-24 17:23-0700\n"
+"PO-Revision-Date: 2022-04-26 18:41+0700\n"
 "Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Indonesian <translation-team-id@lists.sourceforge.net>\n"
 "Language: id\n"
@@ -18,19 +18,19 @@ msgstr ""
 "Content-Type: text/plain; charset=ISO-8859-1\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 2.4.3\n"
+"X-Generator: Poedit 3.0\n"
 
-#: lib/argmatch.c:132
+#: lib/argmatch.c:147
 #, c-format
 msgid "invalid argument %s for %s"
 msgstr "argumen %s yang tidak valid untuk %s"
 
-#: lib/argmatch.c:133
+#: lib/argmatch.c:148
 #, c-format
 msgid "ambiguous argument %s for %s"
 msgstr "argumen %s ambigu untuk %s"
 
-#: lib/argmatch.c:152 lib/argmatch.h:223
+#: lib/argmatch.c:167 lib/argmatch.h:238
 msgid "Valid arguments are:"
 msgstr "Argumen yang valid adalah:"
 
@@ -42,7 +42,7 @@ msgstr "kesalahan program"
 msgid "stack overflow"
 msgstr "stack overflow"
 
-#: lib/closeout.c:122 src/grep.c:1342
+#: lib/closeout.c:122 src/grep.c:1347
 msgid "write error"
 msgstr "kesalahan tulis"
 
@@ -169,75 +169,75 @@ msgstr "'"
 msgid "'"
 msgstr "'"
 
-#: lib/regcomp.c:135
+#: lib/regcomp.c:122
 msgid "Success"
 msgstr "Sukses"
 
-#: lib/regcomp.c:138
+#: lib/regcomp.c:125
 msgid "No match"
 msgstr "Tak ada yang cocok"
 
-#: lib/regcomp.c:141
+#: lib/regcomp.c:128
 msgid "Invalid regular expression"
 msgstr "Ekspresi reguler tidak valid"
 
-#: lib/regcomp.c:144
+#: lib/regcomp.c:131
 msgid "Invalid collation character"
 msgstr "Karakter kolasi tidak valid"
 
-#: lib/regcomp.c:147
+#: lib/regcomp.c:134
 msgid "Invalid character class name"
 msgstr "Nama kelas karakter tidak valid"
 
-#: lib/regcomp.c:150
+#: lib/regcomp.c:137
 msgid "Trailing backslash"
 msgstr "Kelebihan backslash"
 
-#: lib/regcomp.c:153
+#: lib/regcomp.c:140
 msgid "Invalid back reference"
 msgstr "Referensi balik tidak valid"
 
-#: lib/regcomp.c:156
+#: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
 msgstr "[, [^, [:, [., atau [= tanpa pasangan"
 
-#: lib/regcomp.c:159
+#: lib/regcomp.c:146
 msgid "Unmatched ( or \\("
 msgstr "( atau \\( tanpa pasangan"
 
-#: lib/regcomp.c:162
+#: lib/regcomp.c:149
 msgid "Unmatched \\{"
 msgstr "\\{ tanpa pasangan"
 
-#: lib/regcomp.c:165
+#: lib/regcomp.c:152
 msgid "Invalid content of \\{\\}"
 msgstr "Isi dari \\{\\} tidak valid"
 
-#: lib/regcomp.c:168
+#: lib/regcomp.c:155
 msgid "Invalid range end"
 msgstr "Akhir rentang tidak valid"
 
-#: lib/regcomp.c:171
+#: lib/regcomp.c:158
 msgid "Memory exhausted"
 msgstr "Kehabisan memori"
 
-#: lib/regcomp.c:174
+#: lib/regcomp.c:161
 msgid "Invalid preceding regular expression"
 msgstr "Ekspresi reguler yang mendahului tidak valid"
 
-#: lib/regcomp.c:177
+#: lib/regcomp.c:164
 msgid "Premature end of regular expression"
 msgstr "Akhir dini dari ekspresi reguler"
 
-#: lib/regcomp.c:180
+#: lib/regcomp.c:167
 msgid "Regular expression too big"
 msgstr "Ekspresi reguler terlalu besar"
 
-#: lib/regcomp.c:183
+#: lib/regcomp.c:170
 msgid "Unmatched ) or \\)"
 msgstr ") atau \\) tanpa pasangan"
 
-#: lib/regcomp.c:676
+#: lib/regcomp.c:650
 msgid "No previous regular expression"
 msgstr "Tidak ada ekspresi reguler sebelumnya"
 
@@ -402,49 +402,49 @@ msgstr "Laman web %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Bantuan umum menggunakan aplikasi GNU: <%s>\n"
 
-#: src/grep.c:649
+#: src/grep.c:657
 msgid "(standard input)"
 msgstr "(masukan standar)"
 
-#: src/grep.c:829
+#: src/grep.c:838
 msgid "invalid context length argument"
 msgstr "argumen panjang konteks tidak valid"
 
-#: src/grep.c:894
+#: src/grep.c:903
 msgid "input is too large to count"
 msgstr "masukan terlalu besar untuk dihitung"
 
-#: src/grep.c:1647
+#: src/grep.c:1652
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: berkas biner cocok"
 
-#: src/grep.c:1685
+#: src/grep.c:1690
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: peringatan: perulangan direktori rekursif"
 
-#: src/grep.c:1905
+#: src/grep.c:1910
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: berkas masukan juga sebagai keluaran"
 
-#: src/grep.c:1967 src/grep.c:1974
+#: src/grep.c:1972 src/grep.c:1979
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Penggunaan: %s [OPSI]... POLA [BERKAS]...\n"
 
-#: src/grep.c:1969
+#: src/grep.c:1974
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Coba '%s --help' untuk informasi lebih lanjut.\n"
 
-#: src/grep.c:1975
+#: src/grep.c:1980
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Cari POLA dalam setiap BERKAS.\n"
 
-#: src/grep.c:1976
+#: src/grep.c:1981
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -457,7 +457,7 @@ msgstr ""
 "\n"
 "Seleksi dan interpretasi pola:\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1986
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -470,7 +470,7 @@ msgstr ""
 "  -G, --basic-regexp        POLA adalah ekspresi reguler dasar\n"
 "  -P, --perl-regexp         POLA adalah sebuah ekspresi reguler Perl\n"
 
-#: src/grep.c:1987
+#: src/grep.c:1992
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -490,7 +490,7 @@ msgstr ""
 "  -z, --null-data           baris data berakhir dengan byte 0, bukan baris-baru\n"
 "\n"
 
-#: src/grep.c:1995
+#: src/grep.c:2000
 #, c-format
 msgid ""
 "\n"
@@ -507,7 +507,7 @@ msgstr ""
 "  -V, --version             tampilkan informasi versi dan keluar\n"
 "      --help                tampilkan bantuan ini dan keluar\n"
 
-#: src/grep.c:2002
+#: src/grep.c:2007
 #, c-format
 msgid ""
 "\n"
@@ -530,7 +530,7 @@ msgstr ""
 "  -h, --no-filename         sembunyikan prefiks nama berkas pada keluaran\n"
 "      --label=LABEL         pakai LABEL sebagai prefiks nama berkas masukan standar\n"
 
-#: src/grep.c:2013
+#: src/grep.c:2018
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -545,7 +545,7 @@ msgstr ""
 "                            TIPE adalah 'binary', 'text', atau 'without-match'\n"
 "  -a, --text                ekuivalen dengan --binary-files=text\n"
 
-#: src/grep.c:2020
+#: src/grep.c:2025
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -564,7 +564,7 @@ msgstr ""
 "  -r, --recursive           seperti --directories=recurse\n"
 "  -R, --dereference-recursive  serupa, tapi ikut semua symlink\n"
 
-#: src/grep.c:2029
+#: src/grep.c:2034
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -577,7 +577,7 @@ msgstr ""
 "      --exclude-from=BERKAS  lewati berkas yang cocok dengan sebarang pola dari BERKAS\n"
 "      --exclude-dir=GLOB     lewati direktori yang cocok dengan GLOB\n"
 
-#: src/grep.c:2036
+#: src/grep.c:2041
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -592,7 +592,7 @@ msgstr ""
 "  -T, --initial-tab          jadikan tab sejajar (bila diperlukan)\n"
 "  -Z, --null                 cetak byte 0 setelah nama BERKAS\n"
 
-#: src/grep.c:2042
+#: src/grep.c:2047
 #, c-format
 msgid ""
 "\n"
@@ -607,7 +607,7 @@ msgstr ""
 "  -A, --after-context=NUM   cetak NUM baris yang mengikuti konteks\n"
 "  -C, --context=NUM         cetak NUM baris konteks keluaran\n"
 
-#: src/grep.c:2049
+#: src/grep.c:2054
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -628,7 +628,7 @@ msgstr ""
 "  -U, --binary              jangan hapus karakter CR di EOL (MSDOS)\n"
 "\n"
 
-#: src/grep.c:2058
+#: src/grep.c:2063
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -641,37 +641,37 @@ msgstr ""
 "Status keluar adalah 0 jika baris apa pun dipilih, 1 jika tidak;\n"
 "jika ada kesalahan apapun dan opsi -q tidak diberikan, status keluar adalah 2.\n"
 
-#: src/grep.c:2100
+#: src/grep.c:2105
 msgid "conflicting matchers specified"
 msgstr "pencocok yang bertentangan dispesifikasikan"
 
-#: src/grep.c:2107
+#: src/grep.c:2112
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Pencocokan Perl tidak didukung dalam suatu build --disable-perl-regexp"
 
-#: src/grep.c:2109
+#: src/grep.c:2114
 #, c-format
 msgid "invalid matcher %s"
 msgstr "pencocok tidak valid %s"
 
-#: src/grep.c:2544
+#: src/grep.c:2535
 msgid "unknown devices method"
 msgstr "metode peranti tidak dikenal"
 
-#: src/grep.c:2586
+#: src/grep.c:2577
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "peringatan: --unix-byte-offsets (-u) usang"
 
-#: src/grep.c:2692
+#: src/grep.c:2689
 msgid "invalid max count"
 msgstr "cacah maks tidak valid"
 
-#: src/grep.c:2750
+#: src/grep.c:2747
 msgid "unknown binary-files type"
 msgstr "tipe berkas biner tidak dikenal"
 
-#: src/grep.c:2835
+#: src/grep.c:2832
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
@@ -679,47 +679,54 @@ msgstr ""
 "Ditulis oleh Mike Haertel dan lainnya, lihat\n"
 "<http://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 
-#: src/pcresearch.c:85
-msgid "failed to allocate memory for the PCRE JIT stack"
-msgstr "gagal mengalokasikan memori untuk stack JIT PCRE"
-
-#: src/pcresearch.c:137
+#: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "-P hanya mendukung unibyte dan locale UTF-8"
 
-#: src/pcresearch.c:143
+#: src/pcresearch.c:162
 msgid "the -P option only supports a single pattern"
 msgstr "opsi -P hanya mendukung sebuah pola tunggal"
 
-#: src/pcresearch.c:187
-msgid "internal error (should never happen)"
-msgstr "kesalahan internal (mestinya tidak pernah terjadi)"
+#: src/pcresearch.c:215
+#, c-format
+msgid "JIT internal error: %d"
+msgstr "Kesalahan internal JIT: %d"
 
-#: src/pcresearch.c:230
+#: src/pcresearch.c:252
 msgid "exceeded PCRE's line length limit"
 msgstr "melampaui batas panjang baris PCRE"
 
-#: src/pcresearch.c:306
+#: src/pcresearch.c:330
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: kehabisan memori"
 
-#: src/pcresearch.c:310
+#: src/pcresearch.c:333
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: stack JIT PCRE habis"
 
-#: src/pcresearch.c:315
+#: src/pcresearch.c:337
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: melampaui batas backtrack PCRE"
 
-#: src/pcresearch.c:319
+#: src/pcresearch.c:342
 #, c-format
-msgid "%s: exceeded PCRE's recursion limit"
-msgstr "%s: melampaui batas rekursi PCRE"
+msgid "%s: exceeded PCRE's nested backtracking limit"
+msgstr "%s: melampaui batas backtrack bersarang PCRE"
 
-#: src/pcresearch.c:327
+#: src/pcresearch.c:346
+#, c-format
+msgid "%s: PCRE detected recurse loop"
+msgstr "%s: PCRE mendeteksi pengulangan rekursi"
+
+#: src/pcresearch.c:351
+#, c-format
+msgid "%s: exceeded PCRE's heap limit"
+msgstr "%s: melampaui batas heap PCRE"
+
+#: src/pcresearch.c:360
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: kesalahan PCRE internal: %d"
