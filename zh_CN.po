@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: grub 2.06-pre2\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
 "POT-Creation-Date: 2021-05-10 16:14+0200\n"
-"PO-Revision-Date: 2022-01-30 13:12-0500\n"
+"PO-Revision-Date: 2022-05-27 13:09-0400\n"
 "Last-Translator: Boyuan Yang <073plan@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 2.4.3\n"
+"X-Generator: Poedit 3.0.1\n"
 
 #: grub-core/bus/usb/serial/ftdi.c:145 grub-core/bus/usb/serial/pl2303.c:158
 #: grub-core/term/ieee1275/escc.c:169 grub-core/term/ns8250.c:202
@@ -2031,7 +2031,7 @@ msgstr ""
 
 #: grub-core/commands/smbios.c:330
 msgid "one of the --get options is required"
-msgstr ""
+msgstr "需要 --get 选项中的一个"
 
 #: grub-core/commands/smbios.c:336
 msgid "no structure matched the given options"
@@ -2541,10 +2541,8 @@ msgstr "此 GPT 分区标签没有 BIOS 引导分区，无法进行嵌入！"
 #. TRANSLATORS: The disk is simply removed from the list of available ones,
 #. not wiped, avoid to scare user.
 #: grub-core/disk/loopback.c:45
-#, fuzzy
-#| msgid "Delete the loopback device entry."
 msgid "Delete the specified loopback drive."
-msgstr "删除回环设备项。"
+msgstr "删除指定的回环设备项。"
 
 #: grub-core/disk/loopback.c:229
 msgid "[-d] DEVICENAME FILE."
@@ -2945,16 +2943,12 @@ msgid "Translates the string with the current settings."
 msgstr "使用当前设置翻译字符串。"
 
 #: grub-core/gfxmenu/gui_label.c:186 grub-core/normal/menu_text.c:184
-#, fuzzy
-#| msgid "Press enter to boot the selected OS, 'e' to edit the commands before booting or 'c' for a command-line. ESC to return previous menu.\n"
 msgid "Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line. ESC to return previous menu."
-msgstr "按回车引导选定的操作系统，按 e 编辑引导命令，按 c 进入命令行，按 ESC 返回上一级菜单。\n"
+msgstr "按回车引导选定的操作系统，按 e 编辑引导命令，按 c 进入命令行，按 ESC 返回上一级菜单。"
 
 #: grub-core/gfxmenu/gui_label.c:190 grub-core/normal/menu_text.c:192
-#, fuzzy
-#| msgid "Press enter to boot the selected OS, 'e' to edit the commands before booting or 'c' for a command-line.\n"
 msgid "Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line."
-msgstr "按回车引导选定的操作系统，按 e 编辑引导命令，按 c 进入命令行。\n"
+msgstr "按回车引导选定的操作系统，按 e 编辑引导命令，按 c 进入命令行。"
 
 #: grub-core/gfxmenu/gui_label.c:194
 msgid "enter: boot, `e': options, `c': cmd-line"
@@ -3028,10 +3022,8 @@ msgid "invalid arch-dependent ELF magic"
 msgstr "无效的架构相关的 ELF 魔数"
 
 #: grub-core/kern/buffer.c:71
-#, fuzzy
-#| msgid "the size of `%s' is too large"
 msgid "requested buffer size is too large"
-msgstr "“%s”的尺寸太大"
+msgstr "请求的缓冲大小过大"
 
 #: grub-core/kern/buffer.c:112
 msgid "new read is position beyond the end of the written data"
@@ -4196,7 +4188,7 @@ msgstr "回退至“%s”"
 
 #: grub-core/normal/menu.c:842
 msgid "Failed to boot both default and fallback entries.\n"
-msgstr "引导默认启动项和会滚启动想均失败。\n"
+msgstr "引导默认启动项和备选启动项均失败。\n"
 
 #: grub-core/normal/menu_entry.c:1180
 msgid "Booting a command list"
@@ -4207,10 +4199,9 @@ msgid "Minimum Emacs-like screen editing is supported. TAB lists completions. Pr
 msgstr "支持最小化的类 Emacs 屏幕编辑。Tab 列出可补全项，Ctrl-x 或 F10 进行引导，Ctrl-c 或 F2 进入命令行，ESC 放弃编辑并返回菜单。"
 
 #: grub-core/normal/menu_text.c:170
-#, fuzzy, c-format
-#| msgid "Use the %C and %C keys to select which entry is highlighted.\n"
+#, c-format
 msgid "Use the %C and %C keys to select which entry is highlighted."
-msgstr "使用 %C 键和 %C 键选择要高亮的启动项。\n"
+msgstr "使用 %C 键和 %C 键选择要高亮的启动项。"
 
 #. TRANSLATORS: that's the list of binary unit prefixes.
 #: grub-core/normal/misc.c:38
@@ -5089,10 +5080,9 @@ msgid "cannot rename the file %s to %s"
 msgstr "无法将文件 %s 重命名为 %s"
 
 #: util/editenv.c:94 util/editenv.c:131
-#, fuzzy, c-format
-#| msgid "cannot rename the file %s to %s"
+#, c-format
 msgid "cannot rename the file %s to %s: %m"
-msgstr "无法将文件 %s 重命名为 %s"
+msgstr "无法将文件 %s 重命名为 %s：%m"
 
 #: util/getroot.c:402
 #, c-format
@@ -5306,10 +5296,8 @@ msgid "Handle N bytes in output file."
 msgstr "处理输出文件中的 N 字节。"
 
 #: util/grub-fstest.c:519
-#, fuzzy
-#| msgid "Specify one or more font files to load."
 msgid "Specify the number of input files."
-msgstr "指定一个或多个要加载的字库。"
+msgstr "指定输入文件个数。"
 
 #: util/grub-fstest.c:520 util/grub-mount.c:453
 msgid "Set debug environment variable."
@@ -5679,7 +5667,7 @@ msgstr "未指定路径或设备。\n"
 
 #: util/grub-macbless.c:157
 msgid "--ppc PATH|--x86 FILE"
-msgstr ""
+msgstr "--ppc 路径|--x86 文件"
 
 #: util/grub-macbless.c:158
 msgid "Mac-style bless on HFS or HFS+"
@@ -6019,10 +6007,8 @@ msgid "No path is specified.\n"
 msgstr "没有指定路径。\n"
 
 #: util/grub-mkrelpath.c:78
-#, fuzzy
-#| msgid "ls PATH"
 msgid "PATH"
-msgstr "ls PATH"
+msgstr ""
 
 #: util/grub-mkrelpath.c:79
 msgid "Transform a system filename into GRUB one."
@@ -6774,12 +6760,12 @@ msgstr "%s 的高级选项"
 #: util/grub.d/30_os-prober.in:30
 #, c-format
 msgid "os-prober will not be executed to detect other bootable partitions.\\nSystems on them will not be added to the GRUB boot configuration.\\nCheck GRUB_DISABLE_OS_PROBER documentation entry."
-msgstr ""
+msgstr "os-prober 将不会运行并探测其它可引导分区。\\n这些分区上的系统将不会添加至 GRUB 引导配置菜单中。\\n请检查 GRUB_DISABLE_OS_PROBER 文档条目以了解详情。"
 
 #: util/grub.d/30_os-prober.in:39
 #, c-format
 msgid "os-prober will be executed to detect other bootable partitions.\\nIts output will be used to detect bootable binaries on them and create new boot entries."
-msgstr ""
+msgstr "os-prober 将运行以探测其它可引导分区。\\n其输出将用来探测分区中可用于引导的二进制文件并为其创建新的引导项。"
 
 #: util/grub.d/30_os-prober.in:147
 #, c-format
@@ -6795,7 +6781,7 @@ msgstr "grub-mkconfig 尚未支持 %s。\\n"
 #: util/grub.d/30_uefi-firmware.in:37
 #, c-format
 msgid "Adding boot menu entry for UEFI Firmware Settings ...\\n"
-msgstr ""
+msgstr "正在添加 UEFI 固件设置的引导菜单项……\\n"
 
 #~ msgid "overflow is detected."
 #~ msgstr "探测到溢出。"
