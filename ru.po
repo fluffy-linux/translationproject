@@ -4,13 +4,13 @@
 # This file is distributed under the same license as the grep package.
 #
 # Denis Perchine <dyp@perchine.com>, 1998-2000.
-# Yuri Kozlov <yuray@komyakino.ru>, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021.
+# Yuri Kozlov <yuray@komyakino.ru>, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022.
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.6.27\n"
+"Project-Id-Version: grep 3.7.62\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2021-08-08 09:59-0700\n"
-"PO-Revision-Date: 2021-08-10 06:59+0300\n"
+"POT-Creation-Date: 2022-04-24 17:23-0700\n"
+"PO-Revision-Date: 2022-04-29 12:36+0300\n"
 "Last-Translator: Yuri Kozlov <yuray@komyakino.ru>\n"
 "Language-Team: Russian <gnu@d07.ru>\n"
 "Language: ru\n"
@@ -21,17 +21,17 @@ msgstr ""
 "X-Generator: Lokalize 20.12.0\n"
 "Plural-Forms:  nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: lib/argmatch.c:132
+#: lib/argmatch.c:147
 #, c-format
 msgid "invalid argument %s for %s"
 msgstr "неверный аргумент %s для %s"
 
-#: lib/argmatch.c:133
+#: lib/argmatch.c:148
 #, c-format
 msgid "ambiguous argument %s for %s"
 msgstr "двусмысленный аргумент %s для %s"
 
-#: lib/argmatch.c:152 lib/argmatch.h:223
+#: lib/argmatch.c:167 lib/argmatch.h:238
 msgid "Valid arguments are:"
 msgstr "Допустимые аргументы:"
 
@@ -43,7 +43,7 @@ msgstr "ошибка программы"
 msgid "stack overflow"
 msgstr "переполнение стека"
 
-#: lib/closeout.c:122 src/grep.c:1342
+#: lib/closeout.c:122 src/grep.c:1347
 msgid "write error"
 msgstr "ошибка записи"
 
@@ -170,75 +170,75 @@ msgstr "«"
 msgid "'"
 msgstr "»"
 
-#: lib/regcomp.c:135
+#: lib/regcomp.c:122
 msgid "Success"
 msgstr "Выполнено успешно"
 
-#: lib/regcomp.c:138
+#: lib/regcomp.c:125
 msgid "No match"
 msgstr "Нет совпадений"
 
-#: lib/regcomp.c:141
+#: lib/regcomp.c:128
 msgid "Invalid regular expression"
 msgstr "Неправильное регулярное выражение"
 
-#: lib/regcomp.c:144
+#: lib/regcomp.c:131
 msgid "Invalid collation character"
 msgstr "Неправильный символ сравнения"
 
-#: lib/regcomp.c:147
+#: lib/regcomp.c:134
 msgid "Invalid character class name"
 msgstr "Неправильное имя класса символов"
 
-#: lib/regcomp.c:150
+#: lib/regcomp.c:137
 msgid "Trailing backslash"
 msgstr "Завершающий символ обратной косой черты"
 
-#: lib/regcomp.c:153
+#: lib/regcomp.c:140
 msgid "Invalid back reference"
 msgstr "Неправильная обратная ссылка"
 
-#: lib/regcomp.c:156
+#: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
 msgstr "Непарная [, [^, [:, [. или [="
 
-#: lib/regcomp.c:159
+#: lib/regcomp.c:146
 msgid "Unmatched ( or \\("
 msgstr "Непарная ( или \\("
 
-#: lib/regcomp.c:162
+#: lib/regcomp.c:149
 msgid "Unmatched \\{"
 msgstr "Непарная \\{"
 
-#: lib/regcomp.c:165
+#: lib/regcomp.c:152
 msgid "Invalid content of \\{\\}"
 msgstr "Неправильное содержимое в \\{\\}"
 
-#: lib/regcomp.c:168
+#: lib/regcomp.c:155
 msgid "Invalid range end"
 msgstr "Неправильный конец диапазона"
 
-#: lib/regcomp.c:171
+#: lib/regcomp.c:158
 msgid "Memory exhausted"
 msgstr "Память исчерпана"
 
-#: lib/regcomp.c:174
+#: lib/regcomp.c:161
 msgid "Invalid preceding regular expression"
 msgstr "Неправильное предшествующее регулярное выражение"
 
-#: lib/regcomp.c:177
+#: lib/regcomp.c:164
 msgid "Premature end of regular expression"
 msgstr "Преждевременное завершение регулярного выражения"
 
-#: lib/regcomp.c:180
+#: lib/regcomp.c:167
 msgid "Regular expression too big"
 msgstr "Регулярное выражение слишком большое"
 
-#: lib/regcomp.c:183
+#: lib/regcomp.c:170
 msgid "Unmatched ) or \\)"
 msgstr "Непарная ) или \\)"
 
-#: lib/regcomp.c:676
+#: lib/regcomp.c:650
 msgid "No previous regular expression"
 msgstr "Нет предыдущего регулярного выражения"
 
@@ -403,49 +403,49 @@ msgstr "Домашняя страница %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Справка по работе с программами GNU: <%s>\n"
 
-#: src/grep.c:649
+#: src/grep.c:657
 msgid "(standard input)"
 msgstr "(стандартный ввод)"
 
-#: src/grep.c:829
+#: src/grep.c:838
 msgid "invalid context length argument"
 msgstr "неверный аргумент длины контекста"
 
-#: src/grep.c:894
+#: src/grep.c:903
 msgid "input is too large to count"
 msgstr "входные данные слишком велики, чтобы сосчитать"
 
-#: src/grep.c:1647
+#: src/grep.c:1652
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: двоичный файл совпадает"
 
-#: src/grep.c:1685
+#: src/grep.c:1690
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: предупреждение: каталоги зациклены"
 
-#: src/grep.c:1905
+#: src/grep.c:1910
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: файл ввода также используется и для вывода"
 
-#: src/grep.c:1967 src/grep.c:1974
+#: src/grep.c:1972 src/grep.c:1979
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Использование: %s [ПАРАМЕТР]… ШАБЛОНЫ [ФАЙЛ]…\n"
 
-#: src/grep.c:1969
+#: src/grep.c:1974
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Запустите «%s --help» для получения более подробного описания.\n"
 
-#: src/grep.c:1975
+#: src/grep.c:1980
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Поиск ШАБЛОНОВ в каждом ФАЙЛЕ.\n"
 
-#: src/grep.c:1976
+#: src/grep.c:1981
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -458,7 +458,7 @@ msgstr ""
 "\n"
 "Шаблон выбора и его интерпретация:\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1986
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -471,7 +471,7 @@ msgstr ""
 "  -G, --basic-regexp     ШАБЛОНЫ — простые регулярные выражения\n"
 "  -P, --perl-regexp      ШАБЛОНЫ — регулярные выражения языка Perl\n"
 
-#: src/grep.c:1987
+#: src/grep.c:1992
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -491,7 +491,7 @@ msgstr ""
 "  -z, --null-data        строки разделяются байтом с нулевым значением, а не\n"
 "                         символом конца строки\n"
 
-#: src/grep.c:1995
+#: src/grep.c:2000
 #, c-format
 msgid ""
 "\n"
@@ -508,7 +508,7 @@ msgstr ""
 "  -V, --version             показать информацию о версии и закончить работу\n"
 "      --help                показать эту справку и закончить работу\n"
 
-#: src/grep.c:2002
+#: src/grep.c:2007
 #, c-format
 msgid ""
 "\n"
@@ -534,7 +534,7 @@ msgstr ""
 "      --label=МЕТКА         использовать МЕТКУ в качестве имени файла для\n"
 "                            стандартного ввода\n"
 
-#: src/grep.c:2013
+#: src/grep.c:2018
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -549,7 +549,7 @@ msgstr ""
 "                            «binary», «text» или «without-match».\n"
 "  -a, --text                тоже, что и --binary-files=text\n"
 
-#: src/grep.c:2020
+#: src/grep.c:2025
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -570,7 +570,7 @@ msgstr ""
 "  -R, --dereference-recursive                             тоже, но с переходом\n"
 "                            по всем символьным ссылкам\n"
 
-#: src/grep.c:2029
+#: src/grep.c:2034
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -585,7 +585,7 @@ msgstr ""
 "                            файлов из ФАЙЛА\n"
 "      --exclude-dir=МАСКА   пропустить каталоги, подпадающие под МАСКУ\n"
 
-#: src/grep.c:2036
+#: src/grep.c:2041
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -601,7 +601,7 @@ msgstr ""
 "  -T, --initial-tab         выравнивать табуляцией (если нужно)\n"
 "  -Z, --null                печатать байт 0 после имени ФАЙЛА\n"
 
-#: src/grep.c:2042
+#: src/grep.c:2047
 #, c-format
 msgid ""
 "\n"
@@ -616,7 +616,7 @@ msgstr ""
 "  -A, --after-context=ЧИС   печатать ЧИСЛО строк последующего контекста\n"
 "  -C, --context[=ЧИС]       печатать ЧИСЛО строк контекста\n"
 
-#: src/grep.c:2049
+#: src/grep.c:2054
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -641,7 +641,7 @@ msgstr ""
 "                            (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2058
+#: src/grep.c:2063
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -656,37 +656,37 @@ msgstr ""
 "и 1, если ничего не совпало. При возникновении ошибок и если не указан\n"
 "параметр -q, кодом завершения будет 2.\n"
 
-#: src/grep.c:2100
+#: src/grep.c:2105
 msgid "conflicting matchers specified"
 msgstr "заданы конфликтующие образцы"
 
-#: src/grep.c:2107
+#: src/grep.c:2112
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Шаблоны Perl не поддерживаются при сборке с --disable-perl-regexp"
 
-#: src/grep.c:2109
+#: src/grep.c:2114
 #, c-format
 msgid "invalid matcher %s"
 msgstr "неверный образец %s"
 
-#: src/grep.c:2544
+#: src/grep.c:2535
 msgid "unknown devices method"
 msgstr "неизвестный метод для устройств"
 
-#: src/grep.c:2586
+#: src/grep.c:2577
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "предупреждение: параметр --unix-byte-offsets (-u) устарел"
 
-#: src/grep.c:2692
+#: src/grep.c:2689
 msgid "invalid max count"
 msgstr "неверно задано число максимального количества совпадений"
 
-#: src/grep.c:2750
+#: src/grep.c:2747
 msgid "unknown binary-files type"
 msgstr "неизвестный тип двоичных файлов"
 
-#: src/grep.c:2835
+#: src/grep.c:2832
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
@@ -694,50 +694,63 @@ msgstr ""
 "Авторы программы: Mike Haertel и другие; смотрите\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>"
 
-#: src/pcresearch.c:85
-msgid "failed to allocate memory for the PCRE JIT stack"
-msgstr "ошибка выделения памяти для стека PCRE JIT"
-
-#: src/pcresearch.c:137
+#: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "параметр -P поддерживает только однобайтовые локали и UTF-8"
 
-#: src/pcresearch.c:143
+#: src/pcresearch.c:162
 msgid "the -P option only supports a single pattern"
 msgstr "параметр -P поддерживает только одиночный шаблон"
 
-#: src/pcresearch.c:187
-msgid "internal error (should never happen)"
-msgstr "внутренняя ошибка (не должна возникать)"
+#: src/pcresearch.c:215
+#, c-format
+msgid "JIT internal error: %d"
+msgstr "внутренняя ошибка JIT: %d"
 
-#: src/pcresearch.c:230
+#: src/pcresearch.c:252
 msgid "exceeded PCRE's line length limit"
 msgstr "превышено ограничение длины строки PCRE"
 
-#: src/pcresearch.c:306
+#: src/pcresearch.c:330
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: память исчерпана"
 
-#: src/pcresearch.c:310
+#: src/pcresearch.c:333
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: исчерпан стек PCRE JIT"
 
-#: src/pcresearch.c:315
+#: src/pcresearch.c:337
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: исчерпан лимит возвратов в PCRE"
 
-#: src/pcresearch.c:319
+#: src/pcresearch.c:342
 #, c-format
-msgid "%s: exceeded PCRE's recursion limit"
-msgstr "%s: исчерпан лимит рекурсии в PCRE"
+msgid "%s: exceeded PCRE's nested backtracking limit"
+msgstr "%s: исчерпан лимит вложенных возвратов в PCRE"
 
-#: src/pcresearch.c:327
+#: src/pcresearch.c:346
+#, c-format
+msgid "%s: PCRE detected recurse loop"
+msgstr "%s: в PCRE обнаружена рекурсивный цикл"
+
+#: src/pcresearch.c:351
+#, c-format
+msgid "%s: exceeded PCRE's heap limit"
+msgstr "%s: исчерпан лимит кучи в PCRE"
+
+#: src/pcresearch.c:360
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: внутренняя ошибка PCRE: %d"
+
+#~ msgid "failed to allocate memory for the PCRE JIT stack"
+#~ msgstr "ошибка выделения памяти для стека PCRE JIT"
+
+#~ msgid "internal error (should never happen)"
+#~ msgstr "внутренняя ошибка (не должна возникать)"
 
 #~ msgid "warning: GREP_OPTIONS is deprecated; please use an alias or script"
 #~ msgstr "предупреждение: GREP_OPTIONS устарел; используйте псевдоним или сценарий"
@@ -759,9 +772,6 @@ msgstr "%s: внутренняя ошибка PCRE: %d"
 
 #~ msgid "Mike Haertel"
 #~ msgstr "Майк Гертель (Mike Haertel)"
-
-#~ msgid "internal error"
-#~ msgstr "внутренняя ошибка"
 
 #~ msgid "%s: option '--%s' doesn't allow an argument\n"
 #~ msgstr "%s: у параметра «--%s» не может быть аргумента\n"
