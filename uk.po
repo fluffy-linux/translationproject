@@ -7,10 +7,10 @@
 # Yuri Chornoivan <yurchor@ukr.net>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022.
 msgid ""
 msgstr ""
-"Project-Id-Version: grep-3.7.62\n"
+"Project-Id-Version: grep-3.7.98\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-04-24 17:23-0700\n"
-"PO-Revision-Date: 2022-04-26 15:44+0300\n"
+"POT-Creation-Date: 2022-07-02 14:59-0700\n"
+"PO-Revision-Date: 2022-07-03 19:14+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -43,15 +43,15 @@ msgstr "помилка програми"
 msgid "stack overflow"
 msgstr "переповнення стека"
 
-#: lib/closeout.c:122 src/grep.c:1347
+#: lib/closeout.c:122 src/grep.c:1346
 msgid "write error"
 msgstr "помилка запису"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:894
 msgid "unbalanced ["
 msgstr "неврівноважена дужка ["
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1015
 msgid "invalid character class"
 msgstr "некоректний клас символів"
 
@@ -59,27 +59,60 @@ msgstr "некоректний клас символів"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "синтаксичну конструкцію класу символів слід визначати так: [[:space:]], а не так: [:space:]"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1209
 msgid "unfinished \\ escape"
 msgstr "незавершена \\-послідовність"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1319
+msgid "? at start of expression"
+msgstr "? на початку виразу"
+
+#: lib/dfa.c:1331
+msgid "* at start of expression"
+msgstr "* на початку виразу"
+
+#: lib/dfa.c:1345
+msgid "+ at start of expression"
+msgstr "+ на початку виразу"
+
+#: lib/dfa.c:1400
+msgid "{...} at start of expression"
+msgstr "{...} на початку виразу"
+
+#: lib/dfa.c:1403
 msgid "invalid content of \\{\\}"
 msgstr "некоректний вміст \\{\\}"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1405
 msgid "regular expression too big"
 msgstr "занадто об'ємний формальний вираз"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1555
+msgid "stray \\ before unprintable character"
+msgstr "зайва \\ перед непридатним до друку символом"
+
+#: lib/dfa.c:1557
+msgid "stray \\ before white space"
+msgstr "зайва \\ перед пробілом"
+
+#: lib/dfa.c:1561
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "зайва \\ перед %lc"
+
+#: lib/dfa.c:1562
+msgid "stray \\"
+msgstr "зайвий символ \\"
+
+#: lib/dfa.c:1917
 msgid "unbalanced ("
 msgstr "неврівноважена дужка ("
 
-#: lib/dfa.c:1975
+#: lib/dfa.c:2034
 msgid "no syntax specified"
 msgstr "не вказано синтаксис"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2045
 msgid "unbalanced )"
 msgstr "неврівноважена дужка )"
 
@@ -403,49 +436,54 @@ msgstr "Домашня сторінка %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Загальна довідкова інформація щодо використання програмного забезпечення GNU: <%s>\n"
 
-#: src/grep.c:657
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "попередження: %s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(стандартне джерело вхідних даних)"
 
-#: src/grep.c:838
+#: src/grep.c:837
 msgid "invalid context length argument"
 msgstr "помилковий аргумент довжини контексту"
 
-#: src/grep.c:903
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "вхідні дані занадто довгі для обліку"
 
-#: src/grep.c:1652
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: двійковий файл містить збіжність"
 
-#: src/grep.c:1690
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: попередження: зациклення рекурсивного проходу каталогів"
 
-#: src/grep.c:1910
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: файл вхідних даних є також файлом вихідних даних"
 
-#: src/grep.c:1972 src/grep.c:1979
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Використання: %s [ПАРАМЕТР]... ШАБЛОНИ [ФАЙЛ]...\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Віддайте команду «%s --help», щоб дізнатися більше.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Шукати ШАБЛОНИ у кожному ФАЙЛі.\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -458,7 +496,7 @@ msgstr ""
 "\n"
 "Вибір за взірцем та інтерпретація:\n"
 
-#: src/grep.c:1986
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -471,7 +509,7 @@ msgstr ""
 "  -G, --basic-regexp        ШАБЛОНИ є звичайними формальними виразами\n"
 "  -P, --perl-regexp         ШАБЛОНИ є формальними виразами Perl\n"
 
-#: src/grep.c:1992
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -491,7 +529,7 @@ msgstr ""
 "  -z, --null-data           рядки даних закінчуються байтом \"0\", а не символом\n"
 "                            кінця рядка (\\n)\n"
 
-#: src/grep.c:2000
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -508,7 +546,7 @@ msgstr ""
 "  -V, --version             показати дані щодо версії і завершити роботу\n"
 "      --help                показати ці довідкові дані і завершити роботу\n"
 
-#: src/grep.c:2007
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -531,7 +569,7 @@ msgstr ""
 "  -h, --no-filename         не показувати назв файлів у виведених даних\n"
 "      --label=МІТКА         показувати МІТКУ замість назви файла для стандартного джерела вхідних даних\n"
 
-#: src/grep.c:2018
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -546,7 +584,7 @@ msgstr ""
 "                            ТИПом може бути `binary', `text' або `without-match'\n"
 "  -a, --text                те саме, що і --binary-files=text\n"
 
-#: src/grep.c:2025
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -569,7 +607,7 @@ msgstr ""
 "  -R, --dereference-recursive  подібне, але з переходом за всіма символічними\n"
 "                            посиланнями\n"
 
-#: src/grep.c:2034
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -582,7 +620,7 @@ msgstr ""
 "      --exclude-from=ФАЙЛ   пропустити файли, назви яких відповідають будь-якому з шаблонів з ФАЙЛа\n"
 "      --exclude-dir=ВЗІРЕЦЬ пропустити каталоги, назви яких відповідають ВЗІРЦЮ.\n"
 
-#: src/grep.c:2041
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -597,7 +635,7 @@ msgstr ""
 "  -T, --initial-tab         вирівнювати результати табуляцією (якщо потрібно)\n"
 "  -Z, --null                вивести байти 0 після назви ФАЙЛа\n"
 
-#: src/grep.c:2047
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -612,7 +650,7 @@ msgstr ""
 "  -A, --after-context=ЧИСЛО  показати ЧИСЛО рядків після рядка з відповідником\n"
 "  -C, --context=ЧИСЛО        показати ЧИСЛО рядків контексту виведених даних\n"
 
-#: src/grep.c:2054
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -633,7 +671,7 @@ msgstr ""
 "                             ДЕ може приймати значення \"always\", \"never\" чи \"auto\".\n"
 "  -U, --binary               не вилучати символи CR на кінці рядка (MSDOS/Windows)\n"
 
-#: src/grep.c:2063
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -648,43 +686,48 @@ msgstr ""
 "1 — коли їх нема, 2 — якщо сталася помилка і не було використано\n"
 "параметр -q.\n"
 
-#: src/grep.c:2105
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "задані умови відповідності є суперечливими"
 
-#: src/grep.c:2112
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Підтримки встановлення відповідності за правилами Perl у збірках із --disable-perl-regexp не передбачено"
 
-#: src/grep.c:2114
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "некоректний вираз порівняння %s"
 
-#: src/grep.c:2535
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "невідомий спосіб обробки для пристроїв"
 
-#: src/grep.c:2577
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "попередження: --unix-byte-offsets (-u) є застарілим параметром"
 
-#: src/grep.c:2689
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "помилкова максимальна кількість"
 
-#: src/grep.c:2747
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "невідомий тип двійкових файлів"
 
-#: src/grep.c:2832
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "Авторами програми є Mike Haertel та інші програмісти; див.\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+
+#: src/grep.c:2934
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "попередження: GREP_COLOR='%s' вважається застарілим; скористайтеся GREP_COLORS='mt=%s'"
 
 #: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"

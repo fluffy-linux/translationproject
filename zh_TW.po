@@ -8,10 +8,10 @@
 # Yi-Jyun Pan <pan93412@gmail.com>, 2018, 2019, 2020, 2021, 2022.
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.7.62\n"
+"Project-Id-Version: grep 3.7.98\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-04-24 17:23-0700\n"
-"PO-Revision-Date: 2022-04-27 00:08+0800\n"
+"POT-Creation-Date: 2022-07-02 14:59-0700\n"
+"PO-Revision-Date: 2022-07-03 23:53+0800\n"
 "Last-Translator: Yi-Jyun Pan <pan93412@gmail.com>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@lists.linux.org.tw>\n"
 "Language: zh_TW\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.1\n"
 
 #: lib/argmatch.c:147
 #, c-format
@@ -44,15 +44,15 @@ msgstr "程式錯誤"
 msgid "stack overflow"
 msgstr "堆疊超出容量"
 
-#: lib/closeout.c:122 src/grep.c:1347
+#: lib/closeout.c:122 src/grep.c:1346
 msgid "write error"
 msgstr "寫入發生錯誤"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:894
 msgid "unbalanced ["
 msgstr "不對稱的 ["
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1015
 msgid "invalid character class"
 msgstr "無效的字元類別"
 
@@ -60,27 +60,60 @@ msgstr "無效的字元類別"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "字元類別的語法為 [[:space:]], 非 [:space:]"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1209
 msgid "unfinished \\ escape"
 msgstr "不完整的 \\ 逸出"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1319
+msgid "? at start of expression"
+msgstr "表示式開頭有 ?"
+
+#: lib/dfa.c:1331
+msgid "* at start of expression"
+msgstr "表示式開頭有 *"
+
+#: lib/dfa.c:1345
+msgid "+ at start of expression"
+msgstr "表示式開頭有 +"
+
+#: lib/dfa.c:1400
+msgid "{...} at start of expression"
+msgstr "表示式開頭有 {...}"
+
+#: lib/dfa.c:1403
 msgid "invalid content of \\{\\}"
 msgstr "\\{\\} 的內容無效"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1405
 msgid "regular expression too big"
 msgstr "正規表示式過長"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1555
+msgid "stray \\ before unprintable character"
+msgstr "在不可見字元前有孤立的 \\"
+
+#: lib/dfa.c:1557
+msgid "stray \\ before white space"
+msgstr "在空白前有孤立的 \\"
+
+#: lib/dfa.c:1561
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "在 %lc 前有孤立的 \\"
+
+#: lib/dfa.c:1562
+msgid "stray \\"
+msgstr "有孤立的 \\"
+
+#: lib/dfa.c:1917
 msgid "unbalanced ("
 msgstr "不對稱的 ("
 
-#: lib/dfa.c:1975
+#: lib/dfa.c:2034
 msgid "no syntax specified"
 msgstr "沒有指定的語法"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2045
 msgid "unbalanced )"
 msgstr "不對稱的 )"
 
@@ -404,49 +437,54 @@ msgstr "%s 首頁: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "GNU 軟體用法的一般說明：<%s>\n"
 
-#: src/grep.c:657
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "警告：%s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(標準輸入)"
 
-#: src/grep.c:838
+#: src/grep.c:837
 msgid "invalid context length argument"
 msgstr "無效的內容列數值"
 
-#: src/grep.c:903
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "輸入過長無法計數"
 
-#: src/grep.c:1652
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s：二進位檔案符合"
 
-#: src/grep.c:1690
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s：警告：目錄重複遞迴"
 
-#: src/grep.c:1910
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s：輸入檔亦為輸出對象"
 
-#: src/grep.c:1972 src/grep.c:1979
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "用法: %s [選項]… PATTERNS [檔案]…\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "請使用 \"%s --help\" 以閱讀更多的資訊。\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "在每個檔案中尋找 PATTERNS。\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -459,7 +497,7 @@ msgstr ""
 "\n"
 "形樣 (Pattern) 選擇與解釋：\n"
 
-#: src/grep.c:1986
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -472,7 +510,7 @@ msgstr ""
 "  -G, --basic-regexp        PATTERNS 是一個基本正則表示式\n"
 "  -P, --perl-regexp         PATTERNS 是一個 Perl 正規表示式\n"
 
-#: src/grep.c:1992
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -491,7 +529,7 @@ msgstr ""
 "  -x, --line-regexp         僅比較整行\n"
 "  -z, --null-data           設定資料列結尾為空白位元組，非換列符號\n"
 
-#: src/grep.c:2000
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -508,7 +546,7 @@ msgstr ""
 "  -V, --version             印出版本資訊然後結束\n"
 "      --help                顯示此說明然後結束\n"
 
-#: src/grep.c:2007
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -531,7 +569,7 @@ msgstr ""
 "  -h, --no-filename         抑制輸出列的檔名前綴\n"
 "      --label=LABEL         以 LABEL 作標準輸入的檔名前綴\n"
 
-#: src/grep.c:2018
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -546,7 +584,7 @@ msgstr ""
 "                            TYPE 可為 \"binary\"、\"text\" 或 \"without-match\"\n"
 "  -a, --text                等同於 --binary-files=text\n"
 
-#: src/grep.c:2025
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -564,7 +602,7 @@ msgstr ""
 "                            ACTION 為 \"read\" 或 \"skip\"\n"
 "  -R, -r, --recursive       等同於 --directories=recurse\n"
 
-#: src/grep.c:2034
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -577,7 +615,7 @@ msgstr ""
 "      --exclude-from=檔案  跳過符合 <檔案> 中任何檔案模式的檔案\n"
 "      --exclude-dir=GLOB   跳過符合 GLOB 的資料夾。\n"
 
-#: src/grep.c:2041
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -592,7 +630,7 @@ msgstr ""
 "  -T, --initial-tab         (需要時) 對齊 Tab 符號\n"
 "  -Z, --null                在 檔案 名稱後印出空白位元組\n"
 
-#: src/grep.c:2047
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -607,7 +645,7 @@ msgstr ""
 "  -A, --after-context=NUM   印出 NUM 列的後文\n"
 "  -C, --context=NUM         印出 NUM 列的內容\n"
 
-#: src/grep.c:2054
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -627,7 +665,7 @@ msgstr ""
 "                            WHEN 為「always」、「never」或「auto」\n"
 "  -U, --binary              不要刪除列尾 CR 字元 (MSDOS/Windows)\n"
 
-#: src/grep.c:2063
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -640,43 +678,48 @@ msgstr ""
 "如果有選到任何一列，則回傳結束狀態 0，否則回傳 1；\n"
 "如果發生任何錯誤且沒有傳入 -q 選項，結束狀態則為 2。\n"
 
-#: src/grep.c:2105
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "指定了互相衝突的配對選項"
 
-#: src/grep.c:2112
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "--disable-perl-regexp 組建不支援 Perl 比對"
 
-#: src/grep.c:2114
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "無效的配對選項 %s"
 
-#: src/grep.c:2535
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "未知的裝置方法"
 
-#: src/grep.c:2577
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "警告：--unix-byte-offsets (-u) 已經廢棄"
 
-#: src/grep.c:2689
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "無效的最大計次"
 
-#: src/grep.c:2747
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "未知的二進位檔案類別"
 
-#: src/grep.c:2832
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "由 Mike Haertel 及其他人撰寫而成；請見\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>。"
+
+#: src/grep.c:2934
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "警告：GREP_COLOR='%s' 已經廢棄；請改用 GREP_COLORS='mt=%s'"
 
 #: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
@@ -738,9 +781,6 @@ msgstr "%s：內部 PCRE 錯誤: %d"
 
 #~ msgid "warning: GREP_OPTIONS is deprecated; please use an alias or script"
 #~ msgstr "警告：已經廢除 GREP_OPTIONS；請使用別名或文稿"
-
-#~ msgid "warning: %s: %s"
-#~ msgstr "警告: %s: %s"
 
 #~ msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
 #~ msgstr "%s 首頁：<https://www.gnu.org/software/%s/>\n"

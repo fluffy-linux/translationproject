@@ -8,10 +8,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.7.62\n"
+"Project-Id-Version: grep 3.7.98\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-04-24 17:23-0700\n"
-"PO-Revision-Date: 2022-06-23 11:51+0200\n"
+"POT-Creation-Date: 2022-07-02 14:59-0700\n"
+"PO-Revision-Date: 2022-07-03 18:32+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -43,15 +43,15 @@ msgstr "programfel"
 msgid "stack overflow"
 msgstr "stacköverspill"
 
-#: lib/closeout.c:122 src/grep.c:1347
+#: lib/closeout.c:122 src/grep.c:1346
 msgid "write error"
 msgstr "skrivfel"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:894
 msgid "unbalanced ["
 msgstr "obalanserad ["
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1015
 msgid "invalid character class"
 msgstr "ogiltig teckenklass"
 
@@ -59,27 +59,60 @@ msgstr "ogiltig teckenklass"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "syntax för teckenklass är [[:space:]], inte [:space:]"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1209
 msgid "unfinished \\ escape"
 msgstr "oavslutad \\-sekvens"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1319
+msgid "? at start of expression"
+msgstr "? i början på uttryck"
+
+#: lib/dfa.c:1331
+msgid "* at start of expression"
+msgstr "* i början på uttryck"
+
+#: lib/dfa.c:1345
+msgid "+ at start of expression"
+msgstr "+ i början på uttryck"
+
+#: lib/dfa.c:1400
+msgid "{...} at start of expression"
+msgstr "{...} i början på uttryck"
+
+#: lib/dfa.c:1403
 msgid "invalid content of \\{\\}"
 msgstr "ogiltigt innehåll i \\{\\}"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1405
 msgid "regular expression too big"
 msgstr "reguljärt uttryck är för stort"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1555
+msgid "stray \\ before unprintable character"
+msgstr "löst \\ före ej utskrivbart tecken"
+
+#: lib/dfa.c:1557
+msgid "stray \\ before white space"
+msgstr "löst \\ före blanktecken"
+
+#: lib/dfa.c:1561
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "löst \\ före %lc"
+
+#: lib/dfa.c:1562
+msgid "stray \\"
+msgstr "löst \\"
+
+#: lib/dfa.c:1917
 msgid "unbalanced ("
 msgstr "obalanserad ("
 
-#: lib/dfa.c:1975
+#: lib/dfa.c:2034
 msgid "no syntax specified"
 msgstr "ingen syntax angiven"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2045
 msgid "unbalanced )"
 msgstr "obalanserad )"
 
@@ -279,19 +312,19 @@ msgstr ""
 #: lib/version-etc.c:105
 #, c-format
 msgid "Written by %s.\n"
-msgstr "Skriven av %s.\n"
+msgstr "Skrivet av %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
 #: lib/version-etc.c:109
 #, c-format
 msgid "Written by %s and %s.\n"
-msgstr "Skriven av %s och %s.\n"
+msgstr "Skrivet av %s och %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
 #: lib/version-etc.c:113
 #, c-format
 msgid "Written by %s, %s, and %s.\n"
-msgstr "Skriven av %s, %s och %s.\n"
+msgstr "Skrivet av %s, %s och %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
 #. You can use line breaks, estimating that each author name occupies
@@ -302,7 +335,7 @@ msgid ""
 "Written by %s, %s, %s,\n"
 "and %s.\n"
 msgstr ""
-"Skriven av %s, %s, %s\n"
+"Skrivet av %s, %s, %s\n"
 "och %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
@@ -314,7 +347,7 @@ msgid ""
 "Written by %s, %s, %s,\n"
 "%s, and %s.\n"
 msgstr ""
-"Skriven av %s, %s, %s,\n"
+"Skrivet av %s, %s, %s,\n"
 "%s och %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
@@ -326,7 +359,7 @@ msgid ""
 "Written by %s, %s, %s,\n"
 "%s, %s, and %s.\n"
 msgstr ""
-"Skriven av %s, %s, %s,\n"
+"Skrivet av %s, %s, %s,\n"
 "%s, %s och %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
@@ -338,7 +371,7 @@ msgid ""
 "Written by %s, %s, %s,\n"
 "%s, %s, %s, and %s.\n"
 msgstr ""
-"Skriven av %s, %s, %s,\n"
+"Skrivet av %s, %s, %s,\n"
 "%s, %s, %s och %s.\n"
 
 #. TRANSLATORS: Each %s denotes an author name.
@@ -351,7 +384,7 @@ msgid ""
 "%s, %s, %s, %s,\n"
 "and %s.\n"
 msgstr ""
-"Skriven av %s, %s, %s,\n"
+"Skrivet av %s, %s, %s,\n"
 "%s, %s, %s, %s\n"
 "och %s.\n"
 
@@ -365,7 +398,7 @@ msgid ""
 "%s, %s, %s, %s,\n"
 "%s, and %s.\n"
 msgstr ""
-"Skriven av %s, %s, %s,\n"
+"Skrivet av %s, %s, %s,\n"
 "%s, %s, %s, %s,\n"
 "%s och %s.\n"
 
@@ -379,7 +412,7 @@ msgid ""
 "%s, %s, %s, %s,\n"
 "%s, %s, and others.\n"
 msgstr ""
-"Skriven av %s, %s, %s,\n"
+"Skrivet av %s, %s, %s,\n"
 "%s, %s, %s, %s,\n"
 "%s, %s och andra.\n"
 
@@ -411,49 +444,54 @@ msgstr "Webbplats för %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Allmän hjälp för GNU-programvara: <%s>\n"
 
-#: src/grep.c:657
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "varning: %s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(standard in)"
 
-#: src/grep.c:838
+#: src/grep.c:837
 msgid "invalid context length argument"
 msgstr "ogiltigt argument till -A, -B eller -C"
 
-#: src/grep.c:903
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "det är för mycket indata för att räkna"
 
-#: src/grep.c:1652
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: binär fil matchar"
 
-#: src/grep.c:1690
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: varning: rekursiv katalogloop"
 
-#: src/grep.c:1910
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: inmatningsfilen är även utmatningen"
 
-#: src/grep.c:1972 src/grep.c:1979
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Användning: %s [FLAGGA]... MÖNSTER [FIL]...\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Försök med ”%s --help” för mer information\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Sök efter MÖNSTER i varje FIL.\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -466,7 +504,7 @@ msgstr ""
 "\n"
 "Val och tolkning av mönster:\n"
 
-#: src/grep.c:1986
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -479,7 +517,7 @@ msgstr ""
 "  -G, --basic-regexp         MÖNSTER är enkla reguljära uttryck\n"
 "  -P, --perl-regexp          MÖNSTER är reguljära uttryck som i Perl\n"
 
-#: src/grep.c:1992
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -498,7 +536,7 @@ msgstr ""
 "  -x, --line-regexp          matcha endast hela rader\n"
 "  -z, --null-data            en datarad slutar i 0 byte, inte nyradstecken\n"
 
-#: src/grep.c:2000
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -515,7 +553,7 @@ msgstr ""
 "  -V, --version             visa versionsinformation och avsluta\n"
 "      --help                visa detta hjälpmeddelande och avsluta\n"
 
-#: src/grep.c:2007
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -538,7 +576,7 @@ msgstr ""
 "  -h, --no-filename         skriv inte ut filnamnets prefix vid utmatning\n"
 "      --label=ETIKETT       skriv ut ETIKETT som filnamnsprefix för standard in\n"
 
-#: src/grep.c:2018
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -553,7 +591,7 @@ msgstr ""
 "                            TYP  är ”binary”, ”text” eller ”without-match”\n"
 "  -a, --text                samma som --binary-files=text\n"
 
-#: src/grep.c:2025
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -572,7 +610,7 @@ msgstr ""
 "  -r, --recursive           samma som --directories=recurse\n"
 "  -R, --dereference-recursive  detsamma, men följ alla symboliska länkar\n"
 
-#: src/grep.c:2034
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -585,7 +623,7 @@ msgstr ""
 "      --exclude-from=FIL    hoppa över filer som matchar filmönster från FIL\n"
 "      --exclude-dir=GLOB    kataloger som matchar GLOB hoppas över\n"
 
-#: src/grep.c:2041
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -600,7 +638,7 @@ msgstr ""
 "  -T, --initial-tab         gör så att tabulatorer radas upp (om det behövs)\n"
 "  -Z, --null                skriv ut 0-tecken efter FILnamn\n"
 
-#: src/grep.c:2047
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -615,7 +653,7 @@ msgstr ""
 "  -A, --after-context=ANTAL  skriv ANTAL rader efter träffad rad\n"
 "  -C, --context=ANTAL        skriv ANTAL rader runt träffad rad\n"
 
-#: src/grep.c:2054
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -636,7 +674,7 @@ msgstr ""
 "  -U, --binary              ta inte bort CR-tecken vid radslut (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2063
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -649,41 +687,46 @@ msgstr ""
 "Avslutningsstatus är 0 om någon rad, annars 1;\n"
 "om något fel inträffar och -q inte angavs, är avslutningsstatusen 2.\n"
 
-#: src/grep.c:2105
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "motstridiga söksträngar angivna"
 
-#: src/grep.c:2112
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Perlmatchning stöds inte i ett bygge med --disable-perl-regexp"
 
-#: src/grep.c:2114
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "ogiltig matchning %s"
 
-#: src/grep.c:2535
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "okänd metod för enheter"
 
-#: src/grep.c:2577
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "varning: --unix-byte-offsets (-u) är föråldrat"
 
-#: src/grep.c:2689
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "ogiltigt värde för antal träffar"
 
-#: src/grep.c:2747
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "okänd binärfiltyp"
 
-#: src/grep.c:2832
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr "Skrivet av Mike Haertel och andra, se <https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+
+#: src/grep.c:2934
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "varning: GREP_COLOR='%s' är föråldrad; använd GREP_COLORS='mt=%s'"
 
 #: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
@@ -745,9 +788,6 @@ msgstr "%s: internt PCRE-fel: %d"
 
 #~ msgid "warning: GREP_OPTIONS is deprecated; please use an alias or script"
 #~ msgstr "warning: GREP_OPTIONS är föråldrat; använd ett alias eller ett skript"
-
-#~ msgid "warning: %s: %s"
-#~ msgstr "varning: %s: %s"
 
 #~ msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
 #~ msgstr "Webbplats för %s: <https://www.gnu.org/software/%s/>\n"

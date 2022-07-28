@@ -16,19 +16,19 @@
 # bp, 2016-04-03.
 msgid ""
 msgstr ""
-"Project-Id-Version: grep-3.7.62\n"
+"Project-Id-Version: grep-3.7.98\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-04-24 17:23-0700\n"
-"PO-Revision-Date: 2022-04-26 12:50-0700\n"
+"POT-Creation-Date: 2022-07-02 14:59-0700\n"
+"PO-Revision-Date: 2022-07-09 07:27+0200\n"
 "Last-Translator: Božidar Putanec <bozidarp@yahoo.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
 "Language: hr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Poedit 3.0\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.1.1\n"
 
 #: lib/argmatch.c:147
 #, c-format
@@ -52,15 +52,15 @@ msgstr "greška u programu"
 msgid "stack overflow"
 msgstr "prelijevanje stȏga"
 
-#: lib/closeout.c:122 src/grep.c:1347
+#: lib/closeout.c:122 src/grep.c:1346
 msgid "write error"
 msgstr "greška pri pisanju"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:894
 msgid "unbalanced ["
 msgstr "[ nema odgovarajući par"
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1015
 msgid "invalid character class"
 msgstr "nevaljana znakovna klasa"
 
@@ -68,28 +68,61 @@ msgstr "nevaljana znakovna klasa"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "sintaksa znakovne klase je [[:space]], ne [:space:]"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1209
 msgid "unfinished \\ escape"
 msgstr "nedovršena \\ escape sekvencija"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1319
+msgid "? at start of expression"
+msgstr "? na početku izraza"
+
+#: lib/dfa.c:1331
+msgid "* at start of expression"
+msgstr "* na početku izraza"
+
+#: lib/dfa.c:1345
+msgid "+ at start of expression"
+msgstr "+ na kraju izraza"
+
+#: lib/dfa.c:1400
+msgid "{...} at start of expression"
+msgstr "{...} na startu izraza"
+
+#: lib/dfa.c:1403
 msgid "invalid content of \\{\\}"
 msgstr "nevaljani sadržaj u \\{\\}"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1405
 msgid "regular expression too big"
 msgstr "preveliki regularni izraz"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1555
+msgid "stray \\ before unprintable character"
+msgstr "zalutali \\ ispred neispisivog znaka"
+
+#: lib/dfa.c:1557
+msgid "stray \\ before white space"
+msgstr "zalutali \\ ispred bijeline"
+
+#: lib/dfa.c:1561
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "zalutali \\ ispred %lc"
+
+#: lib/dfa.c:1562
+msgid "stray \\"
+msgstr "zalutali \\"
+
+#: lib/dfa.c:1917
 msgid "unbalanced ("
 msgstr "( nema odgovarajući par"
 
 # „zadano“ je često „default“, pa radije „navedena“ ili „imenovana“
-#: lib/dfa.c:1975
+#: lib/dfa.c:2034
 msgid "no syntax specified"
 msgstr "sintaksa nije navedena"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2045
 msgid "unbalanced )"
 msgstr ") nema odgovarajući par"
 
@@ -424,49 +457,54 @@ msgstr "Mrežna stranica za %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Općenita pomoć za korištenje GNU softvera: <%s>\n"
 
-#: src/grep.c:657
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "upozorenje: %s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(standardni ulaz)"
 
-#: src/grep.c:838
+#: src/grep.c:837
 msgid "invalid context length argument"
 msgstr "nevaljani kontekst duljine argumenta"
 
-#: src/grep.c:903
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "ulaz je prevelik da se prebroji"
 
-#: src/grep.c:1652
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: binarna datoteka se podudara"
 
-#: src/grep.c:1690
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s upozorenje: rekurzivna petlja direktorija"
 
-#: src/grep.c:1910
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: ulazna datoteka je ujedno i izlaz"
 
-#: src/grep.c:1972 src/grep.c:1979
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Uporaba: %s [OPCIJA]... UZORCI [DATOTEKA]...\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Pokušajte s „%s --help“ za pomoć i više informacija.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Traži UZORKE u svakoj DATOTECI.\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -483,7 +521,7 @@ msgstr ""
 # Prijedlog je string  > niska
 # vidi http://hjp.znanje.hr/index.php?show=search_by_id&id=eF1uXRg%3D
 # ili ostavimo string = string !
-#: src/grep.c:1986
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -497,7 +535,7 @@ msgstr ""
 "  -G, --basic-regexp        UZORAK je osnovni regularni izraz (BRE)\n"
 "  -P, --perl-regexp         UZORAK je Perl regularni izraz\n"
 
-#: src/grep.c:1992
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -516,7 +554,7 @@ msgstr ""
 "  -x, --line-regexp         UZORAK podudara samo cijele redove\n"
 "  -z, --null-data           redak završava s 0-bajtom, a ne sa znakom novog retka\n"
 
-#: src/grep.c:2000
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -533,7 +571,7 @@ msgstr ""
 "  -V, --version             informacije o inačici ovog programa\n"
 "      --help                ova pomoć\n"
 
-#: src/grep.c:2007
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -556,7 +594,7 @@ msgstr ""
 "  -h, --no-filename         bez ispisa imena datoteke za svako podudaranje\n"
 "      --label=OZNAKA        rabi OZNAKU kao ime datoteke na standardnom ulazu\n"
 
-#: src/grep.c:2018
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -571,7 +609,7 @@ msgstr ""
 "                              VRSTA je „binary“, „text“ ili „without-match“\n"
 "  -a, --text                isto kao --binary-files=text\n"
 
-#: src/grep.c:2025
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -592,7 +630,7 @@ msgstr ""
 
 # http://hjp.znanje.hr/index.php?show=kosi_oblici&id=eVxhWxI%3D
 # podudaran > koji je sukladan s čim, koji se poklapa s kim/čim
-#: src/grep.c:2034
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -608,7 +646,7 @@ msgstr ""
 "                                 bilo kojim uzorkom u DATOTEKA\n"
 "      --exclude-dir=GLOB    preskoči direktorije koji podudaraju GLOB\n"
 
-#: src/grep.c:2041
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -623,7 +661,7 @@ msgstr ""
 "  -T, --initial-tab         poravna tabove (ako je potrebno)\n"
 "  -Z, --null                ispiše 0-bajt nakon imena DATOTEKE\n"
 
-#: src/grep.c:2047
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -638,7 +676,7 @@ msgstr ""
 "  -A, --after-context=BROJ  ispiše BROJ redaka konteksta koji slijede\n"
 "  -C, --context=BROJ        ispiše BROJ redaka konteksta koji prethode/slijede\n"
 
-#: src/grep.c:2054
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -660,7 +698,7 @@ msgstr ""
 "  -U, --binary              ne uklanja CqR znakove na EOL (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2063
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -675,43 +713,48 @@ msgstr ""
 "ako ima grešaka, a nije navedena opcija -q, završi sa statusom 2.\n"
 
 # matchers su tragači (java, perl, itd.)
-#: src/grep.c:2105
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "navedeni uzorci su međusobno konfliktni"
 
-#: src/grep.c:2112
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Kompiliranje s --disable-perl-regexp ne podržava podudaranje na Perl način"
 
-#: src/grep.c:2114
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "nevaljana sintaksa uzorka %s"
 
-#: src/grep.c:2535
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "nepoznata metoda uređaja"
 
-#: src/grep.c:2577
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "upozorenje: opcija--unix-byte-offsets (-u) je zastarjela"
 
-#: src/grep.c:2689
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "nevaljani maksimalni broj"
 
-#: src/grep.c:2747
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "nepoznata vrsta binarnih datoteka"
 
-#: src/grep.c:2832
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "Napisali Mike Haertel i ostali; vidi\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+
+#: src/grep.c:2934
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "upozorenje: GREP_COLOR=‘%s’ je zastarjelo; koristite GREP_COLORS=‘mt=%s’"
 
 # bp: novi msgid
 #: src/pcresearch.c:148
@@ -774,9 +817,6 @@ msgstr "%s: interna PCRE greška: %d"
 # bp: novi msgid
 #~ msgid "internal error (should never happen)"
 #~ msgstr "**interna greška** (nije se smjela dogoditi)"
-
-#~ msgid "warning: %s: %s"
-#~ msgstr "upozorenje: %s: %s"
 
 # bp: alias > pseudonim ? > nadimak ?
 # script > skripta

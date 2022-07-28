@@ -1,5 +1,5 @@
 # Norwegian bokmål translation of GNU Grep
-# Copyright (C) 1996 Free Software Foundation, Inc.
+# Copyright (C) 2022 Free Software Foundation, Inc.
 # This file is distributed under the same license as the grep package.
 # Johnny A. Solbu <johnny@solbu.net>, 2020-2022
 # Åka Sikrom <a4@hush.com>, 2014-2020
@@ -8,10 +8,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep-3.7.62\n"
+"Project-Id-Version: grep-3.7.98\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-04-24 17:23-0700\n"
-"PO-Revision-Date: 2022-04-26 13:14+0200\n"
+"POT-Creation-Date: 2022-07-02 14:59-0700\n"
+"PO-Revision-Date: 2022-07-03 18:10+0200\n"
 "Last-Translator: Johnny A. Solbu <johnny@solbu.net>\n"
 "Language-Team: Norwegian Bokmaal <l10n-no@lister.huftis.org>\n"
 "Language: nb\n"
@@ -43,15 +43,15 @@ msgstr "programfeil"
 msgid "stack overflow"
 msgstr "stabel er full"
 
-#: lib/closeout.c:122 src/grep.c:1347
+#: lib/closeout.c:122 src/grep.c:1346
 msgid "write error"
 msgstr "skrivefeil"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:894
 msgid "unbalanced ["
 msgstr "ubalansert ["
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1015
 msgid "invalid character class"
 msgstr "ugyldig tegnklasse"
 
@@ -59,27 +59,60 @@ msgstr "ugyldig tegnklasse"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "gjeldende tegnklasse-syntaks er [[:space:]], ikke [:space:]"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1209
 msgid "unfinished \\ escape"
 msgstr "ufullstendig \\-skiftetegn"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1319
+msgid "? at start of expression"
+msgstr "? ved starten av regulært uttrykk"
+
+#: lib/dfa.c:1331
+msgid "* at start of expression"
+msgstr "* ved starten av regulært uttrykk"
+
+#: lib/dfa.c:1345
+msgid "+ at start of expression"
+msgstr "+ ved starten av regulært uttrykk"
+
+#: lib/dfa.c:1400
+msgid "{...} at start of expression"
+msgstr "{...} ved starten av regulært uttrykk"
+
+#: lib/dfa.c:1403
 msgid "invalid content of \\{\\}"
 msgstr "ugyldig innhold i \\{\\}"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1405
 msgid "regular expression too big"
 msgstr "regulært uttrykk er for stort"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1555
+msgid "stray \\ before unprintable character"
+msgstr "løs \\ før uskrivbare tegn"
+
+#: lib/dfa.c:1557
+msgid "stray \\ before white space"
+msgstr "løs \\ før mellomrom"
+
+#: lib/dfa.c:1561
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "løs \\ før %lc"
+
+#: lib/dfa.c:1562
+msgid "stray \\"
+msgstr "løs \\"
+
+#: lib/dfa.c:1917
 msgid "unbalanced ("
 msgstr "ubalansert ("
 
-#: lib/dfa.c:1975
+#: lib/dfa.c:2034
 msgid "no syntax specified"
 msgstr "ingen syntaks er valgt"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2045
 msgid "unbalanced )"
 msgstr "ubalansert «)»"
 
@@ -403,49 +436,54 @@ msgstr "Nettside for %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Generell hjelp til bruk av GNU-programvare: <%s>\n"
 
-#: src/grep.c:657
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "advarsel: %s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(standard inndata)"
 
-#: src/grep.c:838
+#: src/grep.c:837
 msgid "invalid context length argument"
 msgstr "ugyldig kontekstlengde"
 
-#: src/grep.c:903
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "for mye inndata å telle"
 
-#: src/grep.c:1652
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: Binærfil samsvarer"
 
-#: src/grep.c:1690
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: advarsel: rekursiv mappeløkke"
 
-#: src/grep.c:1910
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: inndatafil er også brukt som utdata"
 
-#: src/grep.c:1972 src/grep.c:1979
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Bruk: %s [VALG] … MØNSTER [FIL] …\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Prøv å skrive «%s --help» for mer informasjon.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Søk etter MØNSTER i valgt(e) FIL(er).\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -458,7 +496,7 @@ msgstr ""
 "\n"
 "Reg.uttrykksutvalg og tolkning:\n"
 
-#: src/grep.c:1986
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -471,7 +509,7 @@ msgstr ""
 "  -G, --basic-regexp        MØNSTER er et enkelt regulært uttrykk\n"
 "  -P, --perl-regexp         MØNSTER er et Perl-uttrykk\n"
 
-#: src/grep.c:1992
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -490,7 +528,7 @@ msgstr ""
 "  -x, --line-regexp         søk etter hele linjer\n"
 "  -z, --null-data           linjer slutter på 0-byte i stedet for linjeskift\n"
 
-#: src/grep.c:2000
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -507,7 +545,7 @@ msgstr ""
 "  -V, --version             vis versjon og avslutt\n"
 "      --help                vis denne helpeteksten og avslutt\n"
 
-#: src/grep.c:2007
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -530,7 +568,7 @@ msgstr ""
 "  -h, --no-filename         ikke ta med filnavn-prefiks i utdata\n"
 "      --label=ETIKETT         bruk valgt ETIKETT som prefiks på standard inndata-filnavn\n"
 
-#: src/grep.c:2018
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -545,7 +583,7 @@ msgstr ""
 "                            TYPE er «binary» (binær), «text» (tekst) eller «without-match» (uten treff)\n"
 "  -a, --text                tilsvarer «--binary-files=text»\n"
 
-#: src/grep.c:2025
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -564,7 +602,7 @@ msgstr ""
 "  -r, --recursive           tilsvarer «--directories=recurse»\n"
 "  -R, --dereference-recursive  likner «-r», men følger symbolske lenker\n"
 
-#: src/grep.c:2034
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -577,7 +615,7 @@ msgstr ""
 "      --exclude-from=FIL   hopp over filer som samsvarer med mønstre nevnt i FIL\n"
 "      --exclude-dir=MØNSTER  hopp over mapper som samsvarer med MØNSTER.\n"
 
-#: src/grep.c:2041
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -592,7 +630,7 @@ msgstr ""
 "  -T, --initial-tab         still opp tabulatorer (hvis nødvendig)\n"
 "  -Z, --null                skriv ut 0-byte etter FILnavn\n"
 
-#: src/grep.c:2047
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -607,7 +645,7 @@ msgstr ""
 "  -A, --after-context=ANT   skriv ut valgt ANTall linjer med avsluttende kontekst\n"
 "  -C, --context=ANT         skriv ut valgt ANTall linjer med utdata-kontekst\n"
 
-#: src/grep.c:2054
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -628,7 +666,7 @@ msgstr ""
 "  -U, --binary              ikke fjern CR-tegn ved EOL (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2063
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -641,43 +679,48 @@ msgstr ""
 "Avsluttende statuskode er 0 når søket gir treff, og ellers 1.\n"
 "Hvis det oppstår feil og «-q» ikke er valgt, avslutter programmet med statuskode 2.\n"
 
-#: src/grep.c:2105
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "søkeuttrykkene er i konflikt med hverandre"
 
-#: src/grep.c:2112
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Søk støttes ikke i Perl når det er bygd med «--disable-perl-regexp»"
 
-#: src/grep.c:2114
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "«%s» er et ugyldig søkeuttrykk"
 
-#: src/grep.c:2535
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "ukjent enhetsmetode"
 
-#: src/grep.c:2577
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "advarsel: --unix-byte-offsets (-u) er avleggs"
 
-#: src/grep.c:2689
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "ugyldig maksantall"
 
-#: src/grep.c:2747
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "ukjent binærfiltype"
 
-#: src/grep.c:2832
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "Skrevet av Mike Haertel og andre. Se\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+
+#: src/grep.c:2934
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "advarsel: GREP_COLOR=«%s» er utdatert; bruk GREP_COLORS=«mt=%s»"
 
 #: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
@@ -739,9 +782,6 @@ msgstr "%s: intern PCRE-feil: %d"
 
 #~ msgid "warning: GREP_OPTIONS is deprecated; please use an alias or script"
 #~ msgstr "advarsel: GREP_OPTIONS er utdatert. Bruk et alias eller skript"
-
-#~ msgid "warning: %s: %s"
-#~ msgstr "advarsel: %s. %s"
 
 #~ msgid "%s home page: <https://www.gnu.org/software/%s/>\n"
 #~ msgstr "Nettside for %s: <http://www.gnu.org/software/%s/>\n"

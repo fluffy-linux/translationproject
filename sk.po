@@ -6,10 +6,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.7.62\n"
+"Project-Id-Version: grep 3.7.98\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-04-24 17:23-0700\n"
-"PO-Revision-Date: 2022-05-02 18:25+0200\n"
+"POT-Creation-Date: 2022-07-02 14:59-0700\n"
+"PO-Revision-Date: 2022-08-18 14:34+0200\n"
 "Last-Translator: Ladislav Michnovič <ladislav.michnovic@gmail.com>\n"
 "Language-Team: Slovak <sk-i18n@lists.linux.sk>\n"
 "Language: sk\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.1.1\n"
 
 #: lib/argmatch.c:147
 #, c-format
@@ -41,15 +41,15 @@ msgstr "chyba programu"
 msgid "stack overflow"
 msgstr "pretečenie zásobníka"
 
-#: lib/closeout.c:122 src/grep.c:1347
+#: lib/closeout.c:122 src/grep.c:1346
 msgid "write error"
 msgstr "chyba zápisu"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:894
 msgid "unbalanced ["
 msgstr "[ bez náprotivku"
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1015
 msgid "invalid character class"
 msgstr "neplatná trieda znakov"
 
@@ -57,27 +57,60 @@ msgstr "neplatná trieda znakov"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "syntax triedy znakov je [[:space:]], nie [:space:]"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1209
 msgid "unfinished \\ escape"
 msgstr "nedokončená úniková klauzula \\"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1319
+msgid "? at start of expression"
+msgstr "? na začiatku výrazu"
+
+#: lib/dfa.c:1331
+msgid "* at start of expression"
+msgstr "* na začiatku výrazu"
+
+#: lib/dfa.c:1345
+msgid "+ at start of expression"
+msgstr "+ na začiatku výrazu"
+
+#: lib/dfa.c:1400
+msgid "{...} at start of expression"
+msgstr "{...} na začiatku výrazu"
+
+#: lib/dfa.c:1403
 msgid "invalid content of \\{\\}"
 msgstr "neplatný obsah \\{\\}"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1405
 msgid "regular expression too big"
 msgstr "regulárny výraz je príliš veľký"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1555
+msgid "stray \\ before unprintable character"
+msgstr "zatúlaná \\ pred nevytlačitelným znakom"
+
+#: lib/dfa.c:1557
+msgid "stray \\ before white space"
+msgstr "zatúlaná \\ pred bielym znakom"
+
+#: lib/dfa.c:1561
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "zatúlaná \\ pred %lc"
+
+#: lib/dfa.c:1562
+msgid "stray \\"
+msgstr "zatúlaná \\"
+
+#: lib/dfa.c:1917
 msgid "unbalanced ("
 msgstr "( bez náprotivku"
 
-#: lib/dfa.c:1975
+#: lib/dfa.c:2034
 msgid "no syntax specified"
 msgstr "neuvedená syntax"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2045
 msgid "unbalanced )"
 msgstr ") bez náprotivku"
 
@@ -401,49 +434,54 @@ msgstr "Domovská stránka %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Všeobecná pomoc pri používaní softvéru GNU: <%s>\n"
 
-#: src/grep.c:657
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "upozornenie: %s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(štandardný vstup)"
 
-#: src/grep.c:838
+#: src/grep.c:837
 msgid "invalid context length argument"
 msgstr "neplatný argument dĺžky kontextu"
 
-#: src/grep.c:903
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "vstup je príliš veľký, aby sa dal spočítať"
 
-#: src/grep.c:1652
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: zhoda v binárnom súbore"
 
-#: src/grep.c:1690
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: upozornenie: rekurzívna adresárová slučka"
 
-#: src/grep.c:1910
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "vstupný súbor %s je tiež uvedený ako výstupný"
 
-#: src/grep.c:1972 src/grep.c:1979
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Použitie: %s [VOĽBA]... VZORY [SÚBOR]...\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Ďalšie informácie získate príkazom „%s --help“.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Hľadať VZORY v každom SÚBORE.\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -456,7 +494,7 @@ msgstr ""
 "\n"
 "Výber a interpretácia vzoru:\n"
 
-#: src/grep.c:1986
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -469,7 +507,7 @@ msgstr ""
 "  -G, --basic-regexp        VZOR je základný regulárny výraz (BRE)\n"
 "  -P, --perl-regexp         VZOR je perlovský regulárny výraz\n"
 
-#: src/grep.c:1992
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -488,7 +526,7 @@ msgstr ""
 "  -x, --line-regexp         vynútiť, aby VZOR zodpovedal len celým riadkom\n"
 "  -z, --null-data           údaje končia bajtom 0, nie novým riadkom\n"
 
-#: src/grep.c:2000
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -505,7 +543,7 @@ msgstr ""
 "  -V, --version             vypísať informácie o verzii a skončiť\n"
 "      --help                zobraziť tieto informácie a skončiť\n"
 
-#: src/grep.c:2007
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -528,7 +566,7 @@ msgstr ""
 "  -h, --no-filename         potlačiť názov súboru ako predponu vo výstupe\n"
 "      --label=NÁVESTIE      použiť NÁVESTIE ako predponu názvu súboru pre štand. vstup\n"
 
-#: src/grep.c:2018
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -543,7 +581,7 @@ msgstr ""
 "                            TYP zvoľte „binary“, „text“ alebo „without-match“\n"
 "  -a, --text                ekvivalentné s --binary-files=text\n"
 
-#: src/grep.c:2025
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -563,7 +601,7 @@ msgstr ""
 "  -r, --recursive           ekvivalentné s --directories=recurse\n"
 "  -R, --dereference-recursive  podobné, ale nasleduje symbolické odkazy\n"
 
-#: src/grep.c:2034
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -576,7 +614,7 @@ msgstr ""
 "      --exclude-from=SÚBOR    preskočiť súbory zodpovedajúce akémukoľvek vzoru súboru zo SÚBOR\n"
 "      --exclude-dir=VZOR      preskočiť adresáre, ktoré zodpovedajú VZORu\n"
 
-#: src/grep.c:2041
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -591,7 +629,7 @@ msgstr ""
 "  -T, --initial-tab         zarovnávať tabulátory (ak je to potrebné)\n"
 "  -Z, --null                vypísať za názvom SÚBORu bajt 0\n"
 
-#: src/grep.c:2047
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -606,7 +644,7 @@ msgstr ""
 "  -A, --after-context=POČ   vytlačiť POČ riadkov kontextu za\n"
 "  -C, --context=POČ         vytlačiť POČ riadkov kontextu výstupu\n"
 
-#: src/grep.c:2054
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -627,7 +665,7 @@ msgstr ""
 "  -U, --binary      neodstraňovať znak CR na konci riadka (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2063
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -640,43 +678,48 @@ msgstr ""
 "Výstupný chybový kód je 0 ak bol vybraný nejaký riadok,inak je 1;\n"
 "ak sa vyskytne nejaká chyba a nebolo zadané -q, výstupný chybový kód je 2.\n"
 
-#: src/grep.c:2105
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "boli zadané konfliktné špecifikátory"
 
-#: src/grep.c:2112
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Podpora Perlu nebola zakompilovaná do tejto binárky s --disable-perl-regexp"
 
-#: src/grep.c:2114
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "neplatný zástupný znak %s"
 
-#: src/grep.c:2535
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "neznáme metódy zariadení"
 
-#: src/grep.c:2577
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "upozornenie: --unix-byte-offsets (-u) sa už nepoužíva"
 
-#: src/grep.c:2689
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "neplatný maximálny počet"
 
-#: src/grep.c:2747
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "neznámy typ binárneho súboru"
 
-#: src/grep.c:2832
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "Napísal Mike Haertel iní; pozri\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+
+#: src/grep.c:2934
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "upozornenie: GREP_COLOR='%s' sa už nepoužíva, použite GREP_COLORS='mt=%s'"
 
 #: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
@@ -787,9 +830,6 @@ msgstr "%s: vnútorná chyba PCRE: %d"
 
 #~ msgid "lseek failed"
 #~ msgstr "nepodarilo sa vykonať lseek()"
-
-#~ msgid "warning: %s: %s"
-#~ msgstr "upozornenie: %s: %s"
 
 #~ msgid "GNU Grep home page: <%s>\n"
 #~ msgstr "Domovská stránka GNU Grep: <%s>\n"

@@ -1,16 +1,16 @@
 # Pesan bahasa indonesia untuk grep
 # Copyright (C) 1999, 2000, 2001, 2002 Free Software Foundation, Inc.
 # This file is distributed under the same license as the grep package.
-# Tedi Heriyanto <tedi_h@gmx.net>, 1999, 2000, 2001, 2002.
-# Arif E. Nugroho <arif_endro@yahoo.com>, 2008, 2009, 2010, 2011, 2012, 2013, 2014.
+# Tedi Heriyanto <tedi_h@gmx.net>, 1999-2002.
+# Arif E. Nugroho <arif_endro@yahoo.com>, 2008-2014.
 # Andika Triwidada <andika@gmail.com>, 2018, 2020-2022.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.7.62\n"
+"Project-Id-Version: grep 3.7.98\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-04-24 17:23-0700\n"
-"PO-Revision-Date: 2022-04-26 18:41+0700\n"
+"POT-Creation-Date: 2022-07-02 14:59-0700\n"
+"PO-Revision-Date: 2022-07-04 00:03+0700\n"
 "Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Indonesian <translation-team-id@lists.sourceforge.net>\n"
 "Language: id\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=ISO-8859-1\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.0.1\n"
 
 #: lib/argmatch.c:147
 #, c-format
@@ -42,15 +42,15 @@ msgstr "kesalahan program"
 msgid "stack overflow"
 msgstr "stack overflow"
 
-#: lib/closeout.c:122 src/grep.c:1347
+#: lib/closeout.c:122 src/grep.c:1346
 msgid "write error"
 msgstr "kesalahan tulis"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:894
 msgid "unbalanced ["
 msgstr "[ tidak seimbang"
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1015
 msgid "invalid character class"
 msgstr "kelas karakter tidak valid"
 
@@ -58,27 +58,60 @@ msgstr "kelas karakter tidak valid"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "sintaks kelas karakter adalah [[:space:]], bukan [:space:]"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1209
 msgid "unfinished \\ escape"
 msgstr "escape \\ tidak selesai"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1319
+msgid "? at start of expression"
+msgstr "? di awal ekspresi"
+
+#: lib/dfa.c:1331
+msgid "* at start of expression"
+msgstr "* di awal ekspresi"
+
+#: lib/dfa.c:1345
+msgid "+ at start of expression"
+msgstr "+ di awal ekspresi"
+
+#: lib/dfa.c:1400
+msgid "{...} at start of expression"
+msgstr "{...} di awal ekspresi"
+
+#: lib/dfa.c:1403
 msgid "invalid content of \\{\\}"
 msgstr "isi dari \\{\\} tidak valid"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1405
 msgid "regular expression too big"
 msgstr "ekspresi reguler terlalu besar"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1555
+msgid "stray \\ before unprintable character"
+msgstr "\\ tercecer sebelum karakter yang tidak dapat dicetak"
+
+#: lib/dfa.c:1557
+msgid "stray \\ before white space"
+msgstr "\\ tercecer sebelum keluarga spasi"
+
+#: lib/dfa.c:1561
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "\\ tercecer sebelum %lc"
+
+#: lib/dfa.c:1562
+msgid "stray \\"
+msgstr "\\ tercecer"
+
+#: lib/dfa.c:1917
 msgid "unbalanced ("
 msgstr "( tidak seimbang"
 
-#: lib/dfa.c:1975
+#: lib/dfa.c:2034
 msgid "no syntax specified"
 msgstr "tidak ada sintaks yang dinyatakan"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2045
 msgid "unbalanced )"
 msgstr ") tidak seimbang"
 
@@ -402,49 +435,54 @@ msgstr "Laman web %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Bantuan umum menggunakan aplikasi GNU: <%s>\n"
 
-#: src/grep.c:657
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "peringatan: %s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(masukan standar)"
 
-#: src/grep.c:838
+#: src/grep.c:837
 msgid "invalid context length argument"
 msgstr "argumen panjang konteks tidak valid"
 
-#: src/grep.c:903
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "masukan terlalu besar untuk dihitung"
 
-#: src/grep.c:1652
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: berkas biner cocok"
 
-#: src/grep.c:1690
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: peringatan: perulangan direktori rekursif"
 
-#: src/grep.c:1910
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: berkas masukan juga sebagai keluaran"
 
-#: src/grep.c:1972 src/grep.c:1979
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Penggunaan: %s [OPSI]... POLA [BERKAS]...\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Coba '%s --help' untuk informasi lebih lanjut.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Cari POLA dalam setiap BERKAS.\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -457,7 +495,7 @@ msgstr ""
 "\n"
 "Seleksi dan interpretasi pola:\n"
 
-#: src/grep.c:1986
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -470,7 +508,7 @@ msgstr ""
 "  -G, --basic-regexp        POLA adalah ekspresi reguler dasar\n"
 "  -P, --perl-regexp         POLA adalah sebuah ekspresi reguler Perl\n"
 
-#: src/grep.c:1992
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -490,7 +528,7 @@ msgstr ""
 "  -z, --null-data           baris data berakhir dengan byte 0, bukan baris-baru\n"
 "\n"
 
-#: src/grep.c:2000
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -507,7 +545,7 @@ msgstr ""
 "  -V, --version             tampilkan informasi versi dan keluar\n"
 "      --help                tampilkan bantuan ini dan keluar\n"
 
-#: src/grep.c:2007
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -530,7 +568,7 @@ msgstr ""
 "  -h, --no-filename         sembunyikan prefiks nama berkas pada keluaran\n"
 "      --label=LABEL         pakai LABEL sebagai prefiks nama berkas masukan standar\n"
 
-#: src/grep.c:2018
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -545,7 +583,7 @@ msgstr ""
 "                            TIPE adalah 'binary', 'text', atau 'without-match'\n"
 "  -a, --text                ekuivalen dengan --binary-files=text\n"
 
-#: src/grep.c:2025
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -564,7 +602,7 @@ msgstr ""
 "  -r, --recursive           seperti --directories=recurse\n"
 "  -R, --dereference-recursive  serupa, tapi ikut semua symlink\n"
 
-#: src/grep.c:2034
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -577,7 +615,7 @@ msgstr ""
 "      --exclude-from=BERKAS  lewati berkas yang cocok dengan sebarang pola dari BERKAS\n"
 "      --exclude-dir=GLOB     lewati direktori yang cocok dengan GLOB\n"
 
-#: src/grep.c:2041
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -592,7 +630,7 @@ msgstr ""
 "  -T, --initial-tab          jadikan tab sejajar (bila diperlukan)\n"
 "  -Z, --null                 cetak byte 0 setelah nama BERKAS\n"
 
-#: src/grep.c:2047
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -607,7 +645,7 @@ msgstr ""
 "  -A, --after-context=NUM   cetak NUM baris yang mengikuti konteks\n"
 "  -C, --context=NUM         cetak NUM baris konteks keluaran\n"
 
-#: src/grep.c:2054
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -628,7 +666,7 @@ msgstr ""
 "  -U, --binary              jangan hapus karakter CR di EOL (MSDOS)\n"
 "\n"
 
-#: src/grep.c:2063
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -641,43 +679,48 @@ msgstr ""
 "Status keluar adalah 0 jika baris apa pun dipilih, 1 jika tidak;\n"
 "jika ada kesalahan apapun dan opsi -q tidak diberikan, status keluar adalah 2.\n"
 
-#: src/grep.c:2105
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "pencocok yang bertentangan dispesifikasikan"
 
-#: src/grep.c:2112
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Pencocokan Perl tidak didukung dalam suatu build --disable-perl-regexp"
 
-#: src/grep.c:2114
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "pencocok tidak valid %s"
 
-#: src/grep.c:2535
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "metode peranti tidak dikenal"
 
-#: src/grep.c:2577
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "peringatan: --unix-byte-offsets (-u) usang"
 
-#: src/grep.c:2689
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "cacah maks tidak valid"
 
-#: src/grep.c:2747
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "tipe berkas biner tidak dikenal"
 
-#: src/grep.c:2832
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "Ditulis oleh Mike Haertel dan lainnya, lihat\n"
 "<http://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+
+#: src/grep.c:2934
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "peringatan: GREP_COLOR= '%s' usang; gunakan GREP_COLORS='mt=%s'"
 
 #: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
