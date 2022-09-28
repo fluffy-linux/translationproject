@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: grub 2.06-pre2\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
 "POT-Creation-Date: 2021-05-10 16:14+0200\n"
-"PO-Revision-Date: 2022-06-19 13:53+0800\n"
+"PO-Revision-Date: 2022-09-03 14:54+0800\n"
 "Last-Translator: Wenbin Lv <wenbin816@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.1\n"
+"X-Generator: Poedit 3.1.1\n"
 
 #: grub-core/bus/usb/serial/ftdi.c:145 grub-core/bus/usb/serial/pl2303.c:158
 #: grub-core/term/ieee1275/escc.c:169 grub-core/term/ns8250.c:202
@@ -1894,10 +1894,11 @@ msgstr "[-f|-l|-u|-s|-n] [--hint 提示 [--hint 提示] ...] 名称"
 msgid "Search devices by file, filesystem label or filesystem UUID. If --set is specified, the first device found is set to a variable. If no variable name is specified, `root' is used."
 msgstr "按文件、文件系统标签或 UUID 搜索设备。如果指定了 --set，则会将找到的第一个设备保存到变量中。如果没有指定变量名，则保存到 \"root\"。"
 
+# grub_printf 不支持更改参数顺序。
 #: grub-core/commands/setpci.c:132
 #, c-format
 msgid "Register %x of %x:%02x.%x is %x\n"
-msgstr "%2$x:%3$02x.%4$x 的寄存器 %1$x 是 %5$x\n"
+msgstr "寄存器 %x（属于 %x:%02x.%x）是 %x\n"
 
 #: grub-core/commands/setpci.c:332
 msgid "[-s POSITION] [-d DEVICE] [-v VAR] REGISTER[=VALUE[:MASK]]"
@@ -2349,19 +2350,21 @@ msgstr "[-l] GRUBUUID [变量名]"
 msgid "Transform 64-bit UUID to format suitable for XNU. If -l is given keep it lowercase as done by blkid."
 msgstr "将 64 位的 UUID 转换成 XNU 的格式。如果指定了 -l，则像 blkid 那样保持字母小写。"
 
+# grub_error 不支持更改参数顺序。
 #: grub-core/disk/arc/arcdisk.c:248 grub-core/disk/efi/efidisk.c:603
 #: grub-core/disk/i386/pc/biosdisk.c:498 grub-core/disk/i386/pc/biosdisk.c:543
 #: grub-core/disk/ieee1275/nand.c:198 grub-core/disk/ieee1275/obdisk.c:527
 #: grub-core/disk/ieee1275/ofdisk.c:586
 #, c-format
 msgid "failure reading sector 0x%llx from `%s'"
-msgstr "从 \"%2$s\" 读取扇区 0x%1$llx 失败"
+msgstr "读取扇区 0x%llx（从 %s）失败"
 
+# grub_error 不支持更改参数顺序。
 #: grub-core/disk/arc/arcdisk.c:284 grub-core/disk/efi/efidisk.c:626
 #: grub-core/disk/i386/pc/biosdisk.c:548 grub-core/disk/ieee1275/ofdisk.c:606
 #, c-format
 msgid "failure writing sector 0x%llx to `%s'"
-msgstr "写入 \"%2$s\" 的扇区 0x%1$llx 失败"
+msgstr "写入扇区 0x%llx（到 %s）失败"
 
 #: grub-core/disk/cryptodisk.c:40
 msgid "Mount by UUID."
@@ -6603,10 +6606,11 @@ msgstr "Windows Vista/7（加载器）"
 msgid "Windows NT/2000/XP (loader)"
 msgstr "Windows NT/2000/XP（加载器）"
 
+# bash printf 不支持更改参数顺序。
 #: util/grub.d/10_windows.in:85
 #, c-format
 msgid "Found %s on %s (%s)\\n"
-msgstr "在 %2$s (%3$s) 中发现了 %1$s\\n"
+msgstr "发现了 %s，位于 %s (%s)\\n"
 
 #. TRANSLATORS: it refers to kernel architecture (32-bit)
 #: util/grub.d/10_xnu.in:32 util/grub.d/30_os-prober.in:50
@@ -6679,10 +6683,11 @@ msgstr "os-prober 将不会运行并检测其它可引导分区。\\n这些分�
 msgid "os-prober will be executed to detect other bootable partitions.\\nIts output will be used to detect bootable binaries on them and create new boot entries."
 msgstr "os-prober 将运行以检测其它可引导分区。\\n将使用 os-prober 的输出，以检测分区中可引导的二进制文件，并为其创建新的启动项。"
 
+# bash printf 不支持更改参数顺序。
 #: util/grub.d/30_os-prober.in:147
 #, c-format
 msgid "Found %s on %s\\n"
-msgstr "在 %2$s 中发现了 %1$s\\n"
+msgstr "发现了 %s，位于 %s\\n"
 
 #. TRANSLATORS: %s is replaced by OS name.
 #: util/grub.d/30_os-prober.in:343
