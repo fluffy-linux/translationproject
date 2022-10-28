@@ -6,10 +6,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep-3.7.62\n"
+"Project-Id-Version: grep-3.7.98\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-04-24 17:23-0700\n"
-"PO-Revision-Date: 2022-04-27 15:00+0300\n"
+"POT-Creation-Date: 2022-07-02 14:59-0700\n"
+"PO-Revision-Date: 2022-10-05 15:00+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <gnome-turk@gnome.org>\n"
 "Language: tr\n"
@@ -41,15 +41,15 @@ msgstr "program hatası"
 msgid "stack overflow"
 msgstr "yığın taşması"
 
-#: lib/closeout.c:122 src/grep.c:1347
+#: lib/closeout.c:122 src/grep.c:1346
 msgid "write error"
 msgstr "yazma hatası"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:894
 msgid "unbalanced ["
 msgstr "karşılıksız ["
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1015
 msgid "invalid character class"
 msgstr "geçersiz karakter sınıfı"
 
@@ -57,27 +57,60 @@ msgstr "geçersiz karakter sınıfı"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "karakter sınıfı sözdizimi [[:boşluk:]], [:boşluk] değil"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1209
 msgid "unfinished \\ escape"
 msgstr "tamamlanmamış \\ kaçışı"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1319
+msgid "? at start of expression"
+msgstr "ifadenin başlangıcında ?"
+
+#: lib/dfa.c:1331
+msgid "* at start of expression"
+msgstr "ifadenin başlangıcında *"
+
+#: lib/dfa.c:1345
+msgid "+ at start of expression"
+msgstr "ifadenin başlangıcında +"
+
+#: lib/dfa.c:1400
+msgid "{...} at start of expression"
+msgstr "ifadenin başlangıcında {...}"
+
+#: lib/dfa.c:1403
 msgid "invalid content of \\{\\}"
 msgstr "geçersiz \\{\\} içeriği"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1405
 msgid "regular expression too big"
 msgstr "düzenli ifade pek büyük"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1555
+msgid "stray \\ before unprintable character"
+msgstr "yazdırılamayan karakter öncesi başıboş \\"
+
+#: lib/dfa.c:1557
+msgid "stray \\ before white space"
+msgstr "boşluk öncesi başıboş \\"
+
+#: lib/dfa.c:1561
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "%lc öncesi başıboş \\"
+
+#: lib/dfa.c:1562
+msgid "stray \\"
+msgstr "başıboş \\"
+
+#: lib/dfa.c:1917
 msgid "unbalanced ("
 msgstr "karşılıksız ("
 
-#: lib/dfa.c:1975
+#: lib/dfa.c:2034
 msgid "no syntax specified"
 msgstr "sözdizim belirtilmemiş"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2045
 msgid "unbalanced )"
 msgstr "karşılıksız )"
 
@@ -198,11 +231,11 @@ msgstr "Geçersiz geri başvuru"
 
 #: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
-msgstr "Eşleşmemiş [, [^, [:, [. veya [="
+msgstr "[, [^, [:, [. veya [= eşleşmiyor"
 
 #: lib/regcomp.c:146
 msgid "Unmatched ( or \\("
-msgstr "Eşleşmemiş ( veya \\("
+msgstr "( veya \\( eşleşmiyor"
 
 #: lib/regcomp.c:149
 msgid "Unmatched \\{"
@@ -401,49 +434,54 @@ msgstr "%s ana sayfası: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "GNU yazılımı kullanımı genel yardımı: <%s>\n"
 
-#: src/grep.c:657
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "uyarı: %s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(standart girdi)"
 
-#: src/grep.c:838
+#: src/grep.c:837
 msgid "invalid context length argument"
 msgstr "geçersiz bağlam uzunluk değeri"
 
-#: src/grep.c:903
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "girdi sayılamayacak kadar büyük"
 
-#: src/grep.c:1652
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: İkili dosya eşleşiyor"
 
-#: src/grep.c:1690
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: Uyarı: Özyineli dizin döngüsü"
 
-#: src/grep.c:1910
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: Girdi dosyası aynı zamanda çıkış"
 
-#: src/grep.c:1972 src/grep.c:1979
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Kullanım: %s [SEÇENEK]... DİZGİLER [DOSYA]...\n"
 
-#: src/grep.c:1974
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Daha fazla bilgi için '%s --help' deneyin.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Her DOSYA'da DİZGİLER ara.\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -456,7 +494,7 @@ msgstr ""
 "\n"
 "Dizgi seçimi ve yorumlanması:\n"
 
-#: src/grep.c:1986
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -469,7 +507,7 @@ msgstr ""
 "  -G, --basic-regexp        DİZGİLER, yalın düzenli ifadelerdir\n"
 "  -P, --perl-regexp         DİZGİLER, Perl düzenli ifadeleridir\n"
 
-#: src/grep.c:1992
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -488,7 +526,7 @@ msgstr ""
 "  -x, --line-regexp         yalnızca tam satırları eşleştir\n"
 "  -z, --null-data           bir veri satırı yenisatır yerine 0 bayt ile biter\n"
 
-#: src/grep.c:2000
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -505,7 +543,7 @@ msgstr ""
 "  -V, --version             sürüm bilgisini görüntüle ve çık\n"
 "      --help                bu yardım metnini görüntüle ve çık\n"
 
-#: src/grep.c:2007
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -528,7 +566,7 @@ msgstr ""
 "  -h, --no-filename         çıktıda dosya adı önekini sustur\n"
 "      --label=ETİKET        standart çıktı dosya adı önekinde ETİKET kullan\n"
 
-#: src/grep.c:2018
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -543,7 +581,7 @@ msgstr ""
 "                            'binary', 'text' veya 'without-match'\n"
 "  -a, --text                --binary-files=text eşdeğeri\n"
 
-#: src/grep.c:2025
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -562,7 +600,7 @@ msgstr ""
 "  -r, --recursive           --directories=recurse gibi\n"
 "  -R, --dereference-recursive  benzer; ancak tüm sembolik bağları izle\n"
 
-#: src/grep.c:2034
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -576,7 +614,7 @@ msgstr ""
 "                              atla\n"
 "      --exclude-dir=GLOB    GLOB ile eşleşen dizinleri atla\n"
 
-#: src/grep.c:2041
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -591,7 +629,7 @@ msgstr ""
 "  -T, --initial-tab         sekmelerin hizalanması sağla (gerekirse)\n"
 "  -Z, --null                DOSYA adından sonra 0 bayt yazdır\n"
 
-#: src/grep.c:2047
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -606,7 +644,7 @@ msgstr ""
 "  -A, --after-context=NUM   izleyen NUM satır bağlam yazdır\n"
 "  -C, --context=NUM         NUM satır çıktı bağlamı yazdır\n"
 
-#: src/grep.c:2054
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -628,7 +666,7 @@ msgstr ""
 "                              (MS-DOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2063
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -641,43 +679,48 @@ msgstr ""
 "çıkış kodu 0, değilse 1'dir; bir hata oluştur ve -q verilmemişse çıkış\n"
 "kodu 2'dir.\n"
 
-#: src/grep.c:2105
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "birbiriyle çatışan eşleştiriciler belirtildi"
 
-#: src/grep.c:2112
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Bir --disable-perl-regexp yapısında Perl eşleşmesi desteklenmiyor"
 
-#: src/grep.c:2114
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "geçersiz eşleştirici %s"
 
-#: src/grep.c:2535
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "bilinmeyen aygıt yöntemi"
 
-#: src/grep.c:2577
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "uyarı: --unix-byte-offsets (-u) artık kullanılmıyor"
 
-#: src/grep.c:2689
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "en çok sayısı geçersiz"
 
-#: src/grep.c:2747
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "bilinmeyen ikili dosya türü"
 
-#: src/grep.c:2832
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "Mike Haertel ve diğerleri tarafından yazılmıştır; bkz.\n"
 "<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+
+#: src/grep.c:2934
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "uyarı: GREP_COLOR='%s', artık kullanımdan kalkıyor; GREP_COLORS='mt=%s' kullanın"
 
 #: src/pcresearch.c:148
 msgid "-P supports only unibyte and UTF-8 locales"
