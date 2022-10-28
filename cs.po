@@ -26,10 +26,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: make 4.3.90\n"
+"Project-Id-Version: make 4.3.92\n"
 "Report-Msgid-Bugs-To: bug-make@gnu.org\n"
-"POT-Creation-Date: 2022-09-20 13:43-0400\n"
-"PO-Revision-Date: 2022-09-26 20:36+02:00\n"
+"POT-Creation-Date: 2022-10-24 02:26-0400\n"
+"PO-Revision-Date: 2022-10-25 20:18+02:00\n"
 "Last-Translator: Petr Pisar <petr.pisar@atlas.cz>\n"
 "Language-Team: Czech <translation-team-cs@lists.sourceforge.net>\n"
 "Language: cs\n"
@@ -38,32 +38,32 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 
-#: src/ar.c:46
+#: src/ar.c:47
 #, c-format
 msgid "attempt to use unsupported feature: '%s'"
 msgstr "pokus použít nepodporovanou vlastnost: „%s“"
 
-#: src/ar.c:123
+#: src/ar.c:124
 #, c-format
 msgid "touch archive member is not available on VMS"
 msgstr "nastavení času změny prvku archivu není na VMS dostupné"
 
-#: src/ar.c:147
+#: src/ar.c:148
 #, c-format
 msgid "touch: Archive '%s' does not exist"
 msgstr "touch: Archiv „%s“ neexistuje"
 
-#: src/ar.c:150
+#: src/ar.c:151
 #, c-format
 msgid "touch: '%s' is not a valid archive"
 msgstr "touch: „%s“ není platným archivem"
 
-#: src/ar.c:157
+#: src/ar.c:158
 #, c-format
 msgid "touch: Member '%s' does not exist in '%s'"
 msgstr "touch: Prvek „%s“ v „%s“ neexistuje"
 
-#: src/ar.c:164
+#: src/ar.c:165
 #, c-format
 msgid "touch: Bad return code from ar_member_touch on '%s'"
 msgstr "touch: Chybný návratový kód z funkce ar_member_touch volané nad „%s“"
@@ -83,74 +83,74 @@ msgstr "funkce lbr$ini_control() selhala se stavem = %d"
 msgid "unable to open library '%s' to lookup member status %d"
 msgstr "není možné otevřít knihovnu „%s“ potřebnou k najití stav prvku %d"
 
-#: src/arscan.c:397
+#: src/arscan.c:402 src/arscan.c:406
 #, c-format
 msgid "Invalid %s for archive %s member %s"
 msgstr "Neplatný %1$s pro prvek %3$s archivu %2$s"
 
 # TODO: Pluralize
-#: src/arscan.c:973
+#: src/arscan.c:995
 #, c-format
 msgid "Member '%s'%s: %ld bytes at %ld (%ld).\n"
 msgstr "Prvek „%s“%s: %'ld bajtů at %ld (%ld).\n"
 
-#: src/arscan.c:974
+#: src/arscan.c:996
 msgid " (name might be truncated)"
 msgstr " (název může být zkrácen)"
 
-#: src/arscan.c:976
+#: src/arscan.c:999
 #, c-format
 msgid "  Date %s"
 msgstr "  Datum %s"
 
-#: src/arscan.c:977
+#: src/arscan.c:1000
 #, c-format
 msgid "  uid = %d, gid = %d, mode = 0%o.\n"
 msgstr "  UID = %d, GID = %d, práva = 0%o\n"
 
-#: src/commands.c:398
+#: src/commands.c:379
 #, c-format
-msgid "Recipe has too many lines (%ud)"
-msgstr "Návod má příliš mnoho řádků (%ud)"
+msgid "Recipe has too many lines (limit %hu)"
+msgstr "Návod má příliš mnoho řádků (omezení %hu)"
 
-#: src/commands.c:504
+#: src/commands.c:501
 msgid "*** Break.\n"
 msgstr "*** Přerušeno.\n"
 
-#: src/commands.c:628
+#: src/commands.c:629
 #, c-format
 msgid "*** [%s] Archive member '%s' may be bogus; not deleted"
 msgstr "*** [%s] Prvek archivu „%s“ je možná chybný, nesmazáno"
 
-#: src/commands.c:632
+#: src/commands.c:633
 #, c-format
 msgid "*** Archive member '%s' may be bogus; not deleted"
 msgstr "*** Prvek archivu „%s“ ne možná chybný, nesmazáno"
 
-#: src/commands.c:646
+#: src/commands.c:647
 #, c-format
 msgid "*** [%s] Deleting file '%s'"
 msgstr "*** [%s] Maže se soubor „%s“"
 
-#: src/commands.c:648
+#: src/commands.c:649
 #, c-format
 msgid "*** Deleting file '%s'"
 msgstr "*** Maže se soubor „%s“"
 
-#: src/commands.c:684
+#: src/commands.c:685
 msgid "#  recipe to execute"
 msgstr "#  spustitelný návod"
 
-#: src/commands.c:687
+#: src/commands.c:688
 msgid " (built-in):"
 msgstr " (vestavěný):"
 
-#: src/commands.c:689
+#: src/commands.c:690
 #, c-format
 msgid " (from '%s', line %lu):\n"
 msgstr " (z „%s“, řádek %lu):\n"
 
-#: src/dir.c:1106
+#: src/dir.c:1107
 msgid ""
 "\n"
 "# Directories\n"
@@ -158,63 +158,65 @@ msgstr ""
 "\n"
 "# Adresáře\n"
 
-#: src/dir.c:1118
+#: src/dir.c:1119
 #, c-format
 msgid "# %s: could not be stat'd.\n"
 msgstr "# %s: nebylo možné nad ním zavolat stat().\n"
 
 #: src/dir.c:1122
-msgid "# %s (key %s, mtime %I64u): could not be opened.\n"
-msgstr "# %s (klíč %s, čas změny obsahu %I64u): nebylo možné otevřít.\n"
+#, c-format
+msgid "# %s (key %s, mtime %s): could not be opened.\n"
+msgstr "# %s (klíč %s, čas změny obsahu %s): nebylo možné otevřít.\n"
 
-#: src/dir.c:1127
+#: src/dir.c:1126
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): could not be opened.\n"
 msgstr "# %s (zařízení %d, iuzel [%d,%d,%d]): nebylo možné otevřít.\n"
 
-#: src/dir.c:1132
+#: src/dir.c:1131
 #, c-format
 msgid "# %s (device %ld, inode %ld): could not be opened.\n"
 msgstr "# %s (zařízení %ld, iuzel %ld): nebylo možné otevřít.\n"
 
-#: src/dir.c:1159
-msgid "# %s (key %s, mtime %I64u): "
-msgstr "# %s (klíč %s, čas změny obsahu %I64u): "
+#: src/dir.c:1155
+#, c-format
+msgid "# %s (key %s, mtime %s): "
+msgstr "# %s (klíč %s, čas změny obsahu %s): "
 
-#: src/dir.c:1164
+#: src/dir.c:1159
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): "
 msgstr "# %s (zařízení %d, iuzel [%d,%d,%d]): "
 
-#: src/dir.c:1169
+#: src/dir.c:1164
 #, c-format
 msgid "# %s (device %ld, inode %ld): "
 msgstr "# %s (zařízení %ld, iuzel %ld): "
 
-#: src/dir.c:1175 src/dir.c:1196
+#: src/dir.c:1168 src/dir.c:1189
 msgid "No"
 msgstr "Žádný"
 
 # TODO: Pluralize
-#: src/dir.c:1178 src/dir.c:1199
+#: src/dir.c:1171 src/dir.c:1192
 msgid " files, "
 msgstr " souborů, "
 
-#: src/dir.c:1180 src/dir.c:1201
+#: src/dir.c:1173 src/dir.c:1194
 msgid "no"
 msgstr "žádný "
 
 # TODO: Pluralize
-#: src/dir.c:1183
+#: src/dir.c:1176
 msgid " impossibilities"
 msgstr " nemožností "
 
-#: src/dir.c:1187
+#: src/dir.c:1180
 msgid " so far."
 msgstr " zatím."
 
 # TODO: Pluralize
-#: src/dir.c:1204
+#: src/dir.c:1197
 #, c-format
 msgid " impossibilities in %lu directories.\n"
 msgstr " nemožností v %lu adresářích.\n"
@@ -234,173 +236,173 @@ msgstr "Rekurzivní proměnná „%s“ odkazuje na sebe (nakonec)"
 msgid "unterminated variable reference"
 msgstr "neukončený odkaz na proměnnou"
 
-#: src/file.c:282
+#: src/file.c:272
 #, c-format
 msgid "Recipe was specified for file '%s' at %s:%lu,"
 msgstr "Návod byl určen pro soubor „%s“ v %s:%lu,"
 
-#: src/file.c:287
+#: src/file.c:277
 #, c-format
 msgid "Recipe for file '%s' was found by implicit rule search,"
 msgstr "Návod pro soubor „%s“ byl nalezen hledáním implicitních pravidel,"
 
-#: src/file.c:291
+#: src/file.c:281
 #, c-format
 msgid "but '%s' is now considered the same file as '%s'."
 msgstr "ale „%s“ se nyní považuje za soubor totožný s „%s“."
 
-#: src/file.c:294
+#: src/file.c:284
 #, c-format
 msgid "Recipe for '%s' will be ignored in favor of the one for '%s'."
 msgstr "Návod pro „%s“ bude ignorován ve prospěch návodu pro „%s“."
 
-#: src/file.c:314
+#: src/file.c:304
 #, c-format
 msgid "can't rename single-colon '%s' to double-colon '%s'"
 msgstr "„%s“ s jednoduchou dvojtečkou nelze přejmenovat na „%s“ s dvojitou dvojtečkou"
 
-#: src/file.c:320
+#: src/file.c:310
 #, c-format
 msgid "can't rename double-colon '%s' to single-colon '%s'"
 msgstr "„%s“ s dvojitou dvojtečkou nelze přejmenovat na „%s“ s jednoduchou dvojtečkou"
 
-#: src/file.c:417
+#: src/file.c:407
 #, c-format
 msgid "*** Deleting intermediate file '%s'"
 msgstr "Maže se mezilehlý soubor „%s“ "
 
-#: src/file.c:421
+#: src/file.c:411
 #, c-format
 msgid "Removing intermediate files...\n"
 msgstr "Odstraňují se mezilehlé soubory…\n"
 
-#: src/file.c:835
+#: src/file.c:825
 #, c-format
 msgid "%s cannot be both .NOTINTERMEDIATE and .INTERMEDIATE"
 msgstr "%s nemůže být zároveň .NOTINTERMEDIATE a .INTERMEDIATE"
 
-#: src/file.c:850
+#: src/file.c:840
 #, c-format
 msgid "%s cannot be both .NOTINTERMEDIATE and .SECONDARY"
 msgstr "%s nemůže být zároveň .NOTINTERMEDIATE a .SECONDARY"
 
-#: src/file.c:860
+#: src/file.c:850
 #, c-format
 msgid ".NOTINTERMEDIATE and .SECONDARY are mutually exclusive"
 msgstr ".NOTINTERMEDIATE a .SECONDARY se vzájemně vylučují"
 
-#: src/file.c:952
+#: src/file.c:942
 msgid "Current time"
 msgstr "Aktuální čas"
 
-#: src/file.c:956
+#: src/file.c:946
 #, c-format
 msgid "%s: Timestamp out of range; substituting %s"
 msgstr "%s: Časový údaj mimo rozsah, nahrazuje se %s"
 
-#: src/file.c:1096
+#: src/file.c:1089
 msgid "# Not a target:"
 msgstr "# Není cílem:"
 
-#: src/file.c:1101
+#: src/file.c:1094
 msgid "#  Precious file (prerequisite of .PRECIOUS)."
 msgstr "#  Cenný soubor (prerekvizita k .PRECIOUS)."
 
-#: src/file.c:1103
+#: src/file.c:1096
 msgid "#  Phony target (prerequisite of .PHONY)."
 msgstr "#  Falešný cíl (prerekvizita k .PHONY)."
 
-#: src/file.c:1105
+#: src/file.c:1098
 msgid "#  Command line target."
 msgstr "#  Cíl příkazové řádky."
 
-#: src/file.c:1107
+#: src/file.c:1100
 msgid "#  A default, MAKEFILES, or -include/sinclude makefile."
 msgstr "#  Default, MAKEFILES nebo -include/sinclude makefile."
 
-#: src/file.c:1109
+#: src/file.c:1102
 msgid "#  Builtin rule"
 msgstr "#  Vestavěné pravidlo"
 
-#: src/file.c:1111
+#: src/file.c:1104
 msgid "#  Implicit rule search has been done."
 msgstr "#  Hledalo se za pomoci implicitních pravidel."
 
-#: src/file.c:1112
+#: src/file.c:1105
 msgid "#  Implicit rule search has not been done."
 msgstr "#  Nehledalo se za pomoci implicitních pravidel."
 
-#: src/file.c:1114
+#: src/file.c:1107
 #, c-format
 msgid "#  Implicit/static pattern stem: '%s'\n"
 msgstr "#  Kořen implicitního/statického vzoru: „%s“\n"
 
-#: src/file.c:1116
+#: src/file.c:1109
 msgid "#  File is an intermediate prerequisite."
 msgstr "#  Soubor je mezilehlá prerekvizita."
 
-#: src/file.c:1118
+#: src/file.c:1111
 msgid "#  File is a prerequisite of .NOTINTERMEDIATE."
 msgstr "#  Soubor je prerekvizita k .NOTINTERMEDIATE."
 
-#: src/file.c:1120
+#: src/file.c:1113
 msgid "#  File is secondary (prerequisite of .SECONDARY)."
 msgstr "#  Souboru je druhotný (prerekvizita k .SECONDARY)."
 
-#: src/file.c:1124
+#: src/file.c:1117
 msgid "#  Also makes:"
 msgstr "#  Rovněž vyrábí:"
 
-#: src/file.c:1130
+#: src/file.c:1123
 msgid "#  Modification time never checked."
 msgstr "#  Čas změny obsahu se nikdy nekontroluje."
 
-#: src/file.c:1132
+#: src/file.c:1125
 msgid "#  File does not exist."
 msgstr "#  Soubor neexistuje."
 
-#: src/file.c:1134
+#: src/file.c:1127
 msgid "#  File is very old."
 msgstr "#  Soubor je velmi starý."
 
-#: src/file.c:1139
+#: src/file.c:1132
 #, c-format
 msgid "#  Last modified %s\n"
 msgstr "#  Obsah naposledy změněn v %s\n"
 
-#: src/file.c:1142
+#: src/file.c:1135
 msgid "#  File has been updated."
 msgstr "#  Soubor byl aktualizován."
 
-#: src/file.c:1142
+#: src/file.c:1135
 msgid "#  File has not been updated."
 msgstr "#  Soubor nebyl aktualizován."
 
-#: src/file.c:1146
+#: src/file.c:1139
 msgid "#  Recipe currently running (THIS IS A BUG)."
 msgstr "#  Návod se právě vykonává (TOTO JE CHYBA)."
 
-#: src/file.c:1149
+#: src/file.c:1142
 msgid "#  Dependencies recipe running (THIS IS A BUG)."
 msgstr "#  Návod pro závislosti se právě vykonává (TOTO JE CHYBA)."
 
-#: src/file.c:1158
+#: src/file.c:1151
 msgid "#  Successfully updated."
 msgstr "#  Úspěšně aktualizováno."
 
-#: src/file.c:1162
+#: src/file.c:1155
 msgid "#  Needs to be updated (-q is set)."
 msgstr "#  Je třeba aktualizovat (-q je nastaveno)."
 
-#: src/file.c:1165
+#: src/file.c:1158
 msgid "#  Failed to be updated."
 msgstr "#  Aktualizace selhala."
 
-#: src/file.c:1170
+#: src/file.c:1163
 msgid "#  Invalid value in 'command_state' member!"
 msgstr "#  Neplatná hodnota v členu „command_state“!"
 
-#: src/file.c:1189
+#: src/file.c:1182
 msgid ""
 "\n"
 "# Files"
@@ -408,7 +410,7 @@ msgstr ""
 "\n"
 "# Soubory"
 
-#: src/file.c:1193
+#: src/file.c:1186
 msgid ""
 "\n"
 "# files hash-table stats:\n"
@@ -418,12 +420,12 @@ msgstr ""
 "# Statistika hašovací tabulky souborů:\n"
 "# "
 
-#: src/file.c:1203
+#: src/file.c:1196
 #, c-format
 msgid "%s: Field '%s' not cached: %s"
 msgstr "%s: Položka „%s“ není v keši: %s"
 
-#: src/function.c:779 src/function.c:1285
+#: src/function.c:779 src/function.c:1284
 #, c-format
 msgid "%s: empty value"
 msgstr "%s: prázdná hodnota"
@@ -442,118 +444,118 @@ msgstr "neplatný první argument funkce „word“"
 msgid "first argument to 'word' function must be greater than 0"
 msgstr "první argument funkce „word“ musí být vetší než 0"
 
-#: src/function.c:822
+#: src/function.c:821
 msgid "invalid first argument to 'wordlist' function"
 msgstr "neplatný první argument funkce „wordlist“"
 
-#: src/function.c:824
+#: src/function.c:822
 msgid "invalid second argument to 'wordlist' function"
 msgstr "neplatný druhý argument funkce „wordlist“"
 
-#: src/function.c:1329
+#: src/function.c:1328
 msgid "non-numeric first argument to 'intcmp' function"
 msgstr "nečíselný první argument funkce „intcmp“"
 
-#: src/function.c:1330
+#: src/function.c:1329
 msgid "non-numeric second argument to 'intcmp' function"
 msgstr "nečíselný druhý argument funkce „intcmp“"
 
-#: src/function.c:1685
+#: src/function.c:1684
 #, c-format
 msgid "windows32_openpipe: DuplicateHandle(In) failed (e=%lu)\n"
 msgstr "windows32_openpipe: volání DuplicateHandle(vstup) selhalo (chyba=%lu)\n"
 
-#: src/function.c:1709
+#: src/function.c:1708
 #, c-format
 msgid "windows32_openpipe: DuplicateHandle(Err) failed (e=%lu)\n"
 msgstr "windows32_openpipe: volání DuplicateHandle(chybový výstup) selhalo (chyba=%lu)\n"
 
-#: src/function.c:1716
+#: src/function.c:1715
 #, c-format
 msgid "CreatePipe() failed (e=%lu)\n"
 msgstr "volání CreatePipe() selhalo (chyba=%lu)\n"
 
-#: src/function.c:1724
+#: src/function.c:1723
 #, c-format
 msgid "windows32_openpipe(): process_init_fd() failed\n"
 msgstr "windows32_openpipe(): funkce process_init_fd() selhala\n"
 
-#: src/function.c:1984
+#: src/function.c:1983
 #, c-format
 msgid "Cleaning up temporary batch file %s\n"
 msgstr "Dočasný dávkový soubor %s se uklízí\n"
 
-#: src/function.c:2344 src/function.c:2374
+#: src/function.c:2343 src/function.c:2373
 #, c-format
 msgid "file: missing filename"
 msgstr "soubor: chybí název souboru"
 
-#: src/function.c:2348 src/function.c:2384
+#: src/function.c:2347 src/function.c:2383
 #, c-format
 msgid "open: %s: %s"
 msgstr "otevření: %s: %s"
 
-#: src/function.c:2361
+#: src/function.c:2360
 #, c-format
 msgid "write: %s: %s"
 msgstr "zápis: %s: %s"
 
-#: src/function.c:2364 src/function.c:2403
+#: src/function.c:2363 src/function.c:2402
 #, c-format
 msgid "close: %s: %s"
 msgstr "zavření: %s: %s"
 
-#: src/function.c:2377
+#: src/function.c:2376
 #, c-format
 msgid "file: too many arguments"
 msgstr "soubor: příliš mnoho argumentů"
 
-#: src/function.c:2398
+#: src/function.c:2397
 #, c-format
 msgid "read: %s: %s"
 msgstr "čtení: %s: %s"
 
-#: src/function.c:2410
+#: src/function.c:2409
 #, c-format
 msgid "file: invalid file operation: %s"
 msgstr "soubor: neplatná operace na souboru: %s"
 
-#: src/function.c:2528
+#: src/function.c:2527
 #, c-format
-msgid "insufficient number of arguments (%d) to function '%s'"
-msgstr "nedostatečný počet argumentů (%d) funkce „%s“"
+msgid "insufficient number of arguments (%u) to function '%s'"
+msgstr "nedostatečný počet argumentů (%u) funkce „%s“"
 
-#: src/function.c:2540
+#: src/function.c:2539
 #, c-format
 msgid "unimplemented on this platform: function '%s'"
 msgstr "na této platformě neimplementováno: funkce „%s“"
 
-#: src/function.c:2609
+#: src/function.c:2608
 #, c-format
 msgid "unterminated call to function '%s': missing '%c'"
 msgstr "neukončené volání funkce „%s“: chybí „%c“"
 
-#: src/function.c:2792
+#: src/function.c:2791
 #, c-format
 msgid "Empty function name"
 msgstr "Prázdný název funkce"
 
-#: src/function.c:2794
+#: src/function.c:2793
 #, c-format
 msgid "Invalid function name: %s"
 msgstr "Neplatný název funkce: %s"
 
-#: src/function.c:2796
+#: src/function.c:2795
 #, c-format
 msgid "Function name too long: %s"
 msgstr "Název funkce je příliš dlouhý: %s"
 
-#: src/function.c:2799
+#: src/function.c:2798
 #, c-format
 msgid "Invalid minimum argument count (%u) for function %s"
 msgstr "Neplatný minimální počet argumentů (%u) funkce %s"
 
-#: src/function.c:2802
+#: src/function.c:2801
 #, c-format
 msgid "Invalid maximum argument count (%u) for function %s"
 msgstr "Neplatný maximální počet argumentů (%u) funkce %s"
@@ -659,180 +661,180 @@ msgstr "Hledá se implicitní pravidlo prvku archivu pro „%s“.\n"
 msgid "No archive-member implicit rule found for '%s'.\n"
 msgstr "Žádné implicitní pravidlo prvku archivu pro „%s“ nebylo nalezeno.\n"
 
-#: src/implicit.c:324
+#: src/implicit.c:326
 #, c-format
 msgid "Avoiding implicit rule recursion for rule '%s'.\n"
 msgstr "Zabraňuje se rekurzi implicitního pravidla pro pravidlo „%s“.\n"
 
-#: src/implicit.c:449
+#: src/implicit.c:451
 #, c-format
 msgid "Trying harder.\n"
 msgstr "Zkouší se důkladněji.\n"
 
-#: src/implicit.c:499
+#: src/implicit.c:501
 #, c-format
 msgid "Trying pattern rule '%s' with stem '%.*s'.\n"
 msgstr "Zkouší se pravidlo vzoru „%s“ s kořenem „%.*s“.\n"
 
-#: src/implicit.c:504
+#: src/implicit.c:506
 #, c-format
 msgid "Stem too long: '%s%.*s'.\n"
 msgstr "Kořen je příliš dlouhý: „%s%.*s“.\n"
 
-#: src/implicit.c:766
+#: src/implicit.c:768
 #, c-format
 msgid "Rejecting rule '%s' due to impossible rule prerequisite '%s'.\n"
 msgstr "Zamítá se pravidlo „%s“ kvůli nemožné prerekvizitě pravidla „%s“.\n"
 
-#: src/implicit.c:768
+#: src/implicit.c:770
 #, c-format
 msgid "Rejecting rule '%s' due to impossible implicit prerequisite '%s'.\n"
 msgstr "Zamítá se pravidlo „%s“ kvůli nemožné implicitní prerekvizitě „%s“.\n"
 
-#: src/implicit.c:785
+#: src/implicit.c:787
 #, c-format
 msgid "Trying rule prerequisite '%s'.\n"
 msgstr "Zkouší se prerekvizita pravidla „%s“.\n"
 
-#: src/implicit.c:786
+#: src/implicit.c:788
 #, c-format
 msgid "Trying implicit prerequisite '%s'.\n"
 msgstr "Zkouší se implicitní prerekvizita „%s“.\n"
 
-#: src/implicit.c:825
+#: src/implicit.c:827
 #, c-format
 msgid "'%s' ought to exist.\n"
 msgstr "„%s“ by mělo existovat.\n"
 
-#: src/implicit.c:832
+#: src/implicit.c:834
 #, c-format
 msgid "Found '%s'.\n"
 msgstr "Nalezeno „%s“.\n"
 
-#: src/implicit.c:840
+#: src/implicit.c:842
 #, c-format
 msgid "Using compatibility rule '%s' due to '%s'.\n"
 msgstr "Použije se pravidlo kompatibility „%s“ kvůli „%s“.\n"
 
-#: src/implicit.c:854
+#: src/implicit.c:856
 #, c-format
 msgid "Prerequisite '%s' of rule '%s' does not qualify as ought to exist.\n"
 msgstr "Prerekvizita „%s“ pravidla „%s“ neznamená, že by měla existovat.\n"
 
-#: src/implicit.c:868
+#: src/implicit.c:870
 #, c-format
 msgid "Found prerequisite '%s' as VPATH '%s'.\n"
 msgstr "Nalezena prerekvizita „%s“ jako VPATH „%s“.\n"
 
-#: src/implicit.c:883
+#: src/implicit.c:885
 #, c-format
 msgid "Looking for a rule with explicit file '%s'.\n"
 msgstr "Hledá se pravidlo s explicitním souborem „%s“.\n"
 
-#: src/implicit.c:884
+#: src/implicit.c:886
 #, c-format
 msgid "Looking for a rule with intermediate file '%s'.\n"
 msgstr "Hledá se pravidlo s mezilehlým souborem „%s“.\n"
 
-#: src/implicit.c:925
+#: src/implicit.c:927
 #, c-format
 msgid "Rejecting rule '%s' due to impossible prerequisite '%s'.\n"
 msgstr "Zamítá se pravidlo „%s“ kvůli nemožné prerekvizitě „%s“.\n"
 
-#: src/implicit.c:929
+#: src/implicit.c:931
 #, c-format
 msgid "Not found '%s'.\n"
 msgstr "„%s“ nebylo nenalezeno.\n"
 
-#: src/implicit.c:1142
+#: src/implicit.c:1144
 #, c-format
 msgid "Found implicit rule '%s' for '%s'.\n"
 msgstr "Nalezeno implicitní pravidlo „%s“ pro „%s“.\n"
 
-#: src/implicit.c:1149
+#: src/implicit.c:1151
 #, c-format
 msgid "Searching for a compatibility rule for '%s'.\n"
 msgstr "Hledá se pravidlo kompatibility pro „%s“.\n"
 
-#: src/implicit.c:1155
+#: src/implicit.c:1157
 #, c-format
 msgid "No implicit rule found for '%s'.\n"
 msgstr "Pro „%s“ nenalezeno žádné implicitní pravidlo.\n"
 
-#: src/job.c:376
+#: src/job.c:381
 msgid "Cannot create a temporary file"
 msgstr "Dočasný soubor nelze vytvořit"
 
-#: src/job.c:555
+#: src/job.c:553
 msgid " (core dumped)"
 msgstr " (obraz paměti uložen)"
 
-#: src/job.c:560
+#: src/job.c:558
 msgid " (ignored)"
 msgstr " (ignorováno)"
 
-#: src/job.c:564 src/job.c:1909
+#: src/job.c:562 src/job.c:1901
 msgid "<builtin>"
 msgstr "<vestavěný>"
 
-#: src/job.c:590
+#: src/job.c:588
 #, c-format
 msgid "%s[%s: %s] Error %d%s%s"
 msgstr "%s[%s: %s] Chyba %d%s%s"
 
-#: src/job.c:680
+#: src/job.c:678
 #, c-format
 msgid "*** Waiting for unfinished jobs...."
 msgstr "*** Čeká se na nedokončené úlohy…"
 
-#: src/job.c:722
+#: src/job.c:720
 #, c-format
 msgid "Live child %p (%s) PID %s %s\n"
 msgstr "Živý potomek %p (%s) PID %s %s\n"
 
 # Continuation of Live child
-#: src/job.c:724 src/job.c:919 src/job.c:1087 src/job.c:1661
+#: src/job.c:722 src/job.c:917 src/job.c:1085 src/job.c:1653
 #, c-format
 msgid " (remote)"
 msgstr " (vzdálený)"
 
-#: src/job.c:917
+#: src/job.c:915
 #, c-format
 msgid "Reaping winning child %p PID %s %s\n"
 msgstr "Uklízí se vyhrávající potomek %p PID %s %s\n"
 
-#: src/job.c:918
+#: src/job.c:916
 #, c-format
 msgid "Reaping losing child %p PID %s %s\n"
 msgstr "Uklízí se prohrávající potomek %p PID %s %s\n"
 
-#: src/job.c:969
+#: src/job.c:967
 #, c-format
 msgid "Cleaning up temp batch file %s\n"
 msgstr "Uklízí se dočasný dávkový soubor %s\n"
 
-#: src/job.c:975
+#: src/job.c:973
 #, c-format
 msgid "Cleaning up temp batch file %s failed (%d)\n"
 msgstr "Úklid dočasného dávkového souboru %s selhal (%d)\n"
 
-#: src/job.c:1086
+#: src/job.c:1084
 #, c-format
 msgid "Removing child %p PID %s%s from chain.\n"
 msgstr "Z řetězce se odstraňuje potomek %p PID %s%s.\n"
 
-#: src/job.c:1149
+#: src/job.c:1147
 #, c-format
 msgid "Released token for child %p (%s).\n"
 msgstr "Uvolněn token pro potomka %p (%s).\n"
 
-#: src/job.c:1592 src/job.c:2498
+#: src/job.c:1584 src/job.c:2498
 #, c-format
 msgid "process_easy() failed to launch process (e=%ld)\n"
 msgstr "process_easy() nedokázala spustit proces (chyba=%ld)\n"
 
 # FIXME: Pluralize
-#: src/job.c:1596 src/job.c:2502
+#: src/job.c:1588 src/job.c:2502
 #, c-format
 msgid ""
 "\n"
@@ -841,60 +843,60 @@ msgstr ""
 "\n"
 "Napočítáno %d argumentů v selhaném spuštění\n"
 
-#: src/job.c:1659
+#: src/job.c:1651
 #, c-format
 msgid "Putting child %p (%s) PID %s%s on the chain.\n"
 msgstr "Do řetězce se přidává potomek %p (%s) PID %s%s.\n"
 
-#: src/job.c:1892
+#: src/job.c:1884
 #, c-format
 msgid "Obtained token for child %p (%s).\n"
 msgstr "Získán token pro potomka %p (%s).\n"
 
-#: src/job.c:1918
+#: src/job.c:1910
 #, c-format
 msgid "%s: update target '%s' due to: %s"
 msgstr "%s: aktualizovat cíl „%s“ potřebný pro %s"
 
-#: src/job.c:1919
+#: src/job.c:1911
 msgid "target does not exist"
 msgstr "cíl neexistuje"
 
-#: src/job.c:2112
+#: src/job.c:2105
 #, c-format
 msgid "cannot enforce load limits on this operating system"
 msgstr "na tomto operačním systému nelze vynutit omezení zátěže"
 
-#: src/job.c:2114
+#: src/job.c:2107
 msgid "cannot enforce load limit: "
 msgstr "omezení zátěže nelze vynutit: "
 
-#: src/job.c:2203
+#: src/job.c:2196
 #, c-format
 msgid "no more file handles: could not duplicate stdin"
 msgstr "nedostatek deskriptorů souboru: standardní vstup nelze zduplikovat"
 
-#: src/job.c:2215
+#: src/job.c:2208
 #, c-format
 msgid "no more file handles: could not duplicate stdout"
 msgstr "nedostatek deskriptorů souboru: standardní výstup nelze zduplikovat"
 
-#: src/job.c:2229
+#: src/job.c:2222
 #, c-format
 msgid "no more file handles: could not duplicate stderr"
 msgstr "nedostatek deskriptorů souboru: chybový výstup nelze zduplikovat"
 
-#: src/job.c:2244
+#: src/job.c:2237
 #, c-format
 msgid "Could not restore stdin"
 msgstr "Standardní vstup nelze obnovit"
 
-#: src/job.c:2252
+#: src/job.c:2245
 #, c-format
 msgid "Could not restore stdout"
 msgstr "Standardní výstup nelze obnovit"
 
-#: src/job.c:2260
+#: src/job.c:2253
 #, c-format
 msgid "Could not restore stderr"
 msgstr "Chybový výstup nelze obnovit"
@@ -904,22 +906,22 @@ msgstr "Chybový výstup nelze obnovit"
 msgid "make reaped child pid %s, still waiting for pid %s\n"
 msgstr "make uklidil potomka s PID %s, stále se čeká na PID %s\n"
 
-#: src/job.c:2629
+#: src/job.c:2631
 #, c-format
 msgid "spawnvpe: environment space might be exhausted"
 msgstr "spawnvpe: možná byl vyčerpán prostor pro prostředí"
 
-#: src/job.c:2868
+#: src/job.c:2870
 #, c-format
 msgid "$SHELL changed (was '%s', now '%s')\n"
 msgstr "Proměnná $SHELL se změnila (byla „%s“, nyní je „%s“)\n"
 
-#: src/job.c:3306 src/job.c:3496
+#: src/job.c:3307 src/job.c:3497
 #, c-format
 msgid "Creating temporary batch file %s\n"
 msgstr "Vytváří se dočasný dávkový soubor %s\n"
 
-#: src/job.c:3314
+#: src/job.c:3315
 #, c-format
 msgid ""
 "Batch file contents:\n"
@@ -928,7 +930,7 @@ msgstr ""
 "Obsah dávkového souboru:\n"
 "\t@echo off\n"
 
-#: src/job.c:3508
+#: src/job.c:3509
 #, c-format
 msgid ""
 "Batch file contents:%s\n"
@@ -937,7 +939,7 @@ msgstr ""
 "Obsah dávkového souboru:%s\n"
 "\t%s\n"
 
-#: src/job.c:3616
+#: src/job.c:3617
 #, c-format
 msgid "%s (line %d) Bad shell context (!unixy && !batch_mode_shell)\n"
 msgstr "%s (řádek %d) Chybný kontext shellu (!unixy && !batch_mode_shell)\n"
@@ -1259,156 +1261,166 @@ msgstr "Porušení přístupu: operace zápisu na adrese 0x%p\n"
 msgid "Access violation: read operation at address 0x%p\n"
 msgstr "Porušení přístupu: operace čtení na adrese 0x%p\n"
 
-#: src/main.c:1030 src/main.c:1044
+#: src/main.c:1028 src/main.c:1042
 #, c-format
 msgid "find_and_set_shell() setting default_shell = %s\n"
 msgstr "find_and_set_shell() nastavuje default_shell = %s\n"
 
-#: src/main.c:1100
+#: src/main.c:1098
 #, c-format
 msgid "find_and_set_shell() path search set default_shell = %s\n"
 msgstr "find_and_set_shell() při prohledávání cesty nastavila default_shell = %s\n"
 
-#: src/main.c:1809
+#: src/main.c:1151
+msgid "unlink (temporary file): "
+msgstr "unlink (dočasný soubor): "
+
+#: src/main.c:1833
 #, c-format
 msgid "warning: jobserver unavailable: using -j1.  Add '+' to parent make rule."
 msgstr "pozor: správce úloh není dostupný: použije se -j1. Do nadřízeného pravidla maku přidejte „+“."
 
-#: src/main.c:1817
+#: src/main.c:1841
 #, c-format
 msgid "warning: -j%d forced in submake: resetting jobserver mode."
 msgstr "pozor: -j%d vnuceno podřízenému programu make: režim správce úloh se restuje."
 
-#: src/main.c:1906
+#: src/main.c:1930
 #, c-format
 msgid "Makefile from standard input specified twice"
 msgstr "Makefile na standardním vstupu uveden dvakrát"
 
-#: src/main.c:1911
-#, c-format
-msgid "fopen: temporary file %s: %s"
-msgstr "fopen: dočasný soubor %s: %s"
-
-#: src/main.c:1918
+#: src/main.c:1940
 #, c-format
 msgid "fwrite: temporary file %s: %s"
 msgstr "fwrite: dočasný soubor %s: %s"
 
-#: src/main.c:2073
+#: src/main.c:2095
 #, c-format
 msgid "warning: -j%d forced in makefile: resetting jobserver mode."
 msgstr "pozor: -j%d vnuceno v souboru makefile: režim správce úloh se resetuje."
 
-#: src/main.c:2169
+#: src/main.c:2191
 #, c-format
 msgid "Parallel jobs (-j) are not supported on this platform."
 msgstr "Na této platformě nejsou paralelní úlohy (-j) podporovány."
 
-#: src/main.c:2170
+#: src/main.c:2192
 #, c-format
 msgid "Resetting to single job (-j1) mode."
 msgstr "Návrat k jednoúlohovému režimu (-j1)."
 
-#: src/main.c:2226
+#: src/main.c:2248
+#, c-format
+msgid "Using jobserver controller %s\n"
+msgstr "Jako řadič správce úloh se používá %s\n"
+
+#: src/main.c:2250
+#, c-format
+msgid "Using output-sync mutex %s\n"
+msgstr "Jako mutex pro synchronizaci výstupu se používá %s\n"
+
+#: src/main.c:2255
 #, c-format
 msgid "Symbolic links not supported: disabling -L."
 msgstr "Symbolické odkazy nejsou podporovány: vypíná se -L."
 
-#: src/main.c:2307
+#: src/main.c:2327
+#, c-format
+msgid "Enabled shuffle mode: %s\n"
+msgstr "Zapnut způsob míchání: %s\n"
+
+#: src/main.c:2339
 #, c-format
 msgid "Updating makefiles....\n"
 msgstr "Soubory makefile se aktualizují…\n"
 
-#: src/main.c:2365
+#: src/main.c:2397
 #, c-format
 msgid "Makefile '%s' might loop; not remaking it.\n"
 msgstr "Makefile „%s“ může cyklit, nebude znovu vyroben.\n"
 
-#: src/main.c:2411 src/main.c:2467 src/output.c:501
+#: src/main.c:2443 src/main.c:2499 src/output.c:519
 #, c-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: src/main.c:2444 src/read.c:967
+#: src/main.c:2476 src/read.c:967
 #, c-format
 msgid "%s: failed to load"
 msgstr "%s: zavedení selhalo"
 
-#: src/main.c:2496
+#: src/main.c:2528
 #, c-format
 msgid "Failed to remake makefile '%s'."
 msgstr "Výroba nového makefilu „%s“ selhala."
 
-#: src/main.c:2516
+#: src/main.c:2548
 #, c-format
 msgid "Included makefile '%s' was not found."
 msgstr "Vložený makefile „%s“ nebyl nalezen."
 
-#: src/main.c:2520
+#: src/main.c:2552
 #, c-format
 msgid "Makefile '%s' was not found"
 msgstr "Makefile „%s“ nebyl nalezen"
 
-#: src/main.c:2670
+#: src/main.c:2700
 #, c-format
 msgid "Couldn't change back to original directory"
 msgstr "Nebylo možné se vrátit do původního adresáře"
 
-#: src/main.c:2678
+#: src/main.c:2708
 #, c-format
 msgid "Re-executing[%u]:"
 msgstr "Znovu se spouští [%u]:"
 
-#: src/main.c:2806 src/main.c:3731
-msgid "unlink (temporary file): "
-msgstr "unlink (dočasný soubor): "
-
-#: src/main.c:2841
+#: src/main.c:2863
 #, c-format
 msgid ".DEFAULT_GOAL contains more than one target"
 msgstr ".DEFAULT_GOAL obsahuje více než jeden cíl"
 
-#: src/main.c:2865
+#: src/main.c:2887
 #, c-format
 msgid "No targets"
 msgstr "Žádné cíle"
 
-#: src/main.c:2867
+#: src/main.c:2889
 #, c-format
 msgid "No targets specified and no makefile found"
 msgstr "Nezadány žádné cíle a žádné makefily nenalezeny"
 
-#: src/main.c:2876
+#: src/main.c:2898
 #, c-format
 msgid "Updating goal targets....\n"
 msgstr "Aktualizují se cíle…\n"
 
-#: src/main.c:2900
+#: src/main.c:2922
 #, c-format
 msgid "warning:  Clock skew detected.  Your build may be incomplete."
 msgstr "pozor: Zjištěn posun hodin. Vaše sestavení možná nebude úplné."
 
-#: src/main.c:3164
+#: src/main.c:3186
 #, c-format
 msgid "the '%s%s' option requires a non-empty string argument"
 msgstr "přepínače „%s%s“ vyžaduje neprázdný řetězcový argument"
 
-#: src/main.c:3245
+#: src/main.c:3267
 #, c-format
 msgid "the '-%c' option requires a positive integer argument"
 msgstr "přepínač „-%c“ vyžaduje kladný celočíselný argument"
 
-#: src/main.c:3630
+#: src/main.c:3652
 #, c-format
 msgid "%sBuilt for %s\n"
 msgstr "%sSestaveno pro %s\n"
 
-#: src/main.c:3632
+#: src/main.c:3654
 #, c-format
 msgid "%sBuilt for %s (%s)\n"
 msgstr "%s Sestaveno pro %s (%s)\n"
 
-#: src/main.c:3643
+#: src/main.c:3665
 #, c-format
 msgid ""
 "%sLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\n"
@@ -1420,7 +1432,7 @@ msgstr ""
 "%sNesposkytuje se ŽÁDNÁ ZÁRUKA, jak jen zákon dovoluje.\n"
 
 # FIXME: i18n %s (time)
-#: src/main.c:3660
+#: src/main.c:3682
 #, c-format
 msgid ""
 "\n"
@@ -1430,7 +1442,7 @@ msgstr ""
 "# Databáze maku vypsána v %s"
 
 # FIXME: i18n %s (time)
-#: src/main.c:3670
+#: src/main.c:3692
 #, c-format
 msgid ""
 "\n"
@@ -1439,128 +1451,153 @@ msgstr ""
 "\n"
 "# Konec databáze maku v %s\n"
 
-#: src/output.c:91
+#: src/misc.c:602
+#, c-format
+msgid "%s value %s: %s"
+msgstr "%s hodnota %s: %s"
+
+#: src/misc.c:605
+#, c-format
+msgid "%s value %s: not a directory"
+msgstr "%s hodnota %s: není adresářem"
+
+#: src/misc.c:613
+#, c-format
+msgid "using default temporary directory '%s'"
+msgstr "použije se výchozí dočasný adresář „%s“"
+
+#: src/misc.c:693
+#, c-format
+msgid "create temporary file %s: %s"
+msgstr "vytvoření dočasného souboru %s: %s"
+
+#: src/misc.c:703
+#, c-format
+msgid "unlink temporary file %s: %s"
+msgstr "smazání dočasného souboru %s: %s"
+
+#: src/misc.c:726
+#, c-format
+msgid "fdopen: temporary file %s: %s"
+msgstr "fdopen: dočasný soubor %s: %s"
+
+#: src/misc.c:740
+#, c-format
+msgid "fopen: temporary file %s: %s"
+msgstr "fopen: dočasný soubor %s: %s"
+
+#: src/output.c:95
 #, c-format
 msgid "%s: Entering an unknown directory\n"
 msgstr "%s: Vstupuje se do neznámého adresáře\n"
 
-#: src/output.c:93
+#: src/output.c:97
 #, c-format
 msgid "%s: Leaving an unknown directory\n"
 msgstr "%s Opouští se neznámý adresář\n"
 
-#: src/output.c:96
+#: src/output.c:100
 #, c-format
 msgid "%s: Entering directory '%s'\n"
 msgstr "%s: Vstupuje se do adresáře „%s“\n"
 
-#: src/output.c:98
+#: src/output.c:102
 #, c-format
 msgid "%s: Leaving directory '%s'\n"
 msgstr "%s: Opouští se adresář „%s“\n"
 
-#: src/output.c:102
+#: src/output.c:106
 #, c-format
 msgid "%s[%u]: Entering an unknown directory\n"
 msgstr "%s[%u]: Vstupuje se do neznámého adresáře\n"
 
-#: src/output.c:104
+#: src/output.c:108
 #, c-format
 msgid "%s[%u]: Leaving an unknown directory\n"
 msgstr "%s[%u]: Opouští se neznámý adresář\n"
 
-#: src/output.c:107
+#: src/output.c:111
 #, c-format
 msgid "%s[%u]: Entering directory '%s'\n"
 msgstr "%s[%u]: Vstupuje se do adresáře „%s“\n"
 
-#: src/output.c:109
+#: src/output.c:113
 #, c-format
 msgid "%s[%u]: Leaving directory '%s'\n"
 msgstr "%s[%u]: Opouští se adresář „%s“\n"
 
-#: src/output.c:265
+#: src/output.c:280
 #, c-format
 msgid "warning: Cannot acquire output lock, disabling output sync."
 msgstr "pozor: Zámek výstupu nelze získat, vypíná se synchronizace výstupu."
 
-#: src/output.c:458
+#: src/output.c:475
 msgid ".  Stop.\n"
 msgstr ". Konec.\n"
 
-#: src/output.c:492
+#: src/output.c:510
 #, c-format
 msgid "%s%s: %s"
 msgstr "%s%s: %s"
 
-#: src/posixos.c:158 src/posixos.c:163 src/posixos.c:224 src/posixos.c:229
+#: src/posixos.c:170 src/posixos.c:175 src/posixos.c:233 src/posixos.c:238
 #, c-format
 msgid "Cannot open jobserver %s: %s"
 msgstr "Správce úloh %s nelze otevřít: %s"
 
-#: src/posixos.c:166
-#, c-format
-msgid "Jobserver setup (fifo %s)\n"
-msgstr "Nastavení správce úloh (roura %s)\n"
-
-#: src/posixos.c:176 src/w32/w32os.c:217
+#: src/posixos.c:186 src/w32/w32os.c:219
 #, c-format
 msgid "Unknown jobserver auth style '%s'"
 msgstr "Neznámý druh autentizace správce úloh „%s“"
 
-#: src/posixos.c:180
+#: src/posixos.c:190
 msgid "creating jobs pipe"
 msgstr "vytváření roury úloh"
 
-#: src/posixos.c:182
-#, c-format
-msgid "Jobserver setup (fds %d,%d)\n"
-msgstr "Nastavení správce úloh (deskriptory %d,%d)\n"
-
-#: src/posixos.c:194 src/posixos.c:416
+#: src/posixos.c:201 src/posixos.c:434
 msgid "duping jobs pipe"
 msgstr "duplikace roury úloh"
 
-#: src/posixos.c:200
+#: src/posixos.c:207
 msgid "init jobserver pipe"
 msgstr "inicializace roury správce úloh"
 
-#: src/posixos.c:236
-#, c-format
-msgid "Jobserver client (fds %d,%d)\n"
-msgstr "Klient správce úloh (deskriptory %d,%d)\n"
-
-#: src/posixos.c:254
+#: src/posixos.c:261
 #, c-format
 msgid "invalid --jobserver-auth string '%s'"
 msgstr "neplatný řetězec --jobserver-auth „%s“"
 
-#: src/posixos.c:344
+#: src/posixos.c:363
 msgid "write jobserver"
 msgstr "zápis správce úloh"
 
-#: src/posixos.c:465
+#: src/posixos.c:483
 #, c-format
 msgid "job server shut down"
 msgstr "správce úloh vypnut"
 
-#: src/posixos.c:468
+#: src/posixos.c:486
 msgid "pselect jobs pipe"
 msgstr "volání pselect nad rourou úloh"
 
-#: src/posixos.c:484 src/posixos.c:598
+#: src/posixos.c:502 src/posixos.c:616
 msgid "read jobs pipe"
 msgstr "čtení z roury úloh"
 
-#: src/posixos.c:654
+#: src/posixos.c:672
 #, c-format
 msgid "invalid --sync-mutex string '%s'"
 msgstr "neplatný řetězec --sync-mutex „%s“"
 
-#: src/posixos.c:662
+#: src/posixos.c:680
 #, c-format
 msgid "cannot open output sync mutex %s: %s"
 msgstr "mutex %s pro synchronizaci výstupu nelze otevřít: %s"
+
+#: src/posixos.c:850
+#, c-format
+msgid "Cannot open '%s' with O_TMPFILE: %s.\n"
+msgstr "„%s“ nelze otevřít s O_TMPFILE: %s.\n"
 
 #: src/read.c:184
 #, c-format
@@ -1607,22 +1644,22 @@ msgstr "Přeskakuje se UTF-8 BOM v paměti makefilu\n"
 msgid "invalid syntax in conditional"
 msgstr "neplatná syntaxe podmínky"
 
-#: src/read.c:998
+#: src/read.c:999
 #, c-format
 msgid "recipe commences before first target"
 msgstr "návod zahájen před prvním cílem"
 
-#: src/read.c:1049
+#: src/read.c:1050
 #, c-format
 msgid "missing rule before recipe"
 msgstr "před návodem chybí pravidlo"
 
-#: src/read.c:1150
+#: src/read.c:1151
 #, c-format
 msgid "missing separator (did you mean TAB instead of 8 spaces?)"
 msgstr "chybí oddělovač (mysleli jste tabulátor místo 8 mezer?)"
 
-#: src/read.c:1152
+#: src/read.c:1153
 #, c-format
 msgid "missing separator"
 msgstr "chybí oddělovač"
@@ -1757,188 +1794,193 @@ msgstr "pozor: členství ve skupině pro cíl „%s“ bude přebito"
 msgid "warning: NUL character seen; rest of line ignored"
 msgstr "pozor: zaznamenán znak NUL, zbytek řádku bude ignorován"
 
-#: src/remake.c:234
+#: src/remake.c:97
+#, c-format
+msgid "warning: pattern recipe did not update peer target '%s'."
+msgstr "pozor: návod se vzorem neaktualizoval cíl protějšku „%s“."
+
+#: src/remake.c:254
 #, c-format
 msgid "Nothing to be done for '%s'."
 msgstr "Pro „%s“ nebude nic uděláno."
 
-#: src/remake.c:235
+#: src/remake.c:255
 #, c-format
 msgid "'%s' is up to date."
 msgstr "„%s“ je aktuální."
 
-#: src/remake.c:330
+#: src/remake.c:350
 #, c-format
 msgid "Pruning file '%s'.\n"
 msgstr "Uklízí se soubor „%s“.\n"
 
-#: src/remake.c:396
+#: src/remake.c:416
 #, c-format
 msgid "%sNo rule to make target '%s', needed by '%s'%s"
 msgstr "%sŽádné pravidlo jak vyrobit cíl „%s“ potřebný pro „%s“%s"
 
-#: src/remake.c:406
+#: src/remake.c:426
 #, c-format
 msgid "%sNo rule to make target '%s'%s"
 msgstr "%sŽádné pravidlo jak vyrobit cíl „%s“%s"
 
-#: src/remake.c:432
+#: src/remake.c:452
 #, c-format
 msgid "Considering target file '%s'.\n"
 msgstr "Zvažuje se cílový soubor „%s“.\n"
 
-#: src/remake.c:439
+#: src/remake.c:459
 #, c-format
 msgid "Recently tried and failed to update file '%s'.\n"
 msgstr "Nedávná aktualizace souboru „%s“ selhala.\n"
 
-#: src/remake.c:451
+#: src/remake.c:471
 #, c-format
 msgid "File '%s' was considered already.\n"
 msgstr "Soubor „%s“ již byl uvážen.\n"
 
-#: src/remake.c:461
+#: src/remake.c:481
 #, c-format
 msgid "Still updating file '%s'.\n"
 msgstr "Stále se aktualizuje soubor „%s“.\n"
 
-#: src/remake.c:464
+#: src/remake.c:484
 #, c-format
 msgid "Finished updating file '%s'.\n"
 msgstr "Aktualizace soubor „%s“ dokončena.\n"
 
-#: src/remake.c:493
+#: src/remake.c:513
 #, c-format
 msgid "File '%s' does not exist.\n"
 msgstr "Soubor „%s“ neexistuje.\n"
 
-#: src/remake.c:501
+#: src/remake.c:520
 #, c-format
 msgid "*** Warning: .LOW_RESOLUTION_TIME file '%s' has a high resolution time stamp"
 msgstr "*** Pozor: Soubor .LOW_RESOLUTION_TIME „%s“ má časový údaj ve vysokém rozlišení"
 
-#: src/remake.c:517
-#, c-format
-msgid "Using default recipe for '%s'.\n"
-msgstr "Pro „%s“ se použije výchozí návod.\n"
-
-#: src/remake.c:533
+#: src/remake.c:538
 #, c-format
 msgid "Grouped target peer '%s' of file '%s' does not exist.\n"
 msgstr "Protějšek seskupeného cíle „%s“ souboru „%s“ neexistuje.\n"
 
-#: src/remake.c:582 src/remake.c:1137
+#: src/remake.c:558
+#, c-format
+msgid "Using default recipe for '%s'.\n"
+msgstr "Pro „%s“ se použije výchozí návod.\n"
+
+#: src/remake.c:603 src/remake.c:1165
 #, c-format
 msgid "Circular %s <- %s dependency dropped."
 msgstr "Kruhová závislost „%s ← %s zahozena."
 
-#: src/remake.c:716
+#: src/remake.c:737
 #, c-format
 msgid "Finished prerequisites of target file '%s'.\n"
 msgstr "Prerekvizity cílového souboru „%s“ dokončeny.\n"
 
-#: src/remake.c:722
+#: src/remake.c:743
 #, c-format
 msgid "The prerequisites of '%s' are being made.\n"
 msgstr "Prerekvizity „%s“ se vyrábějí.\n"
 
-#: src/remake.c:736
+#: src/remake.c:757
 #, c-format
 msgid "Giving up on target file '%s'.\n"
 msgstr "Výroba cílového souboru „%s“ vzdána.\n"
 
-#: src/remake.c:741
+#: src/remake.c:762
 #, c-format
 msgid "Target '%s' not remade because of errors."
 msgstr "Cíl „%s“ nebyl kvůli chybám znovu vyroben."
 
-#: src/remake.c:793
+#: src/remake.c:814
 #, c-format
 msgid "Prerequisite '%s' is order-only for target '%s'.\n"
 msgstr "Prerekvizita „%s“ pro cíl „%s“ je jen o pořadí.\n"
 
-#: src/remake.c:798
+#: src/remake.c:819
 #, c-format
 msgid "Prerequisite '%s' of target '%s' does not exist.\n"
 msgstr "Prerekvizita „%s“ cíle „%s“ neexistuje.\n"
 
-#: src/remake.c:803
+#: src/remake.c:824
 #, c-format
 msgid "Prerequisite '%s' is newer than target '%s'.\n"
 msgstr "Prerekvizita „%s“ je novější než cíl „%s“.\n"
 
-#: src/remake.c:806
+#: src/remake.c:827
 #, c-format
 msgid "Prerequisite '%s' is older than target '%s'.\n"
 msgstr "Prerekvizita „%s“ je starší než cíl „%s“.\n"
 
-#: src/remake.c:824
+#: src/remake.c:845
 #, c-format
 msgid "Target '%s' is double-colon and has no prerequisites.\n"
 msgstr "Cíl „%s“ je dvojdvoutečkový a nemá žádnou prerekvizitu.\n"
 
-#: src/remake.c:831
+#: src/remake.c:852
 #, c-format
 msgid "No recipe for '%s' and no prerequisites actually changed.\n"
 msgstr "Pro „%s“ neexistuje návod a žádná prerekvizita se vskutku nezměnila.\n"
 
 # Always-make flag is make option -B
-#: src/remake.c:836
+#: src/remake.c:857
 #, c-format
 msgid "Making '%s' due to always-make flag.\n"
 msgstr "Vyrábí se „%s“ kvůli přepínači --always-make.\n"
 
-#: src/remake.c:844
+#: src/remake.c:865
 #, c-format
 msgid "No need to remake target '%s'"
 msgstr "Cíl „%s“ není třeba znovu vyrábět"
 
-#: src/remake.c:846
+#: src/remake.c:867
 #, c-format
 msgid "; using VPATH name '%s'"
 msgstr "; použije se název „%s“ z VPATH"
 
-#: src/remake.c:870
+#: src/remake.c:891
 #, c-format
 msgid "Must remake target '%s'.\n"
 msgstr "Cíl „%s“ je třeba znovu vyrobit.\n"
 
-#: src/remake.c:876
+#: src/remake.c:897
 #, c-format
 msgid "  Ignoring VPATH name '%s'.\n"
 msgstr "  Ignoruje se název „%s“ z VPATH.\n"
 
-#: src/remake.c:885
+#: src/remake.c:906
 #, c-format
 msgid "Recipe of '%s' is being run.\n"
 msgstr "Právě se vykonává návod pro „%s“.\n"
 
-#: src/remake.c:892
+#: src/remake.c:913
 #, c-format
 msgid "Failed to remake target file '%s'.\n"
 msgstr "Cílový soubor „%s“ nebylo možné znovu vyrobit.\n"
 
-#: src/remake.c:895
+#: src/remake.c:916
 #, c-format
 msgid "Successfully remade target file '%s'.\n"
 msgstr "Cílový soubor „%s“ byl úspěšně znovu vyroben.\n"
 
-#: src/remake.c:898
+#: src/remake.c:919
 #, c-format
 msgid "Target file '%s' needs to be remade under -q.\n"
 msgstr "Cílový soubor „%s“ je třeba znovu vyrobit za použití -q.\n"
 
-#: src/remake.c:1090
+#: src/remake.c:1118
 #, c-format
 msgid "Using default commands for '%s'.\n"
 msgstr "Pro „%s„ se použijí se výchozí příkazy.\n"
 
-#: src/remake.c:1471
+#: src/remake.c:1499
 #, c-format
 msgid "Warning: File '%s' has modification time %s s in the future"
 msgstr "Pozor: Soubor „%s“ má čas změny obsahu %s s směrem do budoucnosti"
 
-#: src/remake.c:1719
+#: src/remake.c:1747
 #, c-format
 msgid ".LIBPATTERNS element '%s' is not a pattern"
 msgstr "Prvek .LIBPATTERNS „%s“ není vzorem"
@@ -2295,26 +2337,22 @@ msgstr "VESTAVĚNÝ PŘÍKAZ CD %s\n"
 msgid "DCL: %s\n"
 msgstr "DCL: %s\n"
 
-#: src/vmsjobs.c:1246
-msgid "fopen (temporary file)"
-msgstr "fopen (dočasný soubor)"
-
-#: src/vmsjobs.c:1282
+#: src/vmsjobs.c:1281
 #, c-format
 msgid "Append output to %s\n"
 msgstr "Výstup připojen k %s\n"
 
-#: src/vmsjobs.c:1307
+#: src/vmsjobs.c:1306
 #, c-format
 msgid "Append %.*s and cleanup\n"
 msgstr "Připojit %.*s a uklidit\n"
 
-#: src/vmsjobs.c:1320
+#: src/vmsjobs.c:1319
 #, c-format
 msgid "Executing %s instead\n"
 msgstr "Místo toho se spustí %s\n"
 
-#: src/vpath.c:601
+#: src/vpath.c:600
 msgid ""
 "\n"
 "# VPATH Search Paths\n"
@@ -2322,12 +2360,12 @@ msgstr ""
 "\n"
 "# Vyhledávací cesty VPATH\n"
 
-#: src/vpath.c:618
+#: src/vpath.c:617
 msgid "# No 'vpath' search paths."
 msgstr "# Žádné vyhledávací cesty „vpath“."
 
 # FIXME: Pluralize
-#: src/vpath.c:620
+#: src/vpath.c:619
 #, c-format
 msgid ""
 "\n"
@@ -2336,7 +2374,7 @@ msgstr ""
 "\n"
 "$ Vyhledávacích cest „vpath“: %u\n"
 
-#: src/vpath.c:623
+#: src/vpath.c:622
 msgid ""
 "\n"
 "# No general ('VPATH' variable) search path."
@@ -2344,7 +2382,7 @@ msgstr ""
 "\n"
 "# Žádná obecná vyhledávací cesta (proměnná „VPATH“)."
 
-#: src/vpath.c:629
+#: src/vpath.c:628
 msgid ""
 "\n"
 "# General ('VPATH' variable) search path:\n"
@@ -2354,45 +2392,57 @@ msgstr ""
 "# Obecná vyhledávací cesta (proměnná „VPATH“):\n"
 "# "
 
-#: src/w32/w32os.c:222
+#: src/w32/w32os.c:224
 #, c-format
 msgid "Jobserver slots limited to %d\n"
 msgstr "Místa ve správci úloh jsou omezena na %d\n"
 
-#: src/w32/w32os.c:238
+#: src/w32/w32os.c:240
 #, c-format
 msgid "creating jobserver semaphore: (Error %ld: %s)"
 msgstr "vytváření semaforu správce úloh: (Chyba %ld: %s)"
 
-#: src/w32/w32os.c:257
+#: src/w32/w32os.c:259
 #, c-format
 msgid "internal error: unable to open jobserver semaphore '%s': (Error %ld: %s)"
 msgstr "vnitřní chyba: nelze otevřít semafor správce úloh „%s“: (Chyba %ld: %s)"
 
-#: src/w32/w32os.c:260
+#: src/w32/w32os.c:262
 #, c-format
 msgid "Jobserver client (semaphore %s)\n"
 msgstr "Klient správce úloh (semafor %s)\n"
 
-#: src/w32/w32os.c:308
+#: src/w32/w32os.c:310
 #, c-format
 msgid "release jobserver semaphore: (Error %ld: %s)"
 msgstr "uvolnění semaforu správce úloh: (Chyba %ld: %s)"
 
-#: src/w32/w32os.c:379
+#: src/w32/w32os.c:381
 #, c-format
 msgid "semaphore or child process wait: (Error %ld: %s)"
 msgstr "čekání na semafor nebo potomka: (Chyba %ld: %s)"
 
-#: src/w32/w32os.c:447
+#: src/w32/w32os.c:449
 #, c-format
 msgid "cannot parse output sync mutex %s: %s"
 msgstr "mutex pro synchronizaci výstupu %s nelze rozebrat: %s"
 
-#: src/w32/w32os.c:450
+#: src/w32/w32os.c:452
 #, c-format
 msgid "invalid output sync mutex: %s"
 msgstr "neplatný mutex pro synchronizaci výstupu: %s"
+
+#~ msgid "Jobserver setup (fifo %s)\n"
+#~ msgstr "Nastavení správce úloh (roura %s)\n"
+
+#~ msgid "Jobserver setup (fds %d,%d)\n"
+#~ msgstr "Nastavení správce úloh (deskriptory %d,%d)\n"
+
+#~ msgid "Jobserver client (fds %d,%d)\n"
+#~ msgstr "Klient správce úloh (deskriptory %d,%d)\n"
+
+#~ msgid "fopen (temporary file)"
+#~ msgstr "fopen (dočasný soubor)"
 
 #~ msgid "%s: user %lu (real %lu), group %lu (real %lu)\n"
 #~ msgstr "%s: uživatel %lu (reálný %lu), skupina %lu (reálná %lu)\n"
