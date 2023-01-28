@@ -1,14 +1,14 @@
 # Bulgarian translation of make po-file.
-# Copyright (C) 2019, 2020, 2022 Free Software Foundation, Inc.
+# Copyright (C) 2019, 2020, 2022, 2023 Free Software Foundation, Inc.
 # This file is distributed under the same license as the make package.
-# Alexander Shopov <ash@kambanaria.org>, 2019, 2020, 2022.
-#
+# Alexander Shopov <ash@kambanaria.org>, 2019, 2020, 2022, 2023.
+# phony target изкуствена
 msgid ""
 msgstr ""
-"Project-Id-Version: make 4.3.92\n"
+"Project-Id-Version: make 4.4.0.90\n"
 "Report-Msgid-Bugs-To: bug-make@gnu.org\n"
-"POT-Creation-Date: 2022-10-24 02:26-0400\n"
-"PO-Revision-Date: 2022-10-24 10:55+0200\n"
+"POT-Creation-Date: 2023-01-14 14:08-0500\n"
+"PO-Revision-Date: 2023-01-15 14:19+0200\n"
 "Last-Translator: Alexander Shopov <ash@kambanaria.org>\n"
 "Language-Team: Bulgarian <dict@ludost.net>\n"
 "Language: bg\n"
@@ -22,27 +22,27 @@ msgstr ""
 msgid "attempt to use unsupported feature: '%s'"
 msgstr "опит за ползване на „%s“, което не се поддържа"
 
-#: src/ar.c:124
+#: src/ar.c:127
 #, c-format
 msgid "touch archive member is not available on VMS"
 msgstr "обновяването на информацията чрез „touch“ на член на архив не се поддържа под VMS"
 
-#: src/ar.c:148
+#: src/ar.c:151
 #, c-format
 msgid "touch: Archive '%s' does not exist"
 msgstr "„touch“: архивът „%s“ не съществува"
 
-#: src/ar.c:151
+#: src/ar.c:154
 #, c-format
 msgid "touch: '%s' is not a valid archive"
 msgstr "„touch“: „%s“ не е поддържан архив"
 
-#: src/ar.c:158
+#: src/ar.c:161
 #, c-format
 msgid "touch: Member '%s' does not exist in '%s'"
 msgstr "„touch“: в „%2$s“ няма член „%1$s“"
 
-#: src/ar.c:165
+#: src/ar.c:168
 #, c-format
 msgid "touch: Bad return code from ar_member_touch on '%s'"
 msgstr "„touch“: неправилен изходен код от „ar_member_touch“ върху „%s“"
@@ -128,7 +128,7 @@ msgstr " (вградено):"
 msgid " (from '%s', line %lu):\n"
 msgstr " (от „%s“, ред %lu)\n"
 
-#: src/dir.c:1107
+#: src/dir.c:1108
 msgid ""
 "\n"
 "# Directories\n"
@@ -136,62 +136,62 @@ msgstr ""
 "\n"
 "# Директории\n"
 
-#: src/dir.c:1119
+#: src/dir.c:1120
 #, c-format
 msgid "# %s: could not be stat'd.\n"
 msgstr "# „%s“: не може да се получи информация чрез „stat“.\n"
 
-#: src/dir.c:1122
+#: src/dir.c:1123
 #, c-format
 msgid "# %s (key %s, mtime %s): could not be opened.\n"
 msgstr "# %s (ключ %s, време на промяна %s): не може да се отвори.\n"
 
-#: src/dir.c:1126
+#: src/dir.c:1127
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): could not be opened.\n"
 msgstr "# %s (устройство %d, i-възел [%d,%d,%d]): не може да се отвори.\n"
 
-#: src/dir.c:1131
+#: src/dir.c:1132
 #, c-format
 msgid "# %s (device %ld, inode %ld): could not be opened.\n"
 msgstr "# %s (устройство %ld, i-възел %ld): не може да се отвори.\n"
 
-#: src/dir.c:1155
+#: src/dir.c:1156
 #, c-format
 msgid "# %s (key %s, mtime %s): "
 msgstr "# %s (ключ %s, време на промяна %s): "
 
-#: src/dir.c:1159
+#: src/dir.c:1160
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): "
 msgstr "# %s (устройство %d, i-възел [%d,%d,%d]): "
 
-#: src/dir.c:1164
+#: src/dir.c:1165
 #, c-format
 msgid "# %s (device %ld, inode %ld): "
 msgstr "# %s (устройство %ld, i-възел %ld): "
 
-#: src/dir.c:1168 src/dir.c:1189
+#: src/dir.c:1169 src/dir.c:1190
 msgid "No"
 msgstr "Няма"
 
-#: src/dir.c:1171 src/dir.c:1192
+#: src/dir.c:1172 src/dir.c:1193
 msgid " files, "
 msgstr " файлове, "
 
-#: src/dir.c:1173 src/dir.c:1194
+#: src/dir.c:1174 src/dir.c:1195
 msgid "no"
 msgstr "няма"
 
-#: src/dir.c:1176
+#: src/dir.c:1177
 msgid " impossibilities"
 msgstr " пречки"
 
-#: src/dir.c:1180
+#: src/dir.c:1181
 msgid " so far."
 msgstr " засега."
 
-#: src/dir.c:1197
+#: src/dir.c:1198
 #, c-format
 msgid " impossibilities in %lu directories.\n"
 msgstr " пречки в %lu директории.\n"
@@ -211,173 +211,173 @@ msgstr "Рекурсивната променлива „%s“ сочи себе
 msgid "unterminated variable reference"
 msgstr "незавършен указател към променлива"
 
-#: src/file.c:272
+#: src/file.c:269
 #, c-format
 msgid "Recipe was specified for file '%s' at %s:%lu,"
 msgstr "Рецептата е указана за файл „%s“ при %s:%lu,"
 
-#: src/file.c:277
+#: src/file.c:274
 #, c-format
 msgid "Recipe for file '%s' was found by implicit rule search,"
 msgstr "Рецептата за файла „%s“ бе открита при търсене на вградените правила."
 
-#: src/file.c:281
+#: src/file.c:278
 #, c-format
 msgid "but '%s' is now considered the same file as '%s'."
 msgstr "но сега „%s“ се счита за същия файл като „%s“."
 
-#: src/file.c:284
+#: src/file.c:281
 #, c-format
 msgid "Recipe for '%s' will be ignored in favor of the one for '%s'."
 msgstr "Рецептата за „%s“ се прескача, а се ползва тази за „%s“."
 
-#: src/file.c:304
+#: src/file.c:301
 #, c-format
 msgid "can't rename single-colon '%s' to double-colon '%s'"
 msgstr "единичното двоеточие „%s“ не може да се преименува на двойно двоеточие „%s“"
 
-#: src/file.c:310
+#: src/file.c:307
 #, c-format
 msgid "can't rename double-colon '%s' to single-colon '%s'"
 msgstr "двойното двоеточие „%s“ не може да се преименува на единично двоеточие „%s“"
 
-#: src/file.c:407
+#: src/file.c:404
 #, c-format
 msgid "*** Deleting intermediate file '%s'"
 msgstr "••• Изтриване на междинния файл „%s“"
 
-#: src/file.c:411
+#: src/file.c:408
 #, c-format
 msgid "Removing intermediate files...\n"
 msgstr "Изтриване на междинните файлове…\n"
 
-#: src/file.c:825
+#: src/file.c:822
 #, c-format
 msgid "%s cannot be both .NOTINTERMEDIATE and .INTERMEDIATE"
 msgstr "„%s“ не може да е едновременно „.NOTINTERMEDIATE“ и „.INTERMEDIATE“"
 
-#: src/file.c:840
+#: src/file.c:837
 #, c-format
 msgid "%s cannot be both .NOTINTERMEDIATE and .SECONDARY"
 msgstr "„%s“ не може да е едновременно „.NOTINTERMEDIATE“ и „.SECONDARY“"
 
-#: src/file.c:850
+#: src/file.c:847
 #, c-format
 msgid ".NOTINTERMEDIATE and .SECONDARY are mutually exclusive"
 msgstr "„.NOTINTERMEDIATE“ и „.SECONDARY“ са несъвместими"
 
-#: src/file.c:942
+#: src/file.c:939
 msgid "Current time"
 msgstr "Текущо време"
 
-#: src/file.c:946
+#: src/file.c:943
 #, c-format
 msgid "%s: Timestamp out of range; substituting %s"
 msgstr "%s: времевото клеймо е извън диапазона, замества се с „%s“"
 
-#: src/file.c:1089
+#: src/file.c:1086
 msgid "# Not a target:"
 msgstr "# Не е цел:"
 
-#: src/file.c:1094
+#: src/file.c:1091
 msgid "#  Precious file (prerequisite of .PRECIOUS)."
 msgstr "#  Ценен файл (изискване на „.PRECIOUS“)."
 
-#: src/file.c:1096
+#: src/file.c:1093
 msgid "#  Phony target (prerequisite of .PHONY)."
-msgstr "#  Фалшива цел (изискване на „.PHONY“)."
+msgstr "#  Изкуствена цел (изискване на „.PHONY“)."
 
-#: src/file.c:1098
+#: src/file.c:1095
 msgid "#  Command line target."
 msgstr "#  Цел на командния ред."
 
-#: src/file.c:1100
+#: src/file.c:1097
 msgid "#  A default, MAKEFILES, or -include/sinclude makefile."
 msgstr "#  Стандартен, MAKEFILES или -include/sinclude makefile."
 
-#: src/file.c:1102
+#: src/file.c:1099
 msgid "#  Builtin rule"
 msgstr "#  Вградено правило"
 
-#: src/file.c:1104
+#: src/file.c:1101
 msgid "#  Implicit rule search has been done."
 msgstr "#  Търсенето във вградените правила е извършено."
 
-#: src/file.c:1105
+#: src/file.c:1102
 msgid "#  Implicit rule search has not been done."
 msgstr "#  Търсенето във вградените правила не е извършено."
 
-#: src/file.c:1107
+#: src/file.c:1104
 #, c-format
 msgid "#  Implicit/static pattern stem: '%s'\n"
 msgstr "#  Вградена/статична основа на шаблон: „%s“\n"
 
-#: src/file.c:1109
+#: src/file.c:1106
 msgid "#  File is an intermediate prerequisite."
 msgstr "#  Файлът е междинно изискване."
 
-#: src/file.c:1111
+#: src/file.c:1108
 msgid "#  File is a prerequisite of .NOTINTERMEDIATE."
 msgstr "#  Файлът е изискване на „.NOTINTERMEDIATE.“"
 
-#: src/file.c:1113
+#: src/file.c:1110
 msgid "#  File is secondary (prerequisite of .SECONDARY)."
 msgstr "#  Вторичен файл (изискване на „.SECONDARY“)."
 
-#: src/file.c:1117
+#: src/file.c:1114
 msgid "#  Also makes:"
 msgstr "#  Също изгражда:"
 
-#: src/file.c:1123
+#: src/file.c:1120
 msgid "#  Modification time never checked."
 msgstr "#  Времето на промяна не е проверено."
 
-#: src/file.c:1125
+#: src/file.c:1122
 msgid "#  File does not exist."
 msgstr "#  Файлът не съществува."
 
-#: src/file.c:1127
+#: src/file.c:1124
 msgid "#  File is very old."
 msgstr "#  Файлът е много стар."
 
-#: src/file.c:1132
+#: src/file.c:1129
 #, c-format
 msgid "#  Last modified %s\n"
 msgstr "#  Последна промяна на „%s“\n"
 
-#: src/file.c:1135
+#: src/file.c:1132
 msgid "#  File has been updated."
 msgstr "#  Файлът е обновен."
 
-#: src/file.c:1135
+#: src/file.c:1132
 msgid "#  File has not been updated."
 msgstr "#  Файлът не е обновен."
 
-#: src/file.c:1139
+#: src/file.c:1136
 msgid "#  Recipe currently running (THIS IS A BUG)."
 msgstr "#  Рецептата в момента се изпълнява (това е ГРЕШКА)."
 
-#: src/file.c:1142
+#: src/file.c:1139
 msgid "#  Dependencies recipe running (THIS IS A BUG)."
 msgstr "#  Рецептата за зависимостите в момента се изпълнява (това е ГРЕШКА)"
 
-#: src/file.c:1151
+#: src/file.c:1148
 msgid "#  Successfully updated."
 msgstr "#  Успешно обновено."
 
-#: src/file.c:1155
+#: src/file.c:1152
 msgid "#  Needs to be updated (-q is set)."
 msgstr "#  Трябва да бъде обновено („-q“ е зададена)."
 
-#: src/file.c:1158
+#: src/file.c:1155
 msgid "#  Failed to be updated."
 msgstr "#  Неуспешно обновяване."
 
-#: src/file.c:1163
+#: src/file.c:1160
 msgid "#  Invalid value in 'command_state' member!"
 msgstr "#  Неправилна стойност в член на „command_state“!"
 
-#: src/file.c:1182
+#: src/file.c:1179
 msgid ""
 "\n"
 "# Files"
@@ -385,7 +385,7 @@ msgstr ""
 "\n"
 "# Файлове"
 
-#: src/file.c:1186
+#: src/file.c:1183
 msgid ""
 "\n"
 "# files hash-table stats:\n"
@@ -395,7 +395,7 @@ msgstr ""
 "# статистика за речника за файлове:\n"
 "# "
 
-#: src/file.c:1196
+#: src/file.c:1193
 #, c-format
 msgid "%s: Field '%s' not cached: %s"
 msgstr "%s: полето „%s“ не е кеширано: %s"
@@ -460,132 +460,137 @@ msgstr "„windows32_openpipe()“: неуспешно извикване на �
 msgid "Cleaning up temporary batch file %s\n"
 msgstr "Изчистване на временен файл за пакетна обработка „%s“\n"
 
-#: src/function.c:2343 src/function.c:2373
+#: src/function.c:2348 src/function.c:2388
 #, c-format
 msgid "file: missing filename"
 msgstr "файл: липсва име на файл"
 
-#: src/function.c:2347 src/function.c:2383
+#: src/function.c:2358 src/function.c:2408
 #, c-format
 msgid "open: %s: %s"
 msgstr "отваряне: %s: %s"
 
-#: src/function.c:2360
+#: src/function.c:2371
 #, c-format
 msgid "write: %s: %s"
 msgstr "запазване: %s: %s"
 
-#: src/function.c:2363 src/function.c:2402
+#: src/function.c:2374 src/function.c:2427
 #, c-format
 msgid "close: %s: %s"
 msgstr "затваряне: %s: %s"
 
-#: src/function.c:2376
+#: src/function.c:2391
 #, c-format
 msgid "file: too many arguments"
 msgstr "файл: прекалено много аргументи"
 
-#: src/function.c:2397
+#: src/function.c:2404
+#, c-format
+msgid "file: Failed to open '%s': %s\n"
+msgstr "файл: неуспешно отваряне на „%s“: %s\n"
+
+#: src/function.c:2422
 #, c-format
 msgid "read: %s: %s"
 msgstr "четене: %s: %s"
 
-#: src/function.c:2409
+#: src/function.c:2434
 #, c-format
 msgid "file: invalid file operation: %s"
 msgstr "файл: неправилно действие върху файл: %s"
 
-#: src/function.c:2527
+#: src/function.c:2552
 #, c-format
 msgid "insufficient number of arguments (%u) to function '%s'"
 msgstr "недостатъчен брой аргументи (%u) към функцията „%s“"
 
-#: src/function.c:2539
+#: src/function.c:2564
 #, c-format
 msgid "unimplemented on this platform: function '%s'"
 msgstr "без реализация на тази платформа: функция „%s“"
 
-#: src/function.c:2608
+#: src/function.c:2633
 #, c-format
 msgid "unterminated call to function '%s': missing '%c'"
 msgstr "незавършено извикване на функцията „%s“: липсва „%c“"
 
-#: src/function.c:2791
+#: src/function.c:2816
 #, c-format
 msgid "Empty function name"
 msgstr "Празно име на функция"
 
-#: src/function.c:2793
+#: src/function.c:2818
 #, c-format
 msgid "Invalid function name: %s"
 msgstr "Грешно име на функция: „%s“"
 
-#: src/function.c:2795
+#: src/function.c:2820
 #, c-format
 msgid "Function name too long: %s"
 msgstr "Името на функцията е твърде дълго: „%s“"
 
-#: src/function.c:2798
+#: src/function.c:2823
 #, c-format
 msgid "Invalid minimum argument count (%u) for function %s"
 msgstr "Неправилен минимален брой аргументи (%u) за функцията „%s“"
 
-#: src/function.c:2801
+#: src/function.c:2826
 #, c-format
 msgid "Invalid maximum argument count (%u) for function %s"
 msgstr "Неправилен максимален брой аргументи (%u) за функцията „%s“"
 
-#: src/getopt.c:659
+#: src/getopt.c:663
 #, c-format
 msgid "%s: option '%s' is ambiguous\n"
 msgstr "%s: опцията „%s“ не е еднозначна\n"
 
-#: src/getopt.c:683
+#: src/getopt.c:688
 #, c-format
 msgid "%s: option '--%s' doesn't allow an argument\n"
 msgstr "%s: опцията „--%s“ не приема аргумент\n"
 
-#: src/getopt.c:688
+#: src/getopt.c:693
 #, c-format
 msgid "%s: option '%c%s' doesn't allow an argument\n"
 msgstr "%s: опцията „%c%s“ не приема аргумент\n"
 
-#: src/getopt.c:705 src/getopt.c:878
+#: src/getopt.c:710 src/getopt.c:883
 #, c-format
 msgid "%s: option '%s' requires an argument\n"
 msgstr "%s: опцията „%s“ изисква аргумент\n"
 
-#: src/getopt.c:734
+#: src/getopt.c:739
 #, c-format
 msgid "%s: unrecognized option '--%s'\n"
 msgstr "%s: непозната опция „--%s“\n"
 
-#: src/getopt.c:738
+#: src/getopt.c:743
 #, c-format
 msgid "%s: unrecognized option '%c%s'\n"
 msgstr "%s: непозната опция „%c%s“\n"
 
-#: src/getopt.c:764
+#: src/getopt.c:769
 #, c-format
 msgid "%s: illegal option -- %c\n"
 msgstr "%s: непозволена опция — %c\n"
 
-#: src/getopt.c:767
+#: src/getopt.c:772
 #, c-format
 msgid "%s: invalid option -- %c\n"
 msgstr "%s: неправилна опция — „%c“\n"
 
-#: src/getopt.c:797 src/getopt.c:927
+#: src/getopt.c:802 src/getopt.c:932
 #, c-format
 msgid "%s: option requires an argument -- %c\n"
 msgstr "%s: опцията изисква аргумент — %c\n"
 
-#: src/getopt.c:844
+#: src/getopt.c:849
 #, c-format
 msgid "%s: option '-W %s' is ambiguous\n"
 msgstr "%s: опцията „-W %s“ не е еднозначна\n"
 
-#: src/getopt.c:862
+#: src/getopt.c:867
 #, c-format
 msgid "%s: option '-W %s' doesn't allow an argument\n"
 msgstr "%s: опцията „-W %s“ не приема аргумент\n"
@@ -735,78 +740,78 @@ msgstr "Търсене на правило за съвместимост за �
 msgid "No implicit rule found for '%s'.\n"
 msgstr "Не е открито вградено правило за „%s“.\n"
 
-#: src/job.c:381
+#: src/job.c:377
 msgid "Cannot create a temporary file"
 msgstr "Не може да се създаде временен файл"
 
-#: src/job.c:553
+#: src/job.c:549
 msgid " (core dumped)"
 msgstr " (паметта е разтоварена)"
 
-#: src/job.c:558
+#: src/job.c:554
 msgid " (ignored)"
 msgstr " (прескачане)"
 
-#: src/job.c:562 src/job.c:1901
+#: src/job.c:558 src/job.c:1896
 msgid "<builtin>"
 msgstr "<вградено>"
 
-#: src/job.c:588
+#: src/job.c:584
 #, c-format
 msgid "%s[%s: %s] Error %d%s%s"
 msgstr "%s[%s: %s] Грешка %d%s%s"
 
-#: src/job.c:678
+#: src/job.c:674
 #, c-format
 msgid "*** Waiting for unfinished jobs...."
 msgstr "••• Изчакване на незавършени задачи…"
 
-#: src/job.c:720
+#: src/job.c:716
 #, c-format
 msgid "Live child %p (%s) PID %s %s\n"
 msgstr "Незавършил дъщерен процес %p (%s) ИД_ПР %s %s\n"
 
-#: src/job.c:722 src/job.c:917 src/job.c:1085 src/job.c:1653
+#: src/job.c:718 src/job.c:913 src/job.c:1081 src/job.c:1649
 #, c-format
 msgid " (remote)"
 msgstr " (отдалечено)"
 
-#: src/job.c:915
+#: src/job.c:911
 #, c-format
 msgid "Reaping winning child %p PID %s %s\n"
 msgstr "Приключване на спечелелия дъщерен процес %p ИД_ПР %s %s\n"
 
-#: src/job.c:916
+#: src/job.c:912
 #, c-format
 msgid "Reaping losing child %p PID %s %s\n"
 msgstr "Приключване на изгубилия дъщерен процес %p ИД_ПР %s %s\n"
 
-#: src/job.c:967
+#: src/job.c:963
 #, c-format
 msgid "Cleaning up temp batch file %s\n"
 msgstr "Изчистване на временен файл за пакетна обработка „%s“\n"
 
-#: src/job.c:973
+#: src/job.c:969
 #, c-format
 msgid "Cleaning up temp batch file %s failed (%d)\n"
 msgstr "Неуспешно изчистване на временен файл за пакетна обработка „%s“: %d\n"
 
-#: src/job.c:1084
+#: src/job.c:1080
 #, c-format
 msgid "Removing child %p PID %s%s from chain.\n"
 msgstr "Изчистване на дъщерния процес %p PID %s%s от веригата.\n"
 
-#: src/job.c:1147
+#: src/job.c:1143
 #, c-format
 msgid "Released token for child %p (%s).\n"
 msgstr "Освобождаване на жетона за дъщерен процес %p (%s).\n"
 
-#: src/job.c:1584 src/job.c:2498
+#: src/job.c:1580 src/job.c:2533
 #, c-format
 msgid "process_easy() failed to launch process (e=%ld)\n"
 msgstr "„process_easy()“ не успя да стартира процес (e=%ld)\n"
 
-#: src/job.c:1588 src/job.c:2502
+#: src/job.c:1584 src/job.c:2537
 #, c-format
 msgid ""
 "\n"
@@ -815,85 +820,96 @@ msgstr ""
 "\n"
 "При неуспешно стартиране са изброени %d аргумента\n"
 
-#: src/job.c:1651
+#: src/job.c:1647
 #, c-format
 msgid "Putting child %p (%s) PID %s%s on the chain.\n"
 msgstr "Поставяне на дъщерния процес %p (%s) PID %s%s във веригата.\n"
 
-#: src/job.c:1884
+#: src/job.c:1880
 #, c-format
 msgid "Obtained token for child %p (%s).\n"
 msgstr "Получен е жетон за дъщерен процес %p (%s).\n"
 
-#: src/job.c:1910
+#: src/job.c:1905
+#, c-format
+msgid "%s: update target '%s' due to: target is .PHONY"
+msgstr "%s: обновяване на целта „%s“, защото: целта е изкуствена (.PHONY)"
+
+#: src/job.c:1909
+#, c-format
+msgid "%s: update target '%s' due to: target does not exist"
+msgstr "%s: обновяване на целта „%s“, защото: целта не съществува"
+
+#: src/job.c:1916 src/job.c:1944
 #, c-format
 msgid "%s: update target '%s' due to: %s"
 msgstr "%s: обновяване на целта „%s“ заради: %s"
 
-#: src/job.c:1911
-msgid "target does not exist"
-msgstr "целта не съществува"
+#: src/job.c:1932
+#, c-format
+msgid "%s: update target '%s' due to: unknown reasons"
+msgstr "%s: обновяване на целта „%s“ заради: неизвестни причини"
 
-#: src/job.c:2105
+#: src/job.c:2140
 #, c-format
 msgid "cannot enforce load limits on this operating system"
 msgstr "на тази операционна система не могат да се налагат ограничения за натоварването"
 
-#: src/job.c:2107
+#: src/job.c:2142
 msgid "cannot enforce load limit: "
 msgstr "ограничението не може да бъде наложено: "
 
-#: src/job.c:2196
+#: src/job.c:2231
 #, c-format
 msgid "no more file handles: could not duplicate stdin"
 msgstr "няма повече манипулатори за файлове: стандартният вход не може да се дублира"
 
-#: src/job.c:2208
+#: src/job.c:2243
 #, c-format
 msgid "no more file handles: could not duplicate stdout"
 msgstr "няма повече манипулатори за файлове: стандартният изход не може да се дублира"
 
-#: src/job.c:2222
+#: src/job.c:2257
 #, c-format
 msgid "no more file handles: could not duplicate stderr"
 msgstr "няма повече манипулатори за файлове: стандартната грешка не може да се дублира"
 
-#: src/job.c:2237
+#: src/job.c:2272
 #, c-format
 msgid "Could not restore stdin"
 msgstr "Стандартният вход не може да се възстанови"
 
-#: src/job.c:2245
+#: src/job.c:2280
 #, c-format
 msgid "Could not restore stdout"
 msgstr "Стандартният изход не може да се възстанови"
 
-#: src/job.c:2253
+#: src/job.c:2288
 #, c-format
 msgid "Could not restore stderr"
 msgstr "Стандартната грешка не може да се възстанови"
 
-#: src/job.c:2531
+#: src/job.c:2566
 #, c-format
 msgid "make reaped child pid %s, still waiting for pid %s\n"
 msgstr "„make“ приключи дъщерен процес с идентификатор %s, все още се чака за %s\n"
 
-#: src/job.c:2631
+#: src/job.c:2674
 #, c-format
 msgid "spawnvpe: environment space might be exhausted"
 msgstr "spawnvpe: пространството на средата може да е изчерпано"
 
-#: src/job.c:2870
+#: src/job.c:2913
 #, c-format
 msgid "$SHELL changed (was '%s', now '%s')\n"
 msgstr "Променливата „SHELL“ е променена (бе „%s“, а сега е „%s“)\n"
 
-#: src/job.c:3307 src/job.c:3497
+#: src/job.c:3356 src/job.c:3560
 #, c-format
 msgid "Creating temporary batch file %s\n"
 msgstr "Не може да се създаде временен файл за пакетна обработка в „%s“\n"
 
-#: src/job.c:3315
+#: src/job.c:3364
 #, c-format
 msgid ""
 "Batch file contents:\n"
@@ -902,7 +918,7 @@ msgstr ""
 "Съдържание на файл за пакетна обработка:\n"
 "\t@echo off\n"
 
-#: src/job.c:3509
+#: src/job.c:3572
 #, c-format
 msgid ""
 "Batch file contents:%s\n"
@@ -911,7 +927,7 @@ msgstr ""
 "Съдържание на файла за пакетна обработка:%s\n"
 "\t%s\n"
 
-#: src/job.c:3617
+#: src/job.c:3680
 #, c-format
 msgid "%s (line %d) Bad shell context (!unixy && !batch_mode_shell)\n"
 msgstr "%s (ред %d) неправилен контекст на обвивката (!unixy && !batch_mode_shell)\n"
@@ -956,19 +972,19 @@ msgstr "Изключване на споделен обект %s\n"
 msgid "The 'load' operation is not supported on this platform"
 msgstr "Операцията за зареждане („load“) не се поддържа на тази платформа"
 
-#: src/main.c:317
+#: src/main.c:319
 msgid "Options:\n"
 msgstr "Опции:\n"
 
-#: src/main.c:318
+#: src/main.c:320
 msgid "  -b, -m                      Ignored for compatibility.\n"
 msgstr "  -b, -m                      прескача се, за съвместимост\n"
 
-#: src/main.c:320
+#: src/main.c:322
 msgid "  -B, --always-make           Unconditionally make all targets.\n"
 msgstr "  -B, --always-make           безусловно изграждане на всички цели\n"
 
-#: src/main.c:322
+#: src/main.c:324
 msgid ""
 "  -C DIRECTORY, --directory=DIRECTORY\n"
 "                              Change to DIRECTORY before doing anything.\n"
@@ -977,15 +993,15 @@ msgstr ""
 "                              преминаване към тази ДИРЕКТОРИЯ, преди да се\n"
 "                              прави каквото и да е\n"
 
-#: src/main.c:325
+#: src/main.c:327
 msgid "  -d                          Print lots of debugging information.\n"
 msgstr "  -d                          информация за изчистване на грешки\n"
 
-#: src/main.c:327
+#: src/main.c:329
 msgid "  --debug[=FLAGS]             Print various types of debugging information.\n"
 msgstr "  --debug[=ФЛАГОВЕ]           вид информация за изчистване на грешки\n"
 
-#: src/main.c:329
+#: src/main.c:331
 msgid ""
 "  -e, --environment-overrides\n"
 "                              Environment variables override makefiles.\n"
@@ -995,13 +1011,13 @@ msgstr ""
 "                              указаното във файловете управляващи изграждането\n"
 "                              (makefile)\n"
 
-#: src/main.c:332
+#: src/main.c:334
 msgid "  -E STRING, --eval=STRING    Evaluate STRING as a makefile statement.\n"
 msgstr ""
 "  --eval=НИЗ, --eval=НИЗ      изчисляване на НИЗа като израз във файловете\n"
 "                              управляващи изграждането (makefile)\n"
 
-#: src/main.c:334
+#: src/main.c:336
 msgid ""
 "  -f FILE, --file=FILE, --makefile=FILE\n"
 "                              Read FILE as a makefile.\n"
@@ -1010,15 +1026,15 @@ msgstr ""
 "                              ползване на този ФАЙЛ да управлява изграждането\n"
 "                              (makefile)\n"
 
-#: src/main.c:337
+#: src/main.c:339
 msgid "  -h, --help                  Print this message and exit.\n"
 msgstr "  -h, --help                  извеждане на тази помощ и изход\n"
 
-#: src/main.c:339
+#: src/main.c:341
 msgid "  -i, --ignore-errors         Ignore errors from recipes.\n"
 msgstr "  -i, --ignore-errors         незачитане на грешките от рецептите\n"
 
-#: src/main.c:341
+#: src/main.c:343
 msgid ""
 "  -I DIRECTORY, --include-dir=DIRECTORY\n"
 "                              Search DIRECTORY for included makefiles.\n"
@@ -1026,23 +1042,23 @@ msgstr ""
 "  -I ДИРЕКТОРИЯ, --include-dir=ДИРЕКТОРИЯ\n"
 "                              търсене на вмъкнатите файлове в ДИРЕКТОРИЯта\n"
 
-#: src/main.c:344
+#: src/main.c:346
 msgid "  -j [N], --jobs[=N]          Allow N jobs at once; infinite jobs with no arg.\n"
 msgstr ""
 "  -j [БРОЙ], --jobs[=БРОЙ]    ограничаване на задачите до максимум този БРОЙ,\n"
 "                              без аргумент — без ограничения\n"
 
-#: src/main.c:346
+#: src/main.c:348
 msgid "  --jobserver-style=STYLE     Select the style of jobserver to use.\n"
 msgstr "  --jobserver-style=СТИЛ      избор на ползвания стил за сървъра за задачи\n"
 
-#: src/main.c:348
+#: src/main.c:350
 msgid "  -k, --keep-going            Keep going when some targets can't be made.\n"
 msgstr ""
 "  -k, --keep-going            продължаване дори и някои от целите не могат\n"
 "                              да се изградят\n"
 
-#: src/main.c:350
+#: src/main.c:352
 msgid ""
 "  -l [N], --load-average[=N], --max-load[=N]\n"
 "                              Don't start multiple jobs unless load is below N.\n"
@@ -1051,13 +1067,13 @@ msgstr ""
 "                              множество задачи се стартират, само ако\n"
 "                              натоварването е ≤N\n"
 
-#: src/main.c:353
+#: src/main.c:355
 msgid "  -L, --check-symlink-times   Use the latest mtime between symlinks and target.\n"
 msgstr ""
 "  -L, --check-symlink-times   използване на минималното време на промяна\n"
 "                              измежду символна връзка и целта ѝ\n"
 
-#: src/main.c:355
+#: src/main.c:357
 msgid ""
 "  -n, --just-print, --dry-run, --recon\n"
 "                              Don't actually run any recipe; just print them.\n"
@@ -1065,7 +1081,7 @@ msgstr ""
 "  -n, --just-print, --dry-run, --recon\n"
 "                              извеждане на целите без изпълнение\n"
 
-#: src/main.c:358
+#: src/main.c:360
 msgid ""
 "  -o FILE, --old-file=FILE, --assume-old=FILE\n"
 "                              Consider FILE to be very old and don't remake it.\n"
@@ -1074,7 +1090,7 @@ msgstr ""
 "                              без преизграждане на ФАЙЛа, който да се\n"
 "                              счита за много стар\n"
 
-#: src/main.c:361
+#: src/main.c:363
 msgid ""
 "  -O[TYPE], --output-sync[=TYPE]\n"
 "                              Synchronize output of parallel jobs by TYPE.\n"
@@ -1082,25 +1098,25 @@ msgstr ""
 "  -O[ВИД], --output-sync[=ВИД]\n"
 "                              ВИД синхронизация на изхода от паралелните задачи\n"
 
-#: src/main.c:364
+#: src/main.c:366
 msgid "  -p, --print-data-base       Print make's internal database.\n"
 msgstr "  -p, --print-data-base       извеждане на вътрешната база от данни на „make“\n"
 
-#: src/main.c:366
+#: src/main.c:368
 msgid "  -q, --question              Run no recipe; exit status says if up to date.\n"
 msgstr ""
 "  -q, --question              без изпълнение на цели, само изходният код\n"
 "                              да указва дали те са актуални\n"
 
-#: src/main.c:368
+#: src/main.c:370
 msgid "  -r, --no-builtin-rules      Disable the built-in implicit rules.\n"
 msgstr "  -r, --no-builtin-rules      изключване на вградените правила\n"
 
-#: src/main.c:370
+#: src/main.c:372
 msgid "  -R, --no-builtin-variables  Disable the built-in variable settings.\n"
 msgstr "  -R, --no-builtin-variables  изключване на вграденото задаване на променливи\n"
 
-#: src/main.c:372
+#: src/main.c:374
 msgid ""
 "  --shuffle[={SEED|random|reverse|none}]\n"
 "                              Perform shuffle of prerequisites and goals.\n"
@@ -1108,15 +1124,15 @@ msgstr ""
 "  --shuffle[={SEED|random|reverse|none}]\n"
 "                              разбъркване на изискванията и целите\n"
 
-#: src/main.c:375
+#: src/main.c:377
 msgid "  -s, --silent, --quiet       Don't echo recipes.\n"
 msgstr "  -s, --silent, --quiet       без извеждане на рецептите\n"
 
-#: src/main.c:377
+#: src/main.c:379
 msgid "  --no-silent                 Echo recipes (disable --silent mode).\n"
 msgstr "  --no-silent                 извеждане на рецептите (изключване на „--silent“)\n"
 
-#: src/main.c:379
+#: src/main.c:381
 msgid ""
 "  -S, --no-keep-going, --stop\n"
 "                              Turns off -k.\n"
@@ -1124,31 +1140,31 @@ msgstr ""
 "  -S, --no-keep-going, --stop\n"
 "                              Изключване на „-k“\n"
 
-#: src/main.c:382
+#: src/main.c:384
 msgid "  -t, --touch                 Touch targets instead of remaking them.\n"
 msgstr ""
 "  -t, --touch                 обновяване на информацията чрез „touch“ вместо\n"
 "                              ново изграждане\n"
 
-#: src/main.c:384
+#: src/main.c:386
 msgid "  --trace                     Print tracing information.\n"
 msgstr "  --trace                     извеждане на информация за изчистване на грешки\n"
 
-#: src/main.c:386
+#: src/main.c:388
 msgid "  -v, --version               Print the version number of make and exit.\n"
 msgstr "  -v, --version               извеждане на версията и изход\n"
 
-#: src/main.c:388
+#: src/main.c:390
 msgid "  -w, --print-directory       Print the current directory.\n"
 msgstr "  -w, --print-directory       извеждане на текущата директория\n"
 
-#: src/main.c:390
+#: src/main.c:392
 msgid "  --no-print-directory        Turn off -w, even if it was turned on implicitly.\n"
 msgstr ""
 "  --no-print-directory        изключване на „-w“, дори ако вградената\n"
 "                              функционалност я е включила\n"
 
-#: src/main.c:392
+#: src/main.c:394
 msgid ""
 "  -W FILE, --what-if=FILE, --new-file=FILE, --assume-new=FILE\n"
 "                              Consider FILE to be infinitely new.\n"
@@ -1156,38 +1172,38 @@ msgstr ""
 "  -W ФАЙЛ, --what-if=ФАЙЛ, --new-file=ФАЙЛ, --assume-new=ФАЙЛ\n"
 "                              считане на ФАЙЛа за абсолютно нов\n"
 
-#: src/main.c:395
+#: src/main.c:397
 msgid "  --warn-undefined-variables  Warn when an undefined variable is referenced.\n"
 msgstr ""
 "  --warn-undefined-variables  предупреждаване при използването\n"
 "                              на незададена променлива\n"
 
-#: src/main.c:728 src/main.c:730
+#: src/main.c:735 src/main.c:737
 #, c-format
 msgid "write error: stdout"
 msgstr "грешка при запис: стандартна грешка"
 
-#: src/main.c:742
+#: src/main.c:749
 #, c-format
 msgid "empty string invalid as file name"
 msgstr "задаването на празен низ за име на файл е грешка"
 
-#: src/main.c:834
+#: src/main.c:841
 #, c-format
 msgid "unknown debug level specification '%s'"
 msgstr "неправилно ниво за изчистване на грешки „%s“"
 
-#: src/main.c:874
+#: src/main.c:881
 #, c-format
 msgid "unknown output-sync type '%s'"
 msgstr "непознат вид синхронизация „%s“ към опцията „--output-sync“"
 
-#: src/main.c:898
+#: src/main.c:905
 #, c-format
 msgid "Usage: %s [options] [target] ...\n"
 msgstr "Употреба: %s [ОПЦИЯ]… [ФАЙЛ]…\n"
 
-#: src/main.c:904
+#: src/main.c:911
 #, c-format
 msgid ""
 "\n"
@@ -1196,7 +1212,7 @@ msgstr ""
 "\n"
 "Тази програма е изградена за %s\n"
 
-#: src/main.c:906
+#: src/main.c:913
 #, c-format
 msgid ""
 "\n"
@@ -1205,19 +1221,19 @@ msgstr ""
 "\n"
 "Тази програма е изградена за %s (%s)\n"
 
-#: src/main.c:909
+#: src/main.c:916
 #, c-format
 msgid "Report bugs to <bug-make@gnu.org>\n"
 msgstr ""
 "Съобщавайте за програмни грешки на <bug-make@gnu.org>.\n"
 "За грешки в българския превод на <dict@fsa-bg.org>.\n"
 
-#: src/main.c:940
+#: src/main.c:947
 #, c-format
 msgid "%s: Interrupt/Exception caught (code = 0x%lx, addr = 0x%p)\n"
 msgstr "%s: прихванато прекъсване/изключение (код = 0x%lx, адрес = 0x%p)\n"
 
-#: src/main.c:947
+#: src/main.c:954
 #, c-format
 msgid ""
 "\n"
@@ -1232,176 +1248,181 @@ msgstr ""
 "Флагове на изключение = %lx\n"
 "Адрес на изключение = 0x%p\n"
 
-#: src/main.c:955
+#: src/main.c:962
 #, c-format
 msgid "Access violation: write operation at address 0x%p\n"
 msgstr "Нарушение на достъпа: операция за запис на адрес 0x%p\n"
 
-#: src/main.c:956
+#: src/main.c:963
 #, c-format
 msgid "Access violation: read operation at address 0x%p\n"
 msgstr "Нарушение на достъпа: операция за четене на адрес 0x%p\n"
 
-#: src/main.c:1028 src/main.c:1042
+#: src/main.c:1035 src/main.c:1049
 #, c-format
 msgid "find_and_set_shell() setting default_shell = %s\n"
 msgstr "„find_and_set_shell()“ задава стандартна обвивка = %s\n"
 
-#: src/main.c:1098
+#: src/main.c:1105
 #, c-format
 msgid "find_and_set_shell() path search set default_shell = %s\n"
 msgstr "„find_and_set_shell()“ — търсенето в пътя задава стандартна обвивка = %s\n"
 
-#: src/main.c:1151
+#: src/main.c:1158
 msgid "unlink (temporary file): "
 msgstr "изтриване („unlink“ на временен файл): "
 
-#: src/main.c:1833
+#: src/main.c:1848
 #, c-format
 msgid "warning: jobserver unavailable: using -j1.  Add '+' to parent make rule."
 msgstr "ПРЕДУПРЕЖДЕНИЕ: сървърът за задачи не е наличен, ползва се „-j1“.  Добавете „+“ към родителското правило на „make“."
 
-#: src/main.c:1841
+#: src/main.c:1856
 #, c-format
 msgid "warning: -j%d forced in submake: resetting jobserver mode."
 msgstr "ПРЕДУПРЕЖДЕНИЕ: в подизграждане е зададено „-j%d“.  Режимът на сървър за задачи се изключва."
 
-#: src/main.c:1930
+#: src/main.c:1945
 #, c-format
 msgid "Makefile from standard input specified twice"
 msgstr "Файлът управляващ изграждането е зададен двукратно на стандартния вход"
 
-#: src/main.c:1940
+#: src/main.c:1950
+#, c-format
+msgid "cannot store makefile from stdin to a temporary file"
+msgstr "файлът управляващ изграждането, не може да се запази от стандартния вход във временен файл"
+
+#: src/main.c:1958
 #, c-format
 msgid "fwrite: temporary file %s: %s"
 msgstr "запис („fwrite“ на временен файл) %s: %s"
 
-#: src/main.c:2095
+#: src/main.c:2113
 #, c-format
 msgid "warning: -j%d forced in makefile: resetting jobserver mode."
 msgstr "ПРЕДУПРЕЖДЕНИЕ: в подизграждане е зададено „-j%d“.  Режимът на сървър за задачи се изключва."
 
-#: src/main.c:2191
+#: src/main.c:2209
 #, c-format
 msgid "Parallel jobs (-j) are not supported on this platform."
 msgstr "Тази система не поддържа паралелни задачи („-j“)."
 
-#: src/main.c:2192
+#: src/main.c:2210
 #, c-format
 msgid "Resetting to single job (-j1) mode."
 msgstr "Преминаване към еднозадачен режим (-j1)."
 
-#: src/main.c:2248
+#: src/main.c:2266
 #, c-format
 msgid "Using jobserver controller %s\n"
 msgstr "Използва се контролер за сървъра за задачи „%s“\n"
 
-#: src/main.c:2250
+#: src/main.c:2268
 #, c-format
 msgid "Using output-sync mutex %s\n"
 msgstr "Използва се ключалка за синхронизация на изхода: %s\n"
 
-#: src/main.c:2255
+#: src/main.c:2273
 #, c-format
 msgid "Symbolic links not supported: disabling -L."
 msgstr "Не се поддържат символни връзки: „-L“ се изключва."
 
-#: src/main.c:2327
+#: src/main.c:2345
 #, c-format
 msgid "Enabled shuffle mode: %s\n"
 msgstr "Включен е режимът на разбъркване: %s\n"
 
-#: src/main.c:2339
+#: src/main.c:2357
 #, c-format
 msgid "Updating makefiles....\n"
 msgstr "Обновяване на управляващите изграждането файлове (makefile)…\n"
 
-#: src/main.c:2397
+#: src/main.c:2415
 #, c-format
 msgid "Makefile '%s' might loop; not remaking it.\n"
 msgstr "Управляващият изграждането файл „%s“ може да зацикли, затова не се пресъздава.\n"
 
-#: src/main.c:2443 src/main.c:2499 src/output.c:519
+#: src/main.c:2461 src/main.c:2517 src/output.c:523
 #, c-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: src/main.c:2476 src/read.c:967
+#: src/main.c:2494 src/read.c:964
 #, c-format
 msgid "%s: failed to load"
 msgstr "%s: не може да се зареди"
 
-#: src/main.c:2528
+#: src/main.c:2546
 #, c-format
 msgid "Failed to remake makefile '%s'."
 msgstr "Неуспешно пресъздаване на управляващия изграждането файл „%s“"
 
-#: src/main.c:2548
+#: src/main.c:2566
 #, c-format
 msgid "Included makefile '%s' was not found."
 msgstr "Вмъкнатият управляващ изграждането файл „%s“ липсва"
 
-#: src/main.c:2552
+#: src/main.c:2570
 #, c-format
 msgid "Makefile '%s' was not found"
 msgstr "Управляващият изграждането файл „%s“ липсва"
 
-#: src/main.c:2700
+#: src/main.c:2718
 #, c-format
 msgid "Couldn't change back to original directory"
 msgstr "Невъзможно връщане към първоначалната директория"
 
-#: src/main.c:2708
+#: src/main.c:2726
 #, c-format
 msgid "Re-executing[%u]:"
 msgstr "Изпълнение наново[%u]:"
 
-#: src/main.c:2863
+#: src/main.c:2881
 #, c-format
 msgid ".DEFAULT_GOAL contains more than one target"
 msgstr "Стандартната цел „.DEFAULT_GOAL“ съдържа повече от една цел"
 
-#: src/main.c:2887
+#: src/main.c:2905
 #, c-format
 msgid "No targets"
 msgstr "Няма цели"
 
-#: src/main.c:2889
+#: src/main.c:2907
 #, c-format
 msgid "No targets specified and no makefile found"
 msgstr "Не е зададена цел, а и липсва управляващ изграждането файл"
 
-#: src/main.c:2898
+#: src/main.c:2916
 #, c-format
 msgid "Updating goal targets....\n"
 msgstr "Обновяване на целите…\n"
 
-#: src/main.c:2922
+#: src/main.c:2940
 #, c-format
 msgid "warning:  Clock skew detected.  Your build may be incomplete."
 msgstr "ПРЕДУПРЕЖДЕНИЕ: проблем със системния часовник — изграждането може да е непълно."
 
-#: src/main.c:3186
+#: src/main.c:3223
 #, c-format
 msgid "the '%s%s' option requires a non-empty string argument"
 msgstr "опцията „%s%s“ изисква непразен аргумент-низ"
 
-#: src/main.c:3267
+#: src/main.c:3316
 #, c-format
 msgid "the '-%c' option requires a positive integer argument"
 msgstr "опцията „%c“ изисква положителен, целочислен аргумент"
 
-#: src/main.c:3652
+#: src/main.c:3722
 #, c-format
 msgid "%sBuilt for %s\n"
 msgstr "%sИзградена за %s\n"
 
-#: src/main.c:3654
+#: src/main.c:3724
 #, c-format
 msgid "%sBuilt for %s (%s)\n"
 msgstr "%sИзградена за %s (%s)\n"
 
-#: src/main.c:3665
+#: src/main.c:3735
 #, c-format
 msgid ""
 "%sLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\n"
@@ -1412,7 +1433,7 @@ msgstr ""
 "%sТази програма е свободен софтуер. Можете да я разпространявате и/или променяте.\n"
 "%sТя се разпространява БЕЗ НИКАКВИ ГАРАНЦИИ доколкото е позволено от закона.\n"
 
-#: src/main.c:3682
+#: src/main.c:3752
 #, c-format
 msgid ""
 "\n"
@@ -1421,7 +1442,7 @@ msgstr ""
 "\n"
 "# Информация за „make“, отпечатана на %s"
 
-#: src/main.c:3692
+#: src/main.c:3762
 #, c-format
 msgid ""
 "\n"
@@ -1430,37 +1451,47 @@ msgstr ""
 "\n"
 "# Край на информацията за „make“, отпечатана на %s\n"
 
-#: src/misc.c:602
+#: src/misc.c:601
 #, c-format
 msgid "%s value %s: %s"
 msgstr "%s стойност %s: %s"
 
-#: src/misc.c:605
+#: src/misc.c:604
 #, c-format
 msgid "%s value %s: not a directory"
 msgstr "%s стойност %s: не е директория"
 
-#: src/misc.c:613
+#: src/misc.c:612
 #, c-format
 msgid "using default temporary directory '%s'"
-msgstr "използване на стандартната диретория за временни файлове за „%s“"
+msgstr "използване на стандартната директория за временни файлове за „%s“"
 
-#: src/misc.c:693
+#: src/misc.c:654
 #, c-format
-msgid "create temporary file %s: %s"
-msgstr "създаване на временен файл %s: %s"
+msgid "cannot generate temp path from %s: %s"
+msgstr "невъзможно създаване на временен път от „%s“: %s"
 
-#: src/misc.c:703
+#: src/misc.c:662
 #, c-format
-msgid "unlink temporary file %s: %s"
-msgstr "изтриване („unlink“ на временен файл) %s: %s"
+msgid "cannot generate temp name: %s"
+msgstr "невъзможно създаване на временно име: %s"
 
-#: src/misc.c:726
+#: src/misc.c:712
+#, c-format
+msgid "cannot create temporary file %s: %s"
+msgstr "невъзможно създаване на временен файл „%s“: %s"
+
+#: src/misc.c:725
+#, c-format
+msgid "cannot unlink temporary file %s: %s"
+msgstr "невъзможно изтриване („unlink“) на временен файл „%s“: %s"
+
+#: src/misc.c:755
 #, c-format
 msgid "fdopen: temporary file %s: %s"
 msgstr "отваряне („fdopen“ на временен файл) %s: %s"
 
-#: src/misc.c:740
+#: src/misc.c:772
 #, c-format
 msgid "fopen: temporary file %s: %s"
 msgstr "отваряне („fopen“ на временен файл) %s: %s"
@@ -1505,75 +1536,80 @@ msgstr "%s[%u]: влизане в директория „%s“\n"
 msgid "%s[%u]: Leaving directory '%s'\n"
 msgstr "%s[%u]: излизане от директория „%s“\n"
 
-#: src/output.c:280
+#: src/output.c:252
+#, c-format
+msgid "cannot open output-sync lock file, suppressing output-sync."
+msgstr "файлът-ключалка за изхода не може да се отвори, синхронизацията на изхода се подтиска."
+
+#: src/output.c:283
 #, c-format
 msgid "warning: Cannot acquire output lock, disabling output sync."
 msgstr "ПРЕДУПРЕЖДЕНИЕ: ключалката за изхода не може да се придобие, синхронизацията на изхода се изключва."
 
-#: src/output.c:475
+#: src/output.c:479
 msgid ".  Stop.\n"
 msgstr ".  Край.\n"
 
-#: src/output.c:510
+#: src/output.c:514
 #, c-format
 msgid "%s%s: %s"
 msgstr "%s%s: %s"
 
-#: src/posixos.c:170 src/posixos.c:175 src/posixos.c:233 src/posixos.c:238
+#: src/posixos.c:177 src/posixos.c:182 src/posixos.c:241 src/posixos.c:249
 #, c-format
-msgid "Cannot open jobserver %s: %s"
-msgstr "Сървърът за задачи не може да се отвори %s: %s"
+msgid "cannot open jobserver %s: %s"
+msgstr "сървърът за задачи не може да се отвори „%s“: %s"
 
-#: src/posixos.c:186 src/w32/w32os.c:219
+#: src/posixos.c:193 src/w32/w32os.c:219
 #, c-format
-msgid "Unknown jobserver auth style '%s'"
-msgstr "Непознат вид идентификация за сървър за задачи „%s“"
+msgid "unknown jobserver auth style '%s'"
+msgstr "непознат вид идентификация за сървър за задачи „%s“"
 
-#: src/posixos.c:190
+#: src/posixos.c:197
 msgid "creating jobs pipe"
 msgstr "създаване на програмен канал със задачи"
 
-#: src/posixos.c:201 src/posixos.c:434
+#: src/posixos.c:208 src/posixos.c:446
 msgid "duping jobs pipe"
 msgstr "дублиране на програмен канал със задачи"
 
-#: src/posixos.c:207
+#: src/posixos.c:214
 msgid "init jobserver pipe"
 msgstr "инициализация на канал за сървър за задачи"
 
-#: src/posixos.c:261
+#: src/posixos.c:273
 #, c-format
 msgid "invalid --jobserver-auth string '%s'"
 msgstr "неправилен низ към „--jobserver-auth“: „%s“"
 
-#: src/posixos.c:363
+#: src/posixos.c:375
 msgid "write jobserver"
 msgstr "запис на сървър за задачи"
 
-#: src/posixos.c:483
+#: src/posixos.c:495
 #, c-format
 msgid "job server shut down"
 msgstr "спиране на сървъра за задачи"
 
-#: src/posixos.c:486
+#: src/posixos.c:498
 msgid "pselect jobs pipe"
 msgstr "грешка в „pselect“ в канала за задачи"
 
-#: src/posixos.c:502 src/posixos.c:616
+#: src/posixos.c:514 src/posixos.c:628
 msgid "read jobs pipe"
 msgstr "грешка при четене в канала за задачи"
 
-#: src/posixos.c:672
+#: src/posixos.c:684
 #, c-format
 msgid "invalid --sync-mutex string '%s'"
 msgstr "неправилен низ към „--sync-mutex“: „%s“"
 
-#: src/posixos.c:680
+#: src/posixos.c:693
 #, c-format
 msgid "cannot open output sync mutex %s: %s"
 msgstr "ключалката за синхронизацията на изхода не може да се отвори %s: %s"
 
-#: src/posixos.c:850
+#: src/posixos.c:867
 #, c-format
 msgid "Cannot open '%s' with O_TMPFILE: %s.\n"
 msgstr "„%s“ не може да се отвори с флаг за временен файл „O_TMPFILE“: %s.\n"
@@ -1583,192 +1619,197 @@ msgstr "„%s“ не може да се отвори с флаг за врем�
 msgid "Reading makefiles...\n"
 msgstr "Изчитане на файловете управляващи изграждането…\n"
 
-#: src/read.c:330
+#: src/read.c:322
 #, c-format
 msgid "Reading makefile '%s'"
 msgstr "Изчитане на файла управляващ изграждането „%s“"
 
-#: src/read.c:332
+#: src/read.c:324
 #, c-format
 msgid " (no default goal)"
 msgstr " (няма стандартна цел)"
 
-#: src/read.c:334
+#: src/read.c:326
 #, c-format
 msgid " (search path)"
 msgstr " (търсене в път)"
 
-#: src/read.c:336
+#: src/read.c:328
 #, c-format
 msgid " (don't care)"
 msgstr " (без значение)"
 
-#: src/read.c:338
+#: src/read.c:330
 #, c-format
 msgid " (no ~ expansion)"
 msgstr " (без заместване на „~“)"
 
-#: src/read.c:660
+#: src/read.c:657
 #, c-format
 msgid "Skipping UTF-8 BOM in makefile '%s'\n"
 msgstr "Прескачанe на знака за подредба на байтовете за UTF-8 (BOM) във файла „%s“\n"
 
-#: src/read.c:663
+#: src/read.c:660
 #, c-format
 msgid "Skipping UTF-8 BOM in makefile buffer\n"
 msgstr "Прескачанe на знака за подредба на байтовете за UTF-8 (BOM) в буфера на файла управляващ изграждането\n"
 
-#: src/read.c:792
+#: src/read.c:789
 #, c-format
 msgid "invalid syntax in conditional"
 msgstr "неправилен синтаксис на условен израз"
 
-#: src/read.c:999
+#: src/read.c:996
 #, c-format
 msgid "recipe commences before first target"
 msgstr "рецепта почва преди първата цел"
 
-#: src/read.c:1050
+#: src/read.c:1047
 #, c-format
 msgid "missing rule before recipe"
 msgstr "липсващо правило преди рецепта"
 
-#: src/read.c:1151
+#: src/read.c:1147
 #, c-format
 msgid "missing separator (did you mean TAB instead of 8 spaces?)"
 msgstr "липсва разделител (дали не трябва да замените 8 интервала с табулатор?)"
 
-#: src/read.c:1153
+#: src/read.c:1156
+#, c-format
+msgid "missing separator (ifeq/ifneq must be followed by whitespace)"
+msgstr "липсва разделител („ifeq“/„ifneq“ трябва да се следват от празни знаци)"
+
+#: src/read.c:1159
 #, c-format
 msgid "missing separator"
 msgstr "липсва разделител"
 
-#: src/read.c:1297
+#: src/read.c:1303
 #, c-format
 msgid "missing target pattern"
 msgstr "липсва целеви шаблон"
 
-#: src/read.c:1299
+#: src/read.c:1305
 #, c-format
 msgid "multiple target patterns"
 msgstr "множество целеви шаблони"
 
-#: src/read.c:1303
+#: src/read.c:1309
 #, c-format
 msgid "target pattern contains no '%%'"
 msgstr "целевият шаблон не съдържа „%%“"
 
-#: src/read.c:1346
+#: src/read.c:1352
 #, c-format
 msgid "missing 'endif'"
 msgstr "липсващ „endif“"
 
-#: src/read.c:1385 src/read.c:1430 src/variable.c:1733
+#: src/read.c:1391 src/read.c:1436 src/variable.c:1753
 #, c-format
 msgid "empty variable name"
 msgstr "празно име на променлива"
 
-#: src/read.c:1420
+#: src/read.c:1426
 #, c-format
 msgid "extraneous text after 'define' directive"
 msgstr "излишен текст след директива „define“"
 
-#: src/read.c:1445
+#: src/read.c:1451
 #, c-format
 msgid "missing 'endef', unterminated 'define'"
 msgstr "„endef“ липсва — някоя директива „define“ не е завършена"
 
-#: src/read.c:1473
+#: src/read.c:1479
 #, c-format
 msgid "extraneous text after 'endef' directive"
 msgstr "излишен текст след директива „endef“"
 
-#: src/read.c:1545
+#: src/read.c:1551
 #, c-format
 msgid "extraneous text after '%s' directive"
 msgstr "излишен текст след директива „%s“"
 
-#: src/read.c:1546
+#: src/read.c:1552
 #, c-format
 msgid "extraneous '%s'"
 msgstr "излишен „%s“"
 
-#: src/read.c:1574
+#: src/read.c:1580
 #, c-format
 msgid "only one 'else' per conditional"
 msgstr "може да има максимално една директива „else“ за условен израз"
 
-#: src/read.c:1850
+#: src/read.c:1856
 #, c-format
 msgid "Malformed target-specific variable definition"
 msgstr "Неправилна дефиниция на променлива, зависеща от целта"
 
-#: src/read.c:1992
+#: src/read.c:1998
 #, c-format
 msgid ".WAIT should not have prerequisites"
 msgstr "цел „.WAIT“ не може да има изисквания"
 
-#: src/read.c:1998
+#: src/read.c:2004
 #, c-format
 msgid ".WAIT should not have commands"
 msgstr "цел „.WAIT“ не може да съдържа команди"
 
-#: src/read.c:2036
+#: src/read.c:2042
 #, c-format
 msgid "prerequisites cannot be defined in recipes"
 msgstr "изискванията не могат да се дефинират в рецептите"
 
-#: src/read.c:2054
+#: src/read.c:2060
 #, c-format
 msgid "grouped targets must provide a recipe"
 msgstr "целите в група трябва да предоставят рецепта"
 
-#: src/read.c:2097
+#: src/read.c:2103
 #, c-format
 msgid "mixed implicit and static pattern rules"
 msgstr "вградените и правилата със статични шаблони са смесени"
 
-#: src/read.c:2120
+#: src/read.c:2126
 #, c-format
 msgid "mixed implicit and normal rules"
 msgstr "вградените и изричните правила са смесени"
 
-#: src/read.c:2152
+#: src/read.c:2158
 #, c-format
 msgid "target '%s' doesn't match the target pattern"
 msgstr "целта „%s“ не съвпада с целта на шаблона"
 
-#: src/read.c:2167 src/read.c:2218
+#: src/read.c:2173 src/read.c:2224
 #, c-format
 msgid "target file '%s' has both : and :: entries"
 msgstr "целевият файл „%s“ съдържа записи и с „:“, и с „::“"
 
-#: src/read.c:2173
+#: src/read.c:2179
 #, c-format
 msgid "target '%s' given more than once in the same rule"
 msgstr "целта „%s“ е дадена повече от веднъж в едно правило"
 
-#: src/read.c:2183
+#: src/read.c:2189
 #, c-format
 msgid "warning: overriding recipe for target '%s'"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: заместване на рецептата за целта „%s“"
 
-#: src/read.c:2186
+#: src/read.c:2192
 #, c-format
 msgid "warning: ignoring old recipe for target '%s'"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: старата рецепта за „%s“ се прескача"
 
-#: src/read.c:2305
+#: src/read.c:2311
 #, c-format
 msgid "*** mixed implicit and normal rules: deprecated syntax"
 msgstr "••• смесване на вградени и обикновени правила: остарял синтаксис"
 
-#: src/read.c:2322
+#: src/read.c:2328
 #, c-format
 msgid "warning: overriding group membership for target '%s'"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: заместване на групата на целта „%s“"
 
-#: src/read.c:2680
+#: src/read.c:2686
 #, c-format
 msgid "warning: NUL character seen; rest of line ignored"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: нулев знак NUL, останалата част на реда се прескача"
@@ -1848,7 +1889,7 @@ msgstr "Съответното на целта в група „%s“ на фа�
 msgid "Using default recipe for '%s'.\n"
 msgstr "Използване на стандартната рецепта за „%s“.\n"
 
-#: src/remake.c:603 src/remake.c:1165
+#: src/remake.c:603 src/remake.c:1166
 #, c-format
 msgid "Circular %s <- %s dependency dropped."
 msgstr "Цикличната зависимост „%s“ ← „%s“ се прескача."
@@ -1918,47 +1959,47 @@ msgstr "Няма нужда за преизграждане на целта „%
 msgid "; using VPATH name '%s'"
 msgstr "; използва се име от „VPATH“ „%s“"
 
-#: src/remake.c:891
+#: src/remake.c:892
 #, c-format
 msgid "Must remake target '%s'.\n"
 msgstr "Целта „%s“ трябва да се преизгради.\n"
 
-#: src/remake.c:897
+#: src/remake.c:898
 #, c-format
 msgid "  Ignoring VPATH name '%s'.\n"
 msgstr "  Прескачане на името от „VPATH“ „%s“.\n"
 
-#: src/remake.c:906
+#: src/remake.c:907
 #, c-format
 msgid "Recipe of '%s' is being run.\n"
 msgstr "Рецептата за „%s“ в момента се изпълнява.\n"
 
-#: src/remake.c:913
+#: src/remake.c:914
 #, c-format
 msgid "Failed to remake target file '%s'.\n"
 msgstr "Неуспешно преизграждане на целевия файл „%s“\n"
 
-#: src/remake.c:916
+#: src/remake.c:917
 #, c-format
 msgid "Successfully remade target file '%s'.\n"
 msgstr "Успешно преизграждане на целевия файл „%s“\n"
 
-#: src/remake.c:919
+#: src/remake.c:920
 #, c-format
 msgid "Target file '%s' needs to be remade under -q.\n"
 msgstr "Целевият файл „%s“ трябва да се преизгради при „-q“.\n"
 
-#: src/remake.c:1118
+#: src/remake.c:1119
 #, c-format
 msgid "Using default commands for '%s'.\n"
 msgstr "Използват се стандартни команди за „%s“.\n"
 
-#: src/remake.c:1499
+#: src/remake.c:1502
 #, c-format
 msgid "Warning: File '%s' has modification time %s s in the future"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: файлът „%s“ е с време на промяна %s сек. в бъдещето"
 
-#: src/remake.c:1747
+#: src/remake.c:1750
 #, c-format
 msgid ".LIBPATTERNS element '%s' is not a pattern"
 msgstr "Елементът „%s“ за „.LIBPATTERNS“ не е шаблон"
@@ -2213,44 +2254,49 @@ msgstr ""
 "# статистика на речника:\n"
 "# "
 
-#: src/variable.c:1786
+#: src/variable.c:1827
+#, c-format
+msgid "warning: undefined variable '%.*s'"
+msgstr "ПРЕДУПРЕЖДЕНИЕ: недефинирана променлива „%.*s“"
+
+#: src/variable.c:1844
 msgid "automatic"
 msgstr "автоматично"
 
-#: src/variable.c:1789
+#: src/variable.c:1847
 msgid "default"
 msgstr "стандартно"
 
-#: src/variable.c:1792
+#: src/variable.c:1850
 msgid "environment"
 msgstr "среда"
 
-#: src/variable.c:1795
+#: src/variable.c:1853
 msgid "makefile"
 msgstr "файл управляващ изграждането"
 
-#: src/variable.c:1798
+#: src/variable.c:1856
 msgid "environment under -e"
 msgstr "обкръжението е твърде голямо за „exec“"
 
-#: src/variable.c:1801
+#: src/variable.c:1859
 msgid "command line"
 msgstr "команден ред"
 
-#: src/variable.c:1804
+#: src/variable.c:1862
 msgid "'override' directive"
 msgstr "директива „override“"
 
-#: src/variable.c:1814
+#: src/variable.c:1872
 #, c-format
 msgid " (from '%s', line %lu)"
 msgstr " (от „%s“, ред %lu)"
 
-#: src/variable.c:1877
+#: src/variable.c:1935
 msgid "# variable set hash-table stats:\n"
 msgstr "# статистика за множеството на променливите в речника:\n"
 
-#: src/variable.c:1888
+#: src/variable.c:1946
 msgid ""
 "\n"
 "# Variables\n"
@@ -2258,7 +2304,7 @@ msgstr ""
 "\n"
 "# Променливи\n"
 
-#: src/variable.c:1892
+#: src/variable.c:1950
 msgid ""
 "\n"
 "# Pattern-specific Variable Values"
@@ -2266,7 +2312,7 @@ msgstr ""
 "\n"
 "# Стойности на променливи, зависещи от шаблона"
 
-#: src/variable.c:1906
+#: src/variable.c:1964
 msgid ""
 "\n"
 "# No pattern-specific variable values."
@@ -2274,7 +2320,7 @@ msgstr ""
 "\n"
 "# Няма стойности на променливи, зависещи от шаблона"
 
-#: src/variable.c:1908
+#: src/variable.c:1966
 #, c-format
 msgid ""
 "\n"
@@ -2282,11 +2328,6 @@ msgid ""
 msgstr ""
 "\n"
 "# %u стойности на променливи, зависещи от шаблона"
-
-#: src/variable.h:237
-#, c-format
-msgid "warning: undefined variable '%.*s'"
-msgstr "ПРЕДУПРЕЖДЕНИЕ: недефинирана променлива „%.*s“"
 
 #: src/vmsfunctions.c:91
 #, c-format
@@ -2323,7 +2364,7 @@ msgstr "Добавяне на %.*s и изчистване\n"
 msgid "Executing %s instead\n"
 msgstr "„%s“ се изпълнява вместо\n"
 
-#: src/vpath.c:600
+#: src/vpath.c:582
 msgid ""
 "\n"
 "# VPATH Search Paths\n"
@@ -2331,11 +2372,11 @@ msgstr ""
 "\n"
 "# Пътища за търсене „VPATH“\n"
 
-#: src/vpath.c:617
+#: src/vpath.c:599
 msgid "# No 'vpath' search paths."
 msgstr "# Няма пътища за търсене във „VPATH“"
 
-#: src/vpath.c:619
+#: src/vpath.c:601
 #, c-format
 msgid ""
 "\n"
@@ -2344,7 +2385,7 @@ msgstr ""
 "\n"
 "# %u пътища за търсене във „VPATH“\n"
 
-#: src/vpath.c:622
+#: src/vpath.c:604
 msgid ""
 "\n"
 "# No general ('VPATH' variable) search path."
@@ -2352,7 +2393,7 @@ msgstr ""
 "\n"
 "# Няма общ път (във „VPATH“) за търсене"
 
-#: src/vpath.c:628
+#: src/vpath.c:610
 msgid ""
 "\n"
 "# General ('VPATH' variable) search path:\n"
@@ -2364,8 +2405,8 @@ msgstr ""
 
 #: src/w32/w32os.c:224
 #, c-format
-msgid "Jobserver slots limited to %d\n"
-msgstr "Сървърът за задачи приема максимум %d задания\n"
+msgid "jobserver slots limited to %d\n"
+msgstr "сървърът за задачи приема максимум %d задания\n"
 
 #: src/w32/w32os.c:240
 #, c-format
@@ -2374,30 +2415,30 @@ msgstr "създаване на семафор за сървър за задач
 
 #: src/w32/w32os.c:259
 #, c-format
-msgid "internal error: unable to open jobserver semaphore '%s': (Error %ld: %s)"
-msgstr "ВЪТРЕШНА ГРЕШКА: семафорът на сървъра за задачи не може да се отвори „%s“: (грешка %ld: %s)"
+msgid "unable to open jobserver semaphore '%s': (Error %ld: %s)"
+msgstr "семафорът на сървъра за задачи не може да се отвори „%s“: (грешка %ld: %s)"
 
-#: src/w32/w32os.c:262
+#: src/w32/w32os.c:264
 #, c-format
 msgid "Jobserver client (semaphore %s)\n"
 msgstr "Клиент на сървър за задачи (семафор %s)\n"
 
-#: src/w32/w32os.c:310
+#: src/w32/w32os.c:312
 #, c-format
 msgid "release jobserver semaphore: (Error %ld: %s)"
 msgstr "освобождаване на семафора на сървъра за задачи: (грешка %ld: %s)"
 
-#: src/w32/w32os.c:381
+#: src/w32/w32os.c:383
 #, c-format
 msgid "semaphore or child process wait: (Error %ld: %s)"
 msgstr "изчакване на семафор или дъщерен процес: (Грешка %ld: %s)"
 
-#: src/w32/w32os.c:449
+#: src/w32/w32os.c:451
 #, c-format
 msgid "cannot parse output sync mutex %s: %s"
 msgstr "ключалката за синхронизация на изхода не може да се анализира %s: %s"
 
-#: src/w32/w32os.c:452
+#: src/w32/w32os.c:454
 #, c-format
 msgid "invalid output sync mutex: %s"
 msgstr "неправилен вид ключалка за синхронизация на изхода: %s"
