@@ -10,10 +10,10 @@
 # Yi-Jyun Pan <pan93412@gmail.com>, 2019, 2020, 2022.
 msgid ""
 msgstr ""
-"Project-Id-Version: make 4.3.90\n"
+"Project-Id-Version: make 4.4.0.90\n"
 "Report-Msgid-Bugs-To: bug-make@gnu.org\n"
-"POT-Creation-Date: 2022-09-20 13:43-0400\n"
-"PO-Revision-Date: 2022-09-23 07:02+0800\n"
+"POT-Creation-Date: 2023-01-14 14:08-0500\n"
+"PO-Revision-Date: 2023-02-03 01:11+0800\n"
 "Last-Translator: Yi-Jyun Pan <pan93412@gmail.com>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@lists.linux.org.tw>\n"
 "Language: zh_TW\n"
@@ -22,35 +22,35 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.2.2\n"
 "X-ZhConverter: 繁化姬 dict-4ac8d2ed-r906 @ 2019/10/24 21:28:21 | https://zhconvert.org\n"
 
-#: src/ar.c:46
+#: src/ar.c:47
 #, c-format
 msgid "attempt to use unsupported feature: '%s'"
 msgstr "試圖使用不支援的功能：「%s」"
 
-#: src/ar.c:123
+#: src/ar.c:127
 #, c-format
 msgid "touch archive member is not available on VMS"
 msgstr "VMS 系統上不支援 touch 封存成員"
 
-#: src/ar.c:147
+#: src/ar.c:151
 #, c-format
 msgid "touch: Archive '%s' does not exist"
 msgstr "touch：封存檔案「%s」不存在"
 
-#: src/ar.c:150
+#: src/ar.c:154
 #, c-format
 msgid "touch: '%s' is not a valid archive"
 msgstr "touch：「%s」不是有效的封存檔案"
 
-#: src/ar.c:157
+#: src/ar.c:161
 #, c-format
 msgid "touch: Member '%s' does not exist in '%s'"
 msgstr "touch：在「%2$s」中不存在成員「%1$s」"
 
-#: src/ar.c:164
+#: src/ar.c:168
 #, c-format
 msgid "touch: Bad return code from ar_member_touch on '%s'"
 msgstr "touch：「%s」上的 ar_member_touch 的返回碼不當"
@@ -70,74 +70,74 @@ msgstr "lbr$ini_control() 失敗，返回狀態 = %d"
 msgid "unable to open library '%s' to lookup member status %d"
 msgstr "無法打開函式庫「%s」以尋找成員，狀態 %d"
 
-#: src/arscan.c:397
+#: src/arscan.c:402 src/arscan.c:406
 #, c-format
 msgid "Invalid %s for archive %s member %s"
 msgstr "%2$s 封存檔之 %3$s 成員的 %1$s 無效"
 
-#: src/arscan.c:973
+#: src/arscan.c:995
 #, c-format
 msgid "Member '%s'%s: %ld bytes at %ld (%ld).\n"
 msgstr "成員「%s」%s: %ld 位元組於 %ld (%ld)。\n"
 
-#: src/arscan.c:974
+#: src/arscan.c:996
 msgid " (name might be truncated)"
 msgstr " (名稱可能被截斷)"
 
-#: src/arscan.c:976
+#: src/arscan.c:999
 #, c-format
 msgid "  Date %s"
 msgstr "  日期 %s"
 
-#: src/arscan.c:977
+#: src/arscan.c:1000
 #, c-format
 msgid "  uid = %d, gid = %d, mode = 0%o.\n"
 msgstr "  uid = %d，gid = %d，mode = 0%o。\n"
 
-#: src/commands.c:398
+#: src/commands.c:379
 #, c-format
-msgid "Recipe has too many lines (%ud)"
-msgstr "指令方案行數太多 (%ud)"
+msgid "Recipe has too many lines (limit %hu)"
+msgstr "指令方案列數太多 (上限是 %hu)"
 
-#: src/commands.c:504
+#: src/commands.c:501
 msgid "*** Break.\n"
 msgstr "*** 中斷。\n"
 
-#: src/commands.c:628
+#: src/commands.c:629
 #, c-format
 msgid "*** [%s] Archive member '%s' may be bogus; not deleted"
 msgstr "*** [%s] 封存成員「%s」可能是假的；未刪除"
 
 # 是化學的成分，是特技！
-#: src/commands.c:632
+#: src/commands.c:633
 #, c-format
 msgid "*** Archive member '%s' may be bogus; not deleted"
 msgstr "*** 封存成員「%s」可能是假的；未刪除"
 
-#: src/commands.c:646
+#: src/commands.c:647
 #, c-format
 msgid "*** [%s] Deleting file '%s'"
 msgstr "*** [%s] 正在刪除檔案「%s」"
 
-#: src/commands.c:648
+#: src/commands.c:649
 #, c-format
 msgid "*** Deleting file '%s'"
 msgstr "*** 正在刪除檔案「%s」"
 
-#: src/commands.c:684
+#: src/commands.c:685
 msgid "#  recipe to execute"
 msgstr "#  要執行的方案"
 
-#: src/commands.c:687
+#: src/commands.c:688
 msgid " (built-in):"
 msgstr " (內建)："
 
-#: src/commands.c:689
+#: src/commands.c:690
 #, c-format
 msgid " (from '%s', line %lu):\n"
 msgstr " (從「%s」，行 %lu)：\n"
 
-#: src/dir.c:1106
+#: src/dir.c:1108
 msgid ""
 "\n"
 "# Directories\n"
@@ -145,14 +145,15 @@ msgstr ""
 "\n"
 "# 目錄\n"
 
-#: src/dir.c:1118
+#: src/dir.c:1120
 #, c-format
 msgid "# %s: could not be stat'd.\n"
 msgstr "# %s：無法對其進行 stat 動作。\n"
 
-#: src/dir.c:1122
-msgid "# %s (key %s, mtime %I64u): could not be opened.\n"
-msgstr "# %s (關鍵字 %s，修改時間 %I64u)：無法打開。\n"
+#: src/dir.c:1123
+#, c-format
+msgid "# %s (key %s, mtime %s): could not be opened.\n"
+msgstr "# %s (關鍵字 %s，修改時間 %s)：無法打開。\n"
 
 #: src/dir.c:1127
 #, c-format
@@ -164,41 +165,42 @@ msgstr "# %s (裝置 %d，i-節點 [%d,%d,%d])：無法打開。\n"
 msgid "# %s (device %ld, inode %ld): could not be opened.\n"
 msgstr "# %s (裝置 %ld，i-節點 %ld)：無法打開。\n"
 
-#: src/dir.c:1159
-msgid "# %s (key %s, mtime %I64u): "
-msgstr "# %s (關鍵字 %s，修改時間 %I64u)："
+#: src/dir.c:1156
+#, c-format
+msgid "# %s (key %s, mtime %s): "
+msgstr "# %s (關鍵字 %s，修改時間 %s)："
 
-#: src/dir.c:1164
+#: src/dir.c:1160
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): "
 msgstr "# %s (裝置 %d，i-節點 [%d,%d,%d])："
 
-#: src/dir.c:1169
+#: src/dir.c:1165
 #, c-format
 msgid "# %s (device %ld, inode %ld): "
 msgstr "# %s (裝置 %ld，i-節點 %ld)："
 
-#: src/dir.c:1175 src/dir.c:1196
+#: src/dir.c:1169 src/dir.c:1190
 msgid "No"
 msgstr "無"
 
-#: src/dir.c:1178 src/dir.c:1199
+#: src/dir.c:1172 src/dir.c:1193
 msgid " files, "
 msgstr " 檔案， "
 
-#: src/dir.c:1180 src/dir.c:1201
+#: src/dir.c:1174 src/dir.c:1195
 msgid "no"
 msgstr "無"
 
-#: src/dir.c:1183
+#: src/dir.c:1177
 msgid " impossibilities"
 msgstr " 不可能"
 
-#: src/dir.c:1187
+#: src/dir.c:1181
 msgid " so far."
 msgstr " 迄今為止。"
 
-#: src/dir.c:1204
+#: src/dir.c:1198
 #, c-format
 msgid " impossibilities in %lu directories.\n"
 msgstr " 不可能在 %lu 目錄中。\n"
@@ -218,173 +220,173 @@ msgstr "遞迴變數「%s」（最終將會）引用自身"
 msgid "unterminated variable reference"
 msgstr "未終止的變數引用"
 
-#: src/file.c:282
+#: src/file.c:269
 #, c-format
 msgid "Recipe was specified for file '%s' at %s:%lu,"
 msgstr "關於檔案「%s」的指令方案在 %s:%lu 處指定，"
 
-#: src/file.c:287
+#: src/file.c:274
 #, c-format
 msgid "Recipe for file '%s' was found by implicit rule search,"
 msgstr "關於檔案「%s」的指令方案透過隱含規則搜尋而找到，"
 
-#: src/file.c:291
+#: src/file.c:278
 #, c-format
 msgid "but '%s' is now considered the same file as '%s'."
 msgstr "但「%s」現在被看做「%s」的同一個檔案。"
 
-#: src/file.c:294
+#: src/file.c:281
 #, c-format
 msgid "Recipe for '%s' will be ignored in favor of the one for '%s'."
 msgstr "「%s」的指令方案被忽略，轉而使用「%s」的。"
 
-#: src/file.c:314
+#: src/file.c:301
 #, c-format
 msgid "can't rename single-colon '%s' to double-colon '%s'"
 msgstr "無法將單冒號「%s」重新命名為雙冒號「%s」"
 
-#: src/file.c:320
+#: src/file.c:307
 #, c-format
 msgid "can't rename double-colon '%s' to single-colon '%s'"
 msgstr "無法將雙冒號「%s」重新命名為單冒號「%s」"
 
-#: src/file.c:417
+#: src/file.c:404
 #, c-format
 msgid "*** Deleting intermediate file '%s'"
 msgstr "*** 正在刪除中間檔案「%s」"
 
-#: src/file.c:421
+#: src/file.c:408
 #, c-format
 msgid "Removing intermediate files...\n"
 msgstr "正在刪除中間檔案...\n"
 
-#: src/file.c:835
+#: src/file.c:822
 #, c-format
 msgid "%s cannot be both .NOTINTERMEDIATE and .INTERMEDIATE"
 msgstr "%s 不能同時是 .NOTINTERMEDIATE 和 .INTERMEDIATE"
 
-#: src/file.c:850
+#: src/file.c:837
 #, c-format
 msgid "%s cannot be both .NOTINTERMEDIATE and .SECONDARY"
 msgstr "%s 不能同時是 .NOTINTERMEDIATE 和 .SECONDARY"
 
-#: src/file.c:860
+#: src/file.c:847
 #, c-format
 msgid ".NOTINTERMEDIATE and .SECONDARY are mutually exclusive"
 msgstr ".NOTINTERMEDIATE 和 .SECONDARY 互斥"
 
-#: src/file.c:952
+#: src/file.c:939
 msgid "Current time"
 msgstr "目前時間"
 
-#: src/file.c:956
+#: src/file.c:943
 #, c-format
 msgid "%s: Timestamp out of range; substituting %s"
 msgstr "%s：時間標記超出範圍；正在取代 %s"
 
-#: src/file.c:1096
+#: src/file.c:1086
 msgid "# Not a target:"
 msgstr "# 不是一個目標："
 
-#: src/file.c:1101
+#: src/file.c:1091
 msgid "#  Precious file (prerequisite of .PRECIOUS)."
 msgstr "#  重要檔案 (.PRECIOUS 的前提)。"
 
-#: src/file.c:1103
+#: src/file.c:1093
 msgid "#  Phony target (prerequisite of .PHONY)."
 msgstr "#  假目標 (.PHONY 的前提)。"
 
-#: src/file.c:1105
+#: src/file.c:1095
 msgid "#  Command line target."
 msgstr "#  指令列目標。"
 
-#: src/file.c:1107
+#: src/file.c:1097
 msgid "#  A default, MAKEFILES, or -include/sinclude makefile."
 msgstr "#  預設的、MAKEFILES 指定的、-include/sinclude 包含的 makefile。"
 
-#: src/file.c:1109
+#: src/file.c:1099
 msgid "#  Builtin rule"
 msgstr "#  內建規則"
 
-#: src/file.c:1111
+#: src/file.c:1101
 msgid "#  Implicit rule search has been done."
 msgstr "#  對隱含規則的搜尋已完成。"
 
-#: src/file.c:1112
+#: src/file.c:1102
 msgid "#  Implicit rule search has not been done."
 msgstr "#  對隱含規則的搜尋尚未完成。"
 
-#: src/file.c:1114
+#: src/file.c:1104
 #, c-format
 msgid "#  Implicit/static pattern stem: '%s'\n"
 msgstr "#  隱含/靜態模式主幹：「%s」\n"
 
-#: src/file.c:1116
+#: src/file.c:1106
 msgid "#  File is an intermediate prerequisite."
 msgstr "#  檔案是一個中間前提。"
 
-#: src/file.c:1118
+#: src/file.c:1108
 msgid "#  File is a prerequisite of .NOTINTERMEDIATE."
 msgstr "#  檔案是 .NOTINTERMEDIATE 的前提。"
 
-#: src/file.c:1120
+#: src/file.c:1110
 msgid "#  File is secondary (prerequisite of .SECONDARY)."
 msgstr "#  檔案是 secondary 的（.SECONDARY 的前提）。"
 
-#: src/file.c:1124
+#: src/file.c:1114
 msgid "#  Also makes:"
 msgstr "#  還要製作："
 
-#: src/file.c:1130
+#: src/file.c:1120
 msgid "#  Modification time never checked."
 msgstr "#  從不檢查修改時間。"
 
-#: src/file.c:1132
+#: src/file.c:1122
 msgid "#  File does not exist."
 msgstr "#  檔案不存在。"
 
-#: src/file.c:1134
+#: src/file.c:1124
 msgid "#  File is very old."
 msgstr "#  檔案非常陳舊。"
 
-#: src/file.c:1139
+#: src/file.c:1129
 #, c-format
 msgid "#  Last modified %s\n"
 msgstr "#  最近更新 %s\n"
 
-#: src/file.c:1142
+#: src/file.c:1132
 msgid "#  File has been updated."
 msgstr "#  檔案已經被更新。"
 
-#: src/file.c:1142
+#: src/file.c:1132
 msgid "#  File has not been updated."
 msgstr "#  檔案尚未被更新。"
 
-#: src/file.c:1146
+#: src/file.c:1136
 msgid "#  Recipe currently running (THIS IS A BUG)."
 msgstr "#  正在執行的方案 (這是 BUG)。"
 
-#: src/file.c:1149
+#: src/file.c:1139
 msgid "#  Dependencies recipe running (THIS IS A BUG)."
 msgstr "#  正在執行的依賴性方案 (這是 BUG)。"
 
-#: src/file.c:1158
+#: src/file.c:1148
 msgid "#  Successfully updated."
 msgstr "#  更新成功。"
 
-#: src/file.c:1162
+#: src/file.c:1152
 msgid "#  Needs to be updated (-q is set)."
 msgstr "#  需要更新 (用 -q 設定)。"
 
-#: src/file.c:1165
+#: src/file.c:1155
 msgid "#  Failed to be updated."
 msgstr "#  更新失敗。"
 
-#: src/file.c:1170
+#: src/file.c:1160
 msgid "#  Invalid value in 'command_state' member!"
 msgstr "# 「command_state」成員中存在無效的值！"
 
-#: src/file.c:1189
+#: src/file.c:1179
 msgid ""
 "\n"
 "# Files"
@@ -392,7 +394,7 @@ msgstr ""
 "\n"
 "# 檔案"
 
-#: src/file.c:1193
+#: src/file.c:1183
 msgid ""
 "\n"
 "# files hash-table stats:\n"
@@ -402,12 +404,12 @@ msgstr ""
 "# 檔案雜湊表狀態:\n"
 "# "
 
-#: src/file.c:1203
+#: src/file.c:1193
 #, c-format
 msgid "%s: Field '%s' not cached: %s"
 msgstr "%s：欄位「%s」未被快取：%s"
 
-#: src/function.c:779 src/function.c:1285
+#: src/function.c:779 src/function.c:1284
 #, c-format
 msgid "%s: empty value"
 msgstr "%s：空值"
@@ -424,176 +426,181 @@ msgstr "傳入 “word” 函式的第一個引數無效"
 #: src/function.c:803
 #, c-format
 msgid "first argument to 'word' function must be greater than 0"
-msgstr "「word」函數的第一個參數必須大於 0"
+msgstr "“word” 函數的第一個參數必須大於 0"
 
-#: src/function.c:822
+#: src/function.c:821
 msgid "invalid first argument to 'wordlist' function"
 msgstr "傳入 “wordlist” 函式的第一個引數無效"
 
-#: src/function.c:824
+#: src/function.c:822
 msgid "invalid second argument to 'wordlist' function"
 msgstr "傳入 “wordlist” 函式的第二個引數無效"
 
-#: src/function.c:1329
+#: src/function.c:1328
 msgid "non-numeric first argument to 'intcmp' function"
 msgstr "傳入 “intcmp” 函式的第一個引數不是數字"
 
-#: src/function.c:1330
+#: src/function.c:1329
 msgid "non-numeric second argument to 'intcmp' function"
 msgstr "傳入 “intcmp” 函式的第二個引數不是數字"
 
 # 程式設計師的函數名提示，還是不要動吧。
-#: src/function.c:1685
+#: src/function.c:1684
 #, c-format
 msgid "windows32_openpipe: DuplicateHandle(In) failed (e=%lu)\n"
 msgstr "windows32_openpipe: DuplicateHandle(In) 失敗 (e=%lu)\n"
 
-#: src/function.c:1709
+#: src/function.c:1708
 #, c-format
 msgid "windows32_openpipe: DuplicateHandle(Err) failed (e=%lu)\n"
 msgstr "windows32_openpipe: DuplicateHandle(Err) 失敗 (e=%lu)\n"
 
-#: src/function.c:1716
+#: src/function.c:1715
 #, c-format
 msgid "CreatePipe() failed (e=%lu)\n"
 msgstr "CreatePipe() 失敗 (e=%lu)\n"
 
-#: src/function.c:1724
+#: src/function.c:1723
 #, c-format
 msgid "windows32_openpipe(): process_init_fd() failed\n"
 msgstr "windows32_openpipe(): process_init_fd() 失敗\n"
 
-#: src/function.c:1984
+#: src/function.c:1983
 #, c-format
 msgid "Cleaning up temporary batch file %s\n"
 msgstr "正在清除暫時批次檔 %s\n"
 
-#: src/function.c:2344 src/function.c:2374
+#: src/function.c:2348 src/function.c:2388
 #, c-format
 msgid "file: missing filename"
 msgstr "file：缺少檔案名"
 
-#: src/function.c:2348 src/function.c:2384
+#: src/function.c:2358 src/function.c:2408
 #, c-format
 msgid "open: %s: %s"
 msgstr "open: %s: %s"
 
-#: src/function.c:2361
+#: src/function.c:2371
 #, c-format
 msgid "write: %s: %s"
 msgstr "write: %s: %s"
 
-#: src/function.c:2364 src/function.c:2403
+#: src/function.c:2374 src/function.c:2427
 #, c-format
 msgid "close: %s: %s"
 msgstr "close：%s：%s"
 
-#: src/function.c:2377
+#: src/function.c:2391
 #, c-format
 msgid "file: too many arguments"
 msgstr "file：太多參數"
 
-#: src/function.c:2398
+#: src/function.c:2404
+#, c-format
+msgid "file: Failed to open '%s': %s\n"
+msgstr "file：無法開啟 '%s'：%s\n"
+
+#: src/function.c:2422
 #, c-format
 msgid "read: %s: %s"
 msgstr "read：%s：%s"
 
-#: src/function.c:2410
+#: src/function.c:2434
 #, c-format
 msgid "file: invalid file operation: %s"
 msgstr "file：無效檔案（file）動作：%s"
 
-#: src/function.c:2528
+#: src/function.c:2552
 #, c-format
-msgid "insufficient number of arguments (%d) to function '%s'"
-msgstr "函數「%2$s」的參數數量 (%1$d) 不夠"
+msgid "insufficient number of arguments (%u) to function '%s'"
+msgstr "傳入 '%2$s' 函式的引數數量 (%1$u) 不足"
 
-#: src/function.c:2540
+#: src/function.c:2564
 #, c-format
 msgid "unimplemented on this platform: function '%s'"
 msgstr "在本平台上未實現：函數「%s」"
 
-#: src/function.c:2609
+#: src/function.c:2633
 #, c-format
 msgid "unterminated call to function '%s': missing '%c'"
 msgstr "對函數「%s」的未終止的呼叫：遺漏「%c」"
 
-#: src/function.c:2792
+#: src/function.c:2816
 #, c-format
 msgid "Empty function name"
 msgstr "空函數名"
 
-#: src/function.c:2794
+#: src/function.c:2818
 #, c-format
 msgid "Invalid function name: %s"
 msgstr "無效的函數名稱：%s"
 
-#: src/function.c:2796
+#: src/function.c:2820
 #, c-format
 msgid "Function name too long: %s"
 msgstr "函數名稱太長：%s"
 
-#: src/function.c:2799
+#: src/function.c:2823
 #, c-format
 msgid "Invalid minimum argument count (%u) for function %s"
 msgstr "函數「%2$s」的最少參數數量 (%1$u) 無效"
 
-#: src/function.c:2802
+#: src/function.c:2826
 #, c-format
 msgid "Invalid maximum argument count (%u) for function %s"
 msgstr "函數「%2$s」的最多參數數量 (%1$u) 無效"
 
-#: src/getopt.c:659
+#: src/getopt.c:663
 #, c-format
 msgid "%s: option '%s' is ambiguous\n"
 msgstr "%s：選項「%s」含義不清\n"
 
-#: src/getopt.c:683
+#: src/getopt.c:688
 #, c-format
 msgid "%s: option '--%s' doesn't allow an argument\n"
 msgstr "%s：選項「--%s」不允許參數\n"
 
-#: src/getopt.c:688
+#: src/getopt.c:693
 #, c-format
 msgid "%s: option '%c%s' doesn't allow an argument\n"
 msgstr "%s：選項「%c%s」不允許參數\n"
 
-#: src/getopt.c:705 src/getopt.c:878
+#: src/getopt.c:710 src/getopt.c:883
 #, c-format
 msgid "%s: option '%s' requires an argument\n"
 msgstr "%s：選項「%s」需要一個參數\n"
 
-#: src/getopt.c:734
+#: src/getopt.c:739
 #, c-format
 msgid "%s: unrecognized option '--%s'\n"
 msgstr "%s：無法識別的選項「--%s」\n"
 
-#: src/getopt.c:738
+#: src/getopt.c:743
 #, c-format
 msgid "%s: unrecognized option '%c%s'\n"
 msgstr "%s：無法識別的選項「%c%s」\n"
 
-#: src/getopt.c:764
+#: src/getopt.c:769
 #, c-format
 msgid "%s: illegal option -- %c\n"
 msgstr "%s：選項無效 ─ %c\n"
 
-#: src/getopt.c:767
+#: src/getopt.c:772
 #, c-format
 msgid "%s: invalid option -- %c\n"
 msgstr "%s：無效選項 -- %c\n"
 
-#: src/getopt.c:797 src/getopt.c:927
+#: src/getopt.c:802 src/getopt.c:932
 #, c-format
 msgid "%s: option requires an argument -- %c\n"
 msgstr "%s：選項需要一個參數 -- %c\n"
 
-#: src/getopt.c:844
+#: src/getopt.c:849
 #, c-format
 msgid "%s: option '-W %s' is ambiguous\n"
 msgstr "%s：選項「-W %s」含義不清\n"
 
-#: src/getopt.c:862
+#: src/getopt.c:867
 #, c-format
 msgid "%s: option '-W %s' doesn't allow an argument\n"
 msgstr "%s：選項「-W %s」不允許給出參數\n"
@@ -643,178 +650,178 @@ msgstr "正在為「%s」尋找封存成員隱含規則。\n"
 msgid "No archive-member implicit rule found for '%s'.\n"
 msgstr "沒找到「%s」的封存成員隱含規則。\n"
 
-#: src/implicit.c:324
+#: src/implicit.c:326
 #, c-format
 msgid "Avoiding implicit rule recursion for rule '%s'.\n"
 msgstr "防止「%s」規則發生隱含規則遞迴。\n"
 
-#: src/implicit.c:449
+#: src/implicit.c:451
 #, c-format
 msgid "Trying harder.\n"
 msgstr "更努力嘗試。\n"
 
-#: src/implicit.c:499
+#: src/implicit.c:501
 #, c-format
 msgid "Trying pattern rule '%s' with stem '%.*s'.\n"
 msgstr "嘗試將「%s」模式規則與「%.*s」主幹配對。\n"
 
-#: src/implicit.c:504
+#: src/implicit.c:506
 #, c-format
 msgid "Stem too long: '%s%.*s'.\n"
 msgstr "主幹太長：「%s%.*s」。\n"
 
-#: src/implicit.c:766
+#: src/implicit.c:768
 #, c-format
 msgid "Rejecting rule '%s' due to impossible rule prerequisite '%s'.\n"
 msgstr "拒絕「%s」規則，因為「%s」規則前提不可能發生。\n"
 
-#: src/implicit.c:768
+#: src/implicit.c:770
 #, c-format
 msgid "Rejecting rule '%s' due to impossible implicit prerequisite '%s'.\n"
 msgstr "拒絕「%s」規則，因為「%s」隱含前提不可能發生。\n"
 
-#: src/implicit.c:785
+#: src/implicit.c:787
 #, c-format
 msgid "Trying rule prerequisite '%s'.\n"
 msgstr "嘗試規則前提「%s」。\n"
 
-#: src/implicit.c:786
+#: src/implicit.c:788
 #, c-format
 msgid "Trying implicit prerequisite '%s'.\n"
 msgstr "嘗試隱含前提「%s」。\n"
 
-#: src/implicit.c:825
+#: src/implicit.c:827
 #, c-format
 msgid "'%s' ought to exist.\n"
 msgstr "「%s」應存在。\n"
 
-#: src/implicit.c:832
+#: src/implicit.c:834
 #, c-format
 msgid "Found '%s'.\n"
 msgstr "找到「%s」。\n"
 
-#: src/implicit.c:840
+#: src/implicit.c:842
 #, c-format
 msgid "Using compatibility rule '%s' due to '%s'.\n"
 msgstr "使用「%s」相容性規則，因為「%s」。\n"
 
-#: src/implicit.c:854
-#, fuzzy, c-format
+#: src/implicit.c:856
+#, c-format
 msgid "Prerequisite '%s' of rule '%s' does not qualify as ought to exist.\n"
-msgstr "「%2$s」規則的「%1$s」前提沒法成立「應當存在」的條件。\n"
+msgstr "「%2$s」規則的「%1$s」前提不符合應該存在的條件。\n"
 
-#: src/implicit.c:868
+#: src/implicit.c:870
 #, c-format
 msgid "Found prerequisite '%s' as VPATH '%s'.\n"
 msgstr "在「%s」VPATH 找到「%s」前提。\n"
 
-#: src/implicit.c:883
+#: src/implicit.c:885
 #, c-format
 msgid "Looking for a rule with explicit file '%s'.\n"
 msgstr "正在尋找有明確檔案「%s」的規則。\n"
 
-#: src/implicit.c:884
+#: src/implicit.c:886
 #, c-format
 msgid "Looking for a rule with intermediate file '%s'.\n"
 msgstr "正在尋找包含中間檔案「%s」的規則。\n"
 
-#: src/implicit.c:925
+#: src/implicit.c:927
 #, c-format
 msgid "Rejecting rule '%s' due to impossible prerequisite '%s'.\n"
 msgstr "拒絕「%s」規則，因為「%s」前提不可能發生。\n"
 
-#: src/implicit.c:929
+#: src/implicit.c:931
 #, c-format
 msgid "Not found '%s'.\n"
 msgstr "找不到「%s」。\n"
 
-#: src/implicit.c:1142
+#: src/implicit.c:1144
 #, c-format
 msgid "Found implicit rule '%s' for '%s'.\n"
 msgstr "找到「%2$s」的「%1$s」隱含規則。\n"
 
-#: src/implicit.c:1149
+#: src/implicit.c:1151
 #, c-format
 msgid "Searching for a compatibility rule for '%s'.\n"
 msgstr "正在搜尋「%s」的相容性規則。\n"
 
-#: src/implicit.c:1155
+#: src/implicit.c:1157
 #, c-format
 msgid "No implicit rule found for '%s'.\n"
 msgstr "找不到關於「%s」的隱含規則。\n"
 
-#: src/job.c:376
+#: src/job.c:377
 msgid "Cannot create a temporary file"
 msgstr "無法建立暫存檔案"
 
-#: src/job.c:555
+#: src/job.c:549
 msgid " (core dumped)"
 msgstr " (已傾印核心)"
 
-#: src/job.c:560
+#: src/job.c:554
 msgid " (ignored)"
 msgstr " (已忽略）"
 
-#: src/job.c:564 src/job.c:1909
+#: src/job.c:558 src/job.c:1896
 msgid "<builtin>"
 msgstr "<內建>"
 
-#: src/job.c:590
+#: src/job.c:584
 #, c-format
 msgid "%s[%s: %s] Error %d%s%s"
 msgstr "%s[%s: %s] 錯誤 %d%s%s"
 
-#: src/job.c:680
+#: src/job.c:674
 #, c-format
 msgid "*** Waiting for unfinished jobs...."
 msgstr "*** 正在等待未完成的作業...."
 
-#: src/job.c:722
+#: src/job.c:716
 #, c-format
 msgid "Live child %p (%s) PID %s %s\n"
 msgstr "使用中子程序 %p (%s) PID %s %s\n"
 
-#: src/job.c:724 src/job.c:919 src/job.c:1087 src/job.c:1661
+#: src/job.c:718 src/job.c:913 src/job.c:1081 src/job.c:1649
 #, c-format
 msgid " (remote)"
 msgstr " (遠端)"
 
-#: src/job.c:917
+#: src/job.c:911
 #, c-format
 msgid "Reaping winning child %p PID %s %s\n"
 msgstr "正在中止獲勝的子程序 %p PID %s %s\n"
 
-#: src/job.c:918
+#: src/job.c:912
 #, c-format
 msgid "Reaping losing child %p PID %s %s\n"
 msgstr "正在中止失敗的子程序 %p PID %s %s\n"
 
-#: src/job.c:969
+#: src/job.c:963
 #, c-format
 msgid "Cleaning up temp batch file %s\n"
 msgstr "正在清除暫時批次檔 %s\n"
 
-#: src/job.c:975
+#: src/job.c:969
 #, c-format
 msgid "Cleaning up temp batch file %s failed (%d)\n"
 msgstr "清理暫時批次檔 %s 失敗 (%d)\n"
 
-#: src/job.c:1086
+#: src/job.c:1080
 #, c-format
 msgid "Removing child %p PID %s%s from chain.\n"
 msgstr "從鏈中刪除子程序 %p PID %s%s。\n"
 
-#: src/job.c:1149
+#: src/job.c:1143
 #, c-format
 msgid "Released token for child %p (%s).\n"
 msgstr "為子程序 %p (%s) 釋放憑證 (token)。\n"
 
-#: src/job.c:1592 src/job.c:2498
+#: src/job.c:1580 src/job.c:2533
 #, c-format
 msgid "process_easy() failed to launch process (e=%ld)\n"
 msgstr "process_easy() 啟動處理程序失敗 (e=%ld)\n"
 
-#: src/job.c:1596 src/job.c:2502
+#: src/job.c:1584 src/job.c:2537
 #, c-format
 msgid ""
 "\n"
@@ -823,85 +830,96 @@ msgstr ""
 "\n"
 "失敗執行中共有 %d 個參數。\n"
 
-#: src/job.c:1659
+#: src/job.c:1647
 #, c-format
 msgid "Putting child %p (%s) PID %s%s on the chain.\n"
 msgstr "將子程序 %p (%s) PID %s%s 放入鏈。\n"
 
-#: src/job.c:1892
+#: src/job.c:1880
 #, c-format
 msgid "Obtained token for child %p (%s).\n"
 msgstr "取得至處理程序 %p (%s) 的標記。\n"
 
-#: src/job.c:1918
+#: src/job.c:1905
+#, c-format
+msgid "%s: update target '%s' due to: target is .PHONY"
+msgstr "%s：更新「%s」目標，因為：目標是 .PHONY"
+
+#: src/job.c:1909
+#, c-format
+msgid "%s: update target '%s' due to: target does not exist"
+msgstr "%s：更新「%s」目標，因為：目標不存在"
+
+#: src/job.c:1916 src/job.c:1944
 #, c-format
 msgid "%s: update target '%s' due to: %s"
-msgstr "%s：更新「%s」，因為：%s"
+msgstr "%s：更新「%s」目標，因為：%s"
 
-#: src/job.c:1919
-msgid "target does not exist"
-msgstr "目標不存在"
+#: src/job.c:1932
+#, c-format
+msgid "%s: update target '%s' due to: unknown reasons"
+msgstr "%s：更新「%s」目標，因為：未知原因"
 
-#: src/job.c:2112
+#: src/job.c:2140
 #, c-format
 msgid "cannot enforce load limits on this operating system"
 msgstr "無法在本作業系統中實施負載限制"
 
-#: src/job.c:2114
+#: src/job.c:2142
 msgid "cannot enforce load limit: "
 msgstr "無法實施負載限制："
 
-#: src/job.c:2203
+#: src/job.c:2231
 #, c-format
 msgid "no more file handles: could not duplicate stdin"
 msgstr "檔案控制代碼已用盡：無法複製 stdin"
 
-#: src/job.c:2215
+#: src/job.c:2243
 #, c-format
 msgid "no more file handles: could not duplicate stdout"
 msgstr "檔案控制代碼已用盡：無法複製 stdout"
 
-#: src/job.c:2229
+#: src/job.c:2257
 #, c-format
 msgid "no more file handles: could not duplicate stderr"
 msgstr "檔案控制代碼已用盡：無法複製 stderr"
 
-#: src/job.c:2244
+#: src/job.c:2272
 #, c-format
 msgid "Could not restore stdin"
 msgstr "無法還原 stdin"
 
-#: src/job.c:2252
+#: src/job.c:2280
 #, c-format
 msgid "Could not restore stdout"
 msgstr "無法還原 stdout"
 
-#: src/job.c:2260
+#: src/job.c:2288
 #, c-format
 msgid "Could not restore stderr"
 msgstr "無法還原 stderr"
 
-#: src/job.c:2531
+#: src/job.c:2566
 #, c-format
 msgid "make reaped child pid %s, still waiting for pid %s\n"
 msgstr "make 已中止的子程序 pid %s，仍在等待 pid %s\n"
 
-#: src/job.c:2629
+#: src/job.c:2674
 #, c-format
 msgid "spawnvpe: environment space might be exhausted"
 msgstr "spawnvpe: 環境變數空間可能會耗盡"
 
-#: src/job.c:2868
+#: src/job.c:2913
 #, c-format
 msgid "$SHELL changed (was '%s', now '%s')\n"
 msgstr "$SHELL 已改變 (原為「%s」，現為「%s」)\n"
 
-#: src/job.c:3306 src/job.c:3496
+#: src/job.c:3356 src/job.c:3560
 #, c-format
 msgid "Creating temporary batch file %s\n"
 msgstr "正在建立暫時批檔案 %s\n"
 
-#: src/job.c:3314
+#: src/job.c:3364
 #, c-format
 msgid ""
 "Batch file contents:\n"
@@ -910,7 +928,7 @@ msgstr ""
 "批次檔內容：\n"
 "\t@echo off\n"
 
-#: src/job.c:3508
+#: src/job.c:3572
 #, c-format
 msgid ""
 "Batch file contents:%s\n"
@@ -919,7 +937,7 @@ msgstr ""
 "批次檔內容：%s\n"
 "\t%s\n"
 
-#: src/job.c:3616
+#: src/job.c:3680
 #, c-format
 msgid "%s (line %d) Bad shell context (!unixy && !batch_mode_shell)\n"
 msgstr "%s (行 %d) 錯誤的 shell 上下文 (!unixy && !batch_mode_shell)\n"
@@ -964,33 +982,33 @@ msgstr "正在卸載 %s 共用物件\n"
 msgid "The 'load' operation is not supported on this platform"
 msgstr "本平台不支援 “load” 操作"
 
-#: src/main.c:317
+#: src/main.c:319
 msgid "Options:\n"
 msgstr "選項：\n"
 
-#: src/main.c:318
+#: src/main.c:320
 msgid "  -b, -m                      Ignored for compatibility.\n"
 msgstr "  -b, -m                      為相容性而忽略。\n"
 
-#: src/main.c:320
+#: src/main.c:322
 msgid "  -B, --always-make           Unconditionally make all targets.\n"
 msgstr "  -B, --always-make           無條件製作 (make) 所有目標。\n"
 
-#: src/main.c:322
+#: src/main.c:324
 msgid ""
 "  -C DIRECTORY, --directory=DIRECTORY\n"
 "                              Change to DIRECTORY before doing anything.\n"
 msgstr "  -C 目錄, --directory=目錄    在執行前先切換到 <目錄>。\n"
 
-#: src/main.c:325
+#: src/main.c:327
 msgid "  -d                          Print lots of debugging information.\n"
 msgstr "  -d                          輸出大量除錯訊息。\n"
 
-#: src/main.c:327
+#: src/main.c:329
 msgid "  --debug[=FLAGS]             Print various types of debugging information.\n"
 msgstr "  --debug[=旗標]               輸出各種除錯訊息。\n"
 
-#: src/main.c:329
+#: src/main.c:331
 msgid ""
 "  -e, --environment-overrides\n"
 "                              Environment variables override makefiles.\n"
@@ -998,11 +1016,11 @@ msgstr ""
 "  -e, --environment-overrides\n"
 "                              環境變數覆蓋 makefile 中的變數。\n"
 
-#: src/main.c:332
+#: src/main.c:334
 msgid "  -E STRING, --eval=STRING    Evaluate STRING as a makefile statement.\n"
 msgstr "  -E 字串, --eval=字串        將 <字串> 作為 makefile 語句估值。\n"
 
-#: src/main.c:334
+#: src/main.c:336
 msgid ""
 "  -f FILE, --file=FILE, --makefile=FILE\n"
 "                              Read FILE as a makefile.\n"
@@ -1010,33 +1028,33 @@ msgstr ""
 "  -f 檔案, --file=檔案, --makefile=檔案\n"
 "                              從 <檔案> 中讀入 makefile。\n"
 
-#: src/main.c:337
+#: src/main.c:339
 msgid "  -h, --help                  Print this message and exit.\n"
 msgstr "  -h, --help                  輸出該訊息並離開。\n"
 
-#: src/main.c:339
+#: src/main.c:341
 msgid "  -i, --ignore-errors         Ignore errors from recipes.\n"
 msgstr "  -i, --ignore-errors         忽略來自指令方案的錯誤。\n"
 
-#: src/main.c:341
+#: src/main.c:343
 msgid ""
 "  -I DIRECTORY, --include-dir=DIRECTORY\n"
 "                              Search DIRECTORY for included makefiles.\n"
 msgstr "  -I 目錄, --include-dir=目錄  在 <目錄> 中搜尋被包含的 makefile。\n"
 
-#: src/main.c:344
+#: src/main.c:346
 msgid "  -j [N], --jobs[=N]          Allow N jobs at once; infinite jobs with no arg.\n"
 msgstr "  -j [N], --jobs[=N]          同時允許 N 個作業；無參數表明允許無限個作業。\n"
 
-#: src/main.c:346
+#: src/main.c:348
 msgid "  --jobserver-style=STYLE     Select the style of jobserver to use.\n"
 msgstr "  --jobserver-style=STYLE     選擇 jobserver 要使用的風格。\n"
 
-#: src/main.c:348
+#: src/main.c:350
 msgid "  -k, --keep-going            Keep going when some targets can't be made.\n"
 msgstr "  -k, --keep-going            當某些目標無法製作時仍然繼續。\n"
 
-#: src/main.c:350
+#: src/main.c:352
 msgid ""
 "  -l [N], --load-average[=N], --max-load[=N]\n"
 "                              Don't start multiple jobs unless load is below N.\n"
@@ -1044,11 +1062,11 @@ msgstr ""
 "  -l [N], --load-average[=N], --max-load[=N]\n"
 "                              在系統負載高於 N 時不啟動多作業。\n"
 
-#: src/main.c:353
+#: src/main.c:355
 msgid "  -L, --check-symlink-times   Use the latest mtime between symlinks and target.\n"
 msgstr "  -L, --check-symlink-times   使用符號連結及符號連結目標中修改時間較晚的一個。\n"
 
-#: src/main.c:355
+#: src/main.c:357
 msgid ""
 "  -n, --just-print, --dry-run, --recon\n"
 "                              Don't actually run any recipe; just print them.\n"
@@ -1056,7 +1074,7 @@ msgstr ""
 "  -n, --just-print, --dry-run, --recon\n"
 "                              只輸出指令方案，不實際執行。\n"
 
-#: src/main.c:358
+#: src/main.c:360
 msgid ""
 "  -o FILE, --old-file=FILE, --assume-old=FILE\n"
 "                              Consider FILE to be very old and don't remake it.\n"
@@ -1064,7 +1082,7 @@ msgstr ""
 "  -o 檔案, --old-file=檔案, --assume-old=檔案\n"
 "                              將 <檔案> 當做很舊，不必重新製作。\n"
 
-#: src/main.c:361
+#: src/main.c:363
 msgid ""
 "  -O[TYPE], --output-sync[=TYPE]\n"
 "                              Synchronize output of parallel jobs by TYPE.\n"
@@ -1072,23 +1090,23 @@ msgstr ""
 "  -O[類型], --output-sync[=類型]\n"
 "                           使用 <類型> 方式同步並行作業輸出。\n"
 
-#: src/main.c:364
+#: src/main.c:366
 msgid "  -p, --print-data-base       Print make's internal database.\n"
 msgstr "  -p, --print-data-base       輸出 make 的內部資料庫。\n"
 
-#: src/main.c:366
+#: src/main.c:368
 msgid "  -q, --question              Run no recipe; exit status says if up to date.\n"
 msgstr "  -q, --question              不執行任何方案；離開狀態說明是否已全部更新。\n"
 
-#: src/main.c:368
+#: src/main.c:370
 msgid "  -r, --no-builtin-rules      Disable the built-in implicit rules.\n"
 msgstr "  -r, --no-builtin-rules      停用內建隱含規則。\n"
 
-#: src/main.c:370
+#: src/main.c:372
 msgid "  -R, --no-builtin-variables  Disable the built-in variable settings.\n"
 msgstr "  -R, --no-builtin-variables  停用內建變數設定。\n"
 
-#: src/main.c:372
+#: src/main.c:374
 msgid ""
 "  --shuffle[={SEED|random|reverse|none}]\n"
 "                              Perform shuffle of prerequisites and goals.\n"
@@ -1099,15 +1117,15 @@ msgstr ""
 "                              none 不重新排列。\n"
 "\n"
 
-#: src/main.c:375
+#: src/main.c:377
 msgid "  -s, --silent, --quiet       Don't echo recipes.\n"
 msgstr "  -s, --silent, --quiet       不輸出方案指令。\n"
 
-#: src/main.c:377
+#: src/main.c:379
 msgid "  --no-silent                 Echo recipes (disable --silent mode).\n"
 msgstr "  --no-silent                 對方案進行回顯（停用 --silent 模式）。\n"
 
-#: src/main.c:379
+#: src/main.c:381
 msgid ""
 "  -S, --no-keep-going, --stop\n"
 "                              Turns off -k.\n"
@@ -1115,27 +1133,27 @@ msgstr ""
 "  -S, --no-keep-going, --stop\n"
 "                              關閉 -k。\n"
 
-#: src/main.c:382
+#: src/main.c:384
 msgid "  -t, --touch                 Touch targets instead of remaking them.\n"
 msgstr "  -t, --touch                 touch 目標（更新修改時間）而不是重新製作它們。\n"
 
-#: src/main.c:384
+#: src/main.c:386
 msgid "  --trace                     Print tracing information.\n"
 msgstr "  --trace                     輸出跟蹤訊息。\n"
 
-#: src/main.c:386
+#: src/main.c:388
 msgid "  -v, --version               Print the version number of make and exit.\n"
 msgstr "  -v, --version               輸出 make 的版本號並離開。\n"
 
-#: src/main.c:388
+#: src/main.c:390
 msgid "  -w, --print-directory       Print the current directory.\n"
 msgstr "  -w, --print-directory       輸出目前目錄。\n"
 
-#: src/main.c:390
+#: src/main.c:392
 msgid "  --no-print-directory        Turn off -w, even if it was turned on implicitly.\n"
 msgstr "  --no-print-directory        關閉 -w，即使 -w 預設開啟。\n"
 
-#: src/main.c:392
+#: src/main.c:394
 msgid ""
 "  -W FILE, --what-if=FILE, --new-file=FILE, --assume-new=FILE\n"
 "                              Consider FILE to be infinitely new.\n"
@@ -1143,36 +1161,36 @@ msgstr ""
 "  -W 檔案, --what-if=檔案, --new-file=檔案, --assume-new=檔案\n"
 "                              將 <檔案> 當做最新。\n"
 
-#: src/main.c:395
+#: src/main.c:397
 msgid "  --warn-undefined-variables  Warn when an undefined variable is referenced.\n"
 msgstr "  --warn-undefined-variables  當引用未定義變數的時候發出警告。\n"
 
-#: src/main.c:728 src/main.c:730
+#: src/main.c:735 src/main.c:737
 #, c-format
 msgid "write error: stdout"
 msgstr "寫錯誤: 標準輸出"
 
-#: src/main.c:742
+#: src/main.c:749
 #, c-format
 msgid "empty string invalid as file name"
 msgstr "空字串是無效的檔案名"
 
-#: src/main.c:834
+#: src/main.c:841
 #, c-format
 msgid "unknown debug level specification '%s'"
 msgstr "未知的除錯級別定義「%s」"
 
-#: src/main.c:874
+#: src/main.c:881
 #, c-format
 msgid "unknown output-sync type '%s'"
 msgstr "不明輸出同步類型「%s」"
 
-#: src/main.c:898
+#: src/main.c:905
 #, c-format
 msgid "Usage: %s [options] [target] ...\n"
 msgstr "用法：%s [選項] [目標] ...\n"
 
-#: src/main.c:904
+#: src/main.c:911
 #, c-format
 msgid ""
 "\n"
@@ -1181,7 +1199,7 @@ msgstr ""
 "\n"
 "該程式為 %s 編譯\n"
 
-#: src/main.c:906
+#: src/main.c:913
 #, c-format
 msgid ""
 "\n"
@@ -1190,17 +1208,17 @@ msgstr ""
 "\n"
 "該程式為 %s (%s) 編譯\n"
 
-#: src/main.c:909
+#: src/main.c:916
 #, c-format
 msgid "Report bugs to <bug-make@gnu.org>\n"
 msgstr "報告錯誤到 <bug-make@gnu.org>\n"
 
-#: src/main.c:940
+#: src/main.c:947
 #, c-format
 msgid "%s: Interrupt/Exception caught (code = 0x%lx, addr = 0x%p)\n"
 msgstr "%s：捕獲中斷/異常 (程式碼 = 0x%lx, 位址 = 0x%p)\n"
 
-#: src/main.c:947
+#: src/main.c:954
 #, c-format
 msgid ""
 "\n"
@@ -1215,166 +1233,181 @@ msgstr ""
 "異常標誌 = %lx\n"
 "異常位址 = 0x%p\n"
 
-#: src/main.c:955
+#: src/main.c:962
 #, c-format
 msgid "Access violation: write operation at address 0x%p\n"
 msgstr "存取衝突：位址 0x%p 處的寫入動作\n"
 
-#: src/main.c:956
+#: src/main.c:963
 #, c-format
 msgid "Access violation: read operation at address 0x%p\n"
 msgstr "存取衝突：位址 0x%p 處的讀取動作\n"
 
-#: src/main.c:1030 src/main.c:1044
+#: src/main.c:1035 src/main.c:1049
 #, c-format
 msgid "find_and_set_shell() setting default_shell = %s\n"
 msgstr "find_and_set_shell() 設定 default_shell = %s\n"
 
-#: src/main.c:1100
+#: src/main.c:1105
 #, c-format
 msgid "find_and_set_shell() path search set default_shell = %s\n"
 msgstr "find_and_set_shell() 路徑搜尋結果設定 default_shell = %s\n"
 
-#: src/main.c:1809
+#: src/main.c:1158
+msgid "unlink (temporary file): "
+msgstr "刪除 (暫存檔)："
+
+#: src/main.c:1848
 #, c-format
 msgid "warning: jobserver unavailable: using -j1.  Add '+' to parent make rule."
 msgstr "警告: jobserver 不可用: 正使用 -j1。添加「+」到父 make 的規則。"
 
-#: src/main.c:1817
+#: src/main.c:1856
 #, c-format
 msgid "warning: -j%d forced in submake: resetting jobserver mode."
 msgstr "警告: 子 make 中強制 -j%d: 重設 jobserver 模式。"
 
-#: src/main.c:1906
+#: src/main.c:1945
 #, c-format
 msgid "Makefile from standard input specified twice"
 msgstr "指定了兩次源自標準輸入的 Makefile"
 
-#: src/main.c:1911
+#: src/main.c:1950
 #, c-format
-msgid "fopen: temporary file %s: %s"
-msgstr "fopen：暫存檔 %s：%s"
+msgid "cannot store makefile from stdin to a temporary file"
+msgstr "無法將來自標準輸入的 Makefile 儲存為暫存檔案"
 
-#: src/main.c:1918
+#: src/main.c:1958
 #, c-format
 msgid "fwrite: temporary file %s: %s"
 msgstr "fwrite：暫存檔 %s：%s"
 
-#: src/main.c:2073
+#: src/main.c:2113
 #, c-format
 msgid "warning: -j%d forced in makefile: resetting jobserver mode."
 msgstr "警告: 子 make 中強制 -j%d: 重設 jobserver 模式。"
 
-#: src/main.c:2169
+#: src/main.c:2209
 #, c-format
 msgid "Parallel jobs (-j) are not supported on this platform."
 msgstr "本平台不支援並行作業 (-j)。"
 
-#: src/main.c:2170
+#: src/main.c:2210
 #, c-format
 msgid "Resetting to single job (-j1) mode."
 msgstr "重設為單作業模式 (-j1)。"
 
-#: src/main.c:2226
+#: src/main.c:2266
+#, c-format
+msgid "Using jobserver controller %s\n"
+msgstr "使用 jobserver 控制器 %s\n"
+
+#: src/main.c:2268
+#, c-format
+msgid "Using output-sync mutex %s\n"
+msgstr "使用輸出同步鎖 (mutex) %s\n"
+
+#: src/main.c:2273
 #, c-format
 msgid "Symbolic links not supported: disabling -L."
 msgstr "不支援符號連結：停用 -L。"
 
-#: src/main.c:2307
+#: src/main.c:2345
+#, c-format
+msgid "Enabled shuffle mode: %s\n"
+msgstr "已啟用重新排列模式：%s\n"
+
+#: src/main.c:2357
 #, c-format
 msgid "Updating makefiles....\n"
 msgstr "正在更新 makefile....\n"
 
-#: src/main.c:2365
+#: src/main.c:2415
 #, c-format
 msgid "Makefile '%s' might loop; not remaking it.\n"
 msgstr "Makefile「%s」可能循環；不會重新執行它。\n"
 
-#: src/main.c:2411 src/main.c:2467 src/output.c:501
+#: src/main.c:2461 src/main.c:2517 src/output.c:523
 #, c-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: src/main.c:2444 src/read.c:967
+#: src/main.c:2494 src/read.c:964
 #, c-format
 msgid "%s: failed to load"
 msgstr "%s: 載入失敗"
 
-#: src/main.c:2496
+#: src/main.c:2546
 #, c-format
 msgid "Failed to remake makefile '%s'."
 msgstr "重新執行 makefile「%s」失敗。"
 
-#: src/main.c:2516
+#: src/main.c:2566
 #, c-format
 msgid "Included makefile '%s' was not found."
 msgstr "找不到被引入的 makefile「%s」。"
 
-#: src/main.c:2520
+#: src/main.c:2570
 #, c-format
 msgid "Makefile '%s' was not found"
 msgstr "找不到 makefile「%s」"
 
-#: src/main.c:2670
+#: src/main.c:2718
 #, c-format
 msgid "Couldn't change back to original directory"
 msgstr "無法切回原始目錄"
 
-#: src/main.c:2678
+#: src/main.c:2726
 #, c-format
 msgid "Re-executing[%u]:"
 msgstr "重新執行[%u]:"
 
-#: src/main.c:2806 src/main.c:3731
-msgid "unlink (temporary file): "
-msgstr "刪除 (暫存檔)："
-
-#: src/main.c:2841
+#: src/main.c:2881
 #, c-format
 msgid ".DEFAULT_GOAL contains more than one target"
 msgstr ".DEFAULT_GOAL 包含多餘一個目標"
 
-#: src/main.c:2865
+#: src/main.c:2905
 #, c-format
 msgid "No targets"
 msgstr "無目標"
 
-#: src/main.c:2867
+#: src/main.c:2907
 #, c-format
 msgid "No targets specified and no makefile found"
 msgstr "沒有指明目標並且找不到 makefile"
 
-#: src/main.c:2876
+#: src/main.c:2916
 #, c-format
 msgid "Updating goal targets....\n"
 msgstr "更新目標....\n"
 
-#: src/main.c:2900
+#: src/main.c:2940
 #, c-format
 msgid "warning:  Clock skew detected.  Your build may be incomplete."
 msgstr "警告：檢測到時鐘錯誤。您的構建版本可能是不完整的。"
 
-#: src/main.c:3164
+#: src/main.c:3223
 #, c-format
 msgid "the '%s%s' option requires a non-empty string argument"
 msgstr "「%s%s」選項需要非空字串參數"
 
-#: src/main.c:3245
+#: src/main.c:3316
 #, c-format
 msgid "the '-%c' option requires a positive integer argument"
 msgstr "「-%c」選項需要正整數參數"
 
-#: src/main.c:3630
+#: src/main.c:3722
 #, c-format
 msgid "%sBuilt for %s\n"
 msgstr "%s為 %s 編譯\n"
 
-#: src/main.c:3632
+#: src/main.c:3724
 #, c-format
 msgid "%sBuilt for %s (%s)\n"
 msgstr "%s為 %s (%s) 編譯\n"
 
-#: src/main.c:3643
+#: src/main.c:3735
 #, c-format
 msgid ""
 "%sLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\n"
@@ -1385,7 +1418,7 @@ msgstr ""
 "%s本軟體是自由軟體：您可以自由對其修改和重新發布。\n"
 "%s在法律允許的範圍內沒有其他保證。\n"
 
-#: src/main.c:3660
+#: src/main.c:3752
 #, c-format
 msgid ""
 "\n"
@@ -1394,7 +1427,7 @@ msgstr ""
 "\n"
 "# make 資料基礎，輸出在 %s"
 
-#: src/main.c:3670
+#: src/main.c:3762
 #, c-format
 msgid ""
 "\n"
@@ -1403,506 +1436,556 @@ msgstr ""
 "\n"
 "# 在 %s 上完成 make 資料基礎\n"
 
-#: src/output.c:91
+#: src/misc.c:601
+#, c-format
+msgid "%s value %s: %s"
+msgstr "%s 的值 %s：%s"
+
+#: src/misc.c:604
+#, c-format
+msgid "%s value %s: not a directory"
+msgstr "%s 的值 %s：不是目錄"
+
+#: src/misc.c:612
+#, c-format
+msgid "using default temporary directory '%s'"
+msgstr "使用預設的暫存目錄「%s」"
+
+#: src/misc.c:654
+#, c-format
+msgid "cannot generate temp path from %s: %s"
+msgstr "無法從 %s 產生暫存路徑：%s"
+
+#: src/misc.c:662
+#, c-format
+msgid "cannot generate temp name: %s"
+msgstr "無法產生暫存名稱：%s"
+
+#: src/misc.c:712
+#, c-format
+msgid "cannot create temporary file %s: %s"
+msgstr "無法建立 %s 暫存檔案：%s"
+
+#: src/misc.c:725
+#, c-format
+msgid "cannot unlink temporary file %s: %s"
+msgstr "無法刪除 %s 暫存檔案：%s"
+
+#: src/misc.c:755
+#, c-format
+msgid "fdopen: temporary file %s: %s"
+msgstr "fdopen: 暫存檔 %s：%s"
+
+#: src/misc.c:772
+#, c-format
+msgid "fopen: temporary file %s: %s"
+msgstr "fopen：暫存檔 %s：%s"
+
+#: src/output.c:95
 #, c-format
 msgid "%s: Entering an unknown directory\n"
 msgstr "%s: 進入一個未知的目錄\n"
 
-#: src/output.c:93
+#: src/output.c:97
 #, c-format
 msgid "%s: Leaving an unknown directory\n"
 msgstr "%s: 離開一個未知的目錄\n"
 
-#: src/output.c:96
+#: src/output.c:100
 #, c-format
 msgid "%s: Entering directory '%s'\n"
 msgstr "%s: 進入目錄「%s」\n"
 
-#: src/output.c:98
+#: src/output.c:102
 #, c-format
 msgid "%s: Leaving directory '%s'\n"
 msgstr "%s: 離開目錄「%s」\n"
 
-#: src/output.c:102
+#: src/output.c:106
 #, c-format
 msgid "%s[%u]: Entering an unknown directory\n"
 msgstr "%s[%u]: 進入一個未知的目錄\n"
 
-#: src/output.c:104
+#: src/output.c:108
 #, c-format
 msgid "%s[%u]: Leaving an unknown directory\n"
 msgstr "%s[%u]: 離開一個未知的目錄\n"
 
-#: src/output.c:107
+#: src/output.c:111
 #, c-format
 msgid "%s[%u]: Entering directory '%s'\n"
 msgstr "%s[%u]: 進入目錄「%s」\n"
 
-#: src/output.c:109
+#: src/output.c:113
 #, c-format
 msgid "%s[%u]: Leaving directory '%s'\n"
 msgstr "%s[%u]: 離開目錄「%s」\n"
 
-#: src/output.c:265
+#: src/output.c:252
+#, c-format
+msgid "cannot open output-sync lock file, suppressing output-sync."
+msgstr "無法開啟輸出同步的鎖定檔案，抑制輸出同步。"
+
+#: src/output.c:283
 #, c-format
 msgid "warning: Cannot acquire output lock, disabling output sync."
 msgstr "警告：無法索取輸出鎖，停用輸出同步。"
 
-#: src/output.c:458
+#: src/output.c:479
 msgid ".  Stop.\n"
 msgstr "。 停止。\n"
 
-#: src/output.c:492
+#: src/output.c:514
 #, c-format
 msgid "%s%s: %s"
 msgstr "%s%s: %s"
 
-#: src/posixos.c:158 src/posixos.c:163 src/posixos.c:224 src/posixos.c:229
+#: src/posixos.c:177 src/posixos.c:182 src/posixos.c:241 src/posixos.c:249
 #, c-format
-msgid "Cannot open jobserver %s: %s"
+msgid "cannot open jobserver %s: %s"
 msgstr "無法開啟 %s jobserver：%s"
 
-#: src/posixos.c:166
+#: src/posixos.c:193 src/w32/w32os.c:219
 #, c-format
-msgid "Jobserver setup (fifo %s)\n"
-msgstr "Jobserver 配置 (fifo %s)\n"
+msgid "unknown jobserver auth style '%s'"
+msgstr "jobserver 認證風格「%s」未知"
 
-#: src/posixos.c:176 src/w32/w32os.c:217
-#, c-format
-msgid "Unknown jobserver auth style '%s'"
-msgstr "jobserver 認證風格 “%s” 未知"
-
-#: src/posixos.c:180
+#: src/posixos.c:197
 msgid "creating jobs pipe"
 msgstr "正在建立作業管道"
 
-#: src/posixos.c:182
-#, c-format
-msgid "Jobserver setup (fds %d,%d)\n"
-msgstr "Jobserver 配置 (fds %d,%d)\n"
-
-#: src/posixos.c:194 src/posixos.c:416
+#: src/posixos.c:208 src/posixos.c:446
 msgid "duping jobs pipe"
 msgstr "正在複製作業管道"
 
-#: src/posixos.c:200
+#: src/posixos.c:214
 msgid "init jobserver pipe"
 msgstr "創始化作業伺服器管道"
 
-#: src/posixos.c:236
-#, c-format
-msgid "Jobserver client (fds %d,%d)\n"
-msgstr "Jobserver 客戶端（檔案描述符 %d,%d）\n"
-
-#: src/posixos.c:254
+#: src/posixos.c:273
 #, c-format
 msgid "invalid --jobserver-auth string '%s'"
 msgstr "--jobserver-auth 字串「%s」無效"
 
-#: src/posixos.c:344
+#: src/posixos.c:375
 msgid "write jobserver"
 msgstr "寫入作業伺服器"
 
-#: src/posixos.c:465
+#: src/posixos.c:495
 #, c-format
 msgid "job server shut down"
 msgstr "作業伺服器關閉"
 
 # , fuzzy
-#: src/posixos.c:468
+#: src/posixos.c:498
 msgid "pselect jobs pipe"
 msgstr "pselect 作業管道"
 
-#: src/posixos.c:484 src/posixos.c:598
+#: src/posixos.c:514 src/posixos.c:628
 msgid "read jobs pipe"
 msgstr "讀取作業管道"
 
-#: src/posixos.c:654
+#: src/posixos.c:684
 #, c-format
 msgid "invalid --sync-mutex string '%s'"
 msgstr "--sync-mutex 字串「%s」無效"
 
-#: src/posixos.c:662
+#: src/posixos.c:693
 #, c-format
 msgid "cannot open output sync mutex %s: %s"
 msgstr "無法開啟輸出同步鎖 (mutex) %s：%s"
+
+#: src/posixos.c:867
+#, c-format
+msgid "Cannot open '%s' with O_TMPFILE: %s.\n"
+msgstr "無法使用 O_TMPFILE 開啟「%s」：%s.\n"
 
 #: src/read.c:184
 #, c-format
 msgid "Reading makefiles...\n"
 msgstr "正在讀入 makefile...\n"
 
-#: src/read.c:330
+#: src/read.c:322
 #, c-format
 msgid "Reading makefile '%s'"
 msgstr "正在讀入 makefile「%s」"
 
-#: src/read.c:332
+#: src/read.c:324
 #, c-format
 msgid " (no default goal)"
 msgstr " (沒有預設目標)"
 
-#: src/read.c:334
+#: src/read.c:326
 #, c-format
 msgid " (search path)"
 msgstr " (搜尋路徑)"
 
-#: src/read.c:336
+#: src/read.c:328
 #, c-format
 msgid " (don't care)"
 msgstr " (不用理)"
 
-#: src/read.c:338
+#: src/read.c:330
 #, c-format
 msgid " (no ~ expansion)"
 msgstr " (沒有 ~ 展開)"
 
-#: src/read.c:660
+#: src/read.c:657
 #, c-format
 msgid "Skipping UTF-8 BOM in makefile '%s'\n"
 msgstr "跳過 Makefile「%s」中的 UTF-8 BOM\n"
 
-#: src/read.c:663
+#: src/read.c:660
 #, c-format
 msgid "Skipping UTF-8 BOM in makefile buffer\n"
 msgstr "跳過 Makefile 緩衝區中的 UTF-8 BOM\n"
 
-#: src/read.c:792
+#: src/read.c:789
 #, c-format
 msgid "invalid syntax in conditional"
 msgstr "條件中含有無效語法"
 
-#: src/read.c:998
+#: src/read.c:996
 #, c-format
 msgid "recipe commences before first target"
 msgstr "方案在第一個目標前開始"
 
-#: src/read.c:1049
+#: src/read.c:1047
 #, c-format
 msgid "missing rule before recipe"
 msgstr "方案之前遺漏了規則"
 
-#: src/read.c:1150
+#: src/read.c:1147
 #, c-format
 msgid "missing separator (did you mean TAB instead of 8 spaces?)"
-msgstr "缺少分隔符 (你大概想用 TAB，而不是八個空格)"
+msgstr "缺少分隔符 (你大概想用 TAB，而不是 8 個空格)"
 
-#: src/read.c:1152
+#: src/read.c:1156
+#, c-format
+msgid "missing separator (ifeq/ifneq must be followed by whitespace)"
+msgstr "缺少分隔符 (ifeq/ifneq 後應有空白)"
+
+#: src/read.c:1159
 #, c-format
 msgid "missing separator"
 msgstr "缺少分隔符"
 
-#: src/read.c:1297
+#: src/read.c:1303
 #, c-format
 msgid "missing target pattern"
 msgstr "無目標符合"
 
-#: src/read.c:1299
+#: src/read.c:1305
 #, c-format
 msgid "multiple target patterns"
 msgstr "多個目標符合"
 
-#: src/read.c:1303
+#: src/read.c:1309
 #, c-format
 msgid "target pattern contains no '%%'"
 msgstr "目標模式不含有「%%」"
 
-#: src/read.c:1346
+#: src/read.c:1352
 #, c-format
 msgid "missing 'endif'"
 msgstr "遺漏「endif」"
 
-#: src/read.c:1385 src/read.c:1430 src/variable.c:1733
+#: src/read.c:1391 src/read.c:1436 src/variable.c:1753
 #, c-format
 msgid "empty variable name"
 msgstr "空變數名"
 
-#: src/read.c:1420
+#: src/read.c:1426
 #, c-format
 msgid "extraneous text after 'define' directive"
 msgstr "「endef」指令後含有不該出現的文字"
 
-#: src/read.c:1445
+#: src/read.c:1451
 #, c-format
 msgid "missing 'endef', unterminated 'define'"
 msgstr "遺漏「endef」，未終止的「define」"
 
-#: src/read.c:1473
+#: src/read.c:1479
 #, c-format
 msgid "extraneous text after 'endef' directive"
 msgstr "「endef」指令後含有不該出現的文字"
 
-#: src/read.c:1545
+#: src/read.c:1551
 #, c-format
 msgid "extraneous text after '%s' directive"
 msgstr "在「%s」指令之後含有不該出現的文字"
 
-#: src/read.c:1546
+#: src/read.c:1552
 #, c-format
 msgid "extraneous '%s'"
 msgstr "不該出現的「%s」"
 
-#: src/read.c:1574
+#: src/read.c:1580
 #, c-format
 msgid "only one 'else' per conditional"
 msgstr "每個條件只能有一個「else」"
 
-#: src/read.c:1850
+#: src/read.c:1856
 #, c-format
 msgid "Malformed target-specific variable definition"
 msgstr "針對目標的純量定義格式錯誤"
 
-#: src/read.c:1992
+#: src/read.c:1998
 #, c-format
 msgid ".WAIT should not have prerequisites"
 msgstr ".WAIT 不應有前提"
 
-#: src/read.c:1998
+#: src/read.c:2004
 #, c-format
 msgid ".WAIT should not have commands"
 msgstr ".WAIT 不應有命令"
 
-#: src/read.c:2036
+#: src/read.c:2042
 #, c-format
 msgid "prerequisites cannot be defined in recipes"
 msgstr "依賴無法在方案腳本中定義"
 
-#: src/read.c:2054
+#: src/read.c:2060
 #, c-format
 msgid "grouped targets must provide a recipe"
 msgstr "成組的目標必須提供一個方案"
 
-#: src/read.c:2097
+#: src/read.c:2103
 #, c-format
 msgid "mixed implicit and static pattern rules"
 msgstr "混合的隱含和靜態模式規則"
 
-#: src/read.c:2120
+#: src/read.c:2126
 #, c-format
 msgid "mixed implicit and normal rules"
 msgstr "混合的隱含和普通規則"
 
-#: src/read.c:2152
+#: src/read.c:2158
 #, c-format
 msgid "target '%s' doesn't match the target pattern"
 msgstr "目標「%s」不符合目標模式"
 
-#: src/read.c:2167 src/read.c:2218
+#: src/read.c:2173 src/read.c:2224
 #, c-format
 msgid "target file '%s' has both : and :: entries"
 msgstr "目標檔案「%s」含有 : 和 :: 兩種條目"
 
-#: src/read.c:2173
+#: src/read.c:2179
 #, c-format
 msgid "target '%s' given more than once in the same rule"
 msgstr "目標「%s」在同一個規則中給出了多次"
 
-#: src/read.c:2183
+#: src/read.c:2189
 #, c-format
 msgid "warning: overriding recipe for target '%s'"
 msgstr "警告：覆蓋關於目標「%s」的方案"
 
-#: src/read.c:2186
+#: src/read.c:2192
 #, c-format
 msgid "warning: ignoring old recipe for target '%s'"
 msgstr "警告：忽略關於目標「%s」的舊方案"
 
-#: src/read.c:2305
+#: src/read.c:2311
 #, c-format
 msgid "*** mixed implicit and normal rules: deprecated syntax"
 msgstr "*** 隱含和普通規則混合：已棄用的語法"
 
-#: src/read.c:2322
+#: src/read.c:2328
 #, c-format
 msgid "warning: overriding group membership for target '%s'"
 msgstr "警告：覆蓋關於目標「%s」的組成員"
 
-#: src/read.c:2680
+#: src/read.c:2686
 #, c-format
 msgid "warning: NUL character seen; rest of line ignored"
 msgstr "警告：遇到了 NUL 字元；忽略行的剩餘部分"
 
-#: src/remake.c:234
+#: src/remake.c:97
+#, c-format
+msgid "warning: pattern recipe did not update peer target '%s'."
+msgstr "警告：樣式方案沒有更新對端目標「%s」。"
+
+#: src/remake.c:254
 #, c-format
 msgid "Nothing to be done for '%s'."
 msgstr "對「%s」無需做任何事。"
 
-#: src/remake.c:235
+#: src/remake.c:255
 #, c-format
 msgid "'%s' is up to date."
 msgstr "「%s」已是最新。"
 
-#: src/remake.c:330
+#: src/remake.c:350
 #, c-format
 msgid "Pruning file '%s'.\n"
 msgstr "正刪除檔案「%s」。\n"
 
-#: src/remake.c:396
+#: src/remake.c:416
 #, c-format
 msgid "%sNo rule to make target '%s', needed by '%s'%s"
 msgstr "%s沒有規則可製作目標「%s」，由「%s」%s 需求"
 
-#: src/remake.c:406
+#: src/remake.c:426
 #, c-format
 msgid "%sNo rule to make target '%s'%s"
 msgstr "%s沒有規則可製作目標「%s」%s"
 
-#: src/remake.c:432
+#: src/remake.c:452
 #, c-format
 msgid "Considering target file '%s'.\n"
 msgstr "正在考慮目標檔案「%s」。\n"
 
-#: src/remake.c:439
+#: src/remake.c:459
 #, c-format
 msgid "Recently tried and failed to update file '%s'.\n"
 msgstr "最近已嘗試過更新檔案「%s」並失敗。\n"
 
-#: src/remake.c:451
+#: src/remake.c:471
 #, c-format
 msgid "File '%s' was considered already.\n"
 msgstr "已考慮過檔案「%s」。\n"
 
-#: src/remake.c:461
+#: src/remake.c:481
 #, c-format
 msgid "Still updating file '%s'.\n"
 msgstr "仍然在更新檔案「%s」。\n"
 
-#: src/remake.c:464
+#: src/remake.c:484
 #, c-format
 msgid "Finished updating file '%s'.\n"
 msgstr "更新檔案「%s」完成。\n"
 
-#: src/remake.c:493
+#: src/remake.c:513
 #, c-format
 msgid "File '%s' does not exist.\n"
 msgstr "檔案「%s」不存在。\n"
 
-#: src/remake.c:501
+#: src/remake.c:520
 #, c-format
 msgid "*** Warning: .LOW_RESOLUTION_TIME file '%s' has a high resolution time stamp"
 msgstr "*** 警告: .LOW_RESOLUTION_TIME 檔案 `%s' 有一個高精度的的時間標誌"
 
-#: src/remake.c:517
-#, c-format
-msgid "Using default recipe for '%s'.\n"
-msgstr "使用「%s」的預設方案。\n"
-
-#: src/remake.c:533
+#: src/remake.c:538
 #, c-format
 msgid "Grouped target peer '%s' of file '%s' does not exist.\n"
 msgstr "「%2$s」檔案的目的對端群組「%1$s」不存在。\n"
 
-#: src/remake.c:582 src/remake.c:1137
+#: src/remake.c:558
+#, c-format
+msgid "Using default recipe for '%s'.\n"
+msgstr "使用「%s」的預設方案。\n"
+
+#: src/remake.c:603 src/remake.c:1166
 #, c-format
 msgid "Circular %s <- %s dependency dropped."
 msgstr "放棄循環依賴 %s <- %s 。"
 
-#: src/remake.c:716
+#: src/remake.c:737
 #, c-format
 msgid "Finished prerequisites of target file '%s'.\n"
 msgstr "目標檔案「%s」的前提已完成。\n"
 
-#: src/remake.c:722
+#: src/remake.c:743
 #, c-format
 msgid "The prerequisites of '%s' are being made.\n"
 msgstr "正在製作「%s」的前提。\n"
 
-#: src/remake.c:736
+#: src/remake.c:757
 #, c-format
 msgid "Giving up on target file '%s'.\n"
 msgstr "放棄目標檔案「%s」。\n"
 
-#: src/remake.c:741
+#: src/remake.c:762
 #, c-format
 msgid "Target '%s' not remade because of errors."
 msgstr "由於錯誤目標「%s」並未重新製作。"
 
-#: src/remake.c:793
+#: src/remake.c:814
 #, c-format
 msgid "Prerequisite '%s' is order-only for target '%s'.\n"
 msgstr "前提「%s」對目標「%s」來說僅用於指定執行順序 (order-only) 。\n"
 
-#: src/remake.c:798
+#: src/remake.c:819
 #, c-format
 msgid "Prerequisite '%s' of target '%s' does not exist.\n"
 msgstr "目標「%2$s」的前提「%1$s」不存在。\n"
 
-#: src/remake.c:803
+#: src/remake.c:824
 #, c-format
 msgid "Prerequisite '%s' is newer than target '%s'.\n"
 msgstr "前提「%s」比目標「%s」新。\n"
 
-#: src/remake.c:806
+#: src/remake.c:827
 #, c-format
 msgid "Prerequisite '%s' is older than target '%s'.\n"
 msgstr "前提「%s」比目標「%s」舊。\n"
 
-#: src/remake.c:824
+#: src/remake.c:845
 #, c-format
 msgid "Target '%s' is double-colon and has no prerequisites.\n"
 msgstr "目標「%s」是雙冒號目標並且沒有前提。\n"
 
-#: src/remake.c:831
+#: src/remake.c:852
 #, c-format
 msgid "No recipe for '%s' and no prerequisites actually changed.\n"
 msgstr "沒有關於「%s」的方案，並且沒有實際改變的前提。\n"
 
-#: src/remake.c:836
+#: src/remake.c:857
 #, c-format
 msgid "Making '%s' due to always-make flag.\n"
 msgstr "由於 always-make 標誌所以製作「%s」。\n"
 
-#: src/remake.c:844
+#: src/remake.c:865
 #, c-format
 msgid "No need to remake target '%s'"
 msgstr "不需要重新製作目標「%s」"
 
-#: src/remake.c:846
+#: src/remake.c:867
 #, c-format
 msgid "; using VPATH name '%s'"
 msgstr "；使用 VPATH 名稱「%s」"
 
-#: src/remake.c:870
+#: src/remake.c:892
 #, c-format
 msgid "Must remake target '%s'.\n"
 msgstr "必須重新製作目標「%s」。\n"
 
-#: src/remake.c:876
+#: src/remake.c:898
 #, c-format
 msgid "  Ignoring VPATH name '%s'.\n"
 msgstr "  忽略 VPATH 名稱「%s」。\n"
 
-#: src/remake.c:885
+#: src/remake.c:907
 #, c-format
 msgid "Recipe of '%s' is being run.\n"
 msgstr "「%s」的指令方案正在被執行。\n"
 
-#: src/remake.c:892
+#: src/remake.c:914
 #, c-format
 msgid "Failed to remake target file '%s'.\n"
 msgstr "重新製作目標檔案「%s」失敗。\n"
 
-#: src/remake.c:895
+#: src/remake.c:917
 #, c-format
 msgid "Successfully remade target file '%s'.\n"
 msgstr "重新製作目標檔案「%s」成功。\n"
 
-#: src/remake.c:898
+#: src/remake.c:920
 #, c-format
 msgid "Target file '%s' needs to be remade under -q.\n"
 msgstr "目標檔案「%s」需要以 -q 選項重新製作。\n"
 
-#: src/remake.c:1090
+#: src/remake.c:1119
 #, c-format
 msgid "Using default commands for '%s'.\n"
 msgstr "使用關於「%s」的預設指令。\n"
 
-#: src/remake.c:1471
+#: src/remake.c:1502
 #, c-format
 msgid "Warning: File '%s' has modification time %s s in the future"
 msgstr "警告：檔案「%s」的修改時間在未來 %s 秒後"
 
-#: src/remake.c:1719
+#: src/remake.c:1750
 #, c-format
 msgid ".LIBPATTERNS element '%s' is not a pattern"
 msgstr ".LIBPATTERNS 的元素「%s」不是一個模式"
@@ -2157,44 +2240,49 @@ msgstr ""
 "# 雜湊表統計資料:\n"
 "# "
 
-#: src/variable.c:1786
+#: src/variable.c:1827
+#, c-format
+msgid "warning: undefined variable '%.*s'"
+msgstr "警告：未定義的變數「%.*s」"
+
+#: src/variable.c:1844
 msgid "automatic"
 msgstr "自動"
 
-#: src/variable.c:1789
+#: src/variable.c:1847
 msgid "default"
 msgstr "預設"
 
-#: src/variable.c:1792
+#: src/variable.c:1850
 msgid "environment"
 msgstr "環境"
 
-#: src/variable.c:1795
+#: src/variable.c:1853
 msgid "makefile"
 msgstr "makefile"
 
-#: src/variable.c:1798
+#: src/variable.c:1856
 msgid "environment under -e"
 msgstr "-e 指定的環境變數"
 
-#: src/variable.c:1801
+#: src/variable.c:1859
 msgid "command line"
 msgstr "指令列"
 
-#: src/variable.c:1804
+#: src/variable.c:1862
 msgid "'override' directive"
 msgstr "「override」指令"
 
-#: src/variable.c:1814
+#: src/variable.c:1872
 #, c-format
 msgid " (from '%s', line %lu)"
 msgstr " (從「%s」，行 %lu)"
 
-#: src/variable.c:1877
+#: src/variable.c:1935
 msgid "# variable set hash-table stats:\n"
 msgstr "# 變數的雜湊表狀態:\n"
 
-#: src/variable.c:1888
+#: src/variable.c:1946
 msgid ""
 "\n"
 "# Variables\n"
@@ -2202,7 +2290,7 @@ msgstr ""
 "\n"
 "# 變數\n"
 
-#: src/variable.c:1892
+#: src/variable.c:1950
 msgid ""
 "\n"
 "# Pattern-specific Variable Values"
@@ -2210,7 +2298,7 @@ msgstr ""
 "\n"
 "# Pattern-specific 變數值"
 
-#: src/variable.c:1906
+#: src/variable.c:1964
 msgid ""
 "\n"
 "# No pattern-specific variable values."
@@ -2218,7 +2306,7 @@ msgstr ""
 "\n"
 "# 沒有 pattern-specific 變數的值。"
 
-#: src/variable.c:1908
+#: src/variable.c:1966
 #, c-format
 msgid ""
 "\n"
@@ -2226,11 +2314,6 @@ msgid ""
 msgstr ""
 "\n"
 "# %u 個 pattern-specific 變數的值"
-
-#: src/variable.h:237
-#, c-format
-msgid "warning: undefined variable '%.*s'"
-msgstr "警告：未定義的變數「%.*s」"
 
 #: src/vmsfunctions.c:91
 #, c-format
@@ -2252,26 +2335,22 @@ msgstr "BUILTIN CD %s\n"
 msgid "DCL: %s\n"
 msgstr "DCL：%s\n"
 
-#: src/vmsjobs.c:1246
-msgid "fopen (temporary file)"
-msgstr "fopen (暫存檔)"
-
-#: src/vmsjobs.c:1282
+#: src/vmsjobs.c:1281
 #, c-format
 msgid "Append output to %s\n"
 msgstr "將輸出追加到 %s\n"
 
-#: src/vmsjobs.c:1307
+#: src/vmsjobs.c:1306
 #, c-format
 msgid "Append %.*s and cleanup\n"
 msgstr "追加 %.*s 並清理\n"
 
-#: src/vmsjobs.c:1320
+#: src/vmsjobs.c:1319
 #, c-format
 msgid "Executing %s instead\n"
 msgstr "執行 %s 作為替代\n"
 
-#: src/vpath.c:601
+#: src/vpath.c:582
 msgid ""
 "\n"
 "# VPATH Search Paths\n"
@@ -2279,11 +2358,11 @@ msgstr ""
 "\n"
 "# VPATH 搜尋路徑\n"
 
-#: src/vpath.c:618
+#: src/vpath.c:599
 msgid "# No 'vpath' search paths."
 msgstr "# 沒有「vpath」搜尋路徑。"
 
-#: src/vpath.c:620
+#: src/vpath.c:601
 #, c-format
 msgid ""
 "\n"
@@ -2292,7 +2371,7 @@ msgstr ""
 "\n"
 "# %u「vpath」搜尋路徑。\n"
 
-#: src/vpath.c:623
+#: src/vpath.c:604
 msgid ""
 "\n"
 "# No general ('VPATH' variable) search path."
@@ -2300,7 +2379,7 @@ msgstr ""
 "\n"
 "# 沒有通用搜尋路徑(「VPATH」變數)。"
 
-#: src/vpath.c:629
+#: src/vpath.c:610
 msgid ""
 "\n"
 "# General ('VPATH' variable) search path:\n"
@@ -2310,45 +2389,60 @@ msgstr ""
 "# 通用搜尋路徑 (「VPATH」變數)：\n"
 "# "
 
-#: src/w32/w32os.c:222
+#: src/w32/w32os.c:224
 #, c-format
-msgid "Jobserver slots limited to %d\n"
-msgstr "Jobserver 槽位數限制為 %d\n"
+msgid "jobserver slots limited to %d\n"
+msgstr "jobserver 槽位數限制為 %d\n"
 
-#: src/w32/w32os.c:238
+#: src/w32/w32os.c:240
 #, c-format
 msgid "creating jobserver semaphore: (Error %ld: %s)"
 msgstr "正建立 jobserver 訊號量：（錯誤 %ld：%s）"
 
-#: src/w32/w32os.c:257
+#: src/w32/w32os.c:259
 #, c-format
-msgid "internal error: unable to open jobserver semaphore '%s': (Error %ld: %s)"
-msgstr "內部錯誤：無法打開 jobserver 訊號量「%s」：（錯誤 %ld：%s）"
+msgid "unable to open jobserver semaphore '%s': (Error %ld: %s)"
+msgstr "內部錯誤：無法開啟 jobserver 號誌 (semaphore)「%s」：（錯誤 %ld：%s）"
 
-#: src/w32/w32os.c:260
+#: src/w32/w32os.c:264
 #, c-format
 msgid "Jobserver client (semaphore %s)\n"
 msgstr "Jobserver 客戶端（訊號量 %s）\n"
 
-#: src/w32/w32os.c:308
+#: src/w32/w32os.c:312
 #, c-format
 msgid "release jobserver semaphore: (Error %ld: %s)"
 msgstr "釋放 jobserver 訊號量：（錯誤 %ld：%s）"
 
-#: src/w32/w32os.c:379
+#: src/w32/w32os.c:383
 #, c-format
 msgid "semaphore or child process wait: (Error %ld: %s)"
 msgstr "訊號量或子程序等待：(錯誤 %ld：%s)"
 
-#: src/w32/w32os.c:447
+#: src/w32/w32os.c:451
 #, c-format
 msgid "cannot parse output sync mutex %s: %s"
 msgstr "無法解析輸出同步鎖 (mutex) %s：%s"
 
-#: src/w32/w32os.c:450
+#: src/w32/w32os.c:454
 #, c-format
 msgid "invalid output sync mutex: %s"
 msgstr "無效的輸出同步鎖 (mutex)：%s"
+
+#~ msgid "target does not exist"
+#~ msgstr "目標不存在"
+
+#~ msgid "Jobserver setup (fifo %s)\n"
+#~ msgstr "Jobserver 配置 (fifo %s)\n"
+
+#~ msgid "Jobserver setup (fds %d,%d)\n"
+#~ msgstr "Jobserver 配置 (fds %d,%d)\n"
+
+#~ msgid "Jobserver client (fds %d,%d)\n"
+#~ msgstr "Jobserver 客戶端（檔案描述符 %d,%d）\n"
+
+#~ msgid "fopen (temporary file)"
+#~ msgstr "fopen (暫存檔)"
 
 #~ msgid "%s: user %lu (real %lu), group %lu (real %lu)\n"
 #~ msgstr "%s: 使用者 %lu (真實使用者 %lu), 組 %lu (真實組 %lu)\n"
