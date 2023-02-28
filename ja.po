@@ -4,14 +4,14 @@
 # Daisuke Yamashita <yamad@mb.infoweb.ne.jp>, 2001.
 #             Thanks to NISHIJIMA Takanori
 # GOTO Masanori <gotom@debian.or.jp>, 2003-2004.
-# Takeshi Hamasaki <hmatrjp@users.sourceforge.jp>, 2011, 2014, 2016, 2019, 2020, 2022.
+# Takeshi Hamasaki <hmatrjp@users.sourceforge.jp>, 2011, 2014, 2016, 2019, 2020, 2022, 2023.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: make 4.3.92\n"
+"Project-Id-Version: make 4.4.0.90\n"
 "Report-Msgid-Bugs-To: bug-make@gnu.org\n"
-"POT-Creation-Date: 2022-10-24 02:26-0400\n"
-"PO-Revision-Date: 2022-10-25 01:14+0900\n"
+"POT-Creation-Date: 2023-01-14 14:08-0500\n"
+"PO-Revision-Date: 2023-02-05 12:05+0900\n"
 "Last-Translator: Takeshi Hamasaki <hmatrjp@users.sourceforge.jp>\n"
 "Language-Team: Japanese <translation-team-ja@lists.sourceforge.net>\n"
 "Language: ja\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "X-Generator: Poedit 2.4.2\n"
-"X-Poedit-Basepath: make-4.3.90\n"
+"X-Poedit-Basepath: make-4.4.0.90\n"
 "X-Poedit-SearchPath-0: .\n"
 
 #: src/ar.c:47
@@ -28,27 +28,27 @@ msgstr ""
 msgid "attempt to use unsupported feature: '%s'"
 msgstr "サポートされていない機能を使おうとしています: '%s'"
 
-#: src/ar.c:124
+#: src/ar.c:127
 #, c-format
 msgid "touch archive member is not available on VMS"
 msgstr "VMS では書庫のメンバを touch する機能がありません"
 
-#: src/ar.c:148
+#: src/ar.c:151
 #, c-format
 msgid "touch: Archive '%s' does not exist"
 msgstr "touch: 書庫 '%s' がありません"
 
-#: src/ar.c:151
+#: src/ar.c:154
 #, c-format
 msgid "touch: '%s' is not a valid archive"
 msgstr "'%s' は有効な書庫ではありません"
 
-#: src/ar.c:158
+#: src/ar.c:161
 #, c-format
 msgid "touch: Member '%s' does not exist in '%s'"
 msgstr "touch: メンバ '%s' は '%s' 内に存在しません"
 
-#: src/ar.c:165
+#: src/ar.c:168
 #, c-format
 msgid "touch: Bad return code from ar_member_touch on '%s'"
 msgstr "touch: '%s' への ar_member_touch から異常な値が返りました"
@@ -134,7 +134,7 @@ msgstr " (ビルトイン):"
 msgid " (from '%s', line %lu):\n"
 msgstr " (ファイル '%s', %lu 行目):\n"
 
-#: src/dir.c:1107
+#: src/dir.c:1108
 msgid ""
 "\n"
 "# Directories\n"
@@ -142,62 +142,62 @@ msgstr ""
 "\n"
 "# ディレクトリ\n"
 
-#: src/dir.c:1119
+#: src/dir.c:1120
 #, c-format
 msgid "# %s: could not be stat'd.\n"
 msgstr "# %s: 状態を調べられませんでした.\n"
 
-#: src/dir.c:1122
+#: src/dir.c:1123
 #, c-format
 msgid "# %s (key %s, mtime %s): could not be opened.\n"
 msgstr "# %s (key %s, mtime %s): 開けませんでした.\n"
 
-#: src/dir.c:1126
+#: src/dir.c:1127
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): could not be opened.\n"
 msgstr "# %s (device %d, inode [%d,%d,%d]): 開けませんでした.\n"
 
-#: src/dir.c:1131
+#: src/dir.c:1132
 #, c-format
 msgid "# %s (device %ld, inode %ld): could not be opened.\n"
 msgstr "# %s (device %ld, inode %ld): 開けませんでした.\n"
 
-#: src/dir.c:1155
+#: src/dir.c:1156
 #, c-format
 msgid "# %s (key %s, mtime %s): "
 msgstr "# %s (key %s, mtime %s): "
 
-#: src/dir.c:1159
+#: src/dir.c:1160
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): "
 msgstr "# %s (device %d, inode [%d,%d,%d]): "
 
-#: src/dir.c:1164
+#: src/dir.c:1165
 #, c-format
 msgid "# %s (device %ld, inode %ld): "
 msgstr "# %s (device %ld, inode %ld): "
 
-#: src/dir.c:1168 src/dir.c:1189
+#: src/dir.c:1169 src/dir.c:1190
 msgid "No"
 msgstr "0"
 
-#: src/dir.c:1171 src/dir.c:1192
+#: src/dir.c:1172 src/dir.c:1193
 msgid " files, "
 msgstr " 個のファイル, "
 
-#: src/dir.c:1173 src/dir.c:1194
+#: src/dir.c:1174 src/dir.c:1195
 msgid "no"
 msgstr "0"
 
-#: src/dir.c:1176
+#: src/dir.c:1177
 msgid " impossibilities"
 msgstr " 個の適用不能ファイル名"
 
-#: src/dir.c:1180
+#: src/dir.c:1181
 msgid " so far."
 msgstr " (ここまでに)."
 
-#: src/dir.c:1197
+#: src/dir.c:1198
 #, c-format
 msgid " impossibilities in %lu directories.\n"
 msgstr " 個の適用不能ファイル名 (%lu 個のディレクトリ内).\n"
@@ -217,173 +217,173 @@ msgstr "再帰的変数 '%s' が(最終的に)それ自身を参照していま�
 msgid "unterminated variable reference"
 msgstr "終端のない変数参照"
 
-#: src/file.c:272
+#: src/file.c:269
 #, c-format
 msgid "Recipe was specified for file '%s' at %s:%lu,"
 msgstr "ファイル '%s' のためののレシピが %s:%lu で指定されました,"
 
-#: src/file.c:277
+#: src/file.c:274
 #, c-format
 msgid "Recipe for file '%s' was found by implicit rule search,"
 msgstr "ファイル '%s' のためのレシピが暗黙ルールの探索で見つかりました,"
 
-#: src/file.c:281
+#: src/file.c:278
 #, c-format
 msgid "but '%s' is now considered the same file as '%s'."
 msgstr "しかし今は '%s' と '%s' は同じファイルと見なされます."
 
-#: src/file.c:284
+#: src/file.c:281
 #, c-format
 msgid "Recipe for '%s' will be ignored in favor of the one for '%s'."
 msgstr "'%s' のためのレシピは, '%s' のためのものを優先するため無視されます."
 
-#: src/file.c:304
+#: src/file.c:301
 #, c-format
 msgid "can't rename single-colon '%s' to double-colon '%s'"
 msgstr "シングルコロン '%s' からダブルコロン '%s' に名前を変えられません"
 
-#: src/file.c:310
+#: src/file.c:307
 #, c-format
 msgid "can't rename double-colon '%s' to single-colon '%s'"
 msgstr "ダブルコロン '%s' からシングルコロン '%s' に名前を変えられません"
 
-#: src/file.c:407
+#: src/file.c:404
 #, c-format
 msgid "*** Deleting intermediate file '%s'"
 msgstr "*** 中間ファイル '%s'　を削除します"
 
-#: src/file.c:411
+#: src/file.c:408
 #, c-format
 msgid "Removing intermediate files...\n"
 msgstr "中間ファイルを削除しています...\n"
 
-#: src/file.c:825
+#: src/file.c:822
 #, c-format
 msgid "%s cannot be both .NOTINTERMEDIATE and .INTERMEDIATE"
 msgstr "%s は .NOTINTERMEDIATE と .INTERMEDIATE の両方にはなれません"
 
-#: src/file.c:840
+#: src/file.c:837
 #, c-format
 msgid "%s cannot be both .NOTINTERMEDIATE and .SECONDARY"
 msgstr "%s は .NOTINTERMEDIATE と .SECONDARY の両方にはなれません"
 
-#: src/file.c:850
+#: src/file.c:847
 #, c-format
 msgid ".NOTINTERMEDIATE and .SECONDARY are mutually exclusive"
 msgstr ".NOTINTERMEDIATE と .SECONDARY は相互に排他的です"
 
-#: src/file.c:942
+#: src/file.c:939
 msgid "Current time"
 msgstr "現在時刻"
 
-#: src/file.c:946
+#: src/file.c:943
 #, c-format
 msgid "%s: Timestamp out of range; substituting %s"
 msgstr "%s: タイムスタンプが範囲外です -- 代りに %s とします"
 
-#: src/file.c:1089
+#: src/file.c:1086
 msgid "# Not a target:"
 msgstr "# ターゲットではありません:"
 
-#: src/file.c:1094
+#: src/file.c:1091
 msgid "#  Precious file (prerequisite of .PRECIOUS)."
 msgstr "#  特別扱いのファイル (.PRECIOUS の必要条件)"
 
-#: src/file.c:1096
+#: src/file.c:1093
 msgid "#  Phony target (prerequisite of .PHONY)."
 msgstr "#  疑似ターゲット (.PHONY の必要条件)"
 
-#: src/file.c:1098
+#: src/file.c:1095
 msgid "#  Command line target."
 msgstr "#  コマンドラインターゲット."
 
-#: src/file.c:1100
+#: src/file.c:1097
 msgid "#  A default, MAKEFILES, or -include/sinclude makefile."
 msgstr "#  デフォルトまたは MAKEFILES, -include/sinclude Makefile."
 
-#: src/file.c:1102
+#: src/file.c:1099
 msgid "#  Builtin rule"
 msgstr "# ビルトインルール"
 
-#: src/file.c:1104
+#: src/file.c:1101
 msgid "#  Implicit rule search has been done."
 msgstr "#  暗黙ルールの探索が行われました."
 
-#: src/file.c:1105
+#: src/file.c:1102
 msgid "#  Implicit rule search has not been done."
 msgstr "#  暗黙ルールの探索は行われませんでした."
 
-#: src/file.c:1107
+#: src/file.c:1104
 #, c-format
 msgid "#  Implicit/static pattern stem: '%s'\n"
 msgstr "#  暗黙/静的パターン語幹: '%s'\n"
 
-#: src/file.c:1109
+#: src/file.c:1106
 msgid "#  File is an intermediate prerequisite."
 msgstr "#  ファイルは中間必要条件です."
 
-#: src/file.c:1111
+#: src/file.c:1108
 msgid "#  File is a prerequisite of .NOTINTERMEDIATE."
 msgstr "#  ファイルは .NOTINTERMEDIATE の必要条件です。"
 
-#: src/file.c:1113
+#: src/file.c:1110
 msgid "#  File is secondary (prerequisite of .SECONDARY)."
 msgstr "#  ファイルはセカンダリです (.SECONDARYの必要条件)"
 
-#: src/file.c:1117
+#: src/file.c:1114
 msgid "#  Also makes:"
 msgstr "#  さらに make:"
 
-#: src/file.c:1123
+#: src/file.c:1120
 msgid "#  Modification time never checked."
 msgstr "#  修正時刻がチェックされることはありません."
 
-#: src/file.c:1125
+#: src/file.c:1122
 msgid "#  File does not exist."
 msgstr "#  ファイルが存在しません."
 
-#: src/file.c:1127
+#: src/file.c:1124
 msgid "#  File is very old."
 msgstr "#  ファイルが非常に古いです."
 
-#: src/file.c:1132
+#: src/file.c:1129
 #, c-format
 msgid "#  Last modified %s\n"
 msgstr "#  最終修正 %s\n"
 
-#: src/file.c:1135
+#: src/file.c:1132
 msgid "#  File has been updated."
 msgstr "#  ファイルは更新されています."
 
-#: src/file.c:1135
+#: src/file.c:1132
 msgid "#  File has not been updated."
 msgstr "#  ファイルは更新されていません."
 
-#: src/file.c:1139
+#: src/file.c:1136
 msgid "#  Recipe currently running (THIS IS A BUG)."
 msgstr "#  レシピを現在実行中です (*これはバグです*)."
 
-#: src/file.c:1142
+#: src/file.c:1139
 msgid "#  Dependencies recipe running (THIS IS A BUG)."
 msgstr "#  依存関係レシピを実行中です (*これはバグです*)."
 
-#: src/file.c:1151
+#: src/file.c:1148
 msgid "#  Successfully updated."
 msgstr "#  更新に成功しました."
 
-#: src/file.c:1155
+#: src/file.c:1152
 msgid "#  Needs to be updated (-q is set)."
 msgstr "#  更新が必要です (-q がセットされています)."
 
-#: src/file.c:1158
+#: src/file.c:1155
 msgid "#  Failed to be updated."
 msgstr "#  更新に失敗しました."
 
-#: src/file.c:1163
+#: src/file.c:1160
 msgid "#  Invalid value in 'command_state' member!"
 msgstr "#  'command_state' メンバに無効な値です!"
 
-#: src/file.c:1182
+#: src/file.c:1179
 msgid ""
 "\n"
 "# Files"
@@ -391,7 +391,7 @@ msgstr ""
 "\n"
 "# ファイル"
 
-#: src/file.c:1186
+#: src/file.c:1183
 msgid ""
 "\n"
 "# files hash-table stats:\n"
@@ -401,7 +401,7 @@ msgstr ""
 "# ファイルハッシュテーブルの状態:\n"
 "# "
 
-#: src/file.c:1196
+#: src/file.c:1193
 #, c-format
 msgid "%s: Field '%s' not cached: %s"
 msgstr "%s: フィールド '%s' はキャッシュされていません: %s"
@@ -466,132 +466,137 @@ msgstr "windows32_openpipe (): process_init_fd() が失敗\n"
 msgid "Cleaning up temporary batch file %s\n"
 msgstr "一時的なバッチファイル %s を消去します\n"
 
-#: src/function.c:2343 src/function.c:2373
+#: src/function.c:2348 src/function.c:2388
 #, c-format
 msgid "file: missing filename"
 msgstr "file: ファイル名が指定されていません"
 
-#: src/function.c:2347 src/function.c:2383
+#: src/function.c:2358 src/function.c:2408
 #, c-format
 msgid "open: %s: %s"
 msgstr "open: %s: %s"
 
-#: src/function.c:2360
+#: src/function.c:2371
 #, c-format
 msgid "write: %s: %s"
 msgstr "write: %s: %s"
 
-#: src/function.c:2363 src/function.c:2402
+#: src/function.c:2374 src/function.c:2427
 #, c-format
 msgid "close: %s: %s"
 msgstr "close: %s: %s"
 
-#: src/function.c:2376
+#: src/function.c:2391
 #, c-format
 msgid "file: too many arguments"
 msgstr "file: 引数が多すぎます"
 
-#: src/function.c:2397
+#: src/function.c:2404
+#, c-format
+msgid "file: Failed to open '%s': %s\n"
+msgstr "file: ファイルを開けません '%s': %s\n"
+
+#: src/function.c:2422
 #, c-format
 msgid "read: %s: %s"
 msgstr "read: %s: %s"
 
-#: src/function.c:2409
+#: src/function.c:2434
 #, c-format
 msgid "file: invalid file operation: %s"
 msgstr "file: 無効なファイル操作: %s"
 
-#: src/function.c:2527
+#: src/function.c:2552
 #, c-format
 msgid "insufficient number of arguments (%u) to function '%s'"
 msgstr "引数の数(%u)が関数 '%s' にとって不十分です"
 
-#: src/function.c:2539
+#: src/function.c:2564
 #, c-format
 msgid "unimplemented on this platform: function '%s'"
 msgstr "このプラットフォームでは実装されていません: 関数 '%s'"
 
-#: src/function.c:2608
+#: src/function.c:2633
 #, c-format
 msgid "unterminated call to function '%s': missing '%c'"
 msgstr "終端がない関数呼び出し '%s': '%c' がありません"
 
-#: src/function.c:2791
+#: src/function.c:2816
 #, c-format
 msgid "Empty function name"
 msgstr "空の関数名"
 
-#: src/function.c:2793
+#: src/function.c:2818
 #, c-format
 msgid "Invalid function name: %s"
 msgstr "無効な関数名: %s"
 
-#: src/function.c:2795
+#: src/function.c:2820
 #, c-format
 msgid "Function name too long: %s"
 msgstr "関数名が長すぎます: %s"
 
-#: src/function.c:2798
+#: src/function.c:2823
 #, c-format
 msgid "Invalid minimum argument count (%u) for function %s"
 msgstr "引数個数指定（最小値;%u）が無効です: 関数 %s"
 
-#: src/function.c:2801
+#: src/function.c:2826
 #, c-format
 msgid "Invalid maximum argument count (%u) for function %s"
 msgstr "引数個数指定（最大値;%u）が無効です: 関数 %s"
 
-#: src/getopt.c:659
+#: src/getopt.c:663
 #, c-format
 msgid "%s: option '%s' is ambiguous\n"
 msgstr "%s: オプション '%s' は短すぎて正しく判別できません\n"
 
-#: src/getopt.c:683
+#: src/getopt.c:688
 #, c-format
 msgid "%s: option '--%s' doesn't allow an argument\n"
 msgstr "%s: オプション '--%s' は引数を取ることができません\n"
 
-#: src/getopt.c:688
+#: src/getopt.c:693
 #, c-format
 msgid "%s: option '%c%s' doesn't allow an argument\n"
 msgstr "%s: オプション '%c%s' は引数を取ることができません\n"
 
-#: src/getopt.c:705 src/getopt.c:878
+#: src/getopt.c:710 src/getopt.c:883
 #, c-format
 msgid "%s: option '%s' requires an argument\n"
 msgstr "%s: オプション '%s' には引数が1つ必要です\n"
 
-#: src/getopt.c:734
+#: src/getopt.c:739
 #, c-format
 msgid "%s: unrecognized option '--%s'\n"
 msgstr "%s: オプション '--%s' を認識できません\n"
 
-#: src/getopt.c:738
+#: src/getopt.c:743
 #, c-format
 msgid "%s: unrecognized option '%c%s'\n"
 msgstr "%s: オプション '%c%s' を認識できません\n"
 
-#: src/getopt.c:764
+#: src/getopt.c:769
 #, c-format
 msgid "%s: illegal option -- %c\n"
 msgstr "%s: 不正なオプション ― %c\n"
 
-#: src/getopt.c:767
+#: src/getopt.c:772
 #, c-format
 msgid "%s: invalid option -- %c\n"
 msgstr "%s: 無効なオプション ― %c\n"
 
-#: src/getopt.c:797 src/getopt.c:927
+#: src/getopt.c:802 src/getopt.c:932
 #, c-format
 msgid "%s: option requires an argument -- %c\n"
 msgstr "%s: オプションには引数が必要です ― %c\n"
 
-#: src/getopt.c:844
+#: src/getopt.c:849
 #, c-format
 msgid "%s: option '-W %s' is ambiguous\n"
 msgstr "%s: オプション '-W %s' は短すぎて正しく判別できません\n"
 
-#: src/getopt.c:862
+#: src/getopt.c:867
 #, c-format
 msgid "%s: option '-W %s' doesn't allow an argument\n"
 msgstr "%s: オプション '-W %s' は引数を取ることができません\n"
@@ -745,78 +750,78 @@ msgstr "'%s' のための互換ルールを探します.\n"
 msgid "No implicit rule found for '%s'.\n"
 msgstr "'%s' のための暗黙ルールがありません.\n"
 
-#: src/job.c:381
+#: src/job.c:377
 msgid "Cannot create a temporary file"
 msgstr "一時ファイルを作成できません"
 
-#: src/job.c:553
+#: src/job.c:549
 msgid " (core dumped)"
 msgstr " (コアダンプしました)"
 
-#: src/job.c:558
+#: src/job.c:554
 msgid " (ignored)"
 msgstr " (無視されました)"
 
-#: src/job.c:562 src/job.c:1901
+#: src/job.c:558 src/job.c:1896
 msgid "<builtin>"
 msgstr "<ビルトイン>"
 
-#: src/job.c:588
+#: src/job.c:584
 #, c-format
 msgid "%s[%s: %s] Error %d%s%s"
 msgstr "%s[%s: %s] エラー %d%s%s"
 
-#: src/job.c:678
+#: src/job.c:674
 #, c-format
 msgid "*** Waiting for unfinished jobs...."
 msgstr "*** 未完了のジョブを待っています...."
 
-#: src/job.c:720
+#: src/job.c:716
 #, c-format
 msgid "Live child %p (%s) PID %s %s\n"
 msgstr "生存子プロセス %p (%s) PID %s %s\n"
 
-#: src/job.c:722 src/job.c:917 src/job.c:1085 src/job.c:1653
+#: src/job.c:718 src/job.c:913 src/job.c:1081 src/job.c:1649
 #, c-format
 msgid " (remote)"
 msgstr " (リモート)"
 
-#: src/job.c:915
+#: src/job.c:911
 #, c-format
 msgid "Reaping winning child %p PID %s %s\n"
 msgstr "成功した子プロセス %p PID %s %s を回収します\n"
 
-#: src/job.c:916
+#: src/job.c:912
 #, c-format
 msgid "Reaping losing child %p PID %s %s\n"
 msgstr "失敗した子プロセス %p PID %s %s を回収します\n"
 
-#: src/job.c:967
+#: src/job.c:963
 #, c-format
 msgid "Cleaning up temp batch file %s\n"
 msgstr "一時的なバッチファイル %s を消去します\n"
 
-#: src/job.c:973
+#: src/job.c:969
 #, c-format
 msgid "Cleaning up temp batch file %s failed (%d)\n"
 msgstr "一時的なバッチファイル %s の消去に失敗しました(%d)\n"
 
-#: src/job.c:1084
+#: src/job.c:1080
 #, c-format
 msgid "Removing child %p PID %s%s from chain.\n"
 msgstr "チェインから子プロセス %p PID %s%s を削除します.\n"
 
-#: src/job.c:1147
+#: src/job.c:1143
 #, c-format
 msgid "Released token for child %p (%s).\n"
 msgstr "子プロセス %p (%s) の印を解放しました.\n"
 
-#: src/job.c:1584 src/job.c:2498
+#: src/job.c:1580 src/job.c:2533
 #, c-format
 msgid "process_easy() failed to launch process (e=%ld)\n"
 msgstr "process_easy() が失敗しプロセスが起動できませんでした (e=%ld)\n"
 
-#: src/job.c:1588 src/job.c:2502
+#: src/job.c:1584 src/job.c:2537
 #, c-format
 msgid ""
 "\n"
@@ -825,85 +830,96 @@ msgstr ""
 "\n"
 "起動の失敗で %d 個の引数がカウントされました\n"
 
-#: src/job.c:1651
+#: src/job.c:1647
 #, c-format
 msgid "Putting child %p (%s) PID %s%s on the chain.\n"
 msgstr "チェインに子プロセス %p (%s) PID %s%s を取り込みました.\n"
 
-#: src/job.c:1884
+#: src/job.c:1880
 #, c-format
 msgid "Obtained token for child %p (%s).\n"
 msgstr "子プロセス %p (%s) に印をつけました.\n"
 
-#: src/job.c:1910
+#: src/job.c:1905
+#, c-format
+msgid "%s: update target '%s' due to: target is .PHONY"
+msgstr "%s: ターゲット '%s' を更新: ターゲットは .PHONY"
+
+#: src/job.c:1909
+#, c-format
+msgid "%s: update target '%s' due to: target does not exist"
+msgstr "%s: ターゲット '%s' を更新: ターゲットが存在しないため"
+
+#: src/job.c:1916 src/job.c:1944
 #, c-format
 msgid "%s: update target '%s' due to: %s"
-msgstr "%s: ターゲット '%s' を %s のために更新します"
+msgstr "%s: ターゲット '%s' を更新: %s"
 
-#: src/job.c:1911
-msgid "target does not exist"
-msgstr "ターゲットが存在しません"
+#: src/job.c:1932
+#, c-format
+msgid "%s: update target '%s' due to: unknown reasons"
+msgstr "%s: ターゲット '%s' を更新: 不明な理由のため"
 
-#: src/job.c:2105
+#: src/job.c:2140
 #, c-format
 msgid "cannot enforce load limits on this operating system"
 msgstr "このオペレーティングシステムではシステム負荷制限を加えられません"
 
-#: src/job.c:2107
+#: src/job.c:2142
 msgid "cannot enforce load limit: "
 msgstr "システム負荷制限を課すことができませんでした: "
 
-#: src/job.c:2196
+#: src/job.c:2231
 #, c-format
 msgid "no more file handles: could not duplicate stdin"
 msgstr "ファイルハンドルを使い尽くしました: 標準入力を複製できません"
 
-#: src/job.c:2208
+#: src/job.c:2243
 #, c-format
 msgid "no more file handles: could not duplicate stdout"
 msgstr "ファイルハンドルを使い尽くしました: 標準出力を複製できません"
 
-#: src/job.c:2222
+#: src/job.c:2257
 #, c-format
 msgid "no more file handles: could not duplicate stderr"
 msgstr "ファイルハンドルを使い尽くしました: 標準エラー出力を複製できません"
 
-#: src/job.c:2237
+#: src/job.c:2272
 #, c-format
 msgid "Could not restore stdin"
 msgstr "標準入力を復元できませんでした"
 
-#: src/job.c:2245
+#: src/job.c:2280
 #, c-format
 msgid "Could not restore stdout"
 msgstr "標準出力を復元できませんでした"
 
-#: src/job.c:2253
+#: src/job.c:2288
 #, c-format
 msgid "Could not restore stderr"
 msgstr "標準エラー出力を復元できませんでした"
 
-#: src/job.c:2531
+#: src/job.c:2566
 #, c-format
 msgid "make reaped child pid %s, still waiting for pid %s\n"
 msgstr "make は pid %s の子プロセスを回収し, pid %s を待ち続けます\n"
 
-#: src/job.c:2631
+#: src/job.c:2674
 #, c-format
 msgid "spawnvpe: environment space might be exhausted"
 msgstr "spawnvpe:環境設定のためのメモリを使い尽くすかもしれません"
 
-#: src/job.c:2870
+#: src/job.c:2913
 #, c-format
 msgid "$SHELL changed (was '%s', now '%s')\n"
 msgstr "$SHELL が変更されました (前は '%s', 今は '%s')\n"
 
-#: src/job.c:3307 src/job.c:3497
+#: src/job.c:3356 src/job.c:3560
 #, c-format
 msgid "Creating temporary batch file %s\n"
 msgstr "一時的なバッチファイル %s を作成します\n"
 
-#: src/job.c:3315
+#: src/job.c:3364
 #, c-format
 msgid ""
 "Batch file contents:\n"
@@ -912,7 +928,7 @@ msgstr ""
 "バッチファイルの内容:\n"
 "\t@echo off\n"
 
-#: src/job.c:3509
+#: src/job.c:3572
 #, c-format
 msgid ""
 "Batch file contents:%s\n"
@@ -921,7 +937,7 @@ msgstr ""
 "バッチファイルの内容 :%s\n"
 "\t%s\n"
 
-#: src/job.c:3617
+#: src/job.c:3680
 #, c-format
 msgid "%s (line %d) Bad shell context (!unixy && !batch_mode_shell)\n"
 msgstr "%s (%d 行目) 不正なシェルコンテキスト (!unixy && !batch_mode_shell)\n"
@@ -966,19 +982,19 @@ msgstr "共有オブジェクト %s を解放しました\n"
 msgid "The 'load' operation is not supported on this platform"
 msgstr "'load' 命令はこのプラットフォームでサポートされません"
 
-#: src/main.c:317
+#: src/main.c:319
 msgid "Options:\n"
 msgstr "オプション:\n"
 
-#: src/main.c:318
+#: src/main.c:320
 msgid "  -b, -m                      Ignored for compatibility.\n"
 msgstr "  -b, -m                      互換性のためのもので, 無視される.\n"
 
-#: src/main.c:320
+#: src/main.c:322
 msgid "  -B, --always-make           Unconditionally make all targets.\n"
 msgstr "  -B, --always-make           無条件に全ターゲットを make する.\n"
 
-#: src/main.c:322
+#: src/main.c:324
 msgid ""
 "  -C DIRECTORY, --directory=DIRECTORY\n"
 "                              Change to DIRECTORY before doing anything.\n"
@@ -986,15 +1002,15 @@ msgstr ""
 "  -C DIRECTORY, --directory=DIRECTORY\n"
 "                              make 開始前にディレクトリ DIRECTORY へ移動する.\n"
 
-#: src/main.c:325
+#: src/main.c:327
 msgid "  -d                          Print lots of debugging information.\n"
 msgstr "  -d                          デバッグ情報を大量に表示する.\n"
 
-#: src/main.c:327
+#: src/main.c:329
 msgid "  --debug[=FLAGS]             Print various types of debugging information.\n"
 msgstr "  --debug[=FLAGS]             様々なタイプのデバッグ情報を表示する.\n"
 
-#: src/main.c:329
+#: src/main.c:331
 msgid ""
 "  -e, --environment-overrides\n"
 "                              Environment variables override makefiles.\n"
@@ -1002,11 +1018,11 @@ msgstr ""
 "  -e, --environment-overrides\n"
 "                              環境変数が makefile 中の記述に優先する\n"
 
-#: src/main.c:332
+#: src/main.c:334
 msgid "  -E STRING, --eval=STRING    Evaluate STRING as a makefile statement.\n"
 msgstr "  -E STRING, --eval=STRING    STRING を makefile の文として評価する.\n"
 
-#: src/main.c:334
+#: src/main.c:336
 msgid ""
 "  -f FILE, --file=FILE, --makefile=FILE\n"
 "                              Read FILE as a makefile.\n"
@@ -1014,15 +1030,15 @@ msgstr ""
 "  -f FILE, --file=FILE, --makefile=FILE\n"
 "                              FILE を makefile として読み込む\n"
 
-#: src/main.c:337
+#: src/main.c:339
 msgid "  -h, --help                  Print this message and exit.\n"
 msgstr "  -h, --help                  このメッセージを表示して終了する.\n"
 
-#: src/main.c:339
+#: src/main.c:341
 msgid "  -i, --ignore-errors         Ignore errors from recipes.\n"
 msgstr "  -i, --ignore-errors         レシピから返ったエラーを無視する.\n"
 
-#: src/main.c:341
+#: src/main.c:343
 msgid ""
 "  -I DIRECTORY, --include-dir=DIRECTORY\n"
 "                              Search DIRECTORY for included makefiles.\n"
@@ -1031,19 +1047,19 @@ msgstr ""
 "                              Search DIRECTORY for included makefiles.\n"
 "                              インクルードする makefile を探索する DIRECTORY.\n"
 
-#: src/main.c:344
+#: src/main.c:346
 msgid "  -j [N], --jobs[=N]          Allow N jobs at once; infinite jobs with no arg.\n"
 msgstr "  -j [N], --jobs[=N]          一度に N 個までのジョブを許可; 無引数だとジョブ数制限なし.\n"
 
-#: src/main.c:346
+#: src/main.c:348
 msgid "  --jobserver-style=STYLE     Select the style of jobserver to use.\n"
 msgstr "  --jobserver-style=STYLE     ジョブサーバーを使うスタイルを選ぶ.\n"
 
-#: src/main.c:348
+#: src/main.c:350
 msgid "  -k, --keep-going            Keep going when some targets can't be made.\n"
 msgstr "  -k, --keep-going            あるターゲットが make できなくても実行を続ける.\n"
 
-#: src/main.c:350
+#: src/main.c:352
 msgid ""
 "  -l [N], --load-average[=N], --max-load[=N]\n"
 "                              Don't start multiple jobs unless load is below N.\n"
@@ -1051,11 +1067,11 @@ msgstr ""
 "  -l [N], --load-average[=N], --max-load[=N]\n"
 "                              負荷 が N 未満でない限り複数のジョブを開始しない.\n"
 
-#: src/main.c:353
+#: src/main.c:355
 msgid "  -L, --check-symlink-times   Use the latest mtime between symlinks and target.\n"
 msgstr "  -L, --check-symlink-times   シンボリックリンクとターゲットの中で一番新しい mtime を使う.\n"
 
-#: src/main.c:355
+#: src/main.c:357
 msgid ""
 "  -n, --just-print, --dry-run, --recon\n"
 "                              Don't actually run any recipe; just print them.\n"
@@ -1063,7 +1079,7 @@ msgstr ""
 "  -n, --just-print, --dry-run, --recon\n"
 "                              レシピを実際に実行しない; 表示するのみ.\n"
 
-#: src/main.c:358
+#: src/main.c:360
 msgid ""
 "  -o FILE, --old-file=FILE, --assume-old=FILE\n"
 "                              Consider FILE to be very old and don't remake it.\n"
@@ -1071,7 +1087,7 @@ msgstr ""
 "  -o FILE, --old-file=FILE, --assume-old=FILE\n"
 "                              FILE をとても古いものと見なして, 再 make しない.\n"
 
-#: src/main.c:361
+#: src/main.c:363
 msgid ""
 "  -O[TYPE], --output-sync[=TYPE]\n"
 "                              Synchronize output of parallel jobs by TYPE.\n"
@@ -1079,23 +1095,23 @@ msgstr ""
 "  -O[TYPE], --output-sync[=TYPE]\n"
 "                              並列ジョブの出力を TYPE で揃える.\n"
 
-#: src/main.c:364
+#: src/main.c:366
 msgid "  -p, --print-data-base       Print make's internal database.\n"
 msgstr "  -p, --print-data-base       make の内部データベースを表示する.\n"
 
-#: src/main.c:366
+#: src/main.c:368
 msgid "  -q, --question              Run no recipe; exit status says if up to date.\n"
 msgstr "  -q, --question              レシピを実行しない; 更新済であるかどうかを終了ステータスで通知.\n"
 
-#: src/main.c:368
+#: src/main.c:370
 msgid "  -r, --no-builtin-rules      Disable the built-in implicit rules.\n"
 msgstr "  -r, --no-builtin-rules      ビルトインの暗黙ルールを無効にする.\n"
 
-#: src/main.c:370
+#: src/main.c:372
 msgid "  -R, --no-builtin-variables  Disable the built-in variable settings.\n"
 msgstr "  -R, --no-builtin-variables  ビルトインの変数設定を無効にする.\n"
 
-#: src/main.c:372
+#: src/main.c:374
 msgid ""
 "  --shuffle[={SEED|random|reverse|none}]\n"
 "                              Perform shuffle of prerequisites and goals.\n"
@@ -1103,15 +1119,15 @@ msgstr ""
 "  --shuffle[={SEED|random|reverse|none}]\n"
 "                              必要条件とターゲットをシャッフルする。\n"
 
-#: src/main.c:375
+#: src/main.c:377
 msgid "  -s, --silent, --quiet       Don't echo recipes.\n"
 msgstr "  -s, --silent, --quiet       レシピを表示しない.\n"
 
-#: src/main.c:377
+#: src/main.c:379
 msgid "  --no-silent                 Echo recipes (disable --silent mode).\n"
 msgstr "  --no-silent                 レシピをエコーする ( --silent mode は無効になる).\n"
 
-#: src/main.c:379
+#: src/main.c:381
 msgid ""
 "  -S, --no-keep-going, --stop\n"
 "                              Turns off -k.\n"
@@ -1119,27 +1135,27 @@ msgstr ""
 "  -S, --no-keep-going, --stop\n"
 "                              -k オプションをオフにする.\n"
 
-#: src/main.c:382
+#: src/main.c:384
 msgid "  -t, --touch                 Touch targets instead of remaking them.\n"
 msgstr "  -t, --touch                 ターゲットを再 make する代わりにタッチする.\n"
 
-#: src/main.c:384
+#: src/main.c:386
 msgid "  --trace                     Print tracing information.\n"
 msgstr "  --trace                     トレース情報を表示する.\n"
 
-#: src/main.c:386
+#: src/main.c:388
 msgid "  -v, --version               Print the version number of make and exit.\n"
 msgstr "  -v, --version               make のバージョン番号を表示して終了する.\n"
 
-#: src/main.c:388
+#: src/main.c:390
 msgid "  -w, --print-directory       Print the current directory.\n"
 msgstr "  -w, --print-directory       カレントディレクトリを表示する.\n"
 
-#: src/main.c:390
+#: src/main.c:392
 msgid "  --no-print-directory        Turn off -w, even if it was turned on implicitly.\n"
 msgstr "  --no-print-directory        -w をオフにする. 暗黙に有効な場合でもオフにする.\n"
 
-#: src/main.c:392
+#: src/main.c:394
 msgid ""
 "  -W FILE, --what-if=FILE, --new-file=FILE, --assume-new=FILE\n"
 "                              Consider FILE to be infinitely new.\n"
@@ -1147,36 +1163,36 @@ msgstr ""
 "  -W FILE, --what-if=FILE, --new-file=FILE, --assume-new=FILE\n"
 "                              FILE をいつでも最新として見なす.\n"
 
-#: src/main.c:395
+#: src/main.c:397
 msgid "  --warn-undefined-variables  Warn when an undefined variable is referenced.\n"
 msgstr "  --warn-undefined-variables  未定義の変数が参照されたときに警告を発する.\n"
 
-#: src/main.c:728 src/main.c:730
+#: src/main.c:735 src/main.c:737
 #, c-format
 msgid "write error: stdout"
 msgstr "書き込みエラー: 標準出力"
 
-#: src/main.c:742
+#: src/main.c:749
 #, c-format
 msgid "empty string invalid as file name"
 msgstr "空の文字列はファイル名としては無効です"
 
-#: src/main.c:834
+#: src/main.c:841
 #, c-format
 msgid "unknown debug level specification '%s'"
 msgstr "不明なデバッグレベル指定 '%s'"
 
-#: src/main.c:874
+#: src/main.c:881
 #, c-format
 msgid "unknown output-sync type '%s'"
 msgstr "未知の出力同期型 '%s'"
 
-#: src/main.c:898
+#: src/main.c:905
 #, c-format
 msgid "Usage: %s [options] [target] ...\n"
 msgstr "使い方: %s [オプション] [ターゲット] ...\n"
 
-#: src/main.c:904
+#: src/main.c:911
 #, c-format
 msgid ""
 "\n"
@@ -1185,7 +1201,7 @@ msgstr ""
 "\n"
 "このプログラムは %s 用にビルドされました\n"
 
-#: src/main.c:906
+#: src/main.c:913
 #, c-format
 msgid ""
 "\n"
@@ -1194,17 +1210,17 @@ msgstr ""
 "\n"
 "このプログラムは %s (%s) 用にビルドされました\n"
 
-#: src/main.c:909
+#: src/main.c:916
 #, c-format
 msgid "Report bugs to <bug-make@gnu.org>\n"
 msgstr "バグレポートは <bug-make@gnu.org> まで.\n"
 
-#: src/main.c:940
+#: src/main.c:947
 #, c-format
 msgid "%s: Interrupt/Exception caught (code = 0x%lx, addr = 0x%p)\n"
 msgstr "%s: 割り込み/例外を捕捉しました (code = 0x%lx, addr = 0x%p)\n"
 
-#: src/main.c:947
+#: src/main.c:954
 #, c-format
 msgid ""
 "\n"
@@ -1219,176 +1235,181 @@ msgstr ""
 "例外フラグ = %lx\n"
 "例外アドレス = 0x%p\n"
 
-#: src/main.c:955
+#: src/main.c:962
 #, c-format
 msgid "Access violation: write operation at address 0x%p\n"
 msgstr "アクセス保護違反: アドレス 0x%p での書き込み操作\n"
 
-#: src/main.c:956
+#: src/main.c:963
 #, c-format
 msgid "Access violation: read operation at address 0x%p\n"
 msgstr "アクセス保護違反: アドレス 0x%p での読み込み操作\n"
 
-#: src/main.c:1028 src/main.c:1042
+#: src/main.c:1035 src/main.c:1049
 #, c-format
 msgid "find_and_set_shell() setting default_shell = %s\n"
 msgstr "find_and_set_shell() は default_shell = %s に設定します\n"
 
-#: src/main.c:1098
+#: src/main.c:1105
 #, c-format
 msgid "find_and_set_shell() path search set default_shell = %s\n"
 msgstr "find_and_set_shell() パス探索で default_shell = %s にセットしました\n"
 
-#: src/main.c:1151
+#: src/main.c:1158
 msgid "unlink (temporary file): "
 msgstr "unlink (一時ファイル): "
 
-#: src/main.c:1833
+#: src/main.c:1848
 #, c-format
 msgid "warning: jobserver unavailable: using -j1.  Add '+' to parent make rule."
 msgstr "警告: ジョブサーバーが利用不可: 今回は -j1 を使います. 親 make ルールに `+' を追加しましょう."
 
-#: src/main.c:1841
+#: src/main.c:1856
 #, c-format
 msgid "warning: -j%d forced in submake: resetting jobserver mode."
 msgstr "警告: 副次 make で -j%d を強制指定しました: ジョブサーバーモードをリセットします."
 
-#: src/main.c:1930
+#: src/main.c:1945
 #, c-format
 msgid "Makefile from standard input specified twice"
 msgstr "標準入力からの makefile が二回指定されました"
 
-#: src/main.c:1940
+#: src/main.c:1950
+#, c-format
+msgid "cannot store makefile from stdin to a temporary file"
+msgstr "makefile を標準入力から一時ファイルに格納できません"
+
+#: src/main.c:1958
 #, c-format
 msgid "fwrite: temporary file %s: %s"
 msgstr "fwrite: 一時ファイル %s: %s"
 
-#: src/main.c:2095
+#: src/main.c:2113
 #, c-format
 msgid "warning: -j%d forced in makefile: resetting jobserver mode."
 msgstr "警告: makefile で -j%d を強制指定しました: ジョブサーバーモードをリセットします."
 
-#: src/main.c:2191
+#: src/main.c:2209
 #, c-format
 msgid "Parallel jobs (-j) are not supported on this platform."
 msgstr "並列ジョブ (-j) はこのプラットフォームでサポートされません."
 
-#: src/main.c:2192
+#: src/main.c:2210
 #, c-format
 msgid "Resetting to single job (-j1) mode."
 msgstr "単一ジョブ (-j1) モードにリセットします."
 
-#: src/main.c:2248
+#: src/main.c:2266
 #, c-format
 msgid "Using jobserver controller %s\n"
 msgstr "ジョブサーバーコントローラー %s を使います\n"
 
-#: src/main.c:2250
+#: src/main.c:2268
 #, c-format
 msgid "Using output-sync mutex %s\n"
 msgstr "出力同期 mutex %s を使います\n"
 
-#: src/main.c:2255
+#: src/main.c:2273
 #, c-format
 msgid "Symbolic links not supported: disabling -L."
 msgstr "シンボリックリンクはサポートされていません: -L は無効です."
 
-#: src/main.c:2327
+#: src/main.c:2345
 #, c-format
 msgid "Enabled shuffle mode: %s\n"
 msgstr "シャッフルモード: %s を有効にしました\n"
 
-#: src/main.c:2339
+#: src/main.c:2357
 #, c-format
 msgid "Updating makefiles....\n"
 msgstr "makefile の更新中....\n"
 
-#: src/main.c:2397
+#: src/main.c:2415
 #, c-format
 msgid "Makefile '%s' might loop; not remaking it.\n"
 msgstr "makefile '%s' 自己再帰のおそれあり ― 再make しません.\n"
 
-#: src/main.c:2443 src/main.c:2499 src/output.c:519
+#: src/main.c:2461 src/main.c:2517 src/output.c:523
 #, c-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: src/main.c:2476 src/read.c:967
+#: src/main.c:2494 src/read.c:964
 #, c-format
 msgid "%s: failed to load"
 msgstr "%s: 読み込みに失敗しました"
 
-#: src/main.c:2528
+#: src/main.c:2546
 #, c-format
 msgid "Failed to remake makefile '%s'."
 msgstr "makefile '%s' の再makeに失敗しました."
 
-#: src/main.c:2548
+#: src/main.c:2566
 #, c-format
 msgid "Included makefile '%s' was not found."
 msgstr "インクルードされる makefile '%s' が見つかりませんでした."
 
-#: src/main.c:2552
+#: src/main.c:2570
 #, c-format
 msgid "Makefile '%s' was not found"
 msgstr "makefile '%s' が見つかりませんでした"
 
-#: src/main.c:2700
+#: src/main.c:2718
 #, c-format
 msgid "Couldn't change back to original directory"
 msgstr "元のディレクトリに戻れませんでした"
 
-#: src/main.c:2708
+#: src/main.c:2726
 #, c-format
 msgid "Re-executing[%u]:"
 msgstr "再実行します[%u]:"
 
-#: src/main.c:2863
+#: src/main.c:2881
 #, c-format
 msgid ".DEFAULT_GOAL contains more than one target"
 msgstr ".DEFAULT_GOAL が二つ以上のターゲットを含んでいます"
 
-#: src/main.c:2887
+#: src/main.c:2905
 #, c-format
 msgid "No targets"
 msgstr "ターゲットがありません"
 
-#: src/main.c:2889
+#: src/main.c:2907
 #, c-format
 msgid "No targets specified and no makefile found"
 msgstr "ターゲットが指定されておらず, makefile も見つかりません"
 
-#: src/main.c:2898
+#: src/main.c:2916
 #, c-format
 msgid "Updating goal targets....\n"
 msgstr "最終ターゲットを更新中....\n"
 
-#: src/main.c:2922
+#: src/main.c:2940
 #, c-format
 msgid "warning:  Clock skew detected.  Your build may be incomplete."
 msgstr "警告:  時刻のずれを検出. 不完全なビルド結果になるかもしれません."
 
-#: src/main.c:3186
+#: src/main.c:3223
 #, c-format
 msgid "the '%s%s' option requires a non-empty string argument"
 msgstr "'%s%s' オプションは空でない文字列引数を要求します"
 
-#: src/main.c:3267
+#: src/main.c:3316
 #, c-format
 msgid "the '-%c' option requires a positive integer argument"
 msgstr "'-%c' オプションは正の整数引数を要求します"
 
-#: src/main.c:3652
+#: src/main.c:3722
 #, c-format
 msgid "%sBuilt for %s\n"
 msgstr "%sこのプログラムは %s 用にビルドされました\n"
 
-#: src/main.c:3654
+#: src/main.c:3724
 #, c-format
 msgid "%sBuilt for %s (%s)\n"
 msgstr "%sこのプログラムは %s (%s) 用にビルドされました\n"
 
-#: src/main.c:3665
+#: src/main.c:3735
 #, c-format
 msgid ""
 "%sLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\n"
@@ -1399,7 +1420,7 @@ msgstr ""
 "%sこれはフリーソフトウェアです: 自由に変更および配布できます.\n"
 "%s法律の許す限り、　無保証　です.\n"
 
-#: src/main.c:3682
+#: src/main.c:3752
 #, c-format
 msgid ""
 "\n"
@@ -1408,7 +1429,7 @@ msgstr ""
 "\n"
 "# Make データベース出力 %s"
 
-#: src/main.c:3692
+#: src/main.c:3762
 #, c-format
 msgid ""
 "\n"
@@ -1417,37 +1438,47 @@ msgstr ""
 "\n"
 "# Make データベース終了 %s\n"
 
-#: src/misc.c:602
+#: src/misc.c:601
 #, c-format
 msgid "%s value %s: %s"
 msgstr "%s 値 %s: %s"
 
-#: src/misc.c:605
+#: src/misc.c:604
 #, c-format
 msgid "%s value %s: not a directory"
 msgstr "%s 値 %s: ディレクトリではありません"
 
-#: src/misc.c:613
+#: src/misc.c:612
 #, c-format
 msgid "using default temporary directory '%s'"
 msgstr "デフォルト一時ディレクトリ '%s' を使用します"
 
-#: src/misc.c:693
+#: src/misc.c:654
 #, c-format
-msgid "create temporary file %s: %s"
-msgstr "一時ファイルを作成 %s: %s"
+msgid "cannot generate temp path from %s: %s"
+msgstr "テンプレート %s から一時ファイルを作成できません : %s"
 
-#: src/misc.c:703
+#: src/misc.c:662
 #, c-format
-msgid "unlink temporary file %s: %s"
-msgstr "一時ファイルを unlink %s: %s"
+msgid "cannot generate temp name: %s"
+msgstr "一時ファイル名を作成できません : %s"
 
-#: src/misc.c:726
+#: src/misc.c:712
+#, c-format
+msgid "cannot create temporary file %s: %s"
+msgstr "一時ファイル %s を作成できません: %s"
+
+#: src/misc.c:725
+#, c-format
+msgid "cannot unlink temporary file %s: %s"
+msgstr "一時ファイル %s を unlink できません: %s"
+
+#: src/misc.c:755
 #, c-format
 msgid "fdopen: temporary file %s: %s"
 msgstr "fdopen: 一時ファイル %s: %s"
 
-#: src/misc.c:740
+#: src/misc.c:772
 #, c-format
 msgid "fopen: temporary file %s: %s"
 msgstr "fopen: 一時ファイル %s: %s"
@@ -1492,75 +1523,80 @@ msgstr "%s[%u]: ディレクトリ '%s' に入ります\n"
 msgid "%s[%u]: Leaving directory '%s'\n"
 msgstr "%s[%u]: ディレクトリ '%s' から出ます\n"
 
-#: src/output.c:280
+#: src/output.c:252
+#, c-format
+msgid "cannot open output-sync lock file, suppressing output-sync."
+msgstr "出力同期用ロックファイルを開けないので、出力同期を無効にします。"
+
+#: src/output.c:283
 #, c-format
 msgid "warning: Cannot acquire output lock, disabling output sync."
 msgstr "警告: 出力ロックを取得できないので、出力同期を無効にします。"
 
-#: src/output.c:475
+#: src/output.c:479
 msgid ".  Stop.\n"
 msgstr ".  中止.\n"
 
-#: src/output.c:510
+#: src/output.c:514
 #, c-format
 msgid "%s%s: %s"
 msgstr "%s%s: %s"
 
-#: src/posixos.c:170 src/posixos.c:175 src/posixos.c:233 src/posixos.c:238
+#: src/posixos.c:177 src/posixos.c:182 src/posixos.c:241 src/posixos.c:249
 #, c-format
-msgid "Cannot open jobserver %s: %s"
+msgid "cannot open jobserver %s: %s"
 msgstr "ジョブサーバーを開けません %s: %s"
 
-#: src/posixos.c:186 src/w32/w32os.c:219
+#: src/posixos.c:193 src/w32/w32os.c:219
 #, c-format
-msgid "Unknown jobserver auth style '%s'"
+msgid "unknown jobserver auth style '%s'"
 msgstr "未知のジョブサーバー認証スタイル '%s'"
 
-#: src/posixos.c:190
+#: src/posixos.c:197
 msgid "creating jobs pipe"
 msgstr "ジョブパイプ作成中"
 
-#: src/posixos.c:201 src/posixos.c:434
+#: src/posixos.c:208 src/posixos.c:446
 msgid "duping jobs pipe"
 msgstr "ジョブパイプ複製中"
 
-#: src/posixos.c:207
+#: src/posixos.c:214
 msgid "init jobserver pipe"
 msgstr "ジョブサーバー パイプの初期化"
 
-#: src/posixos.c:261
+#: src/posixos.c:273
 #, c-format
 msgid "invalid --jobserver-auth string '%s'"
 msgstr "無効な --jobserver-auth 文字列 '%s'"
 
-#: src/posixos.c:363
+#: src/posixos.c:375
 msgid "write jobserver"
 msgstr "ジョブサーバーへの write"
 
-#: src/posixos.c:483
+#: src/posixos.c:495
 #, c-format
 msgid "job server shut down"
 msgstr "ジョブサーバーがシャットダウンしました"
 
-#: src/posixos.c:486
+#: src/posixos.c:498
 msgid "pselect jobs pipe"
 msgstr "ジョブのパイプの pselect"
 
-#: src/posixos.c:502 src/posixos.c:616
+#: src/posixos.c:514 src/posixos.c:628
 msgid "read jobs pipe"
 msgstr "ジョブのパイプの read"
 
-#: src/posixos.c:672
+#: src/posixos.c:684
 #, c-format
 msgid "invalid --sync-mutex string '%s'"
 msgstr "無効な --sync-mutex 文字列 '%s'"
 
-#: src/posixos.c:680
+#: src/posixos.c:693
 #, c-format
 msgid "cannot open output sync mutex %s: %s"
 msgstr "出力同期 mutex を開くことができません %s: %s"
 
-#: src/posixos.c:850
+#: src/posixos.c:867
 #, c-format
 msgid "Cannot open '%s' with O_TMPFILE: %s.\n"
 msgstr "O_TMPFILE で '%s' を開くことができません: %s.\n"
@@ -1570,192 +1606,197 @@ msgstr "O_TMPFILE で '%s' を開くことができません: %s.\n"
 msgid "Reading makefiles...\n"
 msgstr "makefile を読み込みます...\n"
 
-#: src/read.c:330
+#: src/read.c:322
 #, c-format
 msgid "Reading makefile '%s'"
 msgstr "makefile '%s' の読み込み中"
 
-#: src/read.c:332
+#: src/read.c:324
 #, c-format
 msgid " (no default goal)"
 msgstr " (デフォルトの最終ターゲットがありません)"
 
-#: src/read.c:334
+#: src/read.c:326
 #, c-format
 msgid " (search path)"
 msgstr " (探索パス)"
 
-#: src/read.c:336
+#: src/read.c:328
 #, c-format
 msgid " (don't care)"
 msgstr " (気にしなくてよい)"
 
-#: src/read.c:338
+#: src/read.c:330
 #, c-format
 msgid " (no ~ expansion)"
 msgstr " (~ の展開なし)"
 
-#: src/read.c:660
+#: src/read.c:657
 #, c-format
 msgid "Skipping UTF-8 BOM in makefile '%s'\n"
 msgstr "makefile '%s' の中の UTF-8 BOM をスキップします\n"
 
-#: src/read.c:663
+#: src/read.c:660
 #, c-format
 msgid "Skipping UTF-8 BOM in makefile buffer\n"
 msgstr "makefile バッファの中の UTF-8 BOM をスキップします\n"
 
-#: src/read.c:792
+#: src/read.c:789
 #, c-format
 msgid "invalid syntax in conditional"
 msgstr "条件部の文法が無効です"
 
-#: src/read.c:999
+#: src/read.c:996
 #, c-format
 msgid "recipe commences before first target"
 msgstr "最初のターゲットより前にレシピがあります"
 
-#: src/read.c:1050
+#: src/read.c:1047
 #, c-format
 msgid "missing rule before recipe"
 msgstr "レシピの前のルールが不足しています"
 
-#: src/read.c:1151
+#: src/read.c:1147
 #, c-format
 msgid "missing separator (did you mean TAB instead of 8 spaces?)"
 msgstr "分離記号を欠いています (8 個の空白でしたが, TAB のつもりでしたか?)"
 
-#: src/read.c:1153
+#: src/read.c:1156
+#, c-format
+msgid "missing separator (ifeq/ifneq must be followed by whitespace)"
+msgstr "分離記号を欠いています (ifeq/ifneq の後には空白が必要です)"
+
+#: src/read.c:1159
 #, c-format
 msgid "missing separator"
 msgstr "分離記号を欠いています"
 
-#: src/read.c:1297
+#: src/read.c:1303
 #, c-format
 msgid "missing target pattern"
 msgstr "ターゲットパターンを欠いています"
 
-#: src/read.c:1299
+#: src/read.c:1305
 #, c-format
 msgid "multiple target patterns"
 msgstr "複数のターゲットパターンです"
 
-#: src/read.c:1303
+#: src/read.c:1309
 #, c-format
 msgid "target pattern contains no '%%'"
 msgstr "ターゲットパターンが '%%' を含んでいません"
 
-#: src/read.c:1346
+#: src/read.c:1352
 #, c-format
 msgid "missing 'endif'"
 msgstr "'endif'　が欠落しています"
 
-#: src/read.c:1385 src/read.c:1430 src/variable.c:1733
+#: src/read.c:1391 src/read.c:1436 src/variable.c:1753
 #, c-format
 msgid "empty variable name"
 msgstr "空の変数名"
 
-#: src/read.c:1420
+#: src/read.c:1426
 #, c-format
 msgid "extraneous text after 'define' directive"
 msgstr "'define' 疑似命令の後ろに無関係な文字列があります"
 
-#: src/read.c:1445
+#: src/read.c:1451
 #, c-format
 msgid "missing 'endef', unterminated 'define'"
 msgstr "'endef' を欠いており, 'define' が終了していません"
 
-#: src/read.c:1473
+#: src/read.c:1479
 #, c-format
 msgid "extraneous text after 'endef' directive"
 msgstr "'endef' 疑似命令の後ろに無関係な文字列があります"
 
-#: src/read.c:1545
+#: src/read.c:1551
 #, c-format
 msgid "extraneous text after '%s' directive"
 msgstr "'%s' 疑似命令の後ろに無関係な文字列があります"
 
-#: src/read.c:1546
+#: src/read.c:1552
 #, c-format
 msgid "extraneous '%s'"
 msgstr "無関係な '%s'"
 
-#: src/read.c:1574
+#: src/read.c:1580
 #, c-format
 msgid "only one 'else' per conditional"
 msgstr "一つの条件部につき一つしか 'else' を使えません"
 
-#: src/read.c:1850
+#: src/read.c:1856
 #, c-format
 msgid "Malformed target-specific variable definition"
 msgstr "ターゲット特有の変数定義が異常です"
 
-#: src/read.c:1992
+#: src/read.c:1998
 #, c-format
 msgid ".WAIT should not have prerequisites"
 msgstr ".WAIT は必要条件を持ちません"
 
-#: src/read.c:1998
+#: src/read.c:2004
 #, c-format
 msgid ".WAIT should not have commands"
 msgstr ".WAIT はコマンドを持ちません"
 
-#: src/read.c:2036
+#: src/read.c:2042
 #, c-format
 msgid "prerequisites cannot be defined in recipes"
 msgstr "必要条件をレシピ内で定義できません"
 
-#: src/read.c:2054
+#: src/read.c:2060
 #, c-format
 msgid "grouped targets must provide a recipe"
 msgstr "グループ化したターゲットはレシピを供給する必要があります"
 
-#: src/read.c:2097
+#: src/read.c:2103
 #, c-format
 msgid "mixed implicit and static pattern rules"
 msgstr "暗黙ルールと静的パターンルールが混ざりました"
 
-#: src/read.c:2120
+#: src/read.c:2126
 #, c-format
 msgid "mixed implicit and normal rules"
 msgstr "暗黙ルールと通常ルールが混ざりました"
 
-#: src/read.c:2152
+#: src/read.c:2158
 #, c-format
 msgid "target '%s' doesn't match the target pattern"
 msgstr "ターゲット '%s' はターゲットパターンと一致しません"
 
-#: src/read.c:2167 src/read.c:2218
+#: src/read.c:2173 src/read.c:2224
 #, c-format
 msgid "target file '%s' has both : and :: entries"
 msgstr "ターゲットファイル '%s' が : と :: 項目の両方を持っています"
 
-#: src/read.c:2173
+#: src/read.c:2179
 #, c-format
 msgid "target '%s' given more than once in the same rule"
 msgstr "ターゲット '%s' が同一ルール内で複数回与えられました"
 
-#: src/read.c:2183
+#: src/read.c:2189
 #, c-format
 msgid "warning: overriding recipe for target '%s'"
 msgstr "警告: ターゲット '%s' のためのレシピを置き換えます"
 
-#: src/read.c:2186
+#: src/read.c:2192
 #, c-format
 msgid "warning: ignoring old recipe for target '%s'"
 msgstr "警告: ターゲット '%s' のための古いレシピは無視されます"
 
-#: src/read.c:2305
+#: src/read.c:2311
 #, c-format
 msgid "*** mixed implicit and normal rules: deprecated syntax"
 msgstr "*** 暗黙ルールと通常ルールが混ざりました: 推奨されない文法"
 
-#: src/read.c:2322
+#: src/read.c:2328
 #, c-format
 msgid "warning: overriding group membership for target '%s'"
 msgstr "警告: ターゲット '%s' のグループメンバーシップを上書きします"
 
-#: src/read.c:2680
+#: src/read.c:2686
 #, c-format
 msgid "warning: NUL character seen; rest of line ignored"
 msgstr "警告: NUL 文字があります; 行の残りは無視されます"
@@ -1835,7 +1876,7 @@ msgstr "ファイル '%2$s' のグループ化されたターゲットのピア 
 msgid "Using default recipe for '%s'.\n"
 msgstr "'%s' 用のデフォルトレシピを使用します.\n"
 
-#: src/remake.c:603 src/remake.c:1165
+#: src/remake.c:603 src/remake.c:1166
 #, c-format
 msgid "Circular %s <- %s dependency dropped."
 msgstr "循環 %s <- %s 依存関係が破棄されました."
@@ -1905,47 +1946,47 @@ msgstr "ターゲット '%s' を再make する必要はありません"
 msgid "; using VPATH name '%s'"
 msgstr "; VPATH 名 '%s'　を使用します"
 
-#: src/remake.c:891
+#: src/remake.c:892
 #, c-format
 msgid "Must remake target '%s'.\n"
 msgstr "ターゲット '%s' を再make する必要があります.\n"
 
-#: src/remake.c:897
+#: src/remake.c:898
 #, c-format
 msgid "  Ignoring VPATH name '%s'.\n"
 msgstr "  VPATH 名 '%s' を無視します.\n"
 
-#: src/remake.c:906
+#: src/remake.c:907
 #, c-format
 msgid "Recipe of '%s' is being run.\n"
 msgstr "'%s' のレシピを実行中です.\n"
 
-#: src/remake.c:913
+#: src/remake.c:914
 #, c-format
 msgid "Failed to remake target file '%s'.\n"
 msgstr "ターゲットファイル '%s' の再make に失敗しました.\n"
 
-#: src/remake.c:916
+#: src/remake.c:917
 #, c-format
 msgid "Successfully remade target file '%s'.\n"
 msgstr "ターゲットファイル '%s' の再 make に成功しました.\n"
 
-#: src/remake.c:919
+#: src/remake.c:920
 #, c-format
 msgid "Target file '%s' needs to be remade under -q.\n"
 msgstr "ターゲットファイル '%s' は -q オプションを付けての再make が必要です.\n"
 
-#: src/remake.c:1118
+#: src/remake.c:1119
 #, c-format
 msgid "Using default commands for '%s'.\n"
 msgstr "'%s' のためのデフォルトのコマンドを使います.\n"
 
-#: src/remake.c:1499
+#: src/remake.c:1502
 #, c-format
 msgid "Warning: File '%s' has modification time %s s in the future"
 msgstr "警告: ファイル '%s' の修正時刻 %s は未来の時刻です"
 
-#: src/remake.c:1747
+#: src/remake.c:1750
 #, c-format
 msgid ".LIBPATTERNS element '%s' is not a pattern"
 msgstr ".LIBPATTERNS 要素 '%s' がパターンではありません"
@@ -2200,44 +2241,49 @@ msgstr ""
 "# ハッシュテーブルの状態:\n"
 "# "
 
-#: src/variable.c:1786
+#: src/variable.c:1827
+#, c-format
+msgid "warning: undefined variable '%.*s'"
+msgstr "警告: 未定義の変数 '%.*s'"
+
+#: src/variable.c:1844
 msgid "automatic"
 msgstr "自動変数"
 
-#: src/variable.c:1789
+#: src/variable.c:1847
 msgid "default"
 msgstr "デフォルト"
 
-#: src/variable.c:1792
+#: src/variable.c:1850
 msgid "environment"
 msgstr "環境変数"
 
-#: src/variable.c:1795
+#: src/variable.c:1853
 msgid "makefile"
 msgstr "makefile 変数"
 
-#: src/variable.c:1798
+#: src/variable.c:1856
 msgid "environment under -e"
 msgstr "-e オプションで指定した環境変数"
 
-#: src/variable.c:1801
+#: src/variable.c:1859
 msgid "command line"
 msgstr "コマンドライン変数"
 
-#: src/variable.c:1804
+#: src/variable.c:1862
 msgid "'override' directive"
 msgstr "'override' 疑似命令"
 
-#: src/variable.c:1814
+#: src/variable.c:1872
 #, c-format
 msgid " (from '%s', line %lu)"
 msgstr " (ファイル '%s', %lu 行目)"
 
-#: src/variable.c:1877
+#: src/variable.c:1935
 msgid "# variable set hash-table stats:\n"
 msgstr "# 変数セットのハッシュテーブルの状態:\n"
 
-#: src/variable.c:1888
+#: src/variable.c:1946
 msgid ""
 "\n"
 "# Variables\n"
@@ -2245,7 +2291,7 @@ msgstr ""
 "\n"
 "# 変数\n"
 
-#: src/variable.c:1892
+#: src/variable.c:1950
 msgid ""
 "\n"
 "# Pattern-specific Variable Values"
@@ -2253,7 +2299,7 @@ msgstr ""
 "\n"
 "# パターン指定 変数 値"
 
-#: src/variable.c:1906
+#: src/variable.c:1964
 msgid ""
 "\n"
 "# No pattern-specific variable values."
@@ -2261,7 +2307,7 @@ msgstr ""
 "\n"
 "# パターン指定変数の値なし."
 
-#: src/variable.c:1908
+#: src/variable.c:1966
 #, c-format
 msgid ""
 "\n"
@@ -2269,11 +2315,6 @@ msgid ""
 msgstr ""
 "\n"
 "# %u 個のパターン指定変数の値"
-
-#: src/variable.h:237
-#, c-format
-msgid "warning: undefined variable '%.*s'"
-msgstr "警告: 未定義の変数 '%.*s'"
 
 #: src/vmsfunctions.c:91
 #, c-format
@@ -2310,7 +2351,7 @@ msgstr "追加 %.*s と後片付け\n"
 msgid "Executing %s instead\n"
 msgstr "代わりに %s を実行します\n"
 
-#: src/vpath.c:600
+#: src/vpath.c:582
 msgid ""
 "\n"
 "# VPATH Search Paths\n"
@@ -2318,11 +2359,11 @@ msgstr ""
 "\n"
 "# VPATH 探索パス\n"
 
-#: src/vpath.c:617
+#: src/vpath.c:599
 msgid "# No 'vpath' search paths."
 msgstr "# 'vpath' 探索パスはありません."
 
-#: src/vpath.c:619
+#: src/vpath.c:601
 #, c-format
 msgid ""
 "\n"
@@ -2331,7 +2372,7 @@ msgstr ""
 "\n"
 "# %u つの 'vpath' 探索パス.\n"
 
-#: src/vpath.c:622
+#: src/vpath.c:604
 msgid ""
 "\n"
 "# No general ('VPATH' variable) search path."
@@ -2339,7 +2380,7 @@ msgstr ""
 "\n"
 "# 一般の ('VPATH' 変数) 探索パスなし."
 
-#: src/vpath.c:628
+#: src/vpath.c:610
 msgid ""
 "\n"
 "# General ('VPATH' variable) search path:\n"
@@ -2351,7 +2392,7 @@ msgstr ""
 
 #: src/w32/w32os.c:224
 #, c-format
-msgid "Jobserver slots limited to %d\n"
+msgid "jobserver slots limited to %d\n"
 msgstr "ジョブサーバーのスロットは %d までです\n"
 
 #: src/w32/w32os.c:240
@@ -2361,33 +2402,36 @@ msgstr "ジョブサーバー セマフォを作成しています: (エラー %
 
 #: src/w32/w32os.c:259
 #, c-format
-msgid "internal error: unable to open jobserver semaphore '%s': (Error %ld: %s)"
-msgstr "内部エラー: ジョブサーバー セマフォを開けません '%s': (エラー %ld: %s)"
+msgid "unable to open jobserver semaphore '%s': (Error %ld: %s)"
+msgstr "ジョブサーバー セマフォ '%s' を開けません: (エラー %ld: %s)"
 
-#: src/w32/w32os.c:262
+#: src/w32/w32os.c:264
 #, c-format
 msgid "Jobserver client (semaphore %s)\n"
 msgstr "ジョブサーバークライアント (セマフォ %s)\n"
 
-#: src/w32/w32os.c:310
+#: src/w32/w32os.c:312
 #, c-format
 msgid "release jobserver semaphore: (Error %ld: %s)"
 msgstr "ジョブサーバーのセマフォを解放します: (エラー %ld: %s)"
 
-#: src/w32/w32os.c:381
+#: src/w32/w32os.c:383
 #, c-format
 msgid "semaphore or child process wait: (Error %ld: %s)"
 msgstr "セマフォ または 子プロセスを待っています: (エラー %ld: %s)"
 
-#: src/w32/w32os.c:449
+#: src/w32/w32os.c:451
 #, c-format
 msgid "cannot parse output sync mutex %s: %s"
 msgstr "出力同期 mutex を解析することができません %s: %s"
 
-#: src/w32/w32os.c:452
+#: src/w32/w32os.c:454
 #, c-format
 msgid "invalid output sync mutex: %s"
 msgstr "無効な出力同期 mutex: %s"
+
+#~ msgid "target does not exist"
+#~ msgstr "ターゲットが存在しません"
 
 #~ msgid "Jobserver setup (fifo %s)\n"
 #~ msgstr "ジョブサーバー 設定 (fifo %s)\n"
