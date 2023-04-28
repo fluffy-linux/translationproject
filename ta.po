@@ -2,85 +2,119 @@
 # Copyright (C) 2021 Free Software Foundation, Inc.
 # This file is distributed under the same license as the grep package.
 # Nardhini <nardhini@systemreboot.net>, 2021.
-# Arun Isaac <arunisaac@systemreboot.net>, 2021.
+# Arun Isaac <arunisaac@systemreboot.net>, 2021, 2023.
+# Anbarasan Sivakumar <anbarasan80@proton.me>, 2023.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: GNU grep 3.6.27\n"
+"Project-Id-Version: GNU grep 3.10.12\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2021-08-08 09:59-0700\n"
-"PO-Revision-Date: 2021-08-28 03:18+0530\n"
+"POT-Creation-Date: 2023-04-20 18:51-0700\n"
+"PO-Revision-Date: 2023-04-26 00:29+0100\n"
 "Last-Translator: Arun Isaac <arunisaac@systemreboot.net>\n"
 "Language-Team: Tamil <tamil@systemreboot.net>\n"
 "Language: ta\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
 
-#: lib/argmatch.c:132
+#: lib/argmatch.c:145
 #, c-format
 msgid "invalid argument %s for %s"
 msgstr "%2$s க்கு ஏற்கத்தகாச் செயலுருபு %1$s"
 
-#: lib/argmatch.c:133
+#: lib/argmatch.c:146
 #, c-format
 msgid "ambiguous argument %s for %s"
 msgstr "%2$s க்குத் தெளிவற்ற செயலுருபு %1$s"
 
-#: lib/argmatch.c:152 lib/argmatch.h:223
+#: lib/argmatch.c:165 lib/argmatch.h:242
 msgid "Valid arguments are:"
 msgstr "ஏற்கத்தகு செயலுருபுகள்:"
 
-#: lib/c-stack.c:187
+#: lib/c-stack.c:186
 msgid "program error"
 msgstr "நிரல் பிழை"
 
-#: lib/c-stack.c:188
+#: lib/c-stack.c:187
 msgid "stack overflow"
 msgstr "அடுக்கு வழிவு"
 
-#: lib/closeout.c:122 src/grep.c:1342
+#: lib/closeout.c:121 src/grep.c:1346
 msgid "write error"
 msgstr "எழுது பிழை"
 
-#: lib/dfa.c:896
+#: lib/dfa.c:897
 msgid "unbalanced ["
 msgstr "நிறைவுறா ["
 
-#: lib/dfa.c:1017
+#: lib/dfa.c:1018
 msgid "invalid character class"
 msgstr "ஏற்கத்தகா வரியுரு வகுப்பு"
 
-#: lib/dfa.c:1143
+#: lib/dfa.c:1146
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "வரியுரு வகுப்பை [[:space:]] எனக் குறிப்பிடுக, [:space:] என்றல்ல"
 
-#: lib/dfa.c:1210
+#: lib/dfa.c:1222
 msgid "unfinished \\ escape"
 msgstr "நிறைவுறா \\ விடுவிப்பு"
 
-#: lib/dfa.c:1371
+#: lib/dfa.c:1332
+msgid "? at start of expression"
+msgstr "செங்குறித்தொடர் முன் ?"
+
+#: lib/dfa.c:1344
+msgid "* at start of expression"
+msgstr "செங்குறித்தொடர் முன் *"
+
+#: lib/dfa.c:1358
+msgid "+ at start of expression"
+msgstr "செங்குறித்தொடர் முன் +"
+
+#: lib/dfa.c:1413
+msgid "{...} at start of expression"
+msgstr "செங்குறித்தொடர் முன் {...}"
+
+#: lib/dfa.c:1416
 msgid "invalid content of \\{\\}"
 msgstr "ஏற்கத்தகா நெளி அடைப்பு \\{\\} உள்ளடக்கம்"
 
-#: lib/dfa.c:1374
+#: lib/dfa.c:1418
 msgid "regular expression too big"
-msgstr "தேடுகுறித்தொடர் அளவிற்கு மிஞ்சியது"
+msgstr "செங்குறித்தொடர் அளவிற்கு மிஞ்சியது"
 
-#: lib/dfa.c:1858
+#: lib/dfa.c:1568
+msgid "stray \\ before unprintable character"
+msgstr "எழுத்துவடிவில்லா வரியுரு முன் இடம் தவறிய \\"
+
+#: lib/dfa.c:1570
+msgid "stray \\ before white space"
+msgstr "வெள்ளை இடைவெளி முன் இடம் தவறிய \\"
+
+#: lib/dfa.c:1574
+#, c-format
+msgid "stray \\ before %lc"
+msgstr "%lc முன் இடம் தவறிய \\"
+
+#: lib/dfa.c:1575
+msgid "stray \\"
+msgstr "இடம் தவறிய \\"
+
+#: lib/dfa.c:1925
 msgid "unbalanced ("
 msgstr "நிறைவுறா ("
 
-#: lib/dfa.c:1975
+#: lib/dfa.c:2042
 msgid "no syntax specified"
 msgstr "தொடரமைப்பு குறிப்பிடப்படவில்லை"
 
-#: lib/dfa.c:1986
+#: lib/dfa.c:2053
 msgid "unbalanced )"
 msgstr "நிறைவுறா )"
 
-#: lib/error.c:195
+#: lib/error.c:193
 msgid "Unknown system error"
 msgstr "அறியப்படாக் கணிப்பொறிப் பிழை"
 
@@ -133,7 +167,7 @@ msgstr "பணியடைவைப் பதிக்க இயலவில்�
 msgid "failed to return to initial working directory"
 msgstr "முதல் பணியடைவிற்குத் திரும்ப இயலவில்லை"
 
-#: lib/xbinary-io.c:37
+#: lib/xbinary-io.c:36
 #, c-format
 msgid "failed to set file descriptor text/binary mode"
 msgstr "கோப்பு விவரிப்பிக்கு text/binary பாங்கை அளிக்க இயலவில்லை"
@@ -159,85 +193,85 @@ msgstr "கோப்பு விவரிப்பிக்கு text/binary �
 #. If you don't know what to put here, please see
 #. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:355
+#: lib/quotearg.c:354
 msgid "`"
 msgstr "“"
 
-#: lib/quotearg.c:356
+#: lib/quotearg.c:355
 msgid "'"
 msgstr "”"
 
-#: lib/regcomp.c:135
+#: lib/regcomp.c:122
 msgid "Success"
 msgstr "வெற்றி"
 
-#: lib/regcomp.c:138
+#: lib/regcomp.c:125
 msgid "No match"
 msgstr "பொருத்தம் இல்லை"
 
-#: lib/regcomp.c:141
+#: lib/regcomp.c:128
 msgid "Invalid regular expression"
-msgstr "ஏற்கத்தகா தேடுகுறித்தொடர்"
+msgstr "ஏற்கத்தகா செங்குறித்தொடர்"
 
-#: lib/regcomp.c:144
+#: lib/regcomp.c:131
 msgid "Invalid collation character"
 msgstr "ஏற்கத்தகா ஒப்பாய்வு உரு"
 
-#: lib/regcomp.c:147
+#: lib/regcomp.c:134
 msgid "Invalid character class name"
 msgstr "ஏற்கத்தகா வரியுரு வகுப்புப் பெயர்"
 
-#: lib/regcomp.c:150
+#: lib/regcomp.c:137
 msgid "Trailing backslash"
 msgstr "தொங்கும் பின்கீறல்"
 
-#: lib/regcomp.c:153
+#: lib/regcomp.c:140
 msgid "Invalid back reference"
 msgstr "ஏற்கத்தகா முன்குறிப்பு"
 
-#: lib/regcomp.c:156
+#: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
 msgstr "நிறைவுறா [, [^, [:, [. அல்லது [="
 
-#: lib/regcomp.c:159
+#: lib/regcomp.c:146
 msgid "Unmatched ( or \\("
 msgstr "நிறைவுறா ( அல்லது \\("
 
-#: lib/regcomp.c:162
+#: lib/regcomp.c:149
 msgid "Unmatched \\{"
 msgstr "நிறைவுறா \\{"
 
-#: lib/regcomp.c:165
+#: lib/regcomp.c:152
 msgid "Invalid content of \\{\\}"
 msgstr "ஏற்கத்தகா நெளி அடைவு \\{\\} உள்ளடக்கம்"
 
-#: lib/regcomp.c:168
+#: lib/regcomp.c:155
 msgid "Invalid range end"
 msgstr "ஏற்கத்தகா வரியுரு வரிசை முடிவு"
 
-#: lib/regcomp.c:171
+#: lib/regcomp.c:158
 msgid "Memory exhausted"
 msgstr "நினைவகம் தீர்ந்தது"
 
-#: lib/regcomp.c:174
+#: lib/regcomp.c:161
 msgid "Invalid preceding regular expression"
-msgstr "ஏற்கத்தகா முந்தைய தேடுகுறித்தொடர்"
+msgstr "ஏற்கத்தகா முந்தைய செங்குறித்தொடர்"
 
-#: lib/regcomp.c:177
+#: lib/regcomp.c:164
 msgid "Premature end of regular expression"
-msgstr "நிறைவுறாத் தேடுகுறித்தொடர்"
+msgstr "நிறைவுறாத் செங்குறித்தொடர்"
 
-#: lib/regcomp.c:180
+#: lib/regcomp.c:167
 msgid "Regular expression too big"
-msgstr "தேடுகுறித்தொடர் அளவிற்கு மிஞ்சியது"
+msgstr "செங்குறித்தொடர் அளவிற்கு மிஞ்சியது"
 
-#: lib/regcomp.c:183
+#: lib/regcomp.c:170
 msgid "Unmatched ) or \\)"
 msgstr "நிறைவுறா ) அல்லது \\)"
 
-#: lib/regcomp.c:676
+#: lib/regcomp.c:650
 msgid "No previous regular expression"
-msgstr "முந்தைய தேடுகுறித்தொடர் எதுவும் இல்லை"
+msgstr "முந்தைய செங்குறித்தொடர் எதுவும் இல்லை"
 
 #: lib/version-etc.c:73
 #, c-format
@@ -264,9 +298,9 @@ msgid ""
 "This is free software: you are free to change and redistribute it.\n"
 "There is NO WARRANTY, to the extent permitted by law.\n"
 msgstr ""
-"உரிமம் GPLv3+: GNU GPL பதிப்பு 3 அல்லது பிந்தைய பதிப்புகள் <%s>.\n"
-"இதுக் கட்டற்ற மென்பொருள்; இதை மாற்றவோ பரிமாறவோ தடையில்லை.\n"
-"சட்டத்தால் அனுமதிக்கப்பட்ட அளவிற்கு எந்த உத்தரவாதமும் இல்லை.\n"
+"GPLv3+ உரிமம்: GNU GPL பதிப்பு 3 அல்லது அதற்கு மேல் <%s>.\n"
+"இதுக் கட்டற்ற மென்பொருள்: இதை மாற்றவோ பகிரவோ தடையில்லை.\n"
+"சட்டத்தால் அனுமதிக்கப்பட்ட அளவிற்கு எந்த நம்புறுதியும் இல்லை.\n"
 
 #. TRANSLATORS: %s denotes an author name.
 #: lib/version-etc.c:105
@@ -402,49 +436,54 @@ msgstr "%s வலைத்தளம்: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "GNU மென்பொருள் பயன்பாட்டு உதவிக்கு: <%s>\n"
 
-#: src/grep.c:649
+#: src/dfasearch.c:59
+#, c-format
+msgid "warning: %s"
+msgstr "எச்சரிக்கை: %s"
+
+#: src/grep.c:656
 msgid "(standard input)"
 msgstr "(இயல் உள்ளீடு)"
 
-#: src/grep.c:829
+#: src/grep.c:837
 msgid "invalid context length argument"
-msgstr "ஏற்கத்தகாச் சூழல் நீளம்"
+msgstr "ஏற்கத்தகாச் சூழல் மதிப்புரு நீளம்"
 
-#: src/grep.c:894
+#: src/grep.c:902
 msgid "input is too large to count"
 msgstr "கூட்டல் வழிவு"
 
-#: src/grep.c:1647
+#: src/grep.c:1651
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: இருமக்கோப்பு பொருந்துகிறது"
 
-#: src/grep.c:1685
+#: src/grep.c:1689
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: எச்சரிக்கை: தற்சுருண்ட அடைவுச் சுற்று"
 
-#: src/grep.c:1905
+#: src/grep.c:1909
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: உள்ளீடும் வெளியீடும் ஒன்றே"
 
-#: src/grep.c:1967 src/grep.c:1974
+#: src/grep.c:1971 src/grep.c:1978
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "பயன்பாடு: %s [<செயல்மாற்றி>]... <தேடுதொடர்கள்> [<கோப்பு>]...\n"
 
-#: src/grep.c:1969
+#: src/grep.c:1973
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "மேலும் விவரத்திற்கு '%s --help' கட்டளையை இயக்குக.\n"
 
-#: src/grep.c:1975
+#: src/grep.c:1979
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "ஒவ்வொருக் <கோப்பிலும்> <தேடுதொடர்களைத்> தேடு.\n"
 
-#: src/grep.c:1976
+#: src/grep.c:1980
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -457,7 +496,7 @@ msgstr ""
 "\n"
 "தேடுதொடர்கள் தேர்வும் பொருளும்:\n"
 
-#: src/grep.c:1981
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -465,12 +504,12 @@ msgid ""
 "  -G, --basic-regexp        PATTERNS are basic regular expressions\n"
 "  -P, --perl-regexp         PATTERNS are Perl regular expressions\n"
 msgstr ""
-"  -E, --extended-regexp      <தேடுதொடர்கள்> விரிவுபட்ட தேடுகுறித்தொடர்கள்\n"
+"  -E, --extended-regexp      <தேடுதொடர்கள்> விரிவுபட்ட செங்குறித்தொடர்கள்\n"
 "  -F, --fixed-strings        <தேடுதொடர்கள்> உருச்சரங்கள்\n"
-"  -G, --basic-regexp         <தேடுதொடர்கள்> அடிப்படை தேடுகுறித்தொடர்கள்\n"
-"  -P, --perl-regexp          <தேடுதொடர்கள்> Perl தேடுகுறித்தொடர்கள்\n"
+"  -G, --basic-regexp         <தேடுதொடர்கள்> அடிப்படை செங்குறித்தொடர்கள்\n"
+"  -P, --perl-regexp          <தேடுதொடர்கள்> Perl செங்குறித்தொடர்கள்\n"
 
-#: src/grep.c:1987
+#: src/grep.c:1991
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -489,7 +528,7 @@ msgstr ""
 "  -x, --line-regexp                முழு வரிகளையே ஒப்பிடு\n"
 "  -z, --null-data                  வரி 0 எண்ணிருமியில் முடிகிறது, புதிய வரியுருவில் அல்ல\n"
 
-#: src/grep.c:1995
+#: src/grep.c:1999
 #, c-format
 msgid ""
 "\n"
@@ -506,7 +545,7 @@ msgstr ""
 "  -V, --version             பதிப்பு விவரத்தைக் காட்டி வெளியேறு\n"
 "      --help                இவ்வுதவி உரையைக் காட்டி வெளியேறு\n"
 
-#: src/grep.c:2002
+#: src/grep.c:2006
 #, c-format
 msgid ""
 "\n"
@@ -529,7 +568,7 @@ msgstr ""
 "  -h, --no-filename          வெளியீட்டுக்கு முன் கோப்புப் பெயரைக் காட்டாதே\n"
 "      --label=<பெயர்>        <பெயரை> இயல் உள்ளீட்டின் பெயராக பயன்படுத்து\n"
 
-#: src/grep.c:2013
+#: src/grep.c:2017
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -544,7 +583,7 @@ msgstr ""
 "                             <வகை> 'binary', 'text' அல்லது 'without-match' என இருக்கலாம்\n"
 "  -a, --text                 --binary-files=text என்பதை ஒத்தது\n"
 
-#: src/grep.c:2020
+#: src/grep.c:2024
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -563,7 +602,7 @@ msgstr ""
 "  -r, --recursive               --directories=recurse என்பதை ஒத்தது\n"
 "  -R, --dereference-recursive   -r போன்று, ஆனால் மென்தொடுப்புகளைப் பின் தொடர்\n"
 
-#: src/grep.c:2029
+#: src/grep.c:2033
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -576,7 +615,7 @@ msgstr ""
 "      --exclude-from=<கோப்பு>                கோப்பின் பெயர் <கோப்பிலுள்ள> பாங்குகளுடன் பொருந்தின் அதைத் தேடாதே\n"
 "      --exclude-dir=<கோப்புப்பெயர்ப் பாங்கு>   அடைவின் பெயர் <கோப்புப்பெயர்ப் பாங்குடன்> பொருந்தின் அதைத் தேடாதே\n"
 
-#: src/grep.c:2036
+#: src/grep.c:2040
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -591,7 +630,7 @@ msgstr ""
 "  -T, --initial-tab          தத்தல்களை ஒன்றின் கீழ் ஒன்றமை (தேவைப்படின்)\n"
 "  -Z, --null                 <கோப்புப்> பெயர் பின் 0 எண்ணிருமியை இடு\n"
 
-#: src/grep.c:2042
+#: src/grep.c:2046
 #, c-format
 msgid ""
 "\n"
@@ -606,7 +645,7 @@ msgstr ""
 "  -A, --after-context=<எண்>   பிந்தைய <எண்> வரிகளைக் காட்டு\n"
 "  -C, --context=<எண்>         சூழ்ந்த <எண்> வரிகளைக் காட்டு\n"
 
-#: src/grep.c:2049
+#: src/grep.c:2053
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -626,7 +665,7 @@ msgstr ""
 "                                  <எப்போது> 'always', 'never' அல்லது 'auto' என இருக்கலாம்\n"
 "  -U, --binary                    வரி ஈற்றிலுள்ள ஏந்தி மீளல் (CR) வரியுருக்களை அழிக்காதே (MSDOS/Windows)\n"
 
-#: src/grep.c:2058
+#: src/grep.c:2062
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -640,85 +679,112 @@ msgstr ""
 "தேர்ந்தெடுக்கபடவில்லையெனின் வெளியேற்ற நிலை 1; -q கொடுக்கப்பட்டு பிழையுற்றின்\n"
 "வெளியேற்ற நிலை 2.\n"
 
-#: src/grep.c:2100
+#: src/grep.c:2104
 msgid "conflicting matchers specified"
 msgstr "முரணான தேடல் முறைகள்"
 
-#: src/grep.c:2107
+#: src/grep.c:2111
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "--disable-perl-regexp கொண்டு பெயர்க்கப்பட்டதால் Perl ஒப்பீடு இல்லை"
 
-#: src/grep.c:2109
+#: src/grep.c:2113
 #, c-format
 msgid "invalid matcher %s"
 msgstr "ஏற்கத்தகாத் தேடல் முறை %s"
 
-#: src/grep.c:2544
+#: src/grep.c:2534
 msgid "unknown devices method"
 msgstr "அறியப்படாக் கருவிக் கையாள் முறை"
 
-#: src/grep.c:2586
+#: src/grep.c:2576
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "எச்சரிக்கை: --unix-byte-offsets (-u) வழக்கொழிந்தது"
 
-#: src/grep.c:2692
+#: src/grep.c:2688
 msgid "invalid max count"
 msgstr "ஏற்கத்தகா வரிகள் எண்ணிக்கை"
 
-#: src/grep.c:2750
+#: src/grep.c:2746
 msgid "unknown binary-files type"
 msgstr "ஏற்கத்தகா இருமக்கோப்பு வகை"
 
-#: src/grep.c:2835
+#: src/grep.c:2831
 msgid ""
 "Written by Mike Haertel and others; see\n"
-"<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+"<https://git.savannah.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "மைக் ஏர்டெலும் பிறரும் எழுதியது;\n"
-"<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS> காண்க."
+"<https://git.savannah.gnu.org/cgit/grep.git/tree/AUTHORS> காண்க."
 
-#: src/pcresearch.c:85
-msgid "failed to allocate memory for the PCRE JIT stack"
-msgstr "PCRE JIT அடுக்குக்கு நினைவகத்தில் போதிய இடம் ஒதுக்க இயலவில்லை"
+#: src/grep.c:2937
+#, c-format
+msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
+msgstr "எச்சரிக்கை: GREP_COLOR='%s' வழக்கொழிந்தது; GREP_COLORS='mt=%s' பயன்படுத்துக"
 
-#: src/pcresearch.c:137
+#: src/pcresearch.c:83
+#, c-format
+msgid ""
+"\n"
+"grep -P uses PCRE2 %s\n"
+msgstr ""
+"\n"
+"\n"
+"grep -P PCRE2 %s பயன்படுத்துகிறது\n"
+
+#: src/pcresearch.c:165
+msgid "-P supports only unibyte locales on this platform"
+msgstr "இத்தளத்தில் -P ஒற்றை எண்ணிருமி வட்டாரங்களில் மட்டுமே இயங்கும்"
+
+#: src/pcresearch.c:167
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "-P ஒற்றை எண்ணிருமி வட்டாரங்களிலும் UTF-8 வட்டாரங்களிலும் மட்டுமே இயங்கும்"
 
-#: src/pcresearch.c:143
+#: src/pcresearch.c:191
 msgid "the -P option only supports a single pattern"
 msgstr "-P செயல்மாற்றிக்கு ஒருத் தேடுதொடர் தான் இருக்க வேண்டும்"
 
-#: src/pcresearch.c:187
-msgid "internal error (should never happen)"
-msgstr "அகப்பிழை (இது நிகழக் கூடாது)"
-
-#: src/pcresearch.c:230
+#: src/pcresearch.c:285
 msgid "exceeded PCRE's line length limit"
 msgstr "PCRE நிரலகத்தின் வரி நீள வரம்பு மீறப்பட்டது"
 
-#: src/pcresearch.c:306
+#: src/pcresearch.c:363
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: நினைவகம் தீர்ந்தது"
 
-#: src/pcresearch.c:310
+#: src/pcresearch.c:366
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: PCRE நிரலகத்தின் JIT அடுக்கு தீர்ந்தது"
 
-#: src/pcresearch.c:315
+#: src/pcresearch.c:370
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: PCRE நிரலகத்தின் பின்வாங்கல் வரம்பு மீறப்பட்டது"
 
-#: src/pcresearch.c:319
+#: src/pcresearch.c:375
 #, c-format
-msgid "%s: exceeded PCRE's recursion limit"
-msgstr "%s: PCRE நிரலகத்தின் மீள்சுருள் வரம்பு மீறப்பட்டது"
+msgid "%s: exceeded PCRE's nested backtracking limit"
+msgstr "%s: PCRE நிரலகத்தின் உள்ளமை பின்வாங்கல் வரம்பு மீறப்பட்டது"
 
-#: src/pcresearch.c:327
+#: src/pcresearch.c:379
+#, c-format
+msgid "%s: PCRE detected recurse loop"
+msgstr "%s: PCRE மீள்சுருள் சுற்று கண்டறியப்பட்டது"
+
+#: src/pcresearch.c:384
+#, c-format
+msgid "%s: exceeded PCRE's heap limit"
+msgstr "%s: PCRE நிரலகத்தின் குவியல் வரம்பு மீறப்பட்டது"
+
+#: src/pcresearch.c:393
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: PCRE அகப்பிழை: %d"
+
+#~ msgid "failed to allocate memory for the PCRE JIT stack"
+#~ msgstr "PCRE JIT அடுக்குக்கு நினைவகத்தில் போதிய இடம் ஒதுக்க இயலவில்லை"
+
+#~ msgid "internal error (should never happen)"
+#~ msgstr "அகப்பிழை (இது நிகழக் கூடாது)"

@@ -12,10 +12,10 @@
 # Erick Branderhorst <branderh@debian.org>, 1996.
 msgid ""
 msgstr ""
-"Project-Id-Version: grep-3.8.35\n"
+"Project-Id-Version: grep-3.10.7\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2023-02-26 19:45-0800\n"
-"PO-Revision-Date: 2023-02-27 17:27+0100\n"
+"POT-Creation-Date: 2023-04-09 22:25-0700\n"
+"PO-Revision-Date: 2023-04-10 17:00+0200\n"
 "Last-Translator: Benno Schulenberg <vertaling@coevern.nl>\n"
 "Language-Team: Dutch <vertaling@vrijschrift.org>\n"
 "Language: nl\n"
@@ -47,7 +47,7 @@ msgstr "programmafout"
 msgid "stack overflow"
 msgstr "stack-overloop"
 
-#: lib/closeout.c:121 src/grep.c:1346
+#: lib/closeout.c:121 src/grep.c:1351
 msgid "write error"
 msgstr "schrijffout"
 
@@ -63,48 +63,48 @@ msgstr "ongeldige tekenklasse"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "syntax van tekenklasse is [[:space:]], niet [:space:]"
 
-#: lib/dfa.c:1217
+#: lib/dfa.c:1222
 msgid "unfinished \\ escape"
 msgstr "onafgemaakte \\-stuurcode"
 
-#: lib/dfa.c:1327
+#: lib/dfa.c:1332
 msgid "? at start of expression"
 msgstr "? aan begin van expressie"
 
-#: lib/dfa.c:1339
+#: lib/dfa.c:1344
 msgid "* at start of expression"
 msgstr "* aan begin van expressie"
 
-#: lib/dfa.c:1353
+#: lib/dfa.c:1358
 msgid "+ at start of expression"
 msgstr "+ aan begin van expressie"
 
-#: lib/dfa.c:1408
+#: lib/dfa.c:1413
 msgid "{...} at start of expression"
 msgstr "{...} aan begin van expressie"
 
-#: lib/dfa.c:1411
+#: lib/dfa.c:1416
 msgid "invalid content of \\{\\}"
 msgstr "ongeldige inhoud van \\{\\}"
 
-#: lib/dfa.c:1413
+#: lib/dfa.c:1418
 msgid "regular expression too big"
 msgstr "reguliere expressie is te groot"
 
-#: lib/dfa.c:1563
+#: lib/dfa.c:1568
 msgid "stray \\ before unprintable character"
 msgstr "verdwaalde \\ voor ontoonbaar teken"
 
-#: lib/dfa.c:1565
+#: lib/dfa.c:1570
 msgid "stray \\ before white space"
 msgstr "verdwaalde \\ voor witruimte"
 
-#: lib/dfa.c:1569
+#: lib/dfa.c:1574
 #, c-format
 msgid "stray \\ before %lc"
 msgstr "verdwaalde \\ voor %lc"
 
-#: lib/dfa.c:1570
+#: lib/dfa.c:1575
 msgid "stray \\"
 msgstr "verdwaalde \\"
 
@@ -452,51 +452,51 @@ msgstr "Algemene hulp bij gebruik van GNU-software: <%s>\n"
 msgid "warning: %s"
 msgstr "waarschuwing: %s"
 
-#: src/grep.c:656
+#: src/grep.c:661
 msgid "(standard input)"
 msgstr "(standaardinvoer)"
 
-#: src/grep.c:837
+#: src/grep.c:842
 msgid "invalid context length argument"
 msgstr "ongeldig argument voor contextlengte"
 
-#: src/grep.c:902
+#: src/grep.c:907
 msgid "input is too large to count"
 msgstr "invoer is te groot om te kunnen tellen"
 
-#: src/grep.c:1651
+#: src/grep.c:1656
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: binair bestand bevat de gezochte tekst"
 
-#: src/grep.c:1689
+#: src/grep.c:1694
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: waarschuwing: recursieve lus in de mappen"
 
-#: src/grep.c:1909
+#: src/grep.c:1914
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: invoerbestand is gelijk aan het uitvoerbestand"
 
-#: src/grep.c:1971 src/grep.c:1978
+#: src/grep.c:1976 src/grep.c:1983
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Gebruik:  %s [OPTIE...] PATRONEN [BESTAND...]\n"
 
-#: src/grep.c:1973
+#: src/grep.c:1978
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Typ '%s --help' voor meer informatie.\n"
 
-#: src/grep.c:1979
+#: src/grep.c:1984
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr ""
 "  \n"
 "Zoekt naar PATRONEN in ieder gegeven BESTAND.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1985
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -511,7 +511,7 @@ msgstr ""
 "\n"
 "Keuze en interpretatie van PATRONEN:\n"
 
-#: src/grep.c:1985
+#: src/grep.c:1990
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -524,7 +524,7 @@ msgstr ""
 "  -G, --basic-regexp        PATRONEN zijn gewone reguliere expressies\n"
 "  -P, --perl-regexp         PATRONEN zijn reguliere Perl-expressies\n"
 
-#: src/grep.c:1991
+#: src/grep.c:1996
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -544,7 +544,7 @@ msgstr ""
 "  -x, --line-regexp         patronen komen alleen overeen met een hele regel\n"
 "  -z, --null-data           regels eindigen op 0-byte, niet op LF-teken\n"
 
-#: src/grep.c:1999
+#: src/grep.c:2004
 #, c-format
 msgid ""
 "\n"
@@ -561,7 +561,7 @@ msgstr ""
 "  -V, --version             programmaversie tonen en stoppen\n"
 "      --help                deze hulptekst tonen en stoppen\n"
 
-#: src/grep.c:2006
+#: src/grep.c:2011
 #, c-format
 msgid ""
 "\n"
@@ -584,7 +584,7 @@ msgstr ""
 "  -h, --no-filename         nooit de bestandsnaam tonen\n"
 "      --label=LABEL         dit LABEL als naam voor standaardinvoer gebruiken\n"
 
-#: src/grep.c:2017
+#: src/grep.c:2022
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -600,7 +600,7 @@ msgstr ""
 "                              of 'without-match' (alsof geen overeenkomsten)\n"
 "  -a, --text                hetzelfde als '--binary-files=text'\n"
 
-#: src/grep.c:2024
+#: src/grep.c:2029
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -620,7 +620,7 @@ msgstr ""
 "  -r, --recursive           afdalen in submappen (ofwel '--directories=recurse')\n"
 "  -R, --dereference-recursive   idem, maar alle symbolische koppelingen volgen\n"
 
-#: src/grep.c:2033
+#: src/grep.c:2038
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -636,7 +636,7 @@ msgstr ""
 "                                   bestandspatroon in BESTAND voldoen\n"
 "      --exclude-dir=BSTNDSPTRN   mappen overslaan die aan BSTNDSPTRN voldoen\n"
 
-#: src/grep.c:2040
+#: src/grep.c:2045
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -651,7 +651,7 @@ msgstr ""
 "  -T, --initial-tab         tabs uitlijnen (eventueel een tab-teken invoegen)\n"
 "  -Z, --null                een 0-byte invoegen na iedere bestandsnaam\n"
 
-#: src/grep.c:2046
+#: src/grep.c:2051
 #, c-format
 msgid ""
 "\n"
@@ -666,7 +666,7 @@ msgstr ""
 "  -A, --after-context=AANTAL    dit AANTAL regels nakomende context tonen\n"
 "  -C, --context=AANTAL          dit AANTAL regels context tonen\n"
 
-#: src/grep.c:2053
+#: src/grep.c:2058
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -688,7 +688,7 @@ msgstr ""
 "  -U, --binary              geen CR-tekens weghalen bij regeleinde (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2062
+#: src/grep.c:2067
 #, c-format
 msgid ""
 "When FILE is '-', read standard input.  With no FILE, read '.' if\n"
@@ -703,37 +703,37 @@ msgstr ""
 "De afsluitwaarde is 0 in geval van overeenkomsten, anders 1; als er\n"
 "een fout optreedt en '-q' is niet gegeven, dan is de afsluitwaarde 2.\n"
 
-#: src/grep.c:2104
+#: src/grep.c:2109
 msgid "conflicting matchers specified"
 msgstr "conflicterende expressiesoorten"
 
-#: src/grep.c:2111
+#: src/grep.c:2116
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Perl-expressies worden door deze programmaversie niet ondersteund"
 
-#: src/grep.c:2113
+#: src/grep.c:2118
 #, c-format
 msgid "invalid matcher %s"
 msgstr "ongeldige expressiesoort '%s'"
 
-#: src/grep.c:2534
+#: src/grep.c:2539
 msgid "unknown devices method"
 msgstr "onbekende apparaten-actie"
 
-#: src/grep.c:2576
+#: src/grep.c:2581
 #, c-format
 msgid "warning: --unix-byte-offsets (-u) is obsolete"
 msgstr "waarschuwing: --unix-byte-offsets (-u) is verouderd"
 
-#: src/grep.c:2688
+#: src/grep.c:2693
 msgid "invalid max count"
 msgstr "ongeldig maximum aantal"
 
-#: src/grep.c:2746
+#: src/grep.c:2751
 msgid "unknown binary-files type"
 msgstr "onbekend binair bestandstype"
 
-#: src/grep.c:2831
+#: src/grep.c:2836
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.savannah.gnu.org/cgit/grep.git/tree/AUTHORS>."
@@ -741,63 +741,71 @@ msgstr ""
 "Geschreven door Mike Haertel en anderen; zie\n"
 "<https://git.savannah.gnu.org/cgit/grep.git/tree/AUTHORS>."
 
-#: src/grep.c:2934
+#: src/grep.c:2841
+msgid ""
+"\n"
+"Built with PCRE "
+msgstr ""
+"\n"
+"Gecompileerd met PCRE "
+
+#: src/grep.c:2945
 #, c-format
 msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
 msgstr "waarschuwing: GREP_COLOR='%s' is verouderd; gebruik GREP_COLORS='mt=%s'"
 
-#: src/pcresearch.c:153
+#: src/pcresearch.c:156
 msgid "-P supports only unibyte locales on this platform"
 msgstr "optie '-P' ondersteunt alleen enkelbyte-taalregio's op dit platform"
 
-#: src/pcresearch.c:155
+#: src/pcresearch.c:158
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "optie '-P' ondersteunt alleen enkelbyte- en UTF-8-taalregio's"
 
-#: src/pcresearch.c:169
+#: src/pcresearch.c:182
 msgid "the -P option only supports a single pattern"
 msgstr "optie '-P' accepteert slechts één patroon"
 
-#: src/pcresearch.c:222
+#: src/pcresearch.c:239
 #, c-format
 msgid "JIT internal error: %d"
 msgstr "**interne programmafout** in JIT: %d"
 
-#: src/pcresearch.c:259
+#: src/pcresearch.c:276
 msgid "exceeded PCRE's line length limit"
 msgstr "de regellengtegrens van PCRE is overschreden"
 
-#: src/pcresearch.c:337
+#: src/pcresearch.c:354
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: onvoldoende geheugen beschikbaar"
 
-#: src/pcresearch.c:340
+#: src/pcresearch.c:357
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: de PCRE-JIT-stack is volledig gebruikt"
 
-#: src/pcresearch.c:344
+#: src/pcresearch.c:361
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: de terugverwijzingengrens van PCRE is overschreden"
 
-#: src/pcresearch.c:349
+#: src/pcresearch.c:366
 #, c-format
 msgid "%s: exceeded PCRE's nested backtracking limit"
 msgstr "%s: de genesteterugverwijzingengrens van PCRE is overschreden"
 
-#: src/pcresearch.c:353
+#: src/pcresearch.c:370
 #, c-format
 msgid "%s: PCRE detected recurse loop"
 msgstr "%s: PCRE heeft een recursielus gedetecteerd"
 
-#: src/pcresearch.c:358
+#: src/pcresearch.c:375
 #, c-format
 msgid "%s: exceeded PCRE's heap limit"
 msgstr "%s: de heap-geheugengrens van PCRE is overschreden"
 
-#: src/pcresearch.c:367
+#: src/pcresearch.c:384
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: **interne programmafout** in PCRE: %d"
@@ -816,15 +824,6 @@ msgstr "%s: **interne programmafout** in PCRE: %d"
 
 #~ msgid "%s: unrecognized option '--%s'\n"
 #~ msgstr "%s: onbekende optie '--%s'\n"
-
-#~ msgid "%s: option '-W %s' is ambiguous\n"
-#~ msgstr "%s: optie '-W %s' is niet eenduidig\n"
-
-#~ msgid "%s: option '-W %s' doesn't allow an argument\n"
-#~ msgstr "%s: optie '-W %s' staat geen argument toe\n"
-
-#~ msgid "%s: option '-W %s' requires an argument\n"
-#~ msgstr "%s: optie '-W %s' vereist een argument\n"
 
 #~ msgid "GNU Grep home page: <%s>\n"
 #~ msgstr "Webpagina van GNU grep: <%s>\n"

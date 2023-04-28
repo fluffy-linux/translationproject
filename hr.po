@@ -16,10 +16,10 @@
 # bp, 2016-04-03.
 msgid ""
 msgstr ""
-"Project-Id-Version: grep-3.8.35\n"
+"Project-Id-Version: grep-3.10.12\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2023-02-26 19:45-0800\n"
-"PO-Revision-Date: 2023-03-07 09:47-0800\n"
+"POT-Creation-Date: 2023-04-20 18:51-0700\n"
+"PO-Revision-Date: 2023-04-21 11:17-0700\n"
 "Last-Translator: Božidar Putanec <bozidarp@yahoo.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
 "Language: hr\n"
@@ -40,7 +40,7 @@ msgstr "nevaljani argument %s za %s"
 msgid "ambiguous argument %s for %s"
 msgstr "višeznačni argument %s za %s"
 
-#: lib/argmatch.c:165 lib/argmatch.h:237
+#: lib/argmatch.c:165 lib/argmatch.h:242
 msgid "Valid arguments are:"
 msgstr "Valjani argumenti su:"
 
@@ -68,48 +68,48 @@ msgstr "nevaljana znakovna klasa"
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "sintaksa znakovne klase je [[:space]], ne [:space:]"
 
-#: lib/dfa.c:1217
+#: lib/dfa.c:1222
 msgid "unfinished \\ escape"
 msgstr "nedovršena \\ escape sekvencija"
 
-#: lib/dfa.c:1327
+#: lib/dfa.c:1332
 msgid "? at start of expression"
 msgstr "? na početku izraza"
 
-#: lib/dfa.c:1339
+#: lib/dfa.c:1344
 msgid "* at start of expression"
 msgstr "* na početku izraza"
 
-#: lib/dfa.c:1353
+#: lib/dfa.c:1358
 msgid "+ at start of expression"
 msgstr "+ na kraju izraza"
 
-#: lib/dfa.c:1408
+#: lib/dfa.c:1413
 msgid "{...} at start of expression"
 msgstr "{...} na startu izraza"
 
-#: lib/dfa.c:1411
+#: lib/dfa.c:1416
 msgid "invalid content of \\{\\}"
 msgstr "nevaljani sadržaj u \\{\\}"
 
-#: lib/dfa.c:1413
+#: lib/dfa.c:1418
 msgid "regular expression too big"
 msgstr "preveliki regularni izraz"
 
-#: lib/dfa.c:1563
+#: lib/dfa.c:1568
 msgid "stray \\ before unprintable character"
 msgstr "zalutali \\ ispred neispisivog znaka"
 
-#: lib/dfa.c:1565
+#: lib/dfa.c:1570
 msgid "stray \\ before white space"
 msgstr "zalutali \\ ispred bijeline"
 
-#: lib/dfa.c:1569
+#: lib/dfa.c:1574
 #, c-format
 msgid "stray \\ before %lc"
 msgstr "zalutali \\ ispred %lc"
 
-#: lib/dfa.c:1570
+#: lib/dfa.c:1575
 msgid "stray \\"
 msgstr "zalutali \\"
 
@@ -245,8 +245,6 @@ msgstr "Zaostala obratna kosa crta"
 msgid "Invalid back reference"
 msgstr "Nevaljana povratna referencija"
 
-# bp: fuzzy > popravljen
-# razmotri: nema para za [, [^, [:, [., ili [=
 #: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
 msgstr "[, [^, [:, [., ili [= nema odgovarajući par"
@@ -751,69 +749,82 @@ msgstr ""
 "Napisali Mike Haertel and others; see\n"
 "<https://git.savannah.gnu.org/cgit/grep.git/tree/AUTHORS>."
 
-#: src/grep.c:2934
+#: src/grep.c:2937
 #, c-format
 msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
 msgstr "upozorenje: GREP_COLOR=‘%s’ je zastarjelo; koristite GREP_COLORS=‘mt=%s’"
 
+#: src/pcresearch.c:83
+#, c-format
+msgid ""
+"\n"
+"grep -P uses PCRE2 %s\n"
+msgstr ""
+"\n"
+"grep -P koristi PCRE2 %s\n"
+
 # bp: novi msgid
-#: src/pcresearch.c:153
+#: src/pcresearch.c:165
 msgid "-P supports only unibyte locales on this platform"
 msgstr "-P podržava samo unibyte locales na ovoj platformi"
 
 # bp: novi msgid
-#: src/pcresearch.c:155
+#: src/pcresearch.c:167
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "-P podržava samo unibyte i UTF-8 locale"
 
-#: src/pcresearch.c:169
+#: src/pcresearch.c:191
 msgid "the -P option only supports a single pattern"
 msgstr "opcija -P podržava samo jedan uzorak"
 
-#: src/pcresearch.c:222
-#, c-format
-msgid "JIT internal error: %d"
-msgstr "JIT interna greška: %d"
-
-#: src/pcresearch.c:259
+#: src/pcresearch.c:285
 msgid "exceeded PCRE's line length limit"
 msgstr "prekoračeno je ograničenje duljine retka PCRE-a"
 
-#: src/pcresearch.c:337
+#: src/pcresearch.c:363
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: nema dovoljno memorije"
 
-#: src/pcresearch.c:340
+#: src/pcresearch.c:366
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: PCRE JIT stȏg je iscrpljen"
 
-#: src/pcresearch.c:344
+#: src/pcresearch.c:370
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: je premašio PCRE granicu broja pokušaja"
 
-#: src/pcresearch.c:349
+#: src/pcresearch.c:375
 #, c-format
 msgid "%s: exceeded PCRE's nested backtracking limit"
 msgstr "%s: je premašio PCRE granicu broja ugniježdenih pokušaja"
 
-#: src/pcresearch.c:353
+#: src/pcresearch.c:379
 #, c-format
 msgid "%s: PCRE detected recurse loop"
 msgstr "%s: PCRE je otkrio/naišao na rekurzivnu petlju"
 
-#: src/pcresearch.c:358
+#: src/pcresearch.c:384
 #, c-format
 msgid "%s: exceeded PCRE's heap limit"
 msgstr "%s: je premašio PCRE granicu za hrpe (heap)"
 
-# bp:fuzzy popravljen
-#: src/pcresearch.c:367
+#: src/pcresearch.c:393
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: interna PCRE greška: %d"
+
+#~ msgid ""
+#~ "\n"
+#~ "Built with PCRE "
+#~ msgstr ""
+#~ "\n"
+#~ "Izgrađen (sastavljen) s PCRE "
+
+#~ msgid "JIT internal error: %d"
+#~ msgstr "JIT interna greška: %d"
 
 # bp: novi msgid
 #~ msgid "failed to allocate memory for the PCRE JIT stack"
