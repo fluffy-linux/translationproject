@@ -9,10 +9,10 @@
 # Frédéric Marchal <fmarchal@perso.be>, 2023
 msgid ""
 msgstr ""
-"Project-Id-Version: coreutils-9.2-pre1\n"
+"Project-Id-Version: coreutils-9.3-pre1\n"
 "Report-Msgid-Bugs-To: bug-coreutils@gnu.org\n"
-"POT-Creation-Date: 2023-03-13 22:21+0000\n"
-"PO-Revision-Date: 2023-03-18 13:34+0100\n"
+"POT-Creation-Date: 2023-04-10 13:04+0100\n"
+"PO-Revision-Date: 2023-04-12 09:45+0200\n"
 "Last-Translator: Frédéric Marchal <fmarchal@perso.be>\n"
 "Language-Team: French <traduc@traduc.org>\n"
 "Language: fr\n"
@@ -52,7 +52,7 @@ msgstr "erreur à la fermeture du fichier"
 msgid "write error"
 msgstr "erreur d'écriture"
 
-#: lib/copy-acl.c:54 src/copy.c:1683 src/copy.c:3286
+#: lib/copy-acl.c:54 src/copy.c:1691 src/copy.c:3318
 #, c-format
 msgid "preserving permissions for %s"
 msgstr "conservation des droits pour %s"
@@ -268,8 +268,8 @@ msgstr "%s : option incorrecte — « %c »\n"
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s : l'option nécessite un argument — « %c »\n"
 
-#: lib/mkdir-p.c:162 src/copy.c:2238 src/copy.c:2313 src/copy.c:2904
-#: src/copy.c:3272 src/find-mount-point.c:84 src/install.c:657
+#: lib/mkdir-p.c:162 src/copy.c:2248 src/copy.c:2325 src/copy.c:2936
+#: src/copy.c:3304 src/find-mount-point.c:84 src/install.c:657
 #: src/realpath.c:146 src/stat.c:1483 src/truncate.c:325
 #, c-format
 msgid "cannot stat %s"
@@ -280,7 +280,7 @@ msgstr "impossible d'évaluer %s"
 msgid "cannot change permissions of %s"
 msgstr "impossible de modifier les droits de %s"
 
-#: lib/mkdir-p.c:200 src/copy.c:2893 src/install.c:695 src/install.c:708
+#: lib/mkdir-p.c:200 src/copy.c:2925 src/install.c:695 src/install.c:708
 #, c-format
 msgid "cannot create directory %s"
 msgstr "impossible de créer le répertoire %s"
@@ -335,8 +335,9 @@ msgstr " »"
 msgid "%s: end of file"
 msgstr "%s : fin de fichier"
 
-#: lib/randread.c:108 src/du.c:1074 src/digest.c:1284 src/tac.c:251
-#: src/tac.c:357 src/tac.c:515 src/tac.c:596 src/wc.c:964
+#: lib/randread.c:108 src/date.c:372 src/dircolors.c:303 src/du.c:1074
+#: src/digest.c:1284 src/tac.c:251 src/tac.c:357 src/tac.c:515 src/tac.c:596
+#: src/wc.c:977
 #, c-format
 msgid "%s: read error"
 msgstr "%s : erreur de lecture"
@@ -448,7 +449,7 @@ msgstr "^[oOyY].*"
 msgid "^[nN]"
 msgstr "^[nN].*"
 
-#: lib/set-acl.c:46 src/copy.c:2916 src/cp.c:529
+#: lib/set-acl.c:46 src/copy.c:2948 src/cp.c:546
 #, c-format
 msgid "setting permissions for %s"
 msgstr "initialisation des droits de %s"
@@ -853,7 +854,7 @@ msgstr "argument %s%s « %s » trop grand"
 #: src/dd.c:44 src/df.c:49 src/dirname.c:32 src/du.c:55 src/env.c:39
 #: src/expand.c:48 src/fold.c:36 src/groups.c:36 src/head.c:47 src/id.c:42
 #: src/install.c:52 src/ln.c:46 src/ls.c:133 src/digest.c:137 src/mkdir.c:39
-#: src/mkfifo.c:36 src/mknod.c:37 src/mv.c:44 src/nice.c:40 src/nl.c:42
+#: src/mkfifo.c:36 src/mknod.c:37 src/mv.c:45 src/nice.c:40 src/nl.c:42
 #: src/paste.c:53 src/pathchk.c:32 src/pinky.c:38 src/printenv.c:44
 #: src/printf.c:69 src/rm.c:41 src/rmdir.c:37 src/stty.c:68 src/tac.c:58
 #: src/tail.c:75 src/tee.c:40 src/touch.c:45 src/tty.c:44 src/uname.c:56
@@ -919,14 +920,14 @@ msgstr ""
 msgid "missing operand"
 msgstr "opérande manquant"
 
-#: src/basename.c:176 src/basenc.c:1221 src/comm.c:506 src/cp.c:608
-#: src/date.c:535 src/dircolors.c:477 src/du.c:1019 src/hostid.c:72
+#: src/basename.c:176 src/basenc.c:1221 src/comm.c:506 src/cp.c:625
+#: src/date.c:537 src/dircolors.c:482 src/du.c:1019 src/hostid.c:72
 #: src/hostname.c:93 src/install.c:956 src/join.c:973 src/link.c:84
-#: src/ln.c:594 src/logname.c:70 src/mknod.c:187 src/mv.c:412 src/nproc.c:115
+#: src/ln.c:594 src/logname.c:70 src/mknod.c:187 src/mv.c:451 src/nproc.c:115
 #: src/od.c:1874 src/ptx.c:1978 src/seq.c:641 src/shuf.c:496 src/sort.c:4675
 #: src/split.c:1602 src/tr.c:1771 src/tsort.c:547 src/tty.c:113
 #: src/uname.c:265 src/uniq.c:521 src/uniq.c:538 src/unlink.c:80
-#: src/uptime.c:252 src/users.c:145 src/wc.c:895 src/who.c:831 src/whoami.c:78
+#: src/uptime.c:252 src/users.c:145 src/wc.c:908 src/who.c:831 src/whoami.c:78
 #, c-format
 msgid "extra operand %s"
 msgstr "opérande supplémentaire %s"
@@ -1153,7 +1154,7 @@ msgstr "Russell Coker"
 #. This is a proper name. See the gettext manual, section Names.
 #: src/chcon.c:38 src/chgrp.c:39 src/chmod.c:40 src/chown.c:38 src/cp.c:46
 #: src/cut.c:45 src/dirname.c:33 src/du.c:57 src/head.c:48 src/hostid.c:32
-#: src/hostname.c:33 src/mktemp.c:36 src/mv.c:45 src/nohup.c:34 src/od.c:40
+#: src/hostname.c:33 src/mktemp.c:36 src/mv.c:46 src/nohup.c:34 src/od.c:40
 #: src/pathchk.c:33 src/pwd.c:32 src/rm.c:43 src/sleep.c:34 src/sync.c:33
 #: src/tail.c:77 src/tr.c:38 src/true.c:33
 msgid "Jim Meyering"
@@ -1169,7 +1170,7 @@ msgstr "impossible de créer le contexte de sécurité : %s"
 msgid "failed to set %s security context component to %s"
 msgstr "impossible de définir le composant de contexte de sécurité %s à %s"
 
-#: src/chcon.c:157 src/chcon.c:548 src/copy.c:1028 src/runcon.c:217
+#: src/chcon.c:157 src/chcon.c:548 src/copy.c:1039 src/runcon.c:217
 #: src/stat.c:847
 #, c-format
 msgid "failed to get security context of %s"
@@ -1185,7 +1186,7 @@ msgstr "impossible d'appliquer un contexte partiel au fichier %s non étiqueté"
 msgid "failed to change context of %s to %s"
 msgstr "impossible de modifier le contexte de %s à %s"
 
-#: src/chcon.c:256 src/chmod.c:232 src/chown-core.c:340 src/copy.c:825
+#: src/chcon.c:256 src/chmod.c:232 src/chown-core.c:340 src/copy.c:836
 #: src/du.c:533 src/ls.c:3508
 #, c-format
 msgid "cannot access %s"
@@ -1333,8 +1334,8 @@ msgid "conflicting security context specifiers given"
 msgstr "paramètres de contexte de sécurité en conflit"
 
 #: src/chcon.c:578 src/chgrp.c:289 src/chgrp.c:307 src/chmod.c:541
-#: src/chmod.c:560 src/chown.c:291 src/chown.c:322 src/cp.c:436 src/cp.c:503
-#: src/mv.c:101 src/pwd.c:276 src/rm.c:348 src/touch.c:352
+#: src/chmod.c:560 src/chown.c:291 src/chown.c:322 src/cp.c:453 src/cp.c:520
+#: src/mv.c:112 src/pwd.c:276 src/rm.c:348 src/touch.c:352
 #, c-format
 msgid "failed to get attributes of %s"
 msgstr "impossible d'obtenir les attributs de %s"
@@ -1736,7 +1737,7 @@ msgstr "impossible de définir l'identifiant de l'utilisateur"
 msgid "failed to run command %s"
 msgstr "impossible d'exécuter la commande %s"
 
-#: src/cksum.c:170 src/wc.c:187
+#: src/cksum.c:170 src/wc.c:191
 msgid "failed to get cpuid"
 msgstr "impossible de lire cpuid"
 
@@ -1846,7 +1847,7 @@ msgstr ""
 msgid "file %d is not in sorted order"
 msgstr "le fichier %d n'est pas dans l'ordre trié"
 
-#: src/comm.c:404 src/comm.c:412 src/du.c:1137 src/ls.c:3144 src/wc.c:1027
+#: src/comm.c:404 src/comm.c:412 src/du.c:1137 src/ls.c:3144 src/wc.c:1066
 msgid "total"
 msgstr "total"
 
@@ -1858,22 +1859,22 @@ msgstr "l'entrée n'est pas dans l'ordre trié"
 msgid "multiple output delimiters specified"
 msgstr "plusieurs délimiteurs de sortie indiqués"
 
-#: src/copy.c:263 src/copy.c:662 src/copy.c:1545
+#: src/copy.c:263 src/copy.c:673 src/copy.c:1553
 #, c-format
 msgid "cannot lseek %s"
 msgstr "impossible de se positionner (lseek) dans %s"
 
-#: src/copy.c:273 src/copy.c:655
+#: src/copy.c:273 src/copy.c:666
 #, c-format
 msgid "error deallocating %s"
 msgstr "erreur lors de la désallocation de %s"
 
-#: src/copy.c:362
+#: src/copy.c:373
 #, c-format
 msgid "error copying %s to %s"
 msgstr "erreur lors de la copie de %s vers %s"
 
-#: src/copy.c:388 src/dd.c:1894 src/dd.c:2218 src/du.c:1134 src/head.c:157
+#: src/copy.c:399 src/dd.c:1894 src/dd.c:2218 src/du.c:1134 src/head.c:157
 #: src/head.c:308 src/head.c:390 src/head.c:587 src/head.c:669 src/head.c:738
 #: src/head.c:788 src/head.c:811 src/tail.c:443 src/tail.c:536 src/tail.c:584
 #: src/tail.c:677 src/tail.c:804 src/tail.c:852 src/tail.c:889 src/tail.c:2008
@@ -1882,301 +1883,311 @@ msgstr "erreur lors de la copie de %s vers %s"
 msgid "error reading %s"
 msgstr "erreur de lecture dans %s"
 
-#: src/copy.c:421 src/dd.c:2281 src/dd.c:2344 src/head.c:185 src/tail.c:417
+#: src/copy.c:432 src/dd.c:2281 src/dd.c:2344 src/head.c:185 src/tail.c:417
 #, c-format
 msgid "error writing %s"
 msgstr "erreur d'écriture dans %s"
 
-#: src/copy.c:450
+#: src/copy.c:461
 #, c-format
 msgid "overflow reading %s"
 msgstr "débordement de la lecture dans %s"
 
-#: src/copy.c:598
+#: src/copy.c:609
 #, c-format
 msgid "%s: write failed"
 msgstr "%s : échec d'écriture"
 
-#: src/copy.c:648 src/copy.c:1607
+#: src/copy.c:659 src/copy.c:1615
 #, c-format
 msgid "failed to extend %s"
 msgstr "impossible d'étendre %s"
 
-#: src/copy.c:910
+#: src/copy.c:921
 #, c-format
 msgid "clearing permissions for %s"
 msgstr "initialisation des droits de %s"
 
-#: src/copy.c:945 src/copy.c:3131 src/cp.c:321
+#: src/copy.c:956 src/copy.c:3163 src/cp.c:338
 #, c-format
 msgid "failed to preserve ownership for %s"
 msgstr "impossible de préserver l'appartenance pour %s"
 
-#: src/copy.c:971
+#: src/copy.c:982
 #, c-format
 msgid "failed to lookup file %s"
 msgstr "impossible de repérer le fichier %s"
 
-#: src/copy.c:976
+#: src/copy.c:987
 #, c-format
 msgid "failed to preserve authorship for %s"
 msgstr "impossible de préserver l'auteur pour %s"
 
-#: src/copy.c:1013 src/cp.c:1215 src/install.c:930 src/mkdir.c:278
+#: src/copy.c:1024 src/cp.c:1255 src/install.c:930 src/mkdir.c:278
 #: src/mkfifo.c:149 src/mknod.c:205
 #, c-format
 msgid "failed to set default file creation context to %s"
 msgstr "impossible de définir le contexte de création de fichier par défaut à %s"
 
-#: src/copy.c:1043
+#: src/copy.c:1054
 #, c-format
 msgid "failed to set default file creation context for %s"
 msgstr "impossible de définir le contexte de création de fichier par défaut pour %s"
 
-#: src/copy.c:1069
+#: src/copy.c:1080
 #, c-format
 msgid "failed to set the security context of %s"
 msgstr "impossible de définir le contexte de sécurité de %s"
 
-#: src/copy.c:1186
+#: src/copy.c:1194
 #, c-format
 msgid "failed to clone %s from %s"
 msgstr "impossible de cloner %s depuis %s"
 
-#: src/copy.c:1195 src/copy.c:1311 src/copy.c:2545 src/remove.c:269
+#: src/copy.c:1203 src/copy.c:1319 src/copy.c:2577 src/remove.c:269
 #: src/remove.c:286 src/remove.c:306 src/remove.c:431 src/remove.c:459
 #, c-format
 msgid "cannot remove %s"
 msgstr "impossible de supprimer %s"
 
-#: src/copy.c:1250 src/csplit.c:620 src/du.c:1026 src/fmt.c:442 src/head.c:890
-#: src/split.c:1618 src/tail.c:1982 src/wc.c:907
+#: src/copy.c:1258 src/csplit.c:620 src/du.c:1026 src/fmt.c:442 src/head.c:890
+#: src/split.c:1618 src/tail.c:1982 src/wc.c:920
 #, c-format
 msgid "cannot open %s for reading"
 msgstr "impossible d'ouvrir %s en lecture"
 
-#: src/copy.c:1256 src/copy.c:1520 src/dd.c:1818 src/dd.c:2356 src/dd.c:2515
+#: src/copy.c:1264 src/copy.c:1528 src/dd.c:1818 src/dd.c:2356 src/dd.c:2515
 #: src/head.c:849 src/tail.c:1822 src/tail.c:1885 src/truncate.c:114
 #, c-format
 msgid "cannot fstat %s"
 msgstr "impossible d'obtenir l'état du fichier (fstat) %s"
 
-#: src/copy.c:1266
+#: src/copy.c:1274
 #, c-format
 msgid "skipping file %s, as it was replaced while being copied"
 msgstr "le fichier %s est ignoré car il a été remplacé durant la copie"
 
-#: src/copy.c:1307 src/copy.c:2128 src/copy.c:2550 src/remove.c:401
+#: src/copy.c:1315 src/copy.c:2137 src/copy.c:2582 src/remove.c:401
 #, c-format
 msgid "removed %s\n"
 msgstr "%s supprimé\n"
 
-#: src/copy.c:1394
+#: src/copy.c:1402
 #, c-format
 msgid "updating times for %s"
 msgstr "mise à jour des dates pour %s"
 
-#: src/copy.c:1470
+#: src/copy.c:1478
 #, c-format
 msgid "not writing through dangling symlink %s"
 msgstr "pas d'écriture à travers le lien symbolique ballant %s"
 
-#: src/copy.c:1491
+#: src/copy.c:1499
 #, c-format
 msgid "cannot create regular file %s"
 msgstr "impossible de créer le fichier standard %s"
 
-#: src/copy.c:1621 src/copy.c:3203
+#: src/copy.c:1629 src/copy.c:3235
 #, c-format
 msgid "preserving times for %s"
 msgstr "préservation des dates pour %s"
 
-#: src/copy.c:1696 src/copy.c:1702 src/head.c:898 src/sync.c:164
+#: src/copy.c:1704 src/copy.c:1710 src/head.c:898 src/sync.c:164
 #: src/touch.c:168 src/truncate.c:378
 #, c-format
 msgid "failed to close %s"
 msgstr "impossible de fermer %s"
 
-#: src/copy.c:1987
+#: src/copy.c:1995
 #, c-format
 msgid "%s: replace %s, overriding mode %04lo (%s)? "
 msgstr "%s : voulez-vous remplacer %s en outrepassant le mode %04lo (%s) ? "
 
-#: src/copy.c:1988
+#: src/copy.c:1996
 #, c-format
 msgid "%s: unwritable %s (mode %04lo, %s); try anyway? "
 msgstr "%s : %s non autorisé en écriture (mode %04lo, %s) ; voulez-vous essayer quand même ? "
 
-#: src/copy.c:1995
+#: src/copy.c:2003
 #, c-format
 msgid "%s: overwrite %s? "
 msgstr "%s : voulez-vous écraser %s ? "
 
-#: src/copy.c:2072
+#: src/copy.c:2081
 #, c-format
 msgid " (backup: %s)"
 msgstr " (archive : %s)"
 
-#: src/copy.c:2082
+#: src/copy.c:2091
 msgid "failed to restore the default file creation context"
 msgstr "impossible de restaurer le contexte de création de fichier par défaut"
 
-#: src/copy.c:2122
+#: src/copy.c:2131
 #, c-format
 msgid "cannot create hard link %s to %s"
 msgstr "impossible de créer le lien direct %s vers %s"
 
-#: src/copy.c:2247
+#: src/copy.c:2257
 #, c-format
 msgid "-r not specified; omitting directory %s"
 msgstr "-r non spécifié ; omission du répertoire %s"
 
-#: src/copy.c:2248
+#: src/copy.c:2258
 #, c-format
 msgid "omitting directory %s"
 msgstr "omission du répertoire %s"
 
-#: src/copy.c:2271
+#: src/copy.c:2281
 #, c-format
 msgid "warning: source file %s specified more than once"
 msgstr "avertissement : le fichier source %s est mentionné plusieurs fois"
 
-#: src/copy.c:2329 src/ln.c:269
+#: src/copy.c:2343 src/ln.c:269
 #, c-format
 msgid "%s and %s are the same file"
 msgstr "%s et %s identifient le même fichier"
 
-#: src/copy.c:2423
+#: src/copy.c:2433
+#, c-format
+msgid "skipped %s\n"
+msgstr "ignore %s\n"
+
+#: src/copy.c:2435
+#, c-format
+msgid "not replacing %s"
+msgstr "pas de remplacement de %s"
+
+#: src/copy.c:2455
 #, c-format
 msgid "cannot overwrite non-directory %s with directory %s"
 msgstr "impossible d'écraser le non répertoire %s par le répertoire %s"
 
-#: src/copy.c:2441 src/ln.c:240
+#: src/copy.c:2473 src/ln.c:240
 #, c-format
 msgid "will not overwrite just-created %s with %s"
 msgstr "n'écrasera pas %s qui vient d'être créé par %s"
 
-#: src/copy.c:2459
+#: src/copy.c:2491
 #, c-format
 msgid "cannot overwrite directory %s with non-directory"
 msgstr "impossible d'écraser le répertoire %s par un non répertoire"
 
-#: src/copy.c:2473
+#: src/copy.c:2505
 #, c-format
 msgid "cannot move directory onto non-directory: %s -> %s"
 msgstr "impossible de déplacer le répertoire dans un non répertoire : %s → %s"
 
-#: src/copy.c:2501
+#: src/copy.c:2533
 #, c-format
 msgid "backing up %s might destroy source;  %s not moved"
 msgstr "l'archivage de %s pourrait détruire la source ; %s non déplacé"
 
-#: src/copy.c:2502
+#: src/copy.c:2534
 #, c-format
 msgid "backing up %s might destroy source;  %s not copied"
 msgstr "l'archivage de %s pourrait détruire la source ; %s non copié"
 
-#: src/copy.c:2528 src/ln.c:302
+#: src/copy.c:2560 src/ln.c:302
 #, c-format
 msgid "cannot backup %s"
 msgstr "impossible d'archiver %s"
 
-#: src/copy.c:2582
+#: src/copy.c:2614
 #, c-format
 msgid "will not copy %s through just-created symlink %s"
 msgstr "ne copiera pas %s au travers du² lien symbolique %s qui vient juste d'être créé"
 
-#: src/copy.c:2664
+#: src/copy.c:2696
 #, c-format
 msgid "cannot copy a directory, %s, into itself, %s"
 msgstr "impossible de créer un répertoire (%s) dans lui-même (%s)"
 
-#: src/copy.c:2673
+#: src/copy.c:2705
 #, c-format
 msgid "warning: source directory %s specified more than once"
 msgstr "avertissement : le répertoire source %s est mentionné plusieurs fois"
 
-#: src/copy.c:2701
+#: src/copy.c:2733
 #, c-format
 msgid "will not create hard link %s to directory %s"
 msgstr "ne créera pas le lien direct %s vers le répertoire %s"
 
-#: src/copy.c:2728
+#: src/copy.c:2760
 #, c-format
 msgid "renamed "
 msgstr "renommé "
 
-#: src/copy.c:2766
+#: src/copy.c:2798
 #, c-format
 msgid "cannot move %s to a subdirectory of itself, %s"
 msgstr "impossible de déplacer %s vers un sous-répertoire de lui-même, %s"
 
-#: src/copy.c:2809
+#: src/copy.c:2841
 #, c-format
 msgid "cannot move %s to %s"
 msgstr "impossible de déplacer %s vers %s"
 
-#: src/copy.c:2827
+#: src/copy.c:2859
 #, c-format
 msgid "inter-device move failed: %s to %s; unable to remove target"
 msgstr "échec de déplacement interpériphérique de %s vers %s ; impossible de supprimer la cible"
 
-#: src/copy.c:2835
+#: src/copy.c:2867
 #, c-format
 msgid "copied "
 msgstr "copié "
 
-#: src/copy.c:2872
+#: src/copy.c:2904
 #, c-format
 msgid "cannot copy cyclic symbolic link %s"
 msgstr "impossible de copier le lien symbolique cyclique %s"
 
-#: src/copy.c:2935
+#: src/copy.c:2967
 #, c-format
 msgid "created directory %s\n"
 msgstr "répertoire %s créé\n"
 
-#: src/copy.c:2999
+#: src/copy.c:3031
 #, c-format
 msgid "%s: can make relative symbolic links only in current directory"
 msgstr "%s : ne peut créer des liens symboliques relatifs que dans le répertoire actuel"
 
-#: src/copy.c:3009
+#: src/copy.c:3041
 #, c-format
 msgid "cannot create symbolic link %s to %s"
 msgstr "impossible de créer le lien symbolique %s vers %s"
 
-#: src/copy.c:3067 src/mkfifo.c:175
+#: src/copy.c:3099 src/mkfifo.c:175
 #, c-format
 msgid "cannot create fifo %s"
 msgstr "impossible de créer la FIFO %s"
 
-#: src/copy.c:3076
+#: src/copy.c:3108
 #, c-format
 msgid "cannot create special file %s"
 msgstr "impossible de créer le fichier spécial %s"
 
-#: src/copy.c:3087 src/ls.c:3723 src/stat.c:1528
+#: src/copy.c:3119 src/ls.c:3723 src/stat.c:1528
 #, c-format
 msgid "cannot read symbolic link %s"
 msgstr "impossible de lire le lien symbolique %s"
 
-#: src/copy.c:3113
+#: src/copy.c:3145
 #, c-format
 msgid "cannot create symbolic link %s"
 msgstr "impossible de créer le lien symbolique %s"
 
-#: src/copy.c:3147
+#: src/copy.c:3179
 #, c-format
 msgid "%s has unknown file type"
 msgstr "%s possède un type de fichier inconnu"
 
-#: src/copy.c:3314 src/ln.c:390
+#: src/copy.c:3346 src/ln.c:390
 #, c-format
 msgid "cannot un-backup %s"
 msgstr "impossible de désarchiver %s"
 
-#: src/copy.c:3318
+#: src/copy.c:3350
 #, c-format
 msgid "%s -> %s (unbackup)\n"
 msgstr "%s → %s (désarchivage)\n"
@@ -2213,7 +2224,7 @@ msgstr ""
 msgid "unknown program %s"
 msgstr "programme %s inconnu"
 
-#: src/cp.c:147 src/mv.c:245
+#: src/cp.c:157 src/mv.c:256
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [-T] SOURCE DEST\n"
@@ -2224,11 +2235,11 @@ msgstr ""
 "         ou : %s [OPTION]... SOURCE... RÉPERTOIRE\n"
 "         ou : %s [OPTION]... -t RÉPERTOIRE SOURCE...\n"
 
-#: src/cp.c:153
+#: src/cp.c:163
 msgid "Copy SOURCE to DEST, or multiple SOURCE(s) to DIRECTORY.\n"
 msgstr "Copier la SOURCE vers DEST ou plusieurs SOURCEs vers RÉPERTOIRE.\n"
 
-#: src/cp.c:159
+#: src/cp.c:169
 msgid ""
 "  -a, --archive                same as -dR --preserve=all\n"
 "      --attributes-only        don't copy the file data, just the attributes\n"
@@ -2246,11 +2257,11 @@ msgstr ""
 "                                 récursif\n"
 "  -d                           identique à --no-dereference --preserve=links\n"
 
-#: src/cp.c:168 src/mv.c:262
+#: src/cp.c:178 src/mv.c:273
 msgid "      --debug                  explain how a file is copied.  Implies -v\n"
 msgstr "      --debug                  expliquer comme le fichier est copié. Implique -v\n"
 
-#: src/cp.c:171
+#: src/cp.c:181
 msgid ""
 "  -f, --force                  if an existing destination file cannot be\n"
 "                                 opened, remove it and try again (this option\n"
@@ -2268,7 +2279,7 @@ msgstr ""
 "  -H                           suivre les liens symboliques en ligne de commande\n"
 "                                 dans SOURCE\n"
 
-#: src/cp.c:180
+#: src/cp.c:190
 msgid ""
 "  -l, --link                   hard link files instead of copying\n"
 "  -L, --dereference            always follow symbolic links in SOURCE\n"
@@ -2276,17 +2287,19 @@ msgstr ""
 "  -l, --link                   lier les fichiers au lieu de les copier\n"
 "  -L, --dereference            toujours suivre les liens symboliques dans SOURCE\n"
 
-#: src/cp.c:184
+#: src/cp.c:194
 msgid ""
-"  -n, --no-clobber             do not overwrite an existing file (overrides\n"
-"                                 a previous -i option)\n"
-"  -P, --no-dereference         never follow symbolic links in SOURCE\n"
+"  -n, --no-clobber             do not overwrite an existing file (overrides a\n"
+"                                 -u or previous -i option). See also --update\n"
 msgstr ""
 "  -n, --no-clobber             ne pas écraser un fichier existant (annule\n"
-"                                 l'option -i précédente)\n"
-"  -P, --no-deference           ne jamais suivre les liens symboliques dans SOURCE\n"
+"                                 une option -u ou -i précédente). Voyez aussi --update\n"
 
-#: src/cp.c:189
+#: src/cp.c:198
+msgid "  -P, --no-dereference         never follow symbolic links in SOURCE\n"
+msgstr "  -P, --no-dereference         ne jamais suivre les liens symboliques dans SOURCE\n"
+
+#: src/cp.c:201
 msgid ""
 "  -p                           same as --preserve=mode,ownership,timestamps\n"
 "      --preserve[=ATTR_LIST]   preserve the specified attributes\n"
@@ -2294,7 +2307,7 @@ msgstr ""
 "  -p                           comme --preserve=mode,ownership,timestamps\n"
 "      --preserve[=LISTE_ATTR]  préserver les attributs spécifiés\n"
 
-#: src/cp.c:193
+#: src/cp.c:205
 msgid ""
 "      --no-preserve=ATTR_LIST  don't preserve the specified attributes\n"
 "      --parents                use full source file name under DIRECTORY\n"
@@ -2303,7 +2316,7 @@ msgstr ""
 "      --parents                utiliser le nom du fichier source complet à\n"
 "                                 l'intérieur de RÉPERTOIRE\n"
 
-#: src/cp.c:197
+#: src/cp.c:209
 msgid ""
 "  -R, -r, --recursive          copy directories recursively\n"
 "      --reflink[=WHEN]         control clone/CoW copies. See below\n"
@@ -2316,7 +2329,7 @@ msgstr ""
 "                                 avant d'essayer de l'ouvrir (par opposition à\n"
 "                                 --force)\n"
 
-#: src/cp.c:203
+#: src/cp.c:215
 msgid ""
 "      --sparse=WHEN            control creation of sparse files. See below\n"
 "      --strip-trailing-slashes  remove any trailing slashes from each SOURCE\n"
@@ -2327,7 +2340,7 @@ msgstr ""
 "      --strip-trailing-slashes enlever les « / » de terminaison de chaque\n"
 "                                 argument SOURCE\n"
 
-#: src/cp.c:208
+#: src/cp.c:220
 msgid ""
 "  -s, --symbolic-link          make symbolic links instead of copying\n"
 "  -S, --suffix=SUFFIX          override the usual backup suffix\n"
@@ -2340,21 +2353,26 @@ msgstr ""
 "                                     RÉPERTOIRE\n"
 "  -T, --no-target-directory    traiter DEST comme un fichier normal\n"
 
-#: src/cp.c:214
+#: src/cp.c:226 src/mv.c:292
 msgid ""
-"  -u, --update                 copy only when the SOURCE file is newer\n"
-"                                 than the destination file or when the\n"
-"                                 destination file is missing\n"
-"  -v, --verbose                explain what is being done\n"
-"  -x, --one-file-system        stay on this file system\n"
+"  --update[=UPDATE]            control which existing files are updated;\n"
+"                                 UPDATE={all,none,older(default)}.  See below\n"
+"  -u                           equivalent to --update[=older]\n"
 msgstr ""
-"  -u, --update                 ne copier que quand le fichier SOURCE est plus\n"
-"                                 récent que le fichier de destination ou quand\n"
-"                                 le fichier de destination est manquant\n"
-"  -v, --verbose                expliquer ce qui est fait\n"
-"  -x, --one-file-system        rester sur ce système de fichiers\n"
+" --update[=QUOI]               contrôle quels fichiers existants sont mis à jour ;\n"
+"                                 QUOI={all(tous),none(aucun),older(plus vieux, par défaut)}.\n"
+"                                 Voyez ci-dessous\n"
+" -u                            équivalent à --update[=older]\n"
 
-#: src/cp.c:221
+#: src/cp.c:231
+msgid "  -v, --verbose                explain what is being done\n"
+msgstr "  -v, --verbose                expliquer ce qui est fait\n"
+
+#: src/cp.c:234
+msgid "  -x, --one-file-system        stay on this file system\n"
+msgstr "  -x, --one-file-system        reste sur ce système de fichier\n"
+
+#: src/cp.c:237
 msgid ""
 "  -Z                           set SELinux security context of destination\n"
 "                                 file to default type\n"
@@ -2366,7 +2384,7 @@ msgstr ""
 "      --context[=CTX]          comme -Z ou, si CTX est indiqué, définir le\n"
 "                                 contexte de sécurité SELinux ou SMACK à CTX\n"
 
-#: src/cp.c:229
+#: src/cp.c:245
 msgid ""
 "\n"
 "ATTR_LIST is a comma-separated list of attributes. Attributes are 'mode' for\n"
@@ -2382,7 +2400,7 @@ msgstr ""
 "de fichiers, « links » pour des liens en dur, « context » pour le contexte de\n"
 "sécurité, « xattr » pour les attributs étendus et « all » pour tous les attributs\n"
 
-#: src/cp.c:237
+#: src/cp.c:253
 msgid ""
 "\n"
 "By default, sparse SOURCE files are detected by a crude heuristic and the\n"
@@ -2400,7 +2418,7 @@ msgstr ""
 "Utilisez --sparse=never pour inhiber la création de fichiers partiellement\n"
 "alloués.\n"
 
-#: src/cp.c:245
+#: src/cp.c:262
 msgid ""
 "\n"
 "When --reflink[=always] is specified, perform a lightweight copy, where the\n"
@@ -2414,7 +2432,7 @@ msgstr ""
 "copie échoue, ou, si --reflink=auto est indiqué, elle se rabat sur une copie\n"
 "classique.\n"
 
-#: src/cp.c:253
+#: src/cp.c:270
 msgid ""
 "\n"
 "As a special case, cp makes a backup of SOURCE when the force and backup\n"
@@ -2426,98 +2444,98 @@ msgstr ""
 "« force » et « backup » sont utilisées et que SOURCE et DEST portent le\n"
 "même nom qu'un fichier normal existant.\n"
 
-#: src/cp.c:309
+#: src/cp.c:326
 #, c-format
 msgid "failed to preserve times for %s"
 msgstr "impossible de préserver les dates de %s"
 
-#: src/cp.c:340
+#: src/cp.c:357
 #, c-format
 msgid "failed to preserve permissions for %s"
 msgstr "impossible de préserver les droits de %s"
 
-#: src/cp.c:487
+#: src/cp.c:504
 #, c-format
 msgid "cannot make directory %s"
 msgstr "impossible de créer le répertoire %s"
 
-#: src/cp.c:537 src/cp.c:567
+#: src/cp.c:554 src/cp.c:584
 #, c-format
 msgid "%s exists but is not a directory"
 msgstr "%s existe mais n'est pas un répertoire"
 
-#: src/cp.c:591 src/install.c:939 src/ln.c:568 src/mv.c:394 src/shred.c:1249
+#: src/cp.c:608 src/install.c:939 src/ln.c:568 src/mv.c:433 src/shred.c:1249
 #: src/touch.c:432 src/truncate.c:316
 #, c-format
 msgid "missing file operand"
 msgstr "opérande de fichier manquant"
 
-#: src/cp.c:593 src/install.c:941 src/ln.c:591 src/mv.c:396
+#: src/cp.c:610 src/install.c:941 src/ln.c:591 src/mv.c:435
 #, c-format
 msgid "missing destination file operand after %s"
 msgstr "opérande de fichier cible manquant après %s"
 
-#: src/cp.c:604 src/install.c:952 src/mv.c:408
+#: src/cp.c:621 src/install.c:952 src/mv.c:447
 msgid "cannot combine --target-directory (-t) and --no-target-directory (-T)"
 msgstr "impossible de combiner --target-directory (-t) et --no-target-directory (-T)"
 
-#: src/cp.c:616 src/mv.c:420
+#: src/cp.c:633 src/mv.c:459
 #, c-format
 msgid "target directory %s"
 msgstr "répertoire cible %s"
 
-#: src/cp.c:648 src/install.c:979 src/ln.c:633 src/mv.c:456
+#: src/cp.c:665 src/install.c:979 src/ln.c:633 src/mv.c:495
 #, c-format
 msgid "target %s"
 msgstr "cible %s"
 
-#: src/cp.c:759
+#: src/cp.c:776
 #, c-format
 msgid "with --parents, the destination must be a directory"
 msgstr "avec --parents, la destination doit être un répertoire"
 
-#: src/cp.c:1097 src/install.c:863 src/ln.c:532 src/mv.c:354
+#: src/cp.c:1114 src/install.c:863 src/ln.c:532 src/mv.c:370
 msgid "multiple target directories specified"
 msgstr "plusieurs répertoires cibles indiqués"
 
-#: src/cp.c:1128 src/mkdir.c:242 src/mkfifo.c:116 src/mknod.c:133 src/mv.c:378
+#: src/cp.c:1168 src/mkdir.c:242 src/mkfifo.c:116 src/mknod.c:133 src/mv.c:417
 #, c-format
 msgid "warning: ignoring --context"
 msgstr "avertissement : --context est ignoré"
 
-#: src/cp.c:1134 src/install.c:899
+#: src/cp.c:1174 src/install.c:899
 #, c-format
 msgid "warning: ignoring --context; it requires an SELinux-enabled kernel"
 msgstr "avertissement : --context a été ignoré car il exige un noyau avec SELinux activé"
 
-#: src/cp.c:1155
+#: src/cp.c:1195
 #, c-format
 msgid "cannot make both hard and symbolic links"
 msgstr "impossible de créer un lien à la fois symbolique et direct"
 
-#: src/cp.c:1165 src/mv.c:476
+#: src/cp.c:1205 src/mv.c:515
 #, c-format
 msgid "options --backup and --no-clobber are mutually exclusive"
 msgstr "les options --backup et --no-clobber sont mutuellement exclusives"
 
-#: src/cp.c:1171
+#: src/cp.c:1211
 #, c-format
 msgid "--reflink can be used only with --sparse=auto"
 msgstr "--reflink ne peut être utilisé qu'avec --sparse=auto"
 
-#: src/cp.c:1176 src/install.c:919 src/ln.c:638 src/mv.c:481
+#: src/cp.c:1216 src/install.c:919 src/ln.c:638 src/mv.c:520
 msgid "backup type"
 msgstr "type d'archive"
 
-#: src/cp.c:1200 src/install.c:926
+#: src/cp.c:1240 src/install.c:926
 msgid "cannot set target context and preserve it"
 msgstr "impossible de définir le contexte cible tout en le préservant"
 
-#: src/cp.c:1204
+#: src/cp.c:1244
 msgid "cannot preserve security context without an SELinux-enabled kernel"
 msgstr "impossible de préserver le contexte de sécurité sans un noyau avec SELinux"
 
-#: src/cp.c:1220
+#: src/cp.c:1260
 msgid "cannot preserve extended attributes, cp is built without xattr support"
 msgstr "impossible de préserver les attributs étendus, cp est compilé sans prise en charge de xattr"
 
@@ -3132,41 +3150,41 @@ msgstr ""
 
 #: src/date.c:351 src/dd.c:2453 src/head.c:882 src/digest.c:1148
 #: src/digest.c:1625 src/od.c:918 src/od.c:1987 src/pr.c:1149 src/pr.c:1357
-#: src/pr.c:1480 src/stty.c:1392 src/tac.c:574 src/tail.c:366 src/tee.c:181
-#: src/tr.c:1914 src/tsort.c:525 src/wc.c:387
+#: src/pr.c:1480 src/stty.c:1394 src/tac.c:574 src/tail.c:366 src/tee.c:181
+#: src/tr.c:1914 src/tsort.c:525 src/wc.c:391
 msgid "standard input"
 msgstr "entrée standard"
 
-#: src/date.c:380 src/date.c:634
+#: src/date.c:382 src/date.c:636
 #, c-format
 msgid "invalid date %s"
 msgstr "date %s incorrecte"
 
-#: src/date.c:503 src/date.c:542
+#: src/date.c:505 src/date.c:544
 msgid "multiple output formats specified"
 msgstr "plusieurs formats de fichiers de sortie indiqués"
 
-#: src/date.c:514
+#: src/date.c:516
 #, c-format
 msgid "the options to specify dates for printing are mutually exclusive"
 msgstr "les options pour indiquer les dates à imprimer sont mutuellement exclusives"
 
-#: src/date.c:521
+#: src/date.c:523
 #, c-format
 msgid "the options to print and set the time may not be used together"
 msgstr "les options pour afficher et définir la date ne peuvent pas être utilisées ensemble"
 
-#: src/date.c:526
+#: src/date.c:528
 #, c-format
 msgid "only using last of multiple -d options"
 msgstr "utilise uniquement la dernière des options -d"
 
-#: src/date.c:529
+#: src/date.c:531
 #, c-format
 msgid "only using last of multiple -s options"
 msgstr "utilise uniquement la dernière des options -s"
 
-#: src/date.c:548
+#: src/date.c:550
 #, c-format
 msgid ""
 "the argument %s lacks a leading '+';\n"
@@ -3177,17 +3195,17 @@ msgstr ""
 "En utilisant une option d'indication de date, tous les arguments qui ne sont pas\n"
 "des options reconnues doivent être des chaînes de formatage commençant par « + »"
 
-#: src/date.c:642
+#: src/date.c:644
 #, c-format
 msgid "cannot set date"
 msgstr "impossible de définir la date"
 
-#: src/date.c:662
+#: src/date.c:664
 #, c-format
 msgid "output format: %s"
 msgstr "format de sortie : %s"
 
-#: src/date.c:677 src/du.c:389
+#: src/date.c:679 src/du.c:389
 #, c-format
 msgid "time %s is out of range"
 msgstr "heure %s hors limite"
@@ -3823,21 +3841,21 @@ msgstr ""
 "sera utilisée. Pour obtenir des précisions sur le format de ces fichiers,\n"
 "exécutez « dircolors --print-database ».\n"
 
-#: src/dircolors.c:321
+#: src/dircolors.c:326
 #, c-format
 msgid "%s:%lu: invalid line;  missing second token"
 msgstr "%s:%lu : ligne incorrecte ; second jeton manquant"
 
-#: src/dircolors.c:376
+#: src/dircolors.c:381
 #, c-format
 msgid "%s:%lu: unrecognized keyword %s"
 msgstr "%s:%lu : mot clef %s non reconnu"
 
-#: src/dircolors.c:377
+#: src/dircolors.c:382
 msgid "<internal>"
 msgstr "<interne>"
 
-#: src/dircolors.c:462
+#: src/dircolors.c:467
 #, c-format
 msgid ""
 "the options to output non shell syntax,\n"
@@ -3846,16 +3864,16 @@ msgstr ""
 "les options pour envoyer la syntaxe pas pour le shell et la\n"
 "sélection de la syntaxe du shell sont mutuellement exclusives"
 
-#: src/dircolors.c:470
+#: src/dircolors.c:475
 #, c-format
 msgid "options --print-database and --print-ls-colors are mutually exclusive"
 msgstr "les options --print-database et --print-ls-colors sont mutuellement exclusives"
 
-#: src/dircolors.c:481
+#: src/dircolors.c:486
 msgid "file operands cannot be combined with --print-database (-p)"
 msgstr "les opérandes de fichier ne peuvent pas être combinés avec --print-database (-p)"
 
-#: src/dircolors.c:504
+#: src/dircolors.c:509
 msgid "no SHELL environment variable, and no shell type option given"
 msgstr "aucune variable d'environnement SHELL et aucune option de type de shell donnée"
 
@@ -3896,7 +3914,7 @@ msgstr ""
 "  %s rep1/cha rep2/cha  → « rep1 » suivi de « rep2 »\n"
 "  %s stdio.h            → « . »\n"
 
-#: src/du.c:285 src/sort.c:418 src/wc.c:212
+#: src/du.c:285 src/sort.c:418 src/wc.c:216
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [FILE]...\n"
@@ -4068,16 +4086,16 @@ msgstr "avertissement : conflit avec --max-depth=%lu à la génération du rés
 msgid "warning: options --apparent-size and -b are ineffective with --inodes"
 msgstr "avertissement : les options --apparent-size et -b sont inefficaces avec --inodes"
 
-#: src/du.c:1021 src/sort.c:4677 src/wc.c:897
+#: src/du.c:1021 src/sort.c:4677 src/wc.c:910
 msgid "file operands cannot be combined with --files0-from"
 msgstr "les opérandes de fichier ne peuvent pas être combinés avec --files0-from"
 
-#: src/du.c:1088 src/sort.c:4698 src/wc.c:978
+#: src/du.c:1088 src/sort.c:4698 src/wc.c:991
 #, c-format
 msgid "when reading file names from stdin, no file name of %s allowed"
 msgstr "le nom de fichier %s n'est pas autorisé lors de la lecture de l'entrée standard"
 
-#: src/du.c:1105 src/du.c:1113 src/wc.c:991 src/wc.c:999
+#: src/du.c:1105 src/du.c:1113 src/wc.c:1004 src/wc.c:1012
 msgid "invalid zero-length file name"
 msgstr "nom de fichier de longueur nulle incorrect"
 
@@ -4428,7 +4446,7 @@ msgid "input line is too long"
 msgstr "la ligne d'entrée est trop longue"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/expr.c:53 src/ln.c:45 src/mv.c:43 src/tee.c:38
+#: src/expr.c:53 src/ln.c:45 src/mv.c:44 src/tee.c:38
 msgid "Mike Parker"
 msgstr "Mike Parker"
 
@@ -6842,11 +6860,11 @@ msgstr "impossible de créer le répertoire à partir du modèle %s"
 msgid "failed to create file via template %s"
 msgstr "impossible de créer le fichier à partir du modèle %s"
 
-#: src/mv.c:251
+#: src/mv.c:262
 msgid "Rename SOURCE to DEST, or move SOURCE(s) to DIRECTORY.\n"
 msgstr "Renommer SOURCE en DEST, ou déplacer le ou les SOURCEs vers RÉPERTOIRE.\n"
 
-#: src/mv.c:257
+#: src/mv.c:268
 msgid ""
 "      --backup[=CONTROL]       make a backup of each existing destination file\n"
 "  -b                           like --backup but does not accept an argument\n"
@@ -6854,7 +6872,7 @@ msgstr ""
 "      --backup[=CONTROL]       archiver chaque fichier de destination existant\n"
 "  -b                           identique à --backup mais sans argument\n"
 
-#: src/mv.c:265
+#: src/mv.c:276
 msgid ""
 "  -f, --force                  do not prompt before overwriting\n"
 "  -i, --interactive            prompt before overwrite\n"
@@ -6867,7 +6885,7 @@ msgstr ""
 "Si vous indiquez plusieurs options parmi -i, -f, -n, seule la dernière sera\n"
 "effective.\n"
 
-#: src/mv.c:271
+#: src/mv.c:282
 msgid ""
 "      --no-copy                do not copy if renaming fails\n"
 "      --strip-trailing-slashes  remove any trailing slashes from each SOURCE\n"
@@ -6879,26 +6897,24 @@ msgstr ""
 "                                 arguments SOURCE\n"
 "  -S, --suffix=SUFFIXE         remplacer le suffixe usuel d'archivage\n"
 
-#: src/mv.c:277
+#: src/mv.c:288
 msgid ""
 "  -t, --target-directory=DIRECTORY  move all SOURCE arguments into DIRECTORY\n"
 "  -T, --no-target-directory    treat DEST as a normal file\n"
-"  -u, --update                 move only when the SOURCE file is newer\n"
-"                                 than the destination file or when the\n"
-"                                 destination file is missing\n"
+msgstr ""
+"  -t, --target-directory=RÉPERTOIRE  déplace tous les arguments SOURCE dans\n"
+"                                     RÉPERTOIRE\n"
+"  -T, --no-target-directory    traiter DEST comme un fichier normal\n"
+
+#: src/mv.c:297
+msgid ""
 "  -v, --verbose                explain what is being done\n"
 "  -Z, --context                set SELinux security context of destination\n"
 "                                 file to default type\n"
 msgstr ""
-"  -t, --target-directory=RÉPERTOIRE  déplacer tous les arguments SOURCE vers\n"
-"                                     RÉPERTOIRE\n"
-"  -T, --no-target-directory    traiter DEST comme un fichier normal\n"
-"  -u, --update                 ne déplacer que si le fichier SOURCE est plus\n"
-"                                 récent que le fichier cible ou si aucun fichier\n"
-"                                 cible n'existe\n"
-"  -v, --verbose                expliquer ce qui est fait\n"
-"  -Z, --context                définir le contexte de sécurité SELinux du\n"
-"                                 fichier de destination au type par défaut\n"
+"  -v, --verbose                explique ce qui est fait\n"
+"  -Z, --context                défini le contexte de sécurité SELinux du fichier\n"
+"                                 de destination au type par défaut\n"
 
 #: src/nice.c:73
 #, c-format
@@ -9912,7 +9928,7 @@ msgstr "nombre incorrect après « , »"
 msgid "empty tab"
 msgstr "tabulation vide"
 
-#: src/sort.c:4686 src/wc.c:921
+#: src/sort.c:4686 src/wc.c:934
 #, c-format
 msgid "cannot read file names from %s"
 msgstr "impossible de lire les noms de fichiers à partir de %s"
@@ -11202,11 +11218,11 @@ msgstr "%s : erreur lors de la définition de %s"
 msgid "invalid line discipline %s"
 msgstr "procédure de contrôle %s incorrecte"
 
-#: src/stty.c:1346
+#: src/stty.c:1348
 msgid "only one device may be specified"
 msgstr "un seul périphérique peut être indiqué"
 
-#: src/stty.c:1384
+#: src/stty.c:1386
 msgid ""
 "the options for verbose and stty-readable output styles are\n"
 "mutually exclusive"
@@ -11214,36 +11230,36 @@ msgstr ""
 "les options pour le mode bavard et les styles de sortie compatibles avec stty\n"
 "sont mutuellement exclusives"
 
-#: src/stty.c:1390
+#: src/stty.c:1392
 msgid "when specifying an output style, modes may not be set"
 msgstr "les mode ne peuvent pas être initialisés quand le style de sortie est indiqué"
 
-#: src/stty.c:1408
+#: src/stty.c:1410
 #, c-format
 msgid "%s: couldn't reset non-blocking mode"
 msgstr "%s : impossible de réinitialiser le mode non bloquant"
 
-#: src/stty.c:1448
+#: src/stty.c:1452
 #, c-format
 msgid "indx: mode: actual mode"
 msgstr "indx: mode: mode actuel"
 
-#: src/stty.c:1459
+#: src/stty.c:1463
 #, c-format
 msgid "%s: unable to perform all requested operations"
 msgstr "%s : impossible d'effectuer toutes les opérations demandées"
 
-#: src/stty.c:1823
+#: src/stty.c:1827
 #, c-format
 msgid "%s: no size information for this device"
 msgstr "%s : aucune information sur la taille de ce périphérique"
 
-#: src/stty.c:2092
+#: src/stty.c:2096
 #, c-format
 msgid "asymmetric input (%lu), output (%lu) speeds not supported"
 msgstr "vitesses asymétriques d'entrée (%lu) et de sortie (%lu) non supportées"
 
-#: src/stty.c:2372
+#: src/stty.c:2376
 msgid "invalid integer argument"
 msgstr "argument numérique incorrect"
 
@@ -11369,6 +11385,27 @@ msgstr ""
 #: src/system.h:614
 msgid ""
 "\n"
+"UPDATE controls which existing files in the destination are replaced.\n"
+"'all' is the default operation when an --update option is not specified,\n"
+"and results in all existing files in the destination being replaced.\n"
+"'none' is similar to the --no-clobber option, in that no files in the\n"
+"destination are replaced, but also skipped files do not induce a failure.\n"
+"'older' is the default operation when --update is specified, and results\n"
+"in files being replaced if they're older than the corresponding source file.\n"
+msgstr ""
+"\n"
+"QUOI contrôle quels fichiers existants sont remplacés dans la destination.\n"
+"« all(tous) » est l'opération par défaut quand l'option --update n'est pas spécifiée.\n"
+"Elle a pour effet de remplacer tous les fichiers existants dans la destination.\n"
+"« none(aucun) » est similaire à l'option --no-clobber dans le sens où aucun fichier\n"
+"dans la destination est remplacé mais, aussi, les fichiers ignorés n'induisent pas\n"
+"d'erreur.\n"
+"« older(plus ancien) » est l'option par défaut quand --update est spécifié. Elle\n"
+"remplace les fichiers qui sont plus vieux que le fichier source correspondant.\n"
+
+#: src/system.h:629
+msgid ""
+"\n"
 "The backup suffix is '~', unless set with --suffix or SIMPLE_BACKUP_SUFFIX.\n"
 "The version control method may be selected via the --backup option or through\n"
 "the VERSION_CONTROL environment variable.  Here are the values:\n"
@@ -11381,7 +11418,7 @@ msgstr ""
 "Les valeurs possibles sont les suivantes :\n"
 "\n"
 
-#: src/system.h:621
+#: src/system.h:636
 msgid ""
 "  none, off       never make backups (even if --backup is given)\n"
 "  numbered, t     make numbered backups\n"
@@ -11394,7 +11431,7 @@ msgstr ""
 "                    comporter comme « simple » dans le cas contraire\n"
 "  simple, never   effectuer toujours des archives simples\n"
 
-#: src/system.h:632
+#: src/system.h:647
 #, c-format
 msgid ""
 "\n"
@@ -11411,7 +11448,7 @@ msgstr ""
 "  127  si la COMMANDE n'est pas trouvée\n"
 "  -    le statut de sortie de COMMANDE dans les autres cas\n"
 
-#: src/system.h:663
+#: src/system.h:678
 #, c-format
 msgid ""
 "\n"
@@ -11424,26 +11461,26 @@ msgstr ""
 #. <https://translationproject.org/team/LANG_CODE.html> to form one of
 #. the URLs at https://translationproject.org/team/.  Otherwise, replace
 #. the entire URL with your translation team's email address.
-#: src/system.h:674
+#: src/system.h:689
 msgid "Report any translation bugs to <https://translationproject.org/team/>\n"
 msgstr "Signalez les problèmes de traduction à : <traduc@traduc.org>\n"
 
-#: src/system.h:681
+#: src/system.h:696
 #, c-format
 msgid "Full documentation <%s%s>\n"
 msgstr "Documentation complète <%s%s>\n"
 
-#: src/system.h:683
+#: src/system.h:698
 #, c-format
 msgid "or available locally via: info '(coreutils) %s%s'\n"
 msgstr "ou disponible localement via: info '(coreutils) %s%s'\n"
 
-#: src/system.h:694
+#: src/system.h:709
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Saisissez « %s --help » pour plus d'informations.\n"
 
-#: src/system.h:738
+#: src/system.h:753
 #, c-format
 msgid ""
 "WARNING: Circular directory structure.\n"
@@ -13026,15 +13063,15 @@ msgstr ""
 "Si FICHIER est indiqué, utiliser %s. %s en tant que FICHIER est usuel.\n"
 "\n"
 
-#: src/wc.c:193
+#: src/wc.c:197
 msgid "avx2 support not detected"
 msgstr "support avx2 non détecté"
 
-#: src/wc.c:199
+#: src/wc.c:203
 msgid "using avx2 hardware support"
 msgstr "utilisation du support avx2 matériel"
 
-#: src/wc.c:217
+#: src/wc.c:221
 msgid ""
 "Print newline, word, and byte counts for each FILE, and a total line if\n"
 "more than one FILE is specified.  A word is a non-zero-length sequence of\n"
@@ -13044,7 +13081,7 @@ msgstr ""
 "et une ligne totale si plus d'un fichier est spécifié. Un mot est une séquence\n"
 "de taille non nulle de caractères imprimables délimités par une espace.\n"
 
-#: src/wc.c:225
+#: src/wc.c:229
 msgid ""
 "\n"
 "The options below may be used to select which counts are printed, always in\n"
@@ -13061,7 +13098,7 @@ msgstr ""
 "  -m, --chars            afficher le nombre de caractères\n"
 "  -l, --lines            afficher le nombre de sauts de lignes\n"
 
-#: src/wc.c:233
+#: src/wc.c:237
 msgid ""
 "      --files0-from=F    read input from the files specified by\n"
 "                           NUL-terminated names in file F;\n"
@@ -13074,13 +13111,33 @@ msgstr ""
 "  -L, --max-line-length  afficher la largeur maximale d'affichage\n"
 "  -w, --words            afficher le nombre de mots\n"
 
-#: src/wc.c:240
+#: src/wc.c:244
 msgid ""
 "      --total=WHEN       when to print a line with total counts;\n"
 "                           WHEN can be: auto, always, only, never\n"
 msgstr ""
 "      --total=QUAND      quand afficher une ligne avec les compteurs totaux ;\n"
 "                           QUAND peut être : auto, always, only, never\n"
+
+#: src/wc.c:1042
+#, c-format
+msgid "total lines"
+msgstr "lignes totales"
+
+#: src/wc.c:1048
+#, c-format
+msgid "total words"
+msgstr "mots totaux"
+
+#: src/wc.c:1054
+#, c-format
+msgid "total characters"
+msgstr "caractères totaux"
+
+#: src/wc.c:1060
+#, c-format
+msgid "total bytes"
+msgstr "octets totaux"
 
 #: src/who.c:213
 msgid " old "
@@ -13260,6 +13317,39 @@ msgid ""
 msgstr ""
 "Afficher à répétition une ligne de caractères avec toutes les CHAÎNEs\n"
 "indiquées ou « y ».\n"
+
+#~ msgid ""
+#~ "  -u, --update                 copy only when the SOURCE file is newer\n"
+#~ "                                 than the destination file or when the\n"
+#~ "                                 destination file is missing\n"
+#~ "  -v, --verbose                explain what is being done\n"
+#~ "  -x, --one-file-system        stay on this file system\n"
+#~ msgstr ""
+#~ "  -u, --update                 ne copier que quand le fichier SOURCE est plus\n"
+#~ "                                 récent que le fichier de destination ou quand\n"
+#~ "                                 le fichier de destination est manquant\n"
+#~ "  -v, --verbose                expliquer ce qui est fait\n"
+#~ "  -x, --one-file-system        rester sur ce système de fichiers\n"
+
+#~ msgid ""
+#~ "  -t, --target-directory=DIRECTORY  move all SOURCE arguments into DIRECTORY\n"
+#~ "  -T, --no-target-directory    treat DEST as a normal file\n"
+#~ "  -u, --update                 move only when the SOURCE file is newer\n"
+#~ "                                 than the destination file or when the\n"
+#~ "                                 destination file is missing\n"
+#~ "  -v, --verbose                explain what is being done\n"
+#~ "  -Z, --context                set SELinux security context of destination\n"
+#~ "                                 file to default type\n"
+#~ msgstr ""
+#~ "  -t, --target-directory=RÉPERTOIRE  déplacer tous les arguments SOURCE vers\n"
+#~ "                                     RÉPERTOIRE\n"
+#~ "  -T, --no-target-directory    traiter DEST comme un fichier normal\n"
+#~ "  -u, --update                 ne déplacer que si le fichier SOURCE est plus\n"
+#~ "                                 récent que le fichier cible ou si aucun fichier\n"
+#~ "                                 cible n'existe\n"
+#~ "  -v, --verbose                expliquer ce qui est fait\n"
+#~ "  -Z, --context                définir le contexte de sécurité SELinux du\n"
+#~ "                                 fichier de destination au type par défaut\n"
 
 #~ msgid "      --reference=RFILE  use RFILE's mode instead of MODE values\n"
 #~ msgstr "      --reference=FICHIER_R  utiliser le mode de FICHIER_R au lieu de la valeur MODE\n"
@@ -14193,9 +14283,6 @@ msgstr ""
 #~ "  préfixe : « %s »\n"
 #~ "  nombre : « %s »\n"
 #~ "  suffixe : « %s »\n"
-
-#~ msgid "reading %s"
-#~ msgstr "lecture de %s"
 
 #~ msgid "writing %s"
 #~ msgstr "écriture de %s"
