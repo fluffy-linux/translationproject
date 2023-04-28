@@ -2,14 +2,14 @@
 # Copyright (C) 1996, 2001, 2011, 2013, 2014, 2016, 2019, 2020 Free Software Foundation, Inc.
 # This file is distributed under the same license as the make package.
 # Max de Mendizábal <max.de.mendizabal@gmail.com>, 1996, 2011.
-# Antonio Ceballos <aceballos@gmail.com>, 2013, 2014, 2016, 2019, 2020
+# Antonio Ceballos <aceballos@gmail.com>, 2013, 2014, 2016, 2019, 2020, 2023
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: GNU make 4.2.93\n"
+"Project-Id-Version: GNU make 4.4.0.90\n"
 "Report-Msgid-Bugs-To: bug-make@gnu.org\n"
-"POT-Creation-Date: 2020-01-03 02:30-0500\n"
-"PO-Revision-Date: 2020-01-03 15:38+0100\n"
+"POT-Creation-Date: 2023-01-14 14:08-0500\n"
+"PO-Revision-Date: 2023-04-15 11:39+0200\n"
 "Last-Translator: Antonio Ceballos <aceballos@gmail.com>\n"
 "Language-Team: Spanish <es@tp.org.es>\n"
 "Language: es\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8-bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 
-#: src/ar.c:46
+#: src/ar.c:47
 #, c-format
 msgid "attempt to use unsupported feature: '%s'"
 msgstr "Se intentó utilizar una característica no implementada: '%s'"
@@ -35,27 +35,27 @@ msgstr "Se intentó utilizar una característica no implementada: '%s'"
 # Enrique: touch es un programa del sistema operativo y sirve para
 # cambiar la fecha de un programa o archivo. Es decir lo "toca" y
 # modifica sus atributos. Por eso preferí no traducirlo.
-#: src/ar.c:123
+#: src/ar.c:127
 #, c-format
 msgid "touch archive member is not available on VMS"
 msgstr "El programa para hacer un 'touch' no está disponible en VMS"
 
-#: src/ar.c:147
+#: src/ar.c:151
 #, c-format
 msgid "touch: Archive '%s' does not exist"
 msgstr "touch: El archivo '%s' no existe"
 
-#: src/ar.c:150
+#: src/ar.c:154
 #, c-format
 msgid "touch: '%s' is not a valid archive"
 msgstr "touch: '%s' no es un archivo válido"
 
-#: src/ar.c:157
+#: src/ar.c:161
 #, c-format
 msgid "touch: Member '%s' does not exist in '%s'"
 msgstr "touch: El miembro '%s' no existe en '%s'"
 
-#: src/ar.c:164
+#: src/ar.c:168
 #, c-format
 msgid "touch: Bad return code from ar_member_touch on '%s'"
 msgstr "touch: Código de retorno erróneo de ar_member_touch en '%s'"
@@ -75,72 +75,77 @@ msgstr "fallo en lbr$ini_control() con estado = %d"
 msgid "unable to open library '%s' to lookup member status %d"
 msgstr "error al abrir la biblioteca '%s' para buscar el estado %d del elemento"
 
-#: src/arscan.c:944
+#: src/arscan.c:402 src/arscan.c:406
+#, c-format
+msgid "Invalid %s for archive %s member %s"
+msgstr "%s inválido para el archivo %s miembro %s"
+
+#: src/arscan.c:995
 #, c-format
 msgid "Member '%s'%s: %ld bytes at %ld (%ld).\n"
 msgstr "Miembro '%s'%s: %ld bytes en %ld (%ld).\n"
 
-#: src/arscan.c:945
+#: src/arscan.c:996
 msgid " (name might be truncated)"
 msgstr " (el nombre puede estar truncado)"
 
-#: src/arscan.c:947
+#: src/arscan.c:999
 #, c-format
 msgid "  Date %s"
 msgstr "  Fecha %s"
 
-#: src/arscan.c:948
+#: src/arscan.c:1000
 #, c-format
 msgid "  uid = %d, gid = %d, mode = 0%o.\n"
 msgstr "  uid = %d, gid = %d, modo = 0%o.\n"
 
-#: src/commands.c:403
+#: src/commands.c:379
 #, c-format
-msgid "Recipe has too many lines (%ud)"
-msgstr "Las instrucciones tienen demasiadas líneas (%ud)"
+msgid "Recipe has too many lines (limit %hu)"
+msgstr "Las instrucciones tienen demasiadas líneas (límite %hu)"
 
-#: src/commands.c:504
+#: src/commands.c:501
 msgid "*** Break.\n"
 msgstr "*** Interrumpir.\n"
 
-#: src/commands.c:628
+#: src/commands.c:629
 #, c-format
 msgid "*** [%s] Archive member '%s' may be bogus; not deleted"
 msgstr "*** [%s] El miembro de archivo '%s' podría estar incorrecto; aunque no se elimina"
 
-#: src/commands.c:632
+#: src/commands.c:633
 #, c-format
 msgid "*** Archive member '%s' may be bogus; not deleted"
 msgstr "*** El miembro del archivo '%s' podría estar incorrecto; aunque no se elimina"
 
 # Propongo un cambio en el tiempo verbal: Se borra el archivo temporal. sv
 # Ok. mm
-#: src/commands.c:646
+#: src/commands.c:647
 #, c-format
 msgid "*** [%s] Deleting file '%s'"
 msgstr "*** [%s] Se borra el archivo '%s'"
 
 # Propongo un cambio en el tiempo verbal: Se borra el archivo temporal. sv
 # Ok. mm
-#: src/commands.c:648
+#: src/commands.c:649
 #, c-format
 msgid "*** Deleting file '%s'"
 msgstr "*** Se borra el archivo '%s'"
 
-#: src/commands.c:684
+#: src/commands.c:685
 msgid "#  recipe to execute"
 msgstr "#  las instrucciones para ejecutar"
 
-#: src/commands.c:687
+#: src/commands.c:688
 msgid " (built-in):"
 msgstr " (integrado):"
 
-#: src/commands.c:689
+#: src/commands.c:690
 #, c-format
 msgid " (from '%s', line %lu):\n"
 msgstr " (de '%s', linea %lu):\n"
 
-#: src/dir.c:1073
+#: src/dir.c:1108
 msgid ""
 "\n"
 "# Directories\n"
@@ -148,7 +153,7 @@ msgstr ""
 "\n"
 "# Directorios\n"
 
-#: src/dir.c:1085
+#: src/dir.c:1120
 #, c-format
 msgid "# %s: could not be stat'd.\n"
 msgstr "# %s: podría no estar establecido.\n"
@@ -156,13 +161,14 @@ msgstr "# %s: podría no estar establecido.\n"
 # ¿No sobraría el "posiblemente"?
 # Propongo dejarlo en " no se pudo abrir ". sv
 # Ok. Es consistente con otras traducciones. mm
-#: src/dir.c:1089
-msgid "# %s (key %s, mtime %I64u): could not be opened.\n"
-msgstr "# %s (llave %s, mtime %I64u): no se pudo abrir.\n"
+#: src/dir.c:1123
+#, c-format
+msgid "# %s (key %s, mtime %s): could not be opened.\n"
+msgstr "# %s (llave %s, mtime %s): no se pudo abrir.\n"
 
 # En el K & R aparece inode traducido como nodo-i. ¿qué te parece? sv
 # Bien. Me gusta con el guioncito. mm
-#: src/dir.c:1094
+#: src/dir.c:1127
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): could not be opened.\n"
 msgstr "# %s (dispositivo %d, nodo-i [%d,%d,%d]): posiblemente no se pueda abrir.\n"
@@ -170,51 +176,57 @@ msgstr "# %s (dispositivo %d, nodo-i [%d,%d,%d]): posiblemente no se pueda abrir
 # ¿No sobraría el "posiblemente"?
 # Propongo dejarlo en " no se pudo abrir ". sv
 # Ok. Es consistente con otras traducciones. mm
-#: src/dir.c:1099
+#: src/dir.c:1132
 #, c-format
 msgid "# %s (device %ld, inode %ld): could not be opened.\n"
 msgstr "# %s (dispositivo %ld, nodo-i %ld): no se pudo abrir.\n"
 
-#: src/dir.c:1126
-msgid "# %s (key %s, mtime %I64u): "
-msgstr "# %s (llave %s, mtime %I64u): "
+#: src/dir.c:1156
+#, c-format
+msgid "# %s (key %s, mtime %s): "
+msgstr "# %s (llave %s, mtime %s): "
 
-#: src/dir.c:1131
+#: src/dir.c:1160
 #, c-format
 msgid "# %s (device %d, inode [%d,%d,%d]): "
 msgstr "# %s (dispositivo %d, nodo-i [%d,%d,%d]): "
 
-#: src/dir.c:1136
+#: src/dir.c:1165
 #, c-format
 msgid "# %s (device %ld, inode %ld): "
 msgstr "# %s (dispositivo %ld, nodo-i %ld): "
 
-#: src/dir.c:1142 src/dir.c:1163
+#: src/dir.c:1169 src/dir.c:1190
 msgid "No"
 msgstr "No"
 
-#: src/dir.c:1145 src/dir.c:1166
+#: src/dir.c:1172 src/dir.c:1193
 msgid " files, "
 msgstr " archivos, "
 
-#: src/dir.c:1147 src/dir.c:1168
+#: src/dir.c:1174 src/dir.c:1195
 msgid "no"
 msgstr "no"
 
-#: src/dir.c:1150
+#: src/dir.c:1177
 msgid " impossibilities"
 msgstr " imposibilidades"
 
 # ¿"So far" no era "hasta ahora"? (no me hagas mucho caso) sv
 # Si tu traducción es mejor. Aceptada. mm
-#: src/dir.c:1154
+#: src/dir.c:1181
 msgid " so far."
 msgstr " hasta ahora."
 
-#: src/dir.c:1171
+#: src/dir.c:1198
 #, c-format
 msgid " impossibilities in %lu directories.\n"
 msgstr " imposibilidades en %lu directorios.\n"
+
+#: src/expand.c:113
+#, c-format
+msgid "%s:%lu: not recursively expanding %s to export to shell function\n"
+msgstr "%s:%lu: no se expande recursivamente %s para exportar la función de shell\n"
 
 # Creo que eventually sería "finalmente" o algo así. sv
 # Si, es finalmente no a veces. Ok. mm
@@ -225,7 +237,7 @@ msgstr " imposibilidades en %lu directorios.\n"
 # ejemplo em+
 # Mejor lo eliminamos. Es de alguna forma reiterativo e innecesario.
 # Lo de `al final' puede ser más confuso. mm
-#: src/expand.c:125
+#: src/expand.c:149
 #, c-format
 msgid "Recursive variable '%s' references itself (eventually)"
 msgstr "La variable recursiva '%s' se auto-referencia"
@@ -233,26 +245,26 @@ msgstr "La variable recursiva '%s' se auto-referencia"
 # No me gusta nada ( lo siento )
 # ¿ Qué tal : La referencia a una variable está sin terminar em+
 # Creo que tienes razón la voz pasiva es muy desagradable. mm.
-#: src/expand.c:271
+#: src/expand.c:295
 #, c-format
 msgid "unterminated variable reference"
 msgstr "la referencia a la variable está sin terminar"
 
-#: src/file.c:278
+#: src/file.c:269
 #, c-format
 msgid "Recipe was specified for file '%s' at %s:%lu,"
 msgstr "Se especificaron instrucciones para el archivo '%s' en %s:%lu,"
 
 # Buscando en las legras implícitas em+
 # Utilicé por búsqueda en para evitar el gerundio. mm
-#: src/file.c:283
+#: src/file.c:274
 #, c-format
 msgid "Recipe for file '%s' was found by implicit rule search,"
 msgstr "Las instrucciones para el archivo '%s' se encontraron por búsqueda en reglas implícitas,"
 
 # "now" es "ahora". ¿te lo has comido consciente o inconscientemente? sv
 # inconscientemente. mm
-#: src/file.c:287
+#: src/file.c:278
 #, c-format
 msgid "but '%s' is now considered the same file as '%s'."
 msgstr "pero '%s' se considera ahora como el mismo archivo que `%s'."
@@ -261,7 +273,7 @@ msgstr "pero '%s' se considera ahora como el mismo archivo que `%s'."
 # "To ignore" *no* es ignorar. sv
 # Propongo "no serán tenidas en cuenta" a falta de algo mejor.
 # Ok. Mi necedad sobrepasa el milenio. mm
-#: src/file.c:290
+#: src/file.c:281
 #, c-format
 msgid "Recipe for '%s' will be ignored in favor of the one for '%s'."
 msgstr "Las instrucciones para '%s' no serán tenidas en cuenta en favor de las que están en '%s'."
@@ -269,47 +281,62 @@ msgstr "Las instrucciones para '%s' no serán tenidas en cuenta en favor de las 
 # Me suena que eso de colon es algo así como punto, dos puntos o punto y coma.
 # ¿Podrías comprobarlo? sv
 # Es un punto sencillo (.). A ver si te gusta mi propuesta. mm
-#: src/file.c:310
+#: src/file.c:301
 #, c-format
 msgid "can't rename single-colon '%s' to double-colon '%s'"
 msgstr "no se puede cambiar un punto (.) '%s' por dos puntos (:) '%s'"
 
 # Lo mismo. sv
-#: src/file.c:316
+#: src/file.c:307
 #, c-format
 msgid "can't rename double-colon '%s' to single-colon '%s'"
 msgstr "no se pueden cambiar dos puntos (:) '%s' por un punto (.) '%s'"
 
 # Propongo un cambio en el tiempo verbal: Se borra el archivo temporal. sv
 # Ok. mm
-#: src/file.c:408
+#: src/file.c:404
 #, c-format
 msgid "*** Deleting intermediate file '%s'"
 msgstr "*** Se borra el archivo intermedio '%s'"
 
 # Propongo un cambio en el tiempo verbal: Se borra el archivo temporal. sv
 # Ok. mm
-#: src/file.c:412
+#: src/file.c:408
 #, c-format
 msgid "Removing intermediate files...\n"
-msgstr "*** Se borran los archivos intermedios...\n"
+msgstr "Se borran los archivos intermedios...\n"
 
-#: src/file.c:871
+#: src/file.c:822
+#, c-format
+msgid "%s cannot be both .NOTINTERMEDIATE and .INTERMEDIATE"
+msgstr "%s no puede ser a la vez .NOTINTERMEDIATE y .INTERMEDIATE"
+
+#: src/file.c:837
+#, c-format
+msgid "%s cannot be both .NOTINTERMEDIATE and .SECONDARY"
+msgstr "%s no puede ser a la vez .NOTINTERMEDIATE y .SECONDARY"
+
+#: src/file.c:847
+#, c-format
+msgid ".NOTINTERMEDIATE and .SECONDARY are mutually exclusive"
+msgstr ".NOTINTERMEDIATE y .SECONDARY son mutuamente excluyentes"
+
+#: src/file.c:939
 msgid "Current time"
 msgstr "Hora actual"
 
-#: src/file.c:875
+#: src/file.c:943
 #, c-format
 msgid "%s: Timestamp out of range; substituting %s"
 msgstr "%s: Fecha fuera de intervalo; sustituyéndola %s"
 
-#: src/file.c:1015
+#: src/file.c:1086
 msgid "# Not a target:"
 msgstr "# No es un objetivo:"
 
 # Pondría: es una dependencia de em+
 # Si, tienes razón. mm
-#: src/file.c:1020
+#: src/file.c:1091
 msgid "#  Precious file (prerequisite of .PRECIOUS)."
 msgstr "#  Archivo valioso (es una dependencia de .PRECIOUS)."
 
@@ -321,7 +348,7 @@ msgstr "#  Archivo valioso (es una dependencia de .PRECIOUS)."
 # No. Incondicional no es una traducción correcta. Que tal si al rato
 # se les ocurre hacer una nueva instrucción .INCONDITIONAL.
 # Si quieres podríamos pensar en otra traducción como señuelo o algo así. mm
-#: src/file.c:1022
+#: src/file.c:1093
 msgid "#  Phony target (prerequisite of .PHONY)."
 msgstr "#  objetivo falso (dependencia de .PHONY)."
 
@@ -332,7 +359,7 @@ msgstr "#  objetivo falso (dependencia de .PHONY)."
 # Están traduciendo commands como comandos? Son más bien ordenes o
 # instrucciones. Por mi parte no hay problema, incluso me gusta más
 # comandos, pero es un anglicismo. mm
-#: src/file.c:1024
+#: src/file.c:1095
 msgid "#  Command line target."
 msgstr "#  Objetivo en línea de instrucciones."
 
@@ -344,11 +371,11 @@ msgstr "#  Objetivo en línea de instrucciones."
 # Así pues tu traducción es completamente equivocada, lo siento.
 # Pondría: Fichero por defecto o definido en la variable MAKEFILE em+
 # Cierto, lo has entendido bien. Arreglo acorde. mm
-#: src/file.c:1026
+#: src/file.c:1097
 msgid "#  A default, MAKEFILES, or -include/sinclude makefile."
 msgstr "#  Por omisión, MAKEFILES, o -include/sinclude makefile."
 
-#: src/file.c:1028
+#: src/file.c:1099
 msgid "#  Builtin rule"
 msgstr "#  Regla incorporada"
 
@@ -356,7 +383,7 @@ msgstr "#  Regla incorporada"
 # Ok. Es más literal. mm
 # Atención ! , es la búsqueda 'de'reglas implícitas em+
 # Ok. Ojo, debo pluralizar regla e implícita. Platicarlo con Ulrich. mm
-#: src/file.c:1030
+#: src/file.c:1101
 msgid "#  Implicit rule search has been done."
 msgstr "#  La búsqueda de reglas implícitas ha sido efectuada."
 
@@ -364,22 +391,40 @@ msgstr "#  La búsqueda de reglas implícitas ha sido efectuada."
 # Ok. Es más literal. mm
 # Atención ! , es la búsqueda 'de'reglas implícitas em+
 # Ok. Ojo, debo pluralizar regla e implícita. Platicarlo con Ulrich. mm
-#: src/file.c:1031
+#: src/file.c:1102
 msgid "#  Implicit rule search has not been done."
 msgstr "#  La búsqueda de reglas implícitas ha sido efectuada."
 
-#: src/file.c:1033
+#: src/file.c:1104
 #, c-format
 msgid "#  Implicit/static pattern stem: '%s'\n"
 msgstr "#  Tema del patrón implícita/estática: '%s'\n"
 
-#: src/file.c:1035
+#: src/file.c:1106
 msgid "#  File is an intermediate prerequisite."
 msgstr "#  El archivo es una dependencia intermedia."
 
+# Pondría: es una dependencia de em+
+# Si, tienes razón. mm
+#: src/file.c:1108
+msgid "#  File is a prerequisite of .NOTINTERMEDIATE."
+msgstr "#  El archivo es una dependencia de .NOTINTERMEDIATE."
+
+# Lo mismo. Y traducir por falso es poco menos que poco exacto.
+# Los phony target de make son aquellos que se ejecutan siempre
+# sin tener en cuenta si existe un archivo con el nombre del objetivo
+# y de si es actual. Propondría incondicional en vez de falso, ya que
+# explica exactamente qué es un phony target em+
+# No. Incondicional no es una traducción correcta. Que tal si al rato
+# se les ocurre hacer una nueva instrucción .INCONDITIONAL.
+# Si quieres podríamos pensar en otra traducción como señuelo o algo así. mm
+#: src/file.c:1110
+msgid "#  File is secondary (prerequisite of .SECONDARY)."
+msgstr "#  El archivo es secundario (dependencia de .SECONDARY)."
+
 # Sugerencia: "crea". sv
 # Ok. Aunque, viendolo bien, que tal "hace"? mm.
-#: src/file.c:1039
+#: src/file.c:1114
 msgid "#  Also makes:"
 msgstr "#  También hace:"
 
@@ -387,58 +432,58 @@ msgstr "#  También hace:"
 # Ok. Mejora. mm
 # No pondría nunca, sino simplemente 'no se comprobó 'em+
 # Si, es lo mismo pero es más español. mm
-#: src/file.c:1045
+#: src/file.c:1120
 msgid "#  Modification time never checked."
 msgstr "#  La fecha de modificación no se comprobó."
 
-#: src/file.c:1047
+#: src/file.c:1122
 msgid "#  File does not exist."
 msgstr "#  El archivo no existe."
 
-#: src/file.c:1049
+#: src/file.c:1124
 msgid "#  File is very old."
 msgstr "#  El archivo es muy viejo."
 
-#: src/file.c:1054
+#: src/file.c:1129
 #, c-format
 msgid "#  Last modified %s\n"
 msgstr "#  Última modificación %s\n"
 
-#: src/file.c:1057
+#: src/file.c:1132
 msgid "#  File has been updated."
 msgstr "#  El archivo ha sido actualizado."
 
-#: src/file.c:1057
+#: src/file.c:1132
 msgid "#  File has not been updated."
 msgstr "#  El archivo ha sido actualizado."
 
-#: src/file.c:1061
+#: src/file.c:1136
 msgid "#  Recipe currently running (THIS IS A BUG)."
 msgstr "#  Las instrucciones continúan en ejecución (ESTO ES UN BUG)."
 
 # ¿No sería más bien "las instrucciones de las dependencias"? sv
 # Si, que babas soy. Ahora corrijo. mm
-#: src/file.c:1064
+#: src/file.c:1139
 msgid "#  Dependencies recipe running (THIS IS A BUG)."
 msgstr "#  Las instrucciones de las dependencias continúan en ejecución (ESTO ES UN BUG)."
 
-#: src/file.c:1073
+#: src/file.c:1148
 msgid "#  Successfully updated."
 msgstr "#  Actualizado con éxito."
 
-#: src/file.c:1077
+#: src/file.c:1152
 msgid "#  Needs to be updated (-q is set)."
 msgstr "#  Necesita ser actualizado (la opción -q está activa)."
 
-#: src/file.c:1080
+#: src/file.c:1155
 msgid "#  Failed to be updated."
 msgstr "#  Fallo al ser actualizado."
 
-#: src/file.c:1085
+#: src/file.c:1160
 msgid "#  Invalid value in 'command_state' member!"
 msgstr "#  ¡Valor inválido en el miembro 'command_state'!"
 
-#: src/file.c:1104
+#: src/file.c:1179
 msgid ""
 "\n"
 "# Files"
@@ -446,7 +491,7 @@ msgstr ""
 "\n"
 "# Archivos"
 
-#: src/file.c:1108
+#: src/file.c:1183
 msgid ""
 "\n"
 "# files hash-table stats:\n"
@@ -456,59 +501,77 @@ msgstr ""
 "# estadísticas de la tabla «hash» de los archivos:\n"
 "# "
 
-#: src/file.c:1118
+#: src/file.c:1193
 #, c-format
 msgid "%s: Field '%s' not cached: %s"
 msgstr "%s: El campo '%s' no está en «cache»: %s"
 
-#: src/function.c:794
-msgid "non-numeric first argument to 'word' function"
-msgstr "el primer argumento de la función 'word' no es numérico"
+#: src/function.c:779 src/function.c:1284
+#, c-format
+msgid "%s: empty value"
+msgstr "%s: valor vacío"
 
-#: src/function.c:799
+#: src/function.c:784
+#, c-format
+msgid "%s: '%s' out of range"
+msgstr "%s: '%s' fuera de rango"
+
+#: src/function.c:800
+msgid "invalid first argument to 'word' function"
+msgstr "el primer argumento de la función 'word' no es válido"
+
+#: src/function.c:803
 #, c-format
 msgid "first argument to 'word' function must be greater than 0"
 msgstr "el primer argumento de la función 'word' debe ser mayor que 0"
 
-#: src/function.c:819
-msgid "non-numeric first argument to 'wordlist' function"
-msgstr "el primer argumento de la función 'wordlist' no es numérico"
-
 #: src/function.c:821
-msgid "non-numeric second argument to 'wordlist' function"
-msgstr "el segundo argumento de la función 'wordlist' no es numérico"
+msgid "invalid first argument to 'wordlist' function"
+msgstr "el primer argumento de la función 'wordlist' no es válido"
 
-#: src/function.c:1533
+#: src/function.c:822
+msgid "invalid second argument to 'wordlist' function"
+msgstr "el segundo argumento de la función 'wordlist' no es válido"
+
+#: src/function.c:1328
+msgid "non-numeric first argument to 'intcmp' function"
+msgstr "el primer argumento de la función 'intcmp' no es numérico"
+
+#: src/function.c:1329
+msgid "non-numeric second argument to 'intcmp' function"
+msgstr "el segundo argumento de la función 'intcmp' no es numérico"
+
+#: src/function.c:1684
 #, c-format
-msgid "windows32_openpipe: DuplicateHandle(In) failed (e=%ld)\n"
-msgstr "windows32_openpipe: fallo en DuplicateHandle(In), (e=%ld)\n"
+msgid "windows32_openpipe: DuplicateHandle(In) failed (e=%lu)\n"
+msgstr "windows32_openpipe: fallo en DuplicateHandle(In), (e=%lu)\n"
 
-#: src/function.c:1557
+#: src/function.c:1708
 #, c-format
-msgid "windows32_openpipe: DuplicateHandle(Err) failed (e=%ld)\n"
-msgstr "windows32_openpipe: fallo en DuplicateHandle(Err), (e=%ld)\n"
+msgid "windows32_openpipe: DuplicateHandle(Err) failed (e=%lu)\n"
+msgstr "windows32_openpipe: fallo en DuplicateHandle(Err), (e=%lu)\n"
 
-#: src/function.c:1564
+#: src/function.c:1715
 #, c-format
-msgid "CreatePipe() failed (e=%ld)\n"
-msgstr "Fallo en CreatePipe(), (e=%ld)\n"
+msgid "CreatePipe() failed (e=%lu)\n"
+msgstr "Fallo en CreatePipe(), (e=%lu)\n"
 
-#: src/function.c:1572
+#: src/function.c:1723
 #, c-format
 msgid "windows32_openpipe(): process_init_fd() failed\n"
 msgstr "windows32_openpipe(): fallo en process_init_fd()\n"
 
-#: src/function.c:1857
+#: src/function.c:1983
 #, c-format
 msgid "Cleaning up temporary batch file %s\n"
 msgstr "Limpiando el archivo temporal %s\n"
 
-#: src/function.c:2230 src/function.c:2255
+#: src/function.c:2348 src/function.c:2388
 #, c-format
 msgid "file: missing filename"
 msgstr "archivo: falta el nombre del archivo"
 
-#: src/function.c:2234 src/function.c:2265
+#: src/function.c:2358 src/function.c:2408
 #, c-format
 msgid "open: %s: %s"
 msgstr "abrir: %s: %s"
@@ -522,20 +585,25 @@ msgstr "abrir: %s: %s"
 #  else
 #    printf ("%s[%u]: %s ", program, makelevel, message);
 # Como notarás lo del directorio va en otro lado.
-#: src/function.c:2242
+#: src/function.c:2371
 #, c-format
 msgid "write: %s: %s"
 msgstr "escribir: %s: %s"
 
-#: src/function.c:2245 src/function.c:2282
+#: src/function.c:2374 src/function.c:2427
 #, c-format
 msgid "close: %s: %s"
 msgstr "cerrar: %s: %s"
 
-#: src/function.c:2258
+#: src/function.c:2391
 #, c-format
 msgid "file: too many arguments"
 msgstr "archivo: demasiados argumentos"
+
+#: src/function.c:2404
+#, c-format
+msgid "file: Failed to open '%s': %s\n"
+msgstr "archivo: Fallo al abrir '%s': %s\n"
 
 # Probablemente sea aquí donde haya que ponerle el "el" para que "Entering"
 # concuerde bien con esta frase y con la anterior simultáneamente. sv
@@ -546,113 +614,113 @@ msgstr "archivo: demasiados argumentos"
 #  else
 #    printf ("%s[%u]: %s ", program, makelevel, message);
 # Como notarás lo del directorio va en otro lado.
-#: src/function.c:2277
+#: src/function.c:2422
 #, c-format
 msgid "read: %s: %s"
 msgstr "leer: %s: %s"
 
-#: src/function.c:2290
+#: src/function.c:2434
 #, c-format
 msgid "file: invalid file operation: %s"
 msgstr "archivo: operación de archivo no válida: %s"
 
-#: src/function.c:2405
+#: src/function.c:2552
 #, c-format
-msgid "insufficient number of arguments (%d) to function '%s'"
-msgstr "Número de argumentos (%d) insuficientes para la función '%s'"
+msgid "insufficient number of arguments (%u) to function '%s'"
+msgstr "Número de argumentos (%u) insuficientes para la función '%s'"
 
-#: src/function.c:2417
+#: src/function.c:2564
 #, c-format
 msgid "unimplemented on this platform: function '%s'"
 msgstr "No implementado en esta plataforma: función '%s'"
 
-#: src/function.c:2483
+#: src/function.c:2633
 #, c-format
 msgid "unterminated call to function '%s': missing '%c'"
 msgstr "la llamada a la función '%s' no concluyó: falta '%c'"
 
-#: src/function.c:2667
+#: src/function.c:2816
 #, c-format
 msgid "Empty function name"
 msgstr "Nombre de función vacío"
 
-#: src/function.c:2669
+#: src/function.c:2818
 #, c-format
 msgid "Invalid function name: %s"
 msgstr "Nombre de función no válido: %s"
 
-#: src/function.c:2671
+#: src/function.c:2820
 #, c-format
 msgid "Function name too long: %s"
 msgstr "Nombre de función demasiado largo: %s"
 
-#: src/function.c:2674
+#: src/function.c:2823
 #, c-format
 msgid "Invalid minimum argument count (%u) for function %s"
 msgstr "Número insuficiente de argumentos (%u) para la función %s"
 
-#: src/function.c:2677
+#: src/function.c:2826
 #, c-format
 msgid "Invalid maximum argument count (%u) for function %s"
 msgstr "El número máximo de argumentos (%u) no es válido para la función %s"
 
-#: src/getopt.c:659
+#: src/getopt.c:663
 #, c-format
 msgid "%s: option '%s' is ambiguous\n"
 msgstr "%s: la opción '%s' es ambigua\n"
 
 # No admite ningún argumento. sv
 # Ok. Y vuelve la burra al trigo. mm
-#: src/getopt.c:683
+#: src/getopt.c:688
 #, c-format
 msgid "%s: option '--%s' doesn't allow an argument\n"
 msgstr "%s: la opción '--%s' no admite ningún argumento\n"
 
 # Lo mismo. sv
 # Ok. mm
-#: src/getopt.c:688
+#: src/getopt.c:693
 #, c-format
 msgid "%s: option '%c%s' doesn't allow an argument\n"
 msgstr "%s: la opción '%c%s' no admite ningún argumento\n"
 
-#: src/getopt.c:705 src/getopt.c:878
+#: src/getopt.c:710 src/getopt.c:883
 #, c-format
 msgid "%s: option '%s' requires an argument\n"
 msgstr "%s: la opción '%s' requiere un argumento\n"
 
-#: src/getopt.c:734
+#: src/getopt.c:739
 #, c-format
 msgid "%s: unrecognized option '--%s'\n"
 msgstr "%s: opción no reconocida '--%s'\n"
 
-#: src/getopt.c:738
+#: src/getopt.c:743
 #, c-format
 msgid "%s: unrecognized option '%c%s'\n"
 msgstr "%s: opción no reconocida '%c%s'\n"
 
-#: src/getopt.c:764
+#: src/getopt.c:769
 #, c-format
 msgid "%s: illegal option -- %c\n"
 msgstr "%s: opción inválida -- %c\n"
 
-#: src/getopt.c:767
+#: src/getopt.c:772
 #, c-format
 msgid "%s: invalid option -- %c\n"
 msgstr "%s: opción inválida -- %c\n"
 
-#: src/getopt.c:797 src/getopt.c:927
+#: src/getopt.c:802 src/getopt.c:932
 #, c-format
 msgid "%s: option requires an argument -- %c\n"
 msgstr "%s: la opción requiere un argumento -- %c\n"
 
-#: src/getopt.c:844
+#: src/getopt.c:849
 #, c-format
 msgid "%s: option '-W %s' is ambiguous\n"
 msgstr "%s: la opción '-W %s' es ambigua\n"
 
 # No admite ningún argumento. sv
 # Ok. Y vuelve la burra al trigo. mm
-#: src/getopt.c:862
+#: src/getopt.c:867
 #, c-format
 msgid "%s: option '-W %s' doesn't allow an argument\n"
 msgstr "%s: la opción '-W %s' no admite ningún argumento\n"
@@ -691,7 +759,7 @@ msgstr "Colisiones=%lu/%lu=%.0f%%"
 # Ten en cuenta que este mensaje no parece un mensaje de error, sino más
 # de "debug" o de "verbose". sv
 # Cierto. mm
-#: src/implicit.c:38
+#: src/implicit.c:41
 #, c-format
 msgid "Looking for an implicit rule for '%s'.\n"
 msgstr "Buscando una regla implícita para '%s'.\n"
@@ -699,10 +767,18 @@ msgstr "Buscando una regla implícita para '%s'.\n"
 # Lo mismo.
 # Buscando una regla implítita para el miembro del archivo  `%s' em+
 # Se me resbaló. mm
-#: src/implicit.c:54
+#: src/implicit.c:57
 #, c-format
 msgid "Looking for archive-member implicit rule for '%s'.\n"
 msgstr "Buscando una regla implícita para el miembro del archivo '%s'.\n"
+
+# Lo mismo.
+# Buscando una regla implítita para el miembro del archivo  `%s' em+
+# Se me resbaló. mm
+#: src/implicit.c:61
+#, c-format
+msgid "No archive-member implicit rule found for '%s'.\n"
+msgstr "No se ha encontrado ninguna regla implícita para el miembro del archivo '%s'.\n"
 
 # Pues si ilegal le suena a cárcel a Enrique, "evade" me suena a mí a
 # escaparse de la cárcel... (fuga de alcatraz :-)
@@ -711,28 +787,45 @@ msgstr "Buscando una regla implícita para el miembro del archivo '%s'.\n"
 # Me gusta evade, pero evita es correcto. Acepto tu sugerencia. mm
 # No me gusta se evita, pondría evitando em+
 # Ok. Pero a mi paranoia de evitar gerundios dónde la dejas? mm
-#: src/implicit.c:311
+#: src/implicit.c:326
 #, c-format
-msgid "Avoiding implicit rule recursion.\n"
-msgstr "Evitando la recursión en la regla implícita.\n"
+msgid "Avoiding implicit rule recursion for rule '%s'.\n"
+msgstr "Evitando la recursión en regla implícita para la regla '%s'.\n"
 
-#: src/implicit.c:484
+#: src/implicit.c:451
+#, c-format
+msgid "Trying harder.\n"
+msgstr "Intentando más esforzadamente.\n"
+
+# FUZZY
+# Esto me suena fatal. Se a que se refiere, porque lo
+# he visto, pero en cristiano no se si podría entenderlo.
+# se refiere a las reglas del tipo % , lo pongo FUZZY , tendré
+# que pensar un poco en ello em+
+# De momento cambio la regla patron por una regla de patron , y
+# pondría a toda costa gerundio ( intentando ) em+
+# Ok con el gerundio. Pero también tengo que meditarlo. mm
+#: src/implicit.c:501
+#, c-format
+msgid "Trying pattern rule '%s' with stem '%.*s'.\n"
+msgstr "Intentando la regla de patrón '%s' con el tema '%.*s'.\n"
+
+#: src/implicit.c:506
 #, c-format
 msgid "Stem too long: '%s%.*s'.\n"
 msgstr "Tema demasiado largo: '%s%.*s'.\n"
 
-# FUZZY
-# Esto me suena fatal. Se a que se refiere, porque lo
-# he visto, pero en cristiano no se si podría entenderlo.
-# se refiere a las reglas del tipo % , lo pongo FUZZY , tendré
-# que pensar un poco en ello em+
-# De momento cambio la regla patron por una regla de patron , y
-# pondría a toda costa gerundio ( intentando ) em+
-# Ok con el gerundio. Pero también tengo que meditarlo. mm
-#: src/implicit.c:490
+# ## Corrijo la palabra "dependencia". sv
+# Cuando aparezca este mensaje tendrá poco menos que sentido
+# testimonial. Date cuenta que los argumentos estan cambiados.
+# Pon el orden correcto, siempre será más lógico que lo que vaya a
+# aparecer tal y como está ahora (Se rechaza la dependencia imposible
+#  `%s' `%s )'em+
+# Ok. mm
+#: src/implicit.c:768
 #, c-format
-msgid "Trying pattern rule with stem '%.*s'.\n"
-msgstr "Intentando una regla de patrón con el tema '%.*s'.\n"
+msgid "Rejecting rule '%s' due to impossible rule prerequisite '%s'.\n"
+msgstr "Se rechaza la regla '%s' a causa de la dependencia imposible '%s'.\n"
 
 # ## Corrijo la palabra "dependencia". sv
 # Cuando aparezca este mensaje tendrá poco menos que sentido
@@ -741,22 +834,10 @@ msgstr "Intentando una regla de patrón con el tema '%.*s'.\n"
 # aparecer tal y como está ahora (Se rechaza la dependencia imposible
 #  `%s' `%s )'em+
 # Ok. mm
-#: src/implicit.c:717
+#: src/implicit.c:770
 #, c-format
-msgid "Rejecting impossible rule prerequisite '%s'.\n"
-msgstr "Se rechaza la regla de dependencia imposible '%s'.\n"
-
-# ## Corrijo la palabra "dependencia". sv
-# Cuando aparezca este mensaje tendrá poco menos que sentido
-# testimonial. Date cuenta que los argumentos estan cambiados.
-# Pon el orden correcto, siempre será más lógico que lo que vaya a
-# aparecer tal y como está ahora (Se rechaza la dependencia imposible
-#  `%s' `%s )'em+
-# Ok. mm
-#: src/implicit.c:718
-#, c-format
-msgid "Rejecting impossible implicit prerequisite '%s'.\n"
-msgstr "Se rechaza la dependencia implícita imposible '%s'.\n"
+msgid "Rejecting rule '%s' due to impossible implicit prerequisite '%s'.\n"
+msgstr "Se rechaza la regla '%s' a causa de la dependencia implícita imposible '%s'.\n"
 
 # FUZZY
 # Esto me suena fatal. Se a que se refiere, porque lo
@@ -766,7 +847,7 @@ msgstr "Se rechaza la dependencia implícita imposible '%s'.\n"
 # De momento cambio la regla patron por una regla de patron , y
 # pondría a toda costa gerundio ( intentando ) em+
 # Ok con el gerundio. Pero también tengo que meditarlo. mm
-#: src/implicit.c:732
+#: src/implicit.c:787
 #, c-format
 msgid "Trying rule prerequisite '%s'.\n"
 msgstr "Intentando la regla de dependencia '%s'.\n"
@@ -778,116 +859,181 @@ msgstr "Intentando la regla de dependencia '%s'.\n"
 # Me gusta evade, pero evita es correcto. Acepto tu sugerencia. mm
 # No me gusta se evita, pondría evitando em+
 # Ok. Pero a mi paranoia de evitar gerundios dónde la dejas? mm
-#: src/implicit.c:733
+#: src/implicit.c:788
 #, c-format
 msgid "Trying implicit prerequisite '%s'.\n"
 msgstr "Probando la dependencia implícita '%s'.\n"
 
-#: src/implicit.c:772
+#: src/implicit.c:827
 #, c-format
-msgid "Found prerequisite '%s' as VPATH '%s'\n"
+msgid "'%s' ought to exist.\n"
+msgstr "'%s' debe existir.\n"
+
+#: src/implicit.c:834
+#, c-format
+msgid "Found '%s'.\n"
+msgstr "Se ha encontrado '%s'.\n"
+
+#: src/implicit.c:842
+#, c-format
+msgid "Using compatibility rule '%s' due to '%s'.\n"
+msgstr "Se utiliza la regla de compatibilidad '%s' a causa de '%s'.\n"
+
+#: src/implicit.c:856
+#, c-format
+msgid "Prerequisite '%s' of rule '%s' does not qualify as ought to exist.\n"
+msgstr "La dependencia '%s' de la regla '%s' no tiene la categoría «debe existir».\n"
+
+#: src/implicit.c:870
+#, c-format
+msgid "Found prerequisite '%s' as VPATH '%s'.\n"
 msgstr "Se encontró la dependencia '%s' como la VPATH '%s'.\n"
 
-#: src/implicit.c:786
+#: src/implicit.c:885
+#, c-format
+msgid "Looking for a rule with explicit file '%s'.\n"
+msgstr "Se busca una regla con el archivo explícito '%s'.\n"
+
+#: src/implicit.c:886
 #, c-format
 msgid "Looking for a rule with intermediate file '%s'.\n"
 msgstr "Se busca una regla con el archivo intermedio '%s'.\n"
 
-#: src/job.c:370
-msgid "Cannot create a temporary file\n"
-msgstr "No se puede crear un archivo temporal\n"
+# ## Corrijo la palabra "dependencia". sv
+# Cuando aparezca este mensaje tendrá poco menos que sentido
+# testimonial. Date cuenta que los argumentos estan cambiados.
+# Pon el orden correcto, siempre será más lógico que lo que vaya a
+# aparecer tal y como está ahora (Se rechaza la dependencia imposible
+#  `%s' `%s )'em+
+# Ok. mm
+#: src/implicit.c:927
+#, c-format
+msgid "Rejecting rule '%s' due to impossible prerequisite '%s'.\n"
+msgstr "Se rechaza la '%s' a causa de la dependencia imposible '%s'.\n"
+
+# Se ha encontrado em+
+# Ok, pero procuro evitar como a la muerte los gerundios. mm
+#: src/implicit.c:931
+#, c-format
+msgid "Not found '%s'.\n"
+msgstr "No se ha encontrado '%s'.\n"
+
+#: src/implicit.c:1144
+#, c-format
+msgid "Found implicit rule '%s' for '%s'.\n"
+msgstr "Se encontró la regla implícita '%s' para '%s'.\n"
+
+# Y no sería mejor "Buscando una regla implícita ..."
+# Ten en cuenta que este mensaje no parece un mensaje de error, sino más
+# de "debug" o de "verbose". sv
+# Cierto. mm
+#: src/implicit.c:1151
+#, c-format
+msgid "Searching for a compatibility rule for '%s'.\n"
+msgstr "Buscando una regla de compatibilidad para '%s'.\n"
+
+# Se ha encontrado em+
+# Ok, pero procuro evitar como a la muerte los gerundios. mm
+#: src/implicit.c:1157
+#, c-format
+msgid "No implicit rule found for '%s'.\n"
+msgstr "No se ha encontrado ninguna regla implícita para '%s'.\n"
+
+#: src/job.c:377
+msgid "Cannot create a temporary file"
+msgstr "No se puede crear un archivo temporal"
 
 # Sugerencia: " (volcado de `core')". sv
 # volcado de `core' no significa nada, que te parece si mejor dejamos
 # el core dumped, o bien volcado del núcleo o algo así. Por el momento
 # no cambio nada. mm
-#: src/job.c:548
+#: src/job.c:549
 msgid " (core dumped)"
 msgstr " (core dumped) [Núcleo vaciado a un archivo]"
 
 # Preferiría mil veces "sin efecto" o algo parecido. sv
 # Ok. Habíamos quedado en `no tiene efecto'. mm
-#: src/job.c:553
+#: src/job.c:554
 msgid " (ignored)"
 msgstr " (no tiene efecto)"
 
-#: src/job.c:557 src/job.c:1892
+#: src/job.c:558 src/job.c:1896
 msgid "<builtin>"
 msgstr "<integrado>"
 
-#: src/job.c:573
+#: src/job.c:584
 #, c-format
-msgid "%s[%s: %s] Error %d%s"
-msgstr "%s[%s: %s] Error %d%s"
+msgid "%s[%s: %s] Error %d%s%s"
+msgstr "%s[%s: %s] Error %d%s%s"
 
 # ¿Y job -> trabajos? sv
 # Si, pero no hablas de una computadora multi-trabajos sino multi-tareas.
 # Por eso elegí tareas. Lo platicamos con más calma? mm
-#: src/job.c:662
+#: src/job.c:674
 #, c-format
 msgid "*** Waiting for unfinished jobs...."
 msgstr "*** Se espera a que terminen otras tareas...."
 
 # ¿De verdad se dice "vivo"? Si es un proceso, se me ocurre "activo". sv
 # Me gusta lo de activo. mm
-#: src/job.c:704
+#: src/job.c:716
 #, c-format
 msgid "Live child %p (%s) PID %s %s\n"
 msgstr "Hijo activo %p (%s) PID %s %s\n"
 
-#: src/job.c:706 src/job.c:900 src/job.c:1072 src/job.c:1644
+#: src/job.c:718 src/job.c:913 src/job.c:1081 src/job.c:1649
 #, c-format
 msgid " (remote)"
 msgstr " (remoto)"
 
 # Lo mismo, pon Proceso hijo, y quita lo que hay
 # entre paréntesis em+
-#: src/job.c:898
+#: src/job.c:911
 #, c-format
 msgid "Reaping winning child %p PID %s %s\n"
 msgstr "Se recupera al proceso hijo ganador %p PID %s %s\n"
 
 # Lo mismo, pon Proceso hijo, y quita lo que hay
 # entre paréntesis em+
-#: src/job.c:899
+#: src/job.c:912
 #, c-format
 msgid "Reaping losing child %p PID %s %s\n"
 msgstr "Se recupera al proceso hijo perdido %p PID %s %s\n"
 
 # Give up no es enfocar, es abandonar, o desistir em+
 # Si, metí la pata. mm
-#: src/job.c:950
+#: src/job.c:963
 #, c-format
 msgid "Cleaning up temp batch file %s\n"
 msgstr "Se limpia el archivo temporal %s\n"
 
 # Give up no es enfocar, es abandonar, o desistir em+
 # Si, metí la pata. mm
-#: src/job.c:956
+#: src/job.c:969
 #, c-format
 msgid "Cleaning up temp batch file %s failed (%d)\n"
 msgstr "Fallo al limpiar el archivo temporal por lotes %s (%d)\n"
 
 # Proceso hijo em+
 # Ok.
-#: src/job.c:1071
+#: src/job.c:1080
 #, c-format
 msgid "Removing child %p PID %s%s from chain.\n"
 msgstr "Se elimina al proceso hijo %p PID %s%s de la cadena.\n"
 
 # Lo mismo, pon Proceso hijo, y quita lo que hay
 # entre paréntesis em+
-#: src/job.c:1120
+#: src/job.c:1143
 #, c-format
 msgid "Released token for child %p (%s).\n"
 msgstr "Se libera el token para el proceso hijo %p (%s).\n"
 
-#: src/job.c:1575 src/job.c:2487
+#: src/job.c:1580 src/job.c:2533
 #, c-format
 msgid "process_easy() failed to launch process (e=%ld)\n"
 msgstr "fallo en process_easy() para lanzar al proceso (e=%ld)\n"
 
-#: src/job.c:1579 src/job.c:2491
+#: src/job.c:1584 src/job.c:2537
 #, c-format
 msgid ""
 "\n"
@@ -898,88 +1044,98 @@ msgstr ""
 
 # Proceso hijo em+
 # Ok.
-#: src/job.c:1642
+#: src/job.c:1647
 #, c-format
 msgid "Putting child %p (%s) PID %s%s on the chain.\n"
 msgstr "Se pone al proceso hijo %p (%s) PID %s%s en la cadena.\n"
 
 # Lo mismo, pon Proceso hijo, y quita lo que hay
 # entre paréntesis em+
-#: src/job.c:1875
+#: src/job.c:1880
 #, c-format
 msgid "Obtained token for child %p (%s).\n"
 msgstr "Se obtiene el token para el proceso hijo %p (%s).\n"
 
-#: src/job.c:1902
-#, c-format
-msgid "%s: target '%s' does not exist"
-msgstr "%s: el objetivo '%s' no existe"
-
 #: src/job.c:1905
+#, c-format
+msgid "%s: update target '%s' due to: target is .PHONY"
+msgstr "%s: actualizar el objetivo '%s' a causa de: el objetivo es .PHONY"
+
+#: src/job.c:1909
+#, c-format
+msgid "%s: update target '%s' due to: target does not exist"
+msgstr "%s: actualizar el objetivo '%s' a causa de: el objetivo no existe"
+
+#: src/job.c:1916 src/job.c:1944
 #, c-format
 msgid "%s: update target '%s' due to: %s"
 msgstr "%s: actualizar el objetivo '%s' a causa de: %s"
 
-#: src/job.c:2108
+#: src/job.c:1932
+#, c-format
+msgid "%s: update target '%s' due to: unknown reasons"
+msgstr "%s: actualizar el objetivo '%s' a causa de: motivos desconocidos"
+
+#: src/job.c:2140
 #, c-format
 msgid "cannot enforce load limits on this operating system"
 msgstr "no se pueden forzar los límites de carga en este sistema operativo"
 
-#: src/job.c:2110
+#: src/job.c:2142
 msgid "cannot enforce load limit: "
 msgstr "no se puede forzar la carga límite: "
 
-#: src/job.c:2200
+#: src/job.c:2231
 #, c-format
-msgid "no more file handles: could not duplicate stdin\n"
-msgstr "no hay más manejadores de archivos: no se puede duplicar stdin\n"
+msgid "no more file handles: could not duplicate stdin"
+msgstr "no hay más manejadores de archivos: no se puede duplicar stdin"
 
-#: src/job.c:2212
+#: src/job.c:2243
 #, c-format
-msgid "no more file handles: could not duplicate stdout\n"
-msgstr "no hay más manejadores de archivos: no se puede duplicar stdout\n"
-
-#: src/job.c:2226
-#, c-format
-msgid "no more file handles: could not duplicate stderr\n"
-msgstr "no hay más manejadores de archivos: no se puede duplicar stderr\n"
-
-#: src/job.c:2241
-#, c-format
-msgid "Could not restore stdin\n"
-msgstr "No se puede restaurar stdin\n"
-
-#: src/job.c:2249
-#, c-format
-msgid "Could not restore stdout\n"
-msgstr "No se puede restaurar stdout\n"
+msgid "no more file handles: could not duplicate stdout"
+msgstr "no hay más manejadores de archivos: no se puede duplicar stdout"
 
 #: src/job.c:2257
 #, c-format
-msgid "Could not restore stderr\n"
-msgstr "No se puede restaurar stderr\n"
+msgid "no more file handles: could not duplicate stderr"
+msgstr "no hay más manejadores de archivos: no se puede duplicar stderr"
 
-#: src/job.c:2520
+#: src/job.c:2272
+#, c-format
+msgid "Could not restore stdin"
+msgstr "No se puede restaurar stdin"
+
+#: src/job.c:2280
+#, c-format
+msgid "Could not restore stdout"
+msgstr "No se puede restaurar stdout"
+
+#: src/job.c:2288
+#, c-format
+msgid "Could not restore stderr"
+msgstr "No se puede restaurar stderr"
+
+#: src/job.c:2566
 #, c-format
 msgid "make reaped child pid %s, still waiting for pid %s\n"
 msgstr "hacer un hijo descarriado %s, aún se espera por el pid %s\n"
 
-#: src/job.c:2623
+#: src/job.c:2674
 #, c-format
 msgid "spawnvpe: environment space might be exhausted"
 msgstr "spawnvpe: el espacio ambiental podría estar agotado"
 
-#: src/job.c:2861
+#: src/job.c:2913
 #, c-format
 msgid "$SHELL changed (was '%s', now '%s')\n"
 msgstr "$SHELL ha cambiado (era '%s' y ahora es '%s')\n"
 
-#: src/job.c:3299 src/job.c:3484
+#: src/job.c:3356 src/job.c:3560
 #, c-format
 msgid "Creating temporary batch file %s\n"
 msgstr "Se crea el archivo temporal %s\n"
 
-#: src/job.c:3307
+#: src/job.c:3364
 #, c-format
 msgid ""
 "Batch file contents:\n"
@@ -988,7 +1144,7 @@ msgstr ""
 "Contenido del archivo de lotes:\n"
 "\t@echo off\n"
 
-#: src/job.c:3496
+#: src/job.c:3572
 #, c-format
 msgid ""
 "Batch file contents:%s\n"
@@ -997,7 +1153,7 @@ msgstr ""
 "Contenido del archivo de lotes:%s\n"
 "\t%s\n"
 
-#: src/job.c:3604
+#: src/job.c:3680
 #, c-format
 msgid "%s (line %d) Bad shell context (!unixy && !batch_mode_shell)\n"
 msgstr "%s (linea %d) Contexto de shell erróneo (!unixy && !batch_mode_shell)\n"
@@ -1007,46 +1163,56 @@ msgstr "%s (linea %d) Contexto de shell erróneo (!unixy && !batch_mode_shell)\n
 msgid "Failed to open global symbol table: %s"
 msgstr "Fallo al abrir tabla global de símbolos: %s"
 
-#: src/load.c:97
+#: src/load.c:93
+#, c-format
+msgid "Loaded shared object %s\n"
+msgstr "Cargado objeto compartido %s\n"
+
+#: src/load.c:99
 #, c-format
 msgid "Loaded object %s is not declared to be GPL compatible"
 msgstr "El objeto %s que se ha cargado no está declarado como compatible con GPL"
 
-#: src/load.c:104
+#: src/load.c:106
 #, c-format
 msgid "Failed to load symbol %s from %s: %s"
 msgstr "Fallo al cargar símbolo %s desde %s: %s"
 
-#: src/load.c:149
+#: src/load.c:151
 #, c-format
 msgid "Empty symbol name for load: %s"
 msgstr "Nombre de símbolo vacío en la carga: %s"
 
-#: src/load.c:204
+#: src/load.c:206
 #, c-format
 msgid "Loading symbol %s from %s\n"
 msgstr "Cargando símbolo %s desde %s\n"
 
-#: src/load.c:256
+#: src/load.c:232
 #, c-format
-msgid "The 'load' operation is not supported on this platform."
-msgstr "La operación 'load' no está implementada en esta plataforma."
+msgid "Unloading shared object %s\n"
+msgstr "Descargando objeto compartido %s\n"
 
-#: src/main.c:335
+#: src/load.c:251
+#, c-format
+msgid "The 'load' operation is not supported on this platform"
+msgstr "La operación 'load' no está implementada en esta plataforma"
+
+#: src/main.c:319
 msgid "Options:\n"
 msgstr "Opciones:\n"
 
 # Lo mismo de arriba con "ignorar". sv
 # Ok. mm.
-#: src/main.c:336
+#: src/main.c:320
 msgid "  -b, -m                      Ignored for compatibility.\n"
 msgstr "  -b, -m                      No se tendrá en cuenta por compatibilidad.\n"
 
-#: src/main.c:338
+#: src/main.c:322
 msgid "  -B, --always-make           Unconditionally make all targets.\n"
 msgstr "  -B, --always-make           Hace incondicionalmente todos los objetivos.\n"
 
-#: src/main.c:340
+#: src/main.c:324
 msgid ""
 "  -C DIRECTORY, --directory=DIRECTORY\n"
 "                              Change to DIRECTORY before doing anything.\n"
@@ -1057,18 +1223,18 @@ msgstr ""
 # ¿"depurado" o "depuración"? sv
 # Puse de depurado para evitar la cacofonía información depuración.
 # Sugerencias bienvenidas. mm
-#: src/main.c:343
+#: src/main.c:327
 msgid "  -d                          Print lots of debugging information.\n"
 msgstr "  -d          Se imprimirán grandes cantidades de información de depurado.\n"
 
 # ¿"depurado" o "depuración"? sv
 # Puse de depurado para evitar la cacofonía información depuración.
 # Sugerencias bienvenidas. mm
-#: src/main.c:345
+#: src/main.c:329
 msgid "  --debug[=FLAGS]             Print various types of debugging information.\n"
 msgstr "  --debug[=BANDERAS]    Se imprimirán varios tipos de información de depurado.\n"
 
-#: src/main.c:347
+#: src/main.c:331
 msgid ""
 "  -e, --environment-overrides\n"
 "                              Environment variables override makefiles.\n"
@@ -1076,11 +1242,11 @@ msgstr ""
 "  -e, --environment-overrides\n"
 "                Las variables ambientales se imponen a las de los makefiles.\n"
 
-#: src/main.c:350
+#: src/main.c:334
 msgid "  -E STRING, --eval=STRING    Evaluate STRING as a makefile statement.\n"
 msgstr "   -E CADENA, --eval=CADENA   Evalúa la CADENA como una instrucción de un makefile.\n"
 
-#: src/main.c:352
+#: src/main.c:336
 msgid ""
 "  -f FILE, --file=FILE, --makefile=FILE\n"
 "                              Read FILE as a makefile.\n"
@@ -1088,7 +1254,7 @@ msgstr ""
 "  -f ARCHIVO, --file=ARCHIVO, --makefile=ARCHIVO\n"
 "                                   Lee al ARCHIVO como un makefile.\n"
 
-#: src/main.c:355
+#: src/main.c:339
 msgid "  -h, --help                  Print this message and exit.\n"
 msgstr "  -h, --help                  Muestra este mensaje y finaliza.\n"
 
@@ -1098,11 +1264,11 @@ msgstr "  -h, --help                  Muestra este mensaje y finaliza.\n"
 # tambien.
 # No me gusta este mensaje, preferiría: Se ignoran los errores obtenidos
 # en la ejecución de las instrucciones  em+
-#: src/main.c:357
+#: src/main.c:341
 msgid "  -i, --ignore-errors         Ignore errors from recipes.\n"
 msgstr "  -i, --ignore-errors         No se toman en cuenta los errores provenientes de las instrucciones.\n"
 
-#: src/main.c:359
+#: src/main.c:343
 msgid ""
 "  -I DIRECTORY, --include-dir=DIRECTORY\n"
 "                              Search DIRECTORY for included makefiles.\n"
@@ -1113,19 +1279,23 @@ msgstr ""
 # Yo traduciría "infinite" por "infinitos", no por "una infinidad", que
 # parece que son muchos menos... sv
 # Ok. mm
-#: src/main.c:362
+#: src/main.c:346
 msgid "  -j [N], --jobs[=N]          Allow N jobs at once; infinite jobs with no arg.\n"
 msgstr ""
 "  -j [N], --jobs[=N]      Se permiten N trabajos a la vez; si no se especifica un\n"
 "argumento son infinitos.\n"
 
+#: src/main.c:348
+msgid "  --jobserver-style=STYLE     Select the style of jobserver to use.\n"
+msgstr "  --jobserver-style=ESTILO    Selecciona el estilo de jobserver.\n"
+
 # No entiendo por qué aquí empleas subjuntivo: "pudieron". sv
 # Es incorrecto. Es una de las opciones `k' que dice... mm
-#: src/main.c:364
+#: src/main.c:350
 msgid "  -k, --keep-going            Keep going when some targets can't be made.\n"
 msgstr "  -k, --keep-going            Sigue avanzando aún cuando no se puedan crear algunos objetivos.\n"
 
-#: src/main.c:366
+#: src/main.c:352
 msgid ""
 "  -l [N], --load-average[=N], --max-load[=N]\n"
 "                              Don't start multiple jobs unless load is below N.\n"
@@ -1133,11 +1303,11 @@ msgstr ""
 "  -l [N], --load-average[=N], --max-load[=N]\n"
 "      No inicia con trabajos múltiples a menos que la carga esté por debajo de N.\n"
 
-#: src/main.c:369
+#: src/main.c:355
 msgid "  -L, --check-symlink-times   Use the latest mtime between symlinks and target.\n"
 msgstr "  -L, --check-symlink-times   Utiliza el último mtime entre los enlaces simbólicos y los objetivos.\n"
 
-#: src/main.c:371
+#: src/main.c:357
 msgid ""
 "  -n, --just-print, --dry-run, --recon\n"
 "                              Don't actually run any recipe; just print them.\n"
@@ -1145,7 +1315,7 @@ msgstr ""
 "  -n, --just-print, --dry-run, --recon\n"
 "                              No ejecuta ninguna instrucción; sólo las muestra.\n"
 
-#: src/main.c:374
+#: src/main.c:360
 msgid ""
 "  -o FILE, --old-file=FILE, --assume-old=FILE\n"
 "                              Consider FILE to be very old and don't remake it.\n"
@@ -1153,7 +1323,7 @@ msgstr ""
 "  -o ARCHIVO, --old-file=ARCHIVO, --assume-old=ARCHIVO\n"
 "                           Supone que ARCHIVO es muy viejo y no lo reconstruye.\n"
 
-#: src/main.c:377
+#: src/main.c:363
 msgid ""
 "  -O[TYPE], --output-sync[=TYPE]\n"
 "                              Synchronize output of parallel jobs by TYPE.\n"
@@ -1163,11 +1333,11 @@ msgstr ""
 
 # de 'make' em+
 # ok. mm
-#: src/main.c:380
+#: src/main.c:366
 msgid "  -p, --print-data-base       Print make's internal database.\n"
 msgstr "  -p, --print-data-base       Se imprime la base de datos interna de 'make'.\n"
 
-#: src/main.c:382
+#: src/main.c:368
 msgid "  -q, --question              Run no recipe; exit status says if up to date.\n"
 msgstr ""
 "  -q, --question             No se ejecutan las instrucciones; el estado de salida\n"
@@ -1178,7 +1348,7 @@ msgstr ""
 # ¡ Por favor ! , ¿ pero qué es eso de interconstruidas ?
 # Pon almacenadas internamente, que es exactamente lo que son :) em+
 # Bueno, bajo protesta. mm
-#: src/main.c:384
+#: src/main.c:370
 msgid "  -r, --no-builtin-rules      Disable the built-in implicit rules.\n"
 msgstr "  -r, --no-builtin-rules      Se deshabilitan las reglas implícitas almacenadas internamente.\n"
 
@@ -1187,19 +1357,27 @@ msgstr "  -r, --no-builtin-rules      Se deshabilitan las reglas implícitas alm
 # ¡ Por favor ! , ¿ pero qué es eso de interconstruidas ?
 # Pon almacenadas internamente, que es exactamente lo que son :) em+
 # Bueno, bajo protesta. mm
-#: src/main.c:386
+#: src/main.c:372
 msgid "  -R, --no-builtin-variables  Disable the built-in variable settings.\n"
 msgstr "  -R, --no-builtin-variables  Se deshabilitan los ajustes a las variables almacenadas internamente.\n"
 
-#: src/main.c:388
+#: src/main.c:374
+msgid ""
+"  --shuffle[={SEED|random|reverse|none}]\n"
+"                              Perform shuffle of prerequisites and goals.\n"
+msgstr ""
+"  --shuffle[={SEED|random|reverse|none}]\n"
+"                              Mezcla dependencias y objetivos.\n"
+
+#: src/main.c:377
 msgid "  -s, --silent, --quiet       Don't echo recipes.\n"
 msgstr "  -s, --silent, --quiet       No muestra las instrucciones.\n"
 
-#: src/main.c:390
+#: src/main.c:379
 msgid "  --no-silent                 Echo recipes (disable --silent mode).\n"
 msgstr "  --no-silent                 Muestra las instrucciones (desactiva el modo --silent).\n"
 
-#: src/main.c:392
+#: src/main.c:381
 msgid ""
 "  -S, --no-keep-going, --stop\n"
 "                              Turns off -k.\n"
@@ -1212,25 +1390,25 @@ msgstr ""
 #
 # Pues entonces cámbialo arriba tambien em+
 # En donde? mm
-#: src/main.c:395
+#: src/main.c:384
 msgid "  -t, --touch                 Touch targets instead of remaking them.\n"
 msgstr "  -t, --touch                 Se tocan los objetivos en vez de reconstruirlos.\n"
 
 # ¿"depurado" o "depuración"? sv
 # Puse de depurado para evitar la cacofonía información depuración.
 # Sugerencias bienvenidas. mm
-#: src/main.c:397
+#: src/main.c:386
 msgid "  --trace                     Print tracing information.\n"
 msgstr "  --trace                     Muestra trazas.\n"
 
 # Me comería el "Se" inicial. "Muestra la versión..." sv
 # Ok. mm
-#: src/main.c:399
+#: src/main.c:388
 msgid "  -v, --version               Print the version number of make and exit.\n"
 msgstr "  -v, --version               Muestra la versión del make y finaliza.\n"
 
 # Lo mismo. sv
-#: src/main.c:401
+#: src/main.c:390
 msgid "  -w, --print-directory       Print the current directory.\n"
 msgstr "  -w, --print-directory       Muestra el directorio actual.\n"
 
@@ -1239,11 +1417,11 @@ msgstr "  -w, --print-directory       Muestra el directorio actual.\n"
 # apaga luz Mari Luz apaga luz ,que yo no puedo vivir con
 # tanta luz ... ( canción tradicional ) ( no lo pude evitar ) em+
 # Juar, Juar, Juar. Coincido, pero el sentido es el mismo. mm
-#: src/main.c:403
+#: src/main.c:392
 msgid "  --no-print-directory        Turn off -w, even if it was turned on implicitly.\n"
 msgstr "  --no-print-directory        Desactiva -w, aún cuando haya sido activado implícitamente.\n"
 
-#: src/main.c:405
+#: src/main.c:394
 msgid ""
 "  -W FILE, --what-if=FILE, --new-file=FILE, --assume-new=FILE\n"
 "                              Consider FILE to be infinitely new.\n"
@@ -1253,31 +1431,78 @@ msgstr ""
 
 # Lo mismo. sv
 # Todas estas parecen descripciones de opciones.
-#: src/main.c:408
+#: src/main.c:397
 msgid "  --warn-undefined-variables  Warn when an undefined variable is referenced.\n"
 msgstr "  --warn-undefined-variables  Advierte cuando se hace una referencia a una variable no definida.\n"
 
-#: src/main.c:671
+# Probablemente sea aquí donde haya que ponerle el "el" para que "Entering"
+# concuerde bien con esta frase y con la anterior simultáneamente. sv
+# No. Ya revisé el fuente y transcribo el trozo pertinente:
+#  char *message = entering ? "Entering" : "Leaving";
+#  if (makelevel == 0)
+#    printf ("%s: %s ", program, message);
+#  else
+#    printf ("%s[%u]: %s ", program, makelevel, message);
+# Como notarás lo del directorio va en otro lado.
+#: src/main.c:735 src/main.c:737
+#, c-format
+msgid "write error: stdout"
+msgstr "error al escribir: stdout"
+
+#: src/main.c:749
 #, c-format
 msgid "empty string invalid as file name"
 msgstr "no se permite que una cadena vacía sea el nombre de un archivo"
 
-#: src/main.c:754
+#: src/main.c:841
 #, c-format
 msgid "unknown debug level specification '%s'"
 msgstr "se especificó un nivel de depuración desconocido '%s'"
 
-#: src/main.c:794
+#: src/main.c:881
 #, c-format
 msgid "unknown output-sync type '%s'"
 msgstr "tipo de sincronización de salida desconocido '%s'"
 
-#: src/main.c:849
+# ¿Y Modo de empleo? sv
+# Soy medio bestia. Debería hacerlo automático. mm
+# "target" es "objetivo", no "objetivos". Fíjate que lleva puntos
+# suspensivos, permitiendo así varios objetivos. sv
+# Ok. mm
+#: src/main.c:905
+#, c-format
+msgid "Usage: %s [options] [target] ...\n"
+msgstr "Modo de empleo: %s [opciones] [objetivo] ...\n"
+
+#: src/main.c:911
+#, c-format
+msgid ""
+"\n"
+"This program built for %s\n"
+msgstr ""
+"\n"
+"Este programa fue construido para %s\n"
+
+#: src/main.c:913
+#, c-format
+msgid ""
+"\n"
+"This program built for %s (%s)\n"
+msgstr ""
+"\n"
+"Este programa construido para %s (%s)\n"
+
+#: src/main.c:916
+#, c-format
+msgid "Report bugs to <bug-make@gnu.org>\n"
+msgstr "Informe sobre los errores a <bug-make@gnu.org>\n"
+
+#: src/main.c:947
 #, c-format
 msgid "%s: Interrupt/Exception caught (code = 0x%lx, addr = 0x%p)\n"
 msgstr "%s: Se atrapó una interrupción/excepción (código = 0x%lx, dirección = 0x%p)\n"
 
-#: src/main.c:856
+#: src/main.c:954
 #, c-format
 msgid ""
 "\n"
@@ -1292,72 +1517,93 @@ msgstr ""
 "Banderas de la excepción = %lx\n"
 "Dirección de la excepción = 0x%p\n"
 
-#: src/main.c:864
+#: src/main.c:962
 #, c-format
 msgid "Access violation: write operation at address 0x%p\n"
 msgstr "Violación de acceso: operación de escritura en la dirección 0x%p\n"
 
-#: src/main.c:865
+#: src/main.c:963
 #, c-format
 msgid "Access violation: read operation at address 0x%p\n"
 msgstr "Violación de acceso: operación de lectura en la dirección 0x%p\n"
 
-#: src/main.c:941 src/main.c:956
+#: src/main.c:1035 src/main.c:1049
 #, c-format
 msgid "find_and_set_shell() setting default_shell = %s\n"
 msgstr "la función find_and_set_shell() pone el valor del default_shell = %s\n"
 
-#: src/main.c:1009
+#: src/main.c:1105
 #, c-format
 msgid "find_and_set_shell() path search set default_shell = %s\n"
 msgstr "la función find_and_set_shell() pone el valor de la ruta de búsceda default_shell = %s\n"
 
-#: src/main.c:1609
+#: src/main.c:1158
+msgid "unlink (temporary file): "
+msgstr "unlink (archivo temporal)"
+
+#: src/main.c:1848
 #, c-format
 msgid "warning: jobserver unavailable: using -j1.  Add '+' to parent make rule."
 msgstr "atención: el servidor de tareas no está disponible: se utilizará -j1. Añada '+' a la regla padre del make."
 
-#: src/main.c:1617
+#: src/main.c:1856
 #, c-format
 msgid "warning: -j%d forced in submake: resetting jobserver mode."
 msgstr "atención: se fuerza a -j%d en el submake: se restablece el modo de servidor de tareas."
 
-#: src/main.c:1781
+#: src/main.c:1945
 #, c-format
-msgid "Makefile from standard input specified twice."
-msgstr "El archivo Makefile ha sido especificado dos veces desde la entrada estándard"
+msgid "Makefile from standard input specified twice"
+msgstr "El archivo Makefile ha sido especificado dos veces desde la entrada estándar"
 
-#: src/main.c:1819 src/vmsjobs.c:1248
-msgid "fopen (temporary file)"
-msgstr "fopen (archivo temporal)"
+#: src/main.c:1950
+#, c-format
+msgid "cannot store makefile from stdin to a temporary file"
+msgstr "no se puede almacenar makefile de stdin en un archivo temporal"
 
-#: src/main.c:1825
-msgid "fwrite (temporary file)"
-msgstr "fwrite (archivo temporal)"
+#: src/main.c:1958
+#, c-format
+msgid "fwrite: temporary file %s: %s"
+msgstr "fwrite: archivo temporal %s: %s"
 
-#: src/main.c:2004
+#: src/main.c:2113
 #, c-format
 msgid "warning: -j%d forced in makefile: resetting jobserver mode."
 msgstr "atención: se fuerza a -j%d en el makefile: se restablece el modo de servidor de tareas."
 
-#: src/main.c:2068
+#: src/main.c:2209
 #, c-format
 msgid "Parallel jobs (-j) are not supported on this platform."
 msgstr "Los trabajos en paralelo (-j) no están implementados en esta plataforma."
 
-#: src/main.c:2069
+#: src/main.c:2210
 #, c-format
 msgid "Resetting to single job (-j1) mode."
 msgstr "Reajustando al modo monotarea (-j1)."
 
-#: src/main.c:2109
+#: src/main.c:2266
+#, c-format
+msgid "Using jobserver controller %s\n"
+msgstr "Utilizando el controlador de jobserver %s\n"
+
+#: src/main.c:2268
+#, c-format
+msgid "Using output-sync mutex %s\n"
+msgstr "Utilizando el mutex de sincronización de salida %s\n"
+
+#: src/main.c:2273
 #, c-format
 msgid "Symbolic links not supported: disabling -L."
 msgstr "Los enlaces simbólicos no están implementados: se deshabilitan con -L."
 
+#: src/main.c:2345
+#, c-format
+msgid "Enabled shuffle mode: %s\n"
+msgstr "Activado el modo mezcla: %s\n"
+
 # Antes pusiste "makefiles". Coherencia. sv
 # Cierto. mm
-#: src/main.c:2190
+#: src/main.c:2357
 #, c-format
 msgid "Updating makefiles....\n"
 msgstr "Actualizando archivos makefiles....\n"
@@ -1368,139 +1614,112 @@ msgstr "Actualizando archivos makefiles....\n"
 # Pondría ( como en un mensaje anterior ) se autoreferencia ... em+
 # He puesto makefile con minúsculas , par ser coherentes em+
 # Ok. Es más breve. mm.
-#: src/main.c:2226
+#: src/main.c:2415
 #, c-format
 msgid "Makefile '%s' might loop; not remaking it.\n"
 msgstr "El makefile '%s' podría entrar en bucle; por lo tanto, no se reconstruye.\n"
 
+#: src/main.c:2461 src/main.c:2517 src/output.c:523
+#, c-format
+msgid "%s: %s"
+msgstr "%s: %s"
+
+#: src/main.c:2494 src/read.c:964
+#, c-format
+msgid "%s: failed to load"
+msgstr "%s: fallo al cargar"
+
 # Lo mismo. sv
-#: src/main.c:2303
+#: src/main.c:2546
 #, c-format
 msgid "Failed to remake makefile '%s'."
 msgstr "Fallo al reconstruir el makefile '%s'."
 
 # Lo mismo. sv
-#: src/main.c:2323
+#: src/main.c:2566
 #, c-format
 msgid "Included makefile '%s' was not found."
 msgstr "No se encontró el makefile incluído '%s'."
 
 # Lo mismo. sv
-#: src/main.c:2328
+#: src/main.c:2570
 #, c-format
 msgid "Makefile '%s' was not found"
 msgstr "No se encontró el makefile '%s'"
 
-#: src/main.c:2394
+#: src/main.c:2718
 #, c-format
-msgid "Couldn't change back to original directory."
-msgstr "No se pudo regresar al directorio original."
+msgid "Couldn't change back to original directory"
+msgstr "No se pudo regresar al directorio original"
 
-#: src/main.c:2402
+#: src/main.c:2726
 #, c-format
 msgid "Re-executing[%u]:"
 msgstr "Re-ejecutando[%u]:"
 
-#: src/main.c:2522
-msgid "unlink (temporary file): "
-msgstr "unlink (archivo temporal)"
-
-#: src/main.c:2555
+#: src/main.c:2881
 #, c-format
 msgid ".DEFAULT_GOAL contains more than one target"
 msgstr ".DEFAULT_GOAL contien más de un objetivo"
 
-#: src/main.c:2579
+#: src/main.c:2905
 #, c-format
 msgid "No targets"
 msgstr "No hay objetivos"
 
 # Sugerencia: "No se especificó ningún objetivo ... " sv
 # Ok. Me gusta. mm
-#: src/main.c:2581
+#: src/main.c:2907
 #, c-format
 msgid "No targets specified and no makefile found"
 msgstr "No se especificó ningún objetivo y no se encontró ningún makefile"
 
-#: src/main.c:2586
+#: src/main.c:2916
 #, c-format
 msgid "Updating goal targets....\n"
 msgstr "Actualizando los objetivos finales....\n"
 
-#: src/main.c:2610
+#: src/main.c:2940
 #, c-format
 msgid "warning:  Clock skew detected.  Your build may be incomplete."
 msgstr "atención: Se ha detectado una desviación en el reloj. La construcción podría estar incompleta."
 
-# ¿Y Modo de empleo? sv
-# Soy medio bestia. Debería hacerlo automático. mm
-# "target" es "objetivo", no "objetivos". Fíjate que lleva puntos
-# suspensivos, permitiendo así varios objetivos. sv
-# Ok. mm
-#: src/main.c:2804
-#, c-format
-msgid "Usage: %s [options] [target] ...\n"
-msgstr "Modo de empleo: %s [opciones] [objetivo] ...\n"
-
-#: src/main.c:2810
-#, c-format
-msgid ""
-"\n"
-"This program built for %s\n"
-msgstr ""
-"\n"
-"Este programa fue construido para %s\n"
-
-#: src/main.c:2812
-#, c-format
-msgid ""
-"\n"
-"This program built for %s (%s)\n"
-msgstr ""
-"\n"
-"Este programa construido para %s (%s)\n"
-
-#: src/main.c:2815
-#, c-format
-msgid "Report bugs to <bug-make@gnu.org>\n"
-msgstr "Informe sobre los errores a <bug-make@gnu.org>\n"
-
 # Me comería el "de" de "requiere de" sv
 # Ok. mm
-#: src/main.c:2901
+#: src/main.c:3223
 #, c-format
 msgid "the '%s%s' option requires a non-empty string argument"
 msgstr "la opción '%s%s' requiere un argumento no-vacío de tipo cadena"
 
 # Me comería el "de" de "requiere de" sv
 # Ok. mm
-#: src/main.c:2965
+#: src/main.c:3316
 #, c-format
 msgid "the '-%c' option requires a positive integer argument"
 msgstr "la opción '-%c' requiere un argumento positivo y entero"
 
-#: src/main.c:3363
+#: src/main.c:3722
 #, c-format
 msgid "%sBuilt for %s\n"
 msgstr "%sEste programa fue construido para %s\n"
 
-#: src/main.c:3365
+#: src/main.c:3724
 #, c-format
 msgid "%sBuilt for %s (%s)\n"
 msgstr "%sEste programa fue construido para %s (%s)\n"
 
-#: src/main.c:3376
+#: src/main.c:3735
 #, c-format
 msgid ""
-"%sLicense GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\n"
+"%sLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\n"
 "%sThis is free software: you are free to change and redistribute it.\n"
 "%sThere is NO WARRANTY, to the extent permitted by law.\n"
 msgstr ""
-"%sLicencia GPLv3+: GNU GPL versión 3 o posterior <http://gnu.org/licenses/gpl.html>\n"
+"%sLicencia GPLv3+: GNU GPL versión 3 o posterior <https://gnu.org/licenses/gpl.html>\n"
 "%sEste es software libre: cualquiera es libre para redistribuirlo y modificarlo.\n"
 "%sNo existe GARANTÍA ALGUNA, hasta los límites permitidos por las leyes aplicables.\n"
 
-#: src/main.c:3397
+#: src/main.c:3752
 #, c-format
 msgid ""
 "\n"
@@ -1514,7 +1733,7 @@ msgstr ""
 # Porqué 'del', o pones 'del programa' Make o pones
 # 'de Make' em+
 # Ok. mm
-#: src/main.c:3407
+#: src/main.c:3762
 #, c-format
 msgid ""
 "\n"
@@ -1523,33 +1742,59 @@ msgstr ""
 "\n"
 "# Se termina la base de datos de Make en %s\n"
 
-#: src/misc.c:643
+#: src/misc.c:601
 #, c-format
-msgid "%s: user %lu (real %lu), group %lu (real %lu)\n"
-msgstr "%s: usuario %lu (real %lu), grupo %lu (real %lu)\n"
+msgid "%s value %s: %s"
+msgstr "%s valor %s: %s"
 
-#: src/misc.c:664
-msgid "Initialized access"
-msgstr "Acceso inicializado"
+#: src/misc.c:604
+#, c-format
+msgid "%s value %s: not a directory"
+msgstr "%s valor %s: no es un directorio"
 
-#: src/misc.c:743
-msgid "User access"
-msgstr "Acceso del usuario"
+# Por defecto, como haces arriba em+
+# en efecto, mm
+#: src/misc.c:612
+#, c-format
+msgid "using default temporary directory '%s'"
+msgstr "se utilizan el directorio temporal por omisión '%s'"
 
-#: src/misc.c:791
-msgid "Make access"
-msgstr "Acceso del Make"
+#: src/misc.c:654
+#, c-format
+msgid "cannot generate temp path from %s: %s"
+msgstr "no se puede generar ruta temporal para %s: %s"
 
-#: src/misc.c:825
-msgid "Child access"
-msgstr "Acceso del hijo"
+#: src/misc.c:662
+#, c-format
+msgid "cannot generate temp name: %s"
+msgstr "no se puede generar nombre temporal: %s"
 
-#: src/output.c:97
+#: src/misc.c:712
+#, c-format
+msgid "cannot create temporary file %s: %s"
+msgstr "no se puede crear el archivo temporal %s: %s"
+
+#: src/misc.c:725
+#, c-format
+msgid "cannot unlink temporary file %s: %s"
+msgstr "no se puede desvincular el archivo temporal %s: %s"
+
+#: src/misc.c:755
+#, c-format
+msgid "fdopen: temporary file %s: %s"
+msgstr "fdopen: archivo temporal %s: %s"
+
+#: src/misc.c:772
+#, c-format
+msgid "fopen: temporary file %s: %s"
+msgstr "fopen: archivo temporal %s: %s"
+
+#: src/output.c:95
 #, c-format
 msgid "%s: Entering an unknown directory\n"
 msgstr "%s: se ingresa a un directorio desconocido\n"
 
-#: src/output.c:99
+#: src/output.c:97
 #, c-format
 msgid "%s: Leaving an unknown directory\n"
 msgstr "%s: se sale del directorio desconocido\n"
@@ -1563,7 +1808,7 @@ msgstr "%s: se sale del directorio desconocido\n"
 #  else
 #    printf ("%s[%u]: %s ", program, makelevel, message);
 # Como notarás lo del directorio va en otro lado.
-#: src/output.c:102
+#: src/output.c:100
 #, c-format
 msgid "%s: Entering directory '%s'\n"
 msgstr "%s: se entra en el directorio '%s'\n"
@@ -1577,17 +1822,17 @@ msgstr "%s: se entra en el directorio '%s'\n"
 #  else
 #    printf ("%s[%u]: %s ", program, makelevel, message);
 # Como notarás lo del directorio va en otro lado.
-#: src/output.c:104
+#: src/output.c:102
 #, c-format
 msgid "%s: Leaving directory '%s'\n"
 msgstr "%s: se sale del directorio '%s'\n"
 
-#: src/output.c:108
+#: src/output.c:106
 #, c-format
 msgid "%s[%u]: Entering an unknown directory\n"
 msgstr "%s[%u]: se ingresa a un directorio desconocido\n"
 
-#: src/output.c:110
+#: src/output.c:108
 #, c-format
 msgid "%s[%u]: Leaving an unknown directory\n"
 msgstr "%s[%u]: se sale del directorio desconocido\n"
@@ -1601,7 +1846,7 @@ msgstr "%s[%u]: se sale del directorio desconocido\n"
 #  else
 #    printf ("%s[%u]: %s ", program, makelevel, message);
 # Como notarás lo del directorio va en otro lado.
-#: src/output.c:113
+#: src/output.c:111
 #, c-format
 msgid "%s[%u]: Entering directory '%s'\n"
 msgstr "%s[%u]: se entra en el directorio '%s'\n"
@@ -1615,145 +1860,142 @@ msgstr "%s[%u]: se entra en el directorio '%s'\n"
 #  else
 #    printf ("%s[%u]: %s ", program, makelevel, message);
 # Como notarás lo del directorio va en otro lado.
-#: src/output.c:115
+#: src/output.c:113
 #, c-format
 msgid "%s[%u]: Leaving directory '%s'\n"
 msgstr "%s[%u]: se sale del directorio '%s'\n"
 
-# Probablemente sea aquí donde haya que ponerle el "el" para que "Entering"
-# concuerde bien con esta frase y con la anterior simultáneamente. sv
-# No. Ya revisé el fuente y transcribo el trozo pertinente:
-#  char *message = entering ? "Entering" : "Leaving";
-#  if (makelevel == 0)
-#    printf ("%s: %s ", program, message);
-#  else
-#    printf ("%s[%u]: %s ", program, makelevel, message);
-# Como notarás lo del directorio va en otro lado.
-#: src/output.c:442 src/output.c:444
+#: src/output.c:252
 #, c-format
-msgid "write error: stdout"
-msgstr "error al escribir: stdout"
+msgid "cannot open output-sync lock file, suppressing output-sync."
+msgstr "no se puede abrir fichero de bloqueo de sincronización de la salida; se suprimer la sincronización de la salida."
+
+#: src/output.c:283
+#, c-format
+msgid "warning: Cannot acquire output lock, disabling output sync."
+msgstr "atención: no se puede adquitir el bloqueo de la salida; se desactiva la sincronización de la salida."
 
 # Interrumpido (?). sv
 # Mmgmh... El mensaje indica que hubo algún error muy grave y que por
 # eso se detiene el make. Probablemente sea mejor dejarlo así. mm
-#: src/output.c:624
+#: src/output.c:479
 msgid ".  Stop.\n"
 msgstr ".  Alto.\n"
 
-#: src/output.c:658
+#: src/output.c:514
 #, c-format
 msgid "%s%s: %s"
 msgstr "%s%s: %s"
 
-#: src/output.c:667
+#: src/posixos.c:177 src/posixos.c:182 src/posixos.c:241 src/posixos.c:249
 #, c-format
-msgid "%s: %s"
-msgstr "%s: %s"
+msgid "cannot open jobserver %s: %s"
+msgstr "no se puede abrir jobserver %s: %s"
 
-#: src/output.h:62
+#: src/posixos.c:193 src/w32/w32os.c:219
 #, c-format
-msgid "-O[TYPE] (--output-sync[=TYPE]) is not configured for this build."
-msgstr "-O[TIPO] (--output-sync[=TIPO]) no está configurado para este «build»."
+msgid "unknown jobserver auth style '%s'"
+msgstr "estilo de autenticación de jobserver desconocido '%s'"
 
-#: src/posixos.c:90
+#: src/posixos.c:197
 msgid "creating jobs pipe"
 msgstr "creando una tubería de tareas"
 
-#: src/posixos.c:98 src/posixos.c:251
+#: src/posixos.c:208 src/posixos.c:446
 msgid "duping jobs pipe"
 msgstr "duplicando una tubería de tareas"
 
-#: src/posixos.c:104
+#: src/posixos.c:214
 msgid "init jobserver pipe"
 msgstr "se inicializa la tubería al servidor de tareas"
 
-#: src/posixos.c:119
+#: src/posixos.c:273
 #, c-format
-msgid "internal error: invalid --jobserver-auth string '%s'"
-msgstr "error interno: cadena --jobserver-auth inválida '%s'"
+msgid "invalid --jobserver-auth string '%s'"
+msgstr "cadena --jobserver-auth inválida '%s'"
 
-#: src/posixos.c:122
-#, c-format
-msgid "Jobserver client (fds %d,%d)\n"
-msgstr "Cliente del servidor de tareas (fds %d,%d)\n"
-
-#: src/posixos.c:138
-msgid "jobserver pipeline"
-msgstr "tubería al servidor de tareas"
-
-#: src/posixos.c:186
+#: src/posixos.c:375
 msgid "write jobserver"
 msgstr "escribir en el servidor de tareas"
 
-#: src/posixos.c:300
+#: src/posixos.c:495
 #, c-format
 msgid "job server shut down"
 msgstr "servidor de tareas detenido"
 
-#: src/posixos.c:303
+#: src/posixos.c:498
 msgid "pselect jobs pipe"
 msgstr "tubería de trabajos «pselect»"
 
-#: src/posixos.c:319 src/posixos.c:433
+#: src/posixos.c:514 src/posixos.c:628
 msgid "read jobs pipe"
 msgstr "tubería de trabajos leídos"
 
+#: src/posixos.c:684
+#, c-format
+msgid "invalid --sync-mutex string '%s'"
+msgstr "cadena --sync-mutex inválida '%s'"
+
+#: src/posixos.c:693
+#, c-format
+msgid "cannot open output sync mutex %s: %s"
+msgstr "no se puede abrir el mutex de sincronización de la salida %s: %s"
+
+#: src/posixos.c:867
+#, c-format
+msgid "Cannot open '%s' with O_TMPFILE: %s.\n"
+msgstr "No se puede abrir '%s' con O_TMPFILE: %s.\n"
+
 # Sugerencia: eliminar la palabra "archivo". sv
 # Ok. Mejora. mm
-#: src/read.c:181
+#: src/read.c:184
 #, c-format
 msgid "Reading makefiles...\n"
 msgstr "Leyendo makefiles...\n"
 
-#: src/read.c:336
+#: src/read.c:322
 #, c-format
 msgid "Reading makefile '%s'"
 msgstr "Leyendo makefile '%s'"
 
-#: src/read.c:338
+#: src/read.c:324
 #, c-format
 msgid " (no default goal)"
 msgstr " (no hay objetivo por defecto)"
 
-#: src/read.c:340
+#: src/read.c:326
 #, c-format
 msgid " (search path)"
 msgstr " (ruta de búsqueda)"
 
-#: src/read.c:342
+#: src/read.c:328
 #, c-format
 msgid " (don't care)"
 msgstr " (no importa)"
 
-#: src/read.c:344
+#: src/read.c:330
 #, c-format
 msgid " (no ~ expansion)"
 msgstr " (no hay expansión del ~)"
 
-#: src/read.c:655
+#: src/read.c:657
 #, c-format
 msgid "Skipping UTF-8 BOM in makefile '%s'\n"
 msgstr "se salta BOM UTF-8 en el makefile '%s'\n"
 
-#: src/read.c:658
+#: src/read.c:660
 #, c-format
 msgid "Skipping UTF-8 BOM in makefile buffer\n"
 msgstr "se salta BOM UTF-8 en el «buffer» del makefile\n"
 
 # ## Sintaxis no llevaba tilde.
 # Ok. mm
-#: src/read.c:787
+#: src/read.c:789
 #, c-format
 msgid "invalid syntax in conditional"
 msgstr "sintaxis no válida en condicional"
 
-#: src/read.c:960
-#, c-format
-msgid "%s: failed to load"
-msgstr "%s: fallo al cargar"
-
-#: src/read.c:986
+#: src/read.c:996
 #, c-format
 msgid "recipe commences before first target"
 msgstr "las instrucciones comenzaron antes del primer objetivo"
@@ -1763,116 +2005,131 @@ msgstr "las instrucciones comenzaron antes del primer objetivo"
 # Cierto pareciera que se perdió dentro de algún circuito. mm
 # Falta 'la' regla em+
 # No no es la regla sino una regla pues puede ser cualquiera de ellas. mm
-#: src/read.c:1035
+#: src/read.c:1047
 #, c-format
 msgid "missing rule before recipe"
 msgstr "falta una regla antes de las instrucciones"
 
-#: src/read.c:1136
+#: src/read.c:1147
 #, c-format
 msgid "missing separator (did you mean TAB instead of 8 spaces?)"
 msgstr "falta un separador (¿quiso decir TAB en vez de 8 espacios?)"
 
-#: src/read.c:1138
+#: src/read.c:1156
+#, c-format
+msgid "missing separator (ifeq/ifneq must be followed by whitespace)"
+msgstr "falta un separador (ifeq/ifneq debe ir seguido de espacios en blanco)"
+
+#: src/read.c:1159
 #, c-format
 msgid "missing separator"
 msgstr "falta un separador"
 
-#: src/read.c:1283
+#: src/read.c:1303
 #, c-format
 msgid "missing target pattern"
 msgstr "falta un patrón de objetivos"
 
-#: src/read.c:1285
+#: src/read.c:1305
 #, c-format
 msgid "multiple target patterns"
 msgstr "hay varios patrones de objetivos"
 
-#: src/read.c:1289
+#: src/read.c:1309
 #, c-format
 msgid "target pattern contains no '%%'"
 msgstr "el patrón de objetivo no contiene '%%'"
 
-#: src/read.c:1404
+#: src/read.c:1352
 #, c-format
 msgid "missing 'endif'"
 msgstr "falta un 'endif'"
 
-#: src/read.c:1443 src/read.c:1488 src/variable.c:1600
+#: src/read.c:1391 src/read.c:1436 src/variable.c:1753
 #, c-format
 msgid "empty variable name"
 msgstr "nombre de variable vacío"
 
-#: src/read.c:1478
+#: src/read.c:1426
 #, c-format
 msgid "extraneous text after 'define' directive"
 msgstr "Hay un texto irrelevante o mal colocado después de la instrucción 'define'"
 
-#: src/read.c:1503
+#: src/read.c:1451
 #, c-format
 msgid "missing 'endef', unterminated 'define'"
 msgstr "falta un 'endef', no se terminó un 'define'"
 
-#: src/read.c:1531
+#: src/read.c:1479
 #, c-format
 msgid "extraneous text after 'endef' directive"
 msgstr "Hay un texto irrelevante o mal colocado después de la instrucción 'endef'"
 
-#: src/read.c:1603
+#: src/read.c:1551
 #, c-format
 msgid "extraneous text after '%s' directive"
 msgstr "Texto irrelevante o mal colocado después de la instrucción '%s'"
 
-#: src/read.c:1604
+#: src/read.c:1552
 #, c-format
 msgid "extraneous '%s'"
 msgstr "irrelevante o mal colocado '%s'"
 
-#: src/read.c:1632
+#: src/read.c:1580
 #, c-format
 msgid "only one 'else' per conditional"
 msgstr "sólo se admite un 'else' por condicional"
 
-#: src/read.c:1908
+#: src/read.c:1856
 #, c-format
 msgid "Malformed target-specific variable definition"
 msgstr "La definición de las variables específicas al blanco está mal construida"
 
-#: src/read.c:1968
+#: src/read.c:1998
+#, c-format
+msgid ".WAIT should not have prerequisites"
+msgstr ".WAIT no debería tener dependencias"
+
+#: src/read.c:2004
+#, c-format
+msgid ".WAIT should not have commands"
+msgstr ".WAIT no debería tener órdenes"
+
+#: src/read.c:2042
 #, c-format
 msgid "prerequisites cannot be defined in recipes"
 msgstr "los prerequisitos no pueden ser definidos por los guiones de instrucciones"
 
-#: src/read.c:1986
+#: src/read.c:2060
 #, c-format
 msgid "grouped targets must provide a recipe"
 msgstr "los objetivos agrupados deben proporcionar instrucción"
 
-#: src/read.c:2029
+#: src/read.c:2103
 #, c-format
 msgid "mixed implicit and static pattern rules"
 msgstr "las reglas implícitas y las de patrón estático están mezcladas"
 
 # Y 'las' normales  em+
 # Ok. mm
-#: src/read.c:2052
+#: src/read.c:2126
 #, c-format
 msgid "mixed implicit and normal rules"
 msgstr "las reglas implícitas y las normales están mezcladas"
 
-#: src/read.c:2107
+#: src/read.c:2158
 #, c-format
 msgid "target '%s' doesn't match the target pattern"
 msgstr "el objetivo '%s' no coincide con el patrón de objetivos"
 
-#: src/read.c:2122 src/read.c:2168
+#: src/read.c:2173 src/read.c:2224
 #, c-format
 msgid "target file '%s' has both : and :: entries"
 msgstr "el archivo de objetivos '%s' tiene líneas con : y ::"
 
 # Cambiaría given por 'proporcionó' o 'indicó' em+
 # Ok. mm
-#: src/read.c:2128
+#: src/read.c:2179
 #, c-format
 msgid "target '%s' given more than once in the same rule"
 msgstr "el objetivo '%s' se proporcionó más de una vez en la misma regla"
@@ -1881,20 +2138,20 @@ msgstr "el objetivo '%s' se proporcionó más de una vez en la misma regla"
 # si encaja mejor alguna de las dos que se proponen arriba
 # em+
 # Aunque no me acaba de convencer, que te parece ésto? mm
-#: src/read.c:2138
+#: src/read.c:2189
 #, c-format
 msgid "warning: overriding recipe for target '%s'"
 msgstr "atención: se anulan las instrucciones para el objetivo '%s'"
 
 # Ojo con ignora. sv
-#: src/read.c:2141
+#: src/read.c:2192
 #, c-format
 msgid "warning: ignoring old recipe for target '%s'"
 msgstr "atención: se ignoran las instrucciones viejas para el objetivo '%s'"
 
 # Y 'las' normales  em+
 # Ok. mm
-#: src/read.c:2254
+#: src/read.c:2311
 #, c-format
 msgid "*** mixed implicit and normal rules: deprecated syntax"
 msgstr "*** las reglas implícitas y las normales están mezcladas: sintaxis obsoleta"
@@ -1903,39 +2160,48 @@ msgstr "*** las reglas implícitas y las normales están mezcladas: sintaxis obs
 # si encaja mejor alguna de las dos que se proponen arriba
 # em+
 # Aunque no me acaba de convencer, que te parece ésto? mm
-#: src/read.c:2271
+#: src/read.c:2328
 #, c-format
 msgid "warning: overriding group membership for target '%s'"
 msgstr "atención: se anula pertenencia a grupo al objetivo '%s'"
 
-#: src/read.c:2636
+#: src/read.c:2686
 #, c-format
 msgid "warning: NUL character seen; rest of line ignored"
 msgstr "atención: hay un carácter NUL; se ignora el resto de la línea"
 
-#: src/remake.c:226
+# No me gusta esta traducción de override. Mira a ver
+# si encaja mejor alguna de las dos que se proponen arriba
+# em+
+# Aunque no me acaba de convencer, que te parece ésto? mm
+#: src/remake.c:97
+#, c-format
+msgid "warning: pattern recipe did not update peer target '%s'."
+msgstr "atención: la receta de patrón no ha actualizado el objetivo parejo '%s'."
+
+#: src/remake.c:254
 #, c-format
 msgid "Nothing to be done for '%s'."
 msgstr "No se hace nada para '%s'."
 
-#: src/remake.c:227
+#: src/remake.c:255
 #, c-format
 msgid "'%s' is up to date."
 msgstr "'%s' está actualizado."
 
-#: src/remake.c:323
+#: src/remake.c:350
 #, c-format
 msgid "Pruning file '%s'.\n"
 msgstr "Se poda el archivo '%s'.\n"
 
-#: src/remake.c:389
+#: src/remake.c:416
 #, c-format
 msgid "%sNo rule to make target '%s', needed by '%s'%s"
 msgstr "%sNo hay ninguna regla para construir el objetivo '%s', necesario para '%s'%s"
 
 # Sugerencia: No hay ninguna regla... sv
 # Como una no hay ninguna. mm
-#: src/remake.c:399
+#: src/remake.c:426
 #, c-format
 msgid "%sNo rule to make target '%s'%s"
 msgstr "%sNo hay ninguna regla para construir el objetivo '%s'%s"
@@ -1946,7 +2212,7 @@ msgstr "%sNo hay ninguna regla para construir el objetivo '%s'%s"
 # de las que aparecen al hacer un make con la opción -d ( debug )
 # se refiere a lo que dice Santiago, es decir, 'archivo objetivo'  em+
 # Ok creo que tienen razón. mm
-#: src/remake.c:425
+#: src/remake.c:452
 #, c-format
 msgid "Considering target file '%s'.\n"
 msgstr "Se considera el archivo objetivo '%s'.\n"
@@ -1957,56 +2223,49 @@ msgstr "Se considera el archivo objetivo '%s'.\n"
 # o bien "Se intentó sin éxito actualizar ..."
 # ¿Qué te parece? sv
 # Bien y tiene razón. mm
-#: src/remake.c:432
+#: src/remake.c:459
 #, c-format
 msgid "Recently tried and failed to update file '%s'.\n"
 msgstr "Se intentó hace poco, sin éxito, actualizar el archivo '%s'.\n"
 
-#: src/remake.c:444
+#: src/remake.c:471
 #, c-format
 msgid "File '%s' was considered already.\n"
 msgstr "Ya se ha tenido en cuenta el archivo '%s'.\n"
 
-#: src/remake.c:454
+#: src/remake.c:481
 #, c-format
 msgid "Still updating file '%s'.\n"
 msgstr "Se continúa actualizando el archivo '%s'.\n"
 
-#: src/remake.c:457
+#: src/remake.c:484
 #, c-format
 msgid "Finished updating file '%s'.\n"
 msgstr "Se terminó de actualizar el archivo '%s'.\n"
 
-#: src/remake.c:486
+#: src/remake.c:513
 #, c-format
 msgid "File '%s' does not exist.\n"
 msgstr "El archivo '%s' no existe.\n"
 
-#: src/remake.c:494
+#: src/remake.c:520
 #, c-format
 msgid "*** Warning: .LOW_RESOLUTION_TIME file '%s' has a high resolution time stamp"
 msgstr "*** Atención: el archivo .LOW_RESOLUTION_TIME '%s' tiene una marca de tiempo de alta resolución"
 
-#: src/remake.c:507 src/remake.c:1039
+#: src/remake.c:538
 #, c-format
-msgid "Found an implicit rule for '%s'.\n"
-msgstr "Se encontró una regla implícita para '%s'.\n"
-
-# Se ha encontrado em+
-# Ok, pero procuro evitar como a la muerte los gerundios. mm
-#: src/remake.c:509 src/remake.c:1041
-#, c-format
-msgid "No implicit rule found for '%s'.\n"
-msgstr "No se ha encontrado ninguna regla implícita para '%s'.\n"
+msgid "Grouped target peer '%s' of file '%s' does not exist.\n"
+msgstr "El compañero de objetivo agrupado '%s' del fichero '%s' no existe.\n"
 
 # Por defecto, como haces arriba em+
 # en efecto, mm
-#: src/remake.c:515
+#: src/remake.c:558
 #, c-format
 msgid "Using default recipe for '%s'.\n"
 msgstr "Se utilizan las instrucciones por omisión para '%s'.\n"
 
-#: src/remake.c:549 src/remake.c:1088
+#: src/remake.c:603 src/remake.c:1166
 #, c-format
 msgid "Circular %s <- %s dependency dropped."
 msgstr "Se elimina la dependencia circular %s <- %s."
@@ -2014,73 +2273,73 @@ msgstr "Se elimina la dependencia circular %s <- %s."
 # Lo mismo de antes con "target file". sv
 # Estoy de acuerdo con él ( por una vez ;) ) em+
 # Ok. mm
-#: src/remake.c:674
+#: src/remake.c:737
 #, c-format
 msgid "Finished prerequisites of target file '%s'.\n"
 msgstr "Se terminaron las dependencias del archivo objetivo '%s'.\n"
 
-#: src/remake.c:680
+#: src/remake.c:743
 #, c-format
 msgid "The prerequisites of '%s' are being made.\n"
 msgstr "Se están construyendo las dependencias de '%s'.\n"
 
 # Give up no es enfocar, es abandonar, o desistir em+
 # Si, metí la pata. mm
-#: src/remake.c:694
+#: src/remake.c:757
 #, c-format
 msgid "Giving up on target file '%s'.\n"
 msgstr "Se abandona el archivo objetivo '%s'.\n"
 
-#: src/remake.c:699
+#: src/remake.c:762
 #, c-format
 msgid "Target '%s' not remade because of errors."
 msgstr "Debido a los errores, el objetivo '%s' no se reconstruyó."
 
-#: src/remake.c:751
+#: src/remake.c:814
 #, c-format
 msgid "Prerequisite '%s' is order-only for target '%s'.\n"
 msgstr "La dependencia '%s' es solo de orden para el objetivo '%s'.\n"
 
-#: src/remake.c:756
+#: src/remake.c:819
 #, c-format
 msgid "Prerequisite '%s' of target '%s' does not exist.\n"
 msgstr "La dependencia '%s' del objetivo '%s' no existe.\n"
 
-#: src/remake.c:761
+#: src/remake.c:824
 #, c-format
 msgid "Prerequisite '%s' is newer than target '%s'.\n"
 msgstr "La dependencia '%s' es más reciente que el objetivo '%s'.\n"
 
-#: src/remake.c:764
+#: src/remake.c:827
 #, c-format
 msgid "Prerequisite '%s' is older than target '%s'.\n"
 msgstr "La dependencia '%s' es anterior al objetivo '%s'.\n"
 
 # Ahorra espacio, y pon '::'  en vez de eso :) em+
 # Bueno, no es mala idea. A ver si te gusta lo que puse. mm
-#: src/remake.c:782
+#: src/remake.c:845
 #, c-format
 msgid "Target '%s' is double-colon and has no prerequisites.\n"
 msgstr ""
 "El objetivo '%s' es de tipo dos puntos dos veces (::)\n"
 "y no tiene dependencias.\n"
 
-#: src/remake.c:789
+#: src/remake.c:852
 #, c-format
 msgid "No recipe for '%s' and no prerequisites actually changed.\n"
 msgstr "No hay instrucciones para '%s' y ninguna dependencia ha cambiado.\n"
 
-#: src/remake.c:794
+#: src/remake.c:857
 #, c-format
 msgid "Making '%s' due to always-make flag.\n"
 msgstr "Haciendo '%s' debido a la bandera always-make.\n"
 
-#: src/remake.c:802
+#: src/remake.c:865
 #, c-format
 msgid "No need to remake target '%s'"
 msgstr "No es necesario reconstruir el objetivo '%s'."
 
-#: src/remake.c:804
+#: src/remake.c:867
 #, c-format
 msgid "; using VPATH name '%s'"
 msgstr "; se usa el nombre del VPATH '%s'"
@@ -2088,17 +2347,17 @@ msgstr "; se usa el nombre del VPATH '%s'"
 # Revisa todo el po con un search, y mira a ver si decides usar
 # regenerar o reconstruir ( prefiero lo último 10000 veces ) em+
 # Ok, buena propuesta. mm
-#: src/remake.c:824
+#: src/remake.c:892
 #, c-format
 msgid "Must remake target '%s'.\n"
 msgstr "Se debe reconstruir el objetivo '%s'.\n"
 
-#: src/remake.c:830
+#: src/remake.c:898
 #, c-format
 msgid "  Ignoring VPATH name '%s'.\n"
 msgstr "  Se ignora el nombre del VPATH '%s'.\n"
 
-#: src/remake.c:839
+#: src/remake.c:907
 #, c-format
 msgid "Recipe of '%s' is being run.\n"
 msgstr "Las instrucciones de '%s' se están ejecutando.\n"
@@ -2106,40 +2365,40 @@ msgstr "Las instrucciones de '%s' se están ejecutando.\n"
 # Target file no es archivo de objetivos, sino el archivo objetivo
 # make no tiene ningún archivo de objetivos em+
 # Ok. mm
-#: src/remake.c:846
+#: src/remake.c:914
 #, c-format
 msgid "Failed to remake target file '%s'.\n"
 msgstr "Fallo al reconstruir el archivo objetivo '%s'.\n"
 
 # Lo mismo em+
 # Ok. mm
-#: src/remake.c:849
+#: src/remake.c:917
 #, c-format
 msgid "Successfully remade target file '%s'.\n"
 msgstr "Se reconstruyó con éxito el archivo objetivo '%s'.\n"
 
 # Otra vez em+
 # Ok, no te puedes quejar de falta de consistencia en este caso! mm
-#: src/remake.c:852
+#: src/remake.c:920
 #, c-format
 msgid "Target file '%s' needs to be remade under -q.\n"
 msgstr "Se necesita reconstruir el archivo objetivo '%s' con la opción -q.\n"
 
 # Por defecto, como haces arriba em+
 # en efecto, mm
-#: src/remake.c:1047
+#: src/remake.c:1119
 #, c-format
 msgid "Using default commands for '%s'.\n"
 msgstr "Se utilizan las instrucciones por defecto para '%s'.\n"
 
 # Ubicada :)) , que tal futura, a secas ? em+
 # Bueno, sonaba como StarTrek, muy chido, pero acepto tu sugerencia. mm
-#: src/remake.c:1422
+#: src/remake.c:1502
 #, c-format
 msgid "Warning: File '%s' has modification time %s s in the future"
 msgstr "Atención: El archivo '%s' tiene una hora de modificación %s s en el futuro"
 
-#: src/remake.c:1662
+#: src/remake.c:1750
 #, c-format
 msgid ".LIBPATTERNS element '%s' is not a pattern"
 msgstr "El elemento .LIBPATTERNS '%s' no es un patrón"
@@ -2156,12 +2415,16 @@ msgstr "El elemento .LIBPATTERNS '%s' no es un patrón"
 # no se exportarán em+
 # Muchísimo más claro (es más me gusta más en español que en inglés con tu
 # arreglo) mm
-#: src/remote-cstms.c:122
+#: src/remote-cstms.c:118
 #, c-format
 msgid "Customs won't export: %s\n"
 msgstr "Los valores definidos por el usuario no se exportarán: %s\n"
 
-#: src/rule.c:516
+#: src/rule.c:357
+msgid "warning: ignoring prerequisites on suffix rule definition"
+msgstr "atención: se ignoran las dependencias sobre definiciones de reglas de sufijos"
+
+#: src/rule.c:592
 msgid ""
 "\n"
 "# Implicit Rules"
@@ -2169,7 +2432,7 @@ msgstr ""
 "\n"
 "# Reglas implícitas."
 
-#: src/rule.c:531
+#: src/rule.c:607
 msgid ""
 "\n"
 "# No implicit rules."
@@ -2177,7 +2440,7 @@ msgstr ""
 "\n"
 "# No hay reglas implícitas."
 
-#: src/rule.c:534
+#: src/rule.c:610
 #, c-format
 msgid ""
 "\n"
@@ -2190,10 +2453,15 @@ msgstr ""
 # Gracias. mm
 # ¿ qué tal erróneo ? em+
 # Si, suena mejor. mm
-#: src/rule.c:543
+#: src/rule.c:619
 #, c-format
 msgid "BUG: num_pattern_rules is wrong!  %u != %u"
 msgstr "BUG: ¡num_pattern_rules erróneo!  %u != %u"
+
+#: src/shuffle.c:93
+#, c-format
+msgid "invalid shuffle mode: %s: '%s'"
+msgstr "modo mezcla no válido: %s: '%s'"
 
 #: src/signame.c:84
 msgid "unknown signal"
@@ -2453,46 +2721,53 @@ msgstr ""
 "# estadísticas de la tabla «hash»:\n"
 "# "
 
+# ¿Qué te parece "atención"? Lo hemos usado mucho en otros programas. sv
+# Pero que bestia soy. Perdón por el desbarre. mm
+#: src/variable.c:1827
+#, c-format
+msgid "warning: undefined variable '%.*s'"
+msgstr "atención: la variable '%.*s' no ha sido definida"
+
 # Lo he cmabiado em+
 # Ok. Deberíamos platicarlo con Ulrich. mm
-#: src/variable.c:1653
+#: src/variable.c:1844
 msgid "automatic"
 msgstr "automática/o"
 
-#: src/variable.c:1656
+#: src/variable.c:1847
 msgid "default"
 msgstr "por defecto"
 
-#: src/variable.c:1659
+#: src/variable.c:1850
 msgid "environment"
 msgstr "entorno"
 
 # Sugerencia: No poner archivo. sv
 # Ok. mm
-#: src/variable.c:1662
+#: src/variable.c:1853
 msgid "makefile"
 msgstr "makefile"
 
 # 'bajo -e' = 'con -e activo' em+
 # Ok. Esta inversión en los idiomas sajones se pega. mm
-#: src/variable.c:1665
+#: src/variable.c:1856
 msgid "environment under -e"
 msgstr "con -e activo"
 
 # Línea de comandos me parece correcto em+
 # Ver arriba. Estoy de acuerdo si así han traducido en otros lados. mm
-#: src/variable.c:1668
+#: src/variable.c:1859
 msgid "command line"
 msgstr "línea de instrucciones"
 
 # Creo que tendremos un problema con instrucción, comando
 # , programa y directiva . Está claro que aquí es directiva em+
 # Ok, pero no deja de sonar a RoboCop. A ver que te parece como quedó. mm
-#: src/variable.c:1671
+#: src/variable.c:1862
 msgid "'override' directive"
 msgstr "directiva 'override'"
 
-#: src/variable.c:1682
+#: src/variable.c:1872
 #, c-format
 msgid " (from '%s', line %lu)"
 msgstr " (de '%s', línea %lu):"
@@ -2502,11 +2777,11 @@ msgstr " (de '%s', línea %lu):"
 # Estos mensajes son para debug, no creo que haga falta usar cubetas ;) em+
 # Tienes razón, si el debugueador no lo entiende pues, ... que se
 # dedique a otra cosa. mm
-#: src/variable.c:1745
+#: src/variable.c:1935
 msgid "# variable set hash-table stats:\n"
 msgstr "# estadísticas del conjunto de variables de la tabla «hash»:\n"
 
-#: src/variable.c:1756
+#: src/variable.c:1946
 msgid ""
 "\n"
 "# Variables\n"
@@ -2514,7 +2789,7 @@ msgstr ""
 "\n"
 "# Variables\n"
 
-#: src/variable.c:1760
+#: src/variable.c:1950
 msgid ""
 "\n"
 "# Pattern-specific Variable Values"
@@ -2522,7 +2797,7 @@ msgstr ""
 "\n"
 "# Valores de variables específicas al patrón"
 
-#: src/variable.c:1774
+#: src/variable.c:1964
 msgid ""
 "\n"
 "# No pattern-specific variable values."
@@ -2530,7 +2805,7 @@ msgstr ""
 "\n"
 "# No hay valores de variables específicas al patrón."
 
-#: src/variable.c:1776
+#: src/variable.c:1966
 #, c-format
 msgid ""
 "\n"
@@ -2538,13 +2813,6 @@ msgid ""
 msgstr ""
 "\n"
 "# %u valores de variables específicas al patrón"
-
-# ¿Qué te parece "atención"? Lo hemos usado mucho en otros programas. sv
-# Pero que bestia soy. Perdón por el desbarre. mm
-#: src/variable.h:229
-#, c-format
-msgid "warning: undefined variable '%.*s'"
-msgstr "atención: la variable '%.*s' no ha sido definida"
 
 #: src/vmsfunctions.c:91
 #, c-format
@@ -2566,26 +2834,26 @@ msgstr "CD INTEGRADO %s\n"
 msgid "DCL: %s\n"
 msgstr "DCL: %s\n"
 
-#: src/vmsjobs.c:1284
+#: src/vmsjobs.c:1281
 #, c-format
 msgid "Append output to %s\n"
 msgstr "Salida redirigida a %s\n"
 
-#: src/vmsjobs.c:1309
+#: src/vmsjobs.c:1306
 #, c-format
 msgid "Append %.*s and cleanup\n"
 msgstr "Agregada a %.*s y limpieza\n"
 
 # "en sustituto" me suena muy raro. Propongo: "en su lugar" en su lugar :-) sv
 # Ok. mm
-#: src/vmsjobs.c:1322
+#: src/vmsjobs.c:1319
 #, c-format
 msgid "Executing %s instead\n"
 msgstr "En su lugar, se ejecuta %s\n"
 
 # ¿Y al revés?: Rutas de búsqueda VPATH. sv
 # Mejora
-#: src/vpath.c:603
+#: src/vpath.c:582
 msgid ""
 "\n"
 "# VPATH Search Paths\n"
@@ -2595,13 +2863,13 @@ msgstr ""
 
 # Rutas creo que queda mejor. sv
 # Ok. Es más común. mm
-#: src/vpath.c:620
+#: src/vpath.c:599
 msgid "# No 'vpath' search paths."
 msgstr "# No hay rutas de búsqueda 'vpath'."
 
 # ¡Ah! Aquí si que pones el vpath al final, ¿eh? :-) sv
 # You really got me! mm
-#: src/vpath.c:622
+#: src/vpath.c:601
 #, c-format
 msgid ""
 "\n"
@@ -2610,7 +2878,7 @@ msgstr ""
 "\n"
 "# %u rutas de búsqueda 'vpath'.\n"
 
-#: src/vpath.c:625
+#: src/vpath.c:604
 msgid ""
 "\n"
 "# No general ('VPATH' variable) search path."
@@ -2618,7 +2886,7 @@ msgstr ""
 "\n"
 "# No hay ruta de búsqueda general (variable 'VPATH')."
 
-#: src/vpath.c:631
+#: src/vpath.c:610
 msgid ""
 "\n"
 "# General ('VPATH' variable) search path:\n"
@@ -2628,35 +2896,72 @@ msgstr ""
 "# Ruta de búsqueda general (variable 'VPATH'):\n"
 "# "
 
-#: src/w32/w32os.c:44
+#: src/w32/w32os.c:224
 #, c-format
-msgid "Jobserver slots limited to %d\n"
-msgstr "Ranuras del servidor de tareas limitads a %d\n"
+msgid "jobserver slots limited to %d\n"
+msgstr "ranuras del servidor de tareas limitads a %d\n"
 
-#: src/w32/w32os.c:60
+#: src/w32/w32os.c:240
 #, c-format
 msgid "creating jobserver semaphore: (Error %ld: %s)"
 msgstr "creando semáforo del servidor de tareas: (Error %ld: %s)"
 
-#: src/w32/w32os.c:79
+#: src/w32/w32os.c:259
 #, c-format
-msgid "internal error: unable to open jobserver semaphore '%s': (Error %ld: %s)"
-msgstr "error interno: no se pudo abrir el semáforo del servidor de tareas '%s': (Error %ld: %s)"
+msgid "unable to open jobserver semaphore '%s': (Error %ld: %s)"
+msgstr "no se pudo abrir el semáforo del servidor de tareas '%s': (Error %ld: %s)"
 
-#: src/w32/w32os.c:82
+#: src/w32/w32os.c:264
 #, c-format
 msgid "Jobserver client (semaphore %s)\n"
 msgstr "Cliente del servidor de tareas (semáforo %s)\n"
 
-#: src/w32/w32os.c:123
+#: src/w32/w32os.c:312
 #, c-format
 msgid "release jobserver semaphore: (Error %ld: %s)"
 msgstr "liberar semáforo del servidor de tareas: (Error %ld: %s)"
 
-#: src/w32/w32os.c:194
+#: src/w32/w32os.c:383
 #, c-format
 msgid "semaphore or child process wait: (Error %ld: %s)"
 msgstr "semáforo o proceso hijo en espera: (Error %ld: %s)"
+
+#: src/w32/w32os.c:451
+#, c-format
+msgid "cannot parse output sync mutex %s: %s"
+msgstr "no se puede analizar el mutex de sincronización de salida %s: %s"
+
+#: src/w32/w32os.c:454
+#, c-format
+msgid "invalid output sync mutex: %s"
+msgstr "mutex de sincronización de salida no válido: %s"
+
+#~ msgid "%s: target '%s' does not exist"
+#~ msgstr "%s: el objetivo '%s' no existe"
+
+#~ msgid "%s: user %lu (real %lu), group %lu (real %lu)\n"
+#~ msgstr "%s: usuario %lu (real %lu), grupo %lu (real %lu)\n"
+
+#~ msgid "Initialized access"
+#~ msgstr "Acceso inicializado"
+
+#~ msgid "User access"
+#~ msgstr "Acceso del usuario"
+
+#~ msgid "Make access"
+#~ msgstr "Acceso del Make"
+
+#~ msgid "Child access"
+#~ msgstr "Acceso del hijo"
+
+#~ msgid "-O[TYPE] (--output-sync[=TYPE]) is not configured for this build."
+#~ msgstr "-O[TIPO] (--output-sync[=TIPO]) no está configurado para este «build»."
+
+#~ msgid "Jobserver client (fds %d,%d)\n"
+#~ msgstr "Cliente del servidor de tareas (fds %d,%d)\n"
+
+#~ msgid "jobserver pipeline"
+#~ msgstr "tubería al servidor de tareas"
 
 #~ msgid "%s: %s: Command not found\n"
 #~ msgstr "%s: %s: No se encontró el programa\n"
