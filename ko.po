@@ -7,10 +7,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: coreutils 9.5-pre1\n"
+"Project-Id-Version: coreutils 9.5-pre2\n"
 "Report-Msgid-Bugs-To: bug-coreutils@gnu.org\n"
-"POT-Creation-Date: 2024-03-23 16:44+0000\n"
-"PO-Revision-Date: 2024-03-26 01:34+0900\n"
+"POT-Creation-Date: 2024-03-26 21:45+0000\n"
+"PO-Revision-Date: 2024-03-29 00:28+0900\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
 "Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
 "Language: ko\n"
@@ -140,7 +140,7 @@ msgstr "파일 닫기 오류"
 msgid "write error"
 msgstr "쓰기 오류"
 
-#: lib/copy-acl.c:54 src/copy.c:1692 src/copy.c:3306
+#: lib/copy-acl.c:54 src/copy.c:1692 src/copy.c:3309
 #, c-format
 msgid "preserving permissions for %s"
 msgstr "%s의 권한 보존"
@@ -261,7 +261,7 @@ msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: '%c' 옵션에 인자가 필요합니다\n"
 
 #: lib/mkdir-p.c:162 src/copy.c:2244 src/copy.c:2338 src/copy.c:2924
-#: src/copy.c:3292 src/find-mount-point.c:82 src/install.c:661
+#: src/copy.c:3295 src/find-mount-point.c:82 src/install.c:661
 #: src/realpath.c:144 src/stat.c:1481 src/truncate.c:322
 #, c-format
 msgid "cannot stat %s"
@@ -894,7 +894,7 @@ msgstr ""
 "  %s -s .h include/stdio.h  -> \"stdio\"\n"
 "  %s -a any/str1 any/str2   -> \"str1\" 다음 \"str2\"\n"
 
-#: src/basename.c:169 src/chcon.c:536 src/chmod.c:611 src/chown.c:282
+#: src/basename.c:169 src/chcon.c:536 src/chmod.c:611 src/chown.c:288
 #: src/chroot.c:279 src/comm.c:495 src/csplit.c:1361 src/dirname.c:115
 #: src/expr.c:332 src/join.c:1171 src/link.c:74 src/mkdir.c:259
 #: src/mkfifo.c:133 src/mknod.c:174 src/nohup.c:113 src/pathchk.c:146
@@ -1062,7 +1062,7 @@ msgid "Richard M. Stallman"
 msgstr "Richard M. Stallman"
 
 #: src/cat.c:90 src/df.c:1529 src/expand.c:67 src/fold.c:65 src/head.c:109
-#: src/ls.c:5430 src/digest.c:420 src/nl.c:177 src/paste.c:423 src/pr.c:2755
+#: src/ls.c:5433 src/digest.c:420 src/nl.c:177 src/paste.c:423 src/pr.c:2755
 #: src/rm.c:131 src/tac.c:119 src/tail.c:267 src/tee.c:87 src/unexpand.c:76
 #, c-format
 msgid "Usage: %s [OPTION]... [FILE]...\n"
@@ -1172,7 +1172,7 @@ msgid "failed to change context of %s to %s"
 msgstr "%s에서 %s(으)로의 보안 컨텍스트 전환 실패"
 
 #: src/chcon.c:254 src/chmod.c:239 src/chown-core.c:336 src/copy.c:833
-#: src/du.c:531 src/ls.c:3509
+#: src/du.c:531 src/ls.c:3512
 #, c-format
 msgid "cannot access %s"
 msgstr "%s에 접근할 수 없음"
@@ -1240,7 +1240,7 @@ msgstr ""
 "  -t, --type=<형식>      대상 보안 컨텍스트의 <형식>을 설정합니다\n"
 "  -l, --range=<범위>     대상 보안 컨텍스트의 <범위>를 설정합니다\n"
 
-#: src/chcon.c:375 src/chmod.c:434 src/chown.c:113
+#: src/chcon.c:375 src/chmod.c:434 src/chown.c:119
 msgid ""
 "      --no-preserve-root  do not treat '/' specially (the default)\n"
 "      --preserve-root    fail to operate recursively on '/'\n"
@@ -1256,7 +1256,7 @@ msgstr ""
 "      --reference=<참조파일>  지정한 <컨텍스트> 값 대신 <참조파일>의\n"
 "                         컨텍스트로 바꿉니다\n"
 
-#: src/chcon.c:383 src/chown.c:121
+#: src/chcon.c:383 src/chown.c:127
 msgid "  -R, --recursive        operate on files and directories recursively\n"
 msgstr "  -R, --recursive        하위 파일과 디렉터리도 처리합니다\n"
 
@@ -1289,7 +1289,7 @@ msgstr ""
 "  -P                     어떤 심볼릭 링크에도 방문 진입하지 않습니다(기본값)\n"
 "\n"
 
-#: src/chcon.c:517 src/chmod.c:586 src/chown.c:269
+#: src/chcon.c:517 src/chmod.c:586 src/chown.c:275
 #, c-format
 msgid "-R --dereference requires either -H or -L"
 msgstr "-R --dereference 옵션에 -H 또는 -L 옵션이 필요합니다"
@@ -1299,7 +1299,7 @@ msgstr "-R --dereference 옵션에 -H 또는 -L 옵션이 필요합니다"
 msgid "-R -h requires -P"
 msgstr "-R -h 옵션에 -P 옵션이 필요합니다"
 
-#: src/chcon.c:538 src/chmod.c:613 src/chown.c:284 src/comm.c:497
+#: src/chcon.c:538 src/chmod.c:613 src/chown.c:290 src/comm.c:497
 #: src/csplit.c:1363 src/join.c:1173 src/link.c:76 src/mknod.c:176
 #: src/tr.c:1744
 #, c-format
@@ -1316,8 +1316,8 @@ msgstr "부적절한 컨텍스트: %s"
 msgid "conflicting security context specifiers given"
 msgstr "겹치는 보안 컨텍스트 지정자를 제시했습니다"
 
-#: src/chcon.c:577 src/chmod.c:621 src/chmod.c:640 src/chown.c:292
-#: src/chown.c:337 src/cp.c:469 src/cp.c:536 src/mv.c:113 src/pwd.c:274
+#: src/chcon.c:577 src/chmod.c:621 src/chmod.c:640 src/chown.c:298
+#: src/chown.c:343 src/cp.c:469 src/cp.c:536 src/mv.c:113 src/pwd.c:274
 #: src/rm.c:349 src/touch.c:349
 #, c-format
 msgid "failed to get attributes of %s"
@@ -1510,20 +1510,6 @@ msgstr "%s의 소유권 바꾸는 중"
 msgid "changing group of %s"
 msgstr "%s 그룹 바꾸는 중"
 
-#: src/chown-core.h:95
-#, c-format
-msgid ""
-"      --from=CURRENT_OWNER:CURRENT_GROUP\n"
-"                         change the %sgroup of each file only if\n"
-"                         its current owner and/or group match those specified\n"
-"                         here.  Either may be omitted, in which case a match\n"
-"                         is not required for the omitted attribute\n"
-msgstr ""
-"      --from=<현재_소유자>:<현재_그룹>\n"
-"                         이 옵션으로 지정한 소유주와 %s그룹 값이 일치하는 경우에만\n"
-"                         소유주와 그룹 설정을 바꿉니다. 속성을 생략하여 조건을\n"
-"                         일치할 필요가 없을 경우 이 옵션을 생략할 수 있습니다\n"
-
 #: src/chown.c:79
 #, c-format
 msgid ""
@@ -1532,6 +1518,14 @@ msgid ""
 msgstr ""
 "사용법: %s [옵션]... %s <파일>...\n"
 "  또는:  %s [옵션]... --reference=<참조파일> <파일>...\n"
+
+#: src/chown.c:84
+msgid "[OWNER][:[GROUP]]"
+msgstr "[소유자][:[그룹]]"
+
+#: src/chown.c:84
+msgid "GROUP"
+msgstr "<그룹>"
 
 #: src/chown.c:87
 msgid ""
@@ -1564,7 +1558,20 @@ msgstr ""
 "                         (심볼릭 링크 소유권을 바꿀 수 있는 시스템에만\n"
 "                         해당합니다)\n"
 
-#: src/chown.c:117
+#: src/chown.c:112
+msgid ""
+"      --from=CURRENT_OWNER:CURRENT_GROUP\n"
+"                         change the ownership of each file only if\n"
+"                         its current owner and/or group match those specified\n"
+"                         here. Either may be omitted, in which case a match\n"
+"                         is not required for the omitted attribute\n"
+msgstr ""
+"      --from=<현재_소유자>:<현재_그룹>\n"
+"                         이 옵션으로 지정한 소유주와 그룹 값이 일치하는 경우에만\n"
+"                         각 파일의 소유권을 바꿉니다. 속성을 생략하여 조건에\n"
+"                         맞출 필요가 없을 경우 이 옵션을 생략할 수 있습니다\n"
+
+#: src/chown.c:123
 msgid ""
 "      --reference=RFILE  use RFILE's ownership rather than specifying values\n"
 "                         RFILE is always dereferenced if a symbolic link.\n"
@@ -1572,7 +1579,7 @@ msgstr ""
 "      --reference=<참조파일>  지정한 값 대신 <참조파일>의 소유자 정보를 활용합니다\n"
 "                          <참조파일>이 심볼릭 링크라면 항상 역참조합니다.\n"
 
-#: src/chown.c:128
+#: src/chown.c:134
 msgid ""
 "\n"
 "Owner is unchanged if missing.  Group is unchanged if missing, but changed\n"
@@ -1584,7 +1591,7 @@ msgstr ""
 "심볼릭 <소유자> 뒤에 ':'을 입력 후 생략할 때는 바뀔 수 있습니다.\n"
 "<소유자>와 <그룹>은 심볼릭 값일 수도 있고 숫자 값일 수도 있습니다.\n"
 
-#: src/chown.c:136
+#: src/chown.c:142
 #, c-format
 msgid ""
 "\n"
@@ -1599,7 +1606,7 @@ msgstr ""
 "  %s root:staff /u  마찬가지이며, 또한 그룹을\"staff\"으로 바꿉니다.\n"
 "  %s -hR root /u    /u 디렉터리와 하위 파일의 소유자를 \"root\"로 바꿉니다.\n"
 
-#: src/chown.c:145
+#: src/chown.c:151
 #, c-format
 msgid ""
 "\n"
@@ -1810,7 +1817,7 @@ msgstr ""
 msgid "file %d is not in sorted order"
 msgstr "%d 파일은 정렬 상태가 아닙니다"
 
-#: src/comm.c:401 src/comm.c:409 src/du.c:1136 src/ls.c:3144 src/wc.c:971
+#: src/comm.c:401 src/comm.c:409 src/du.c:1136 src/ls.c:3147 src/wc.c:971
 msgid "total"
 msgstr "합계"
 
@@ -2068,6 +2075,11 @@ msgstr "%s 디렉터리에 %s 하드 링크를 만들지 않음"
 msgid "exchanged %s <-> %s"
 msgstr "%s <-> %s 맞교환함"
 
+#: src/copy.c:2731
+#, c-format
+msgid "renamed %s -> %s"
+msgstr "%s -> %s 이름 바꿈"
+
 #: src/copy.c:2768
 #, c-format
 msgid "cannot move %s to a subdirectory of itself, %s"
@@ -2128,7 +2140,7 @@ msgstr "%s의 FIFO 버퍼를 만들 수 없습니다"
 msgid "cannot create special file %s"
 msgstr "%s 특수 파일을 만들 수 없습니다"
 
-#: src/copy.c:3107 src/ls.c:3722 src/stat.c:1526
+#: src/copy.c:3107 src/ls.c:3725 src/stat.c:1526
 #, c-format
 msgid "cannot read symbolic link %s"
 msgstr "%s 심볼릭 링크를 읽을 수 없습니다"
@@ -2143,12 +2155,12 @@ msgstr "%s 심볼릭 링크를 만들 수 없습니다"
 msgid "%s has unknown file type"
 msgstr "%s 파일의 형식을 알 수 없습니다"
 
-#: src/copy.c:3334 src/ln.c:388
+#: src/copy.c:3337 src/ln.c:388
 #, c-format
 msgid "cannot un-backup %s"
 msgstr "%s 백업을 복원할 수 없습니다"
 
-#: src/copy.c:3338
+#: src/copy.c:3341
 #, c-format
 msgid "%s -> %s (unbackup)\n"
 msgstr "%s -> %s (백업 복원)\n"
@@ -2245,7 +2257,7 @@ msgstr ""
 
 #: src/cp.c:197
 msgid ""
-"  -n, --no-clobber             (deprecated) silently skip exisiting files.\n"
+"  -n, --no-clobber             (deprecated) silently skip existing files.\n"
 "                                 See also --update\n"
 msgstr ""
 "  -n, --no-clobber             (폐지예정) 기존 파일을 조용히 건너뜁니다.\n"
@@ -5747,27 +5759,27 @@ msgstr "%s의 장치와 inode를 확인할 수 없습니다"
 msgid "%s: not listing already-listed directory"
 msgstr "%s: 이미 확인한 디렉터리를 조회하지 않음"
 
-#: src/ls.c:3045 src/ls.c:3462
+#: src/ls.c:3045 src/ls.c:3465
 #, c-format
 msgid "error canonicalizing %s"
 msgstr "%s 규정화 오류"
 
-#: src/ls.c:3107 src/pwd.c:230
+#: src/ls.c:3110 src/pwd.c:230
 #, c-format
 msgid "reading directory %s"
 msgstr "%s 디렉터리 읽는 중"
 
-#: src/ls.c:3122
+#: src/ls.c:3125
 #, c-format
 msgid "closing directory %s"
 msgstr "%s 디렉터리 닫는 중"
 
-#: src/ls.c:3807
+#: src/ls.c:3810
 #, c-format
 msgid "cannot compare file names %s and %s"
 msgstr "%s와(과) %s 파일 이름을 비교할 수 없습니다"
 
-#: src/ls.c:5431
+#: src/ls.c:5434
 msgid ""
 "List information about the FILEs (the current directory by default).\n"
 "Sort entries alphabetically if none of -cftuvSUX nor --sort is specified.\n"
@@ -5775,7 +5787,7 @@ msgstr ""
 "<파일>의 정보를 나타냅니다(기본: 현재 디렉터리).\n"
 "-cftuvSUX 또는 --sort 옵션을 지정하지 않으면 항목을 알파벳 순으로 정렬합니다.\n"
 
-#: src/ls.c:5438
+#: src/ls.c:5441
 msgid ""
 "  -a, --all                  do not ignore entries starting with .\n"
 "  -A, --almost-all           do not list implied . and ..\n"
@@ -5787,7 +5799,7 @@ msgstr ""
 "      --author               -l 옵션을 붙이면, 각 파일의 작성자를 출력합니다\n"
 "  -b, --escape               출력할 수 없는 문자를 C언어 방식 이스케이프로 출력합니다\n"
 
-#: src/ls.c:5444
+#: src/ls.c:5447
 msgid ""
 "      --block-size=SIZE      with -l, scale sizes by SIZE when printing them;\n"
 "                             e.g., '--block-size=M'; see SIZE format below\n"
@@ -5798,13 +5810,13 @@ msgstr ""
 "                               예: '--block-size=M'. <크기> 형식은 아래 참조\n"
 "\n"
 
-#: src/ls.c:5449
+#: src/ls.c:5452
 msgid "  -B, --ignore-backups       do not list implied entries ending with ~\n"
 msgstr ""
 "  -B, --ignore-backups       ~ 문자로 끝난 암시 항목을 나타내지 않습니다\n"
 "\n"
 
-#: src/ls.c:5452
+#: src/ls.c:5455
 msgid ""
 "  -c                         with -lt: sort by, and show, ctime (time of last\n"
 "                             change of file status information);\n"
@@ -5818,7 +5830,7 @@ msgstr ""
 "                             기타: 최종 수정 시각 내림 차순으로 정렬\n"
 "\n"
 
-#: src/ls.c:5459
+#: src/ls.c:5462
 msgid ""
 "  -C                         list entries by columns\n"
 "      --color[=WHEN]         color the output WHEN; more info below\n"
@@ -5830,7 +5842,7 @@ msgstr ""
 "  -d, --directory            디렉터리의 내용이 아닌 그 자체를 보여줍니다\n"
 "  -D, --dired                이맥스 dir 방식으로 설계한 출력을 만듭니다\n"
 
-#: src/ls.c:5465
+#: src/ls.c:5468
 msgid ""
 "  -f                         do not sort, enable -aU, disable -ls --color\n"
 "  -F, --classify[=WHEN]      append indicator (one of */=>@|) to entries WHEN\n"
@@ -5841,7 +5853,7 @@ msgstr ""
 "      --file-type            비슷하지만, '*'를 붙이는 경우를 제외합니다\n"
 
 # !!DO NOT TRANSLATE!! --format= 다음에 실제로 across 와 같이 입력해야 함. 이 단어를 안내하는 부분.
-#: src/ls.c:5470
+#: src/ls.c:5473
 msgid ""
 "      --format=WORD          across -x, commas -m, horizontal -x, long -l,\n"
 "                             single-column -1, verbose -l, vertical -C\n"
@@ -5851,15 +5863,15 @@ msgstr ""
 "                             single-column -1, verbose -l, vertical -C\n"
 "\n"
 
-#: src/ls.c:5475
+#: src/ls.c:5478
 msgid "      --full-time            like -l --time-style=full-iso\n"
 msgstr "      --full-time            -l --time-style=full-iso 옵션과 유사함\n"
 
-#: src/ls.c:5478
+#: src/ls.c:5481
 msgid "  -g                         like -l, but do not list owner\n"
 msgstr "  -g                         -l과 같지만 소유주를 보여주지 않습니다\n"
 
-#: src/ls.c:5481
+#: src/ls.c:5484
 msgid ""
 "      --group-directories-first\n"
 "                             group directories before files;\n"
@@ -5874,11 +5886,11 @@ msgstr ""
 "                             동작을 끌 수 있습니다.\n"
 "\n"
 
-#: src/ls.c:5488
+#: src/ls.c:5491
 msgid "  -G, --no-group             in a long listing, don't print group names\n"
 msgstr "  -G, --no-group             길게 보여주지만 그룹 이름은 출력하지 않음\n"
 
-#: src/ls.c:5491
+#: src/ls.c:5494
 msgid ""
 "  -h, --human-readable       with -l and -s, print sizes like 1K 234M 2G etc.\n"
 "      --si                   likewise, but use powers of 1000 not 1024\n"
@@ -5886,7 +5898,7 @@ msgstr ""
 "  -h, --human-readable       -l, -s 옵션과 같이, 1K 234M 2G 처럼 크기를 출력.\n"
 "      --si                   비슷하지만 1024배수가 아닌 1000배수를 활용합니다\n"
 
-#: src/ls.c:5495
+#: src/ls.c:5498
 msgid ""
 "  -H, --dereference-command-line\n"
 "                             follow symbolic links listed on the command line\n"
@@ -5894,7 +5906,7 @@ msgstr ""
 "  -H, --dereference-command-line\n"
 "                             명령행에 나타난 심볼릭 링크를 따라갑니다\n"
 
-#: src/ls.c:5499
+#: src/ls.c:5502
 msgid ""
 "      --dereference-command-line-symlink-to-dir\n"
 "                             follow each command line symbolic link\n"
@@ -5906,7 +5918,7 @@ msgstr ""
 "                             심볼릭 링크를 따라갑니다\n"
 "\n"
 
-#: src/ls.c:5505
+#: src/ls.c:5508
 msgid ""
 "      --hide=PATTERN         do not list implied entries matching shell PATTERN\n"
 "                             (overridden by -a or -A)\n"
@@ -5916,11 +5928,11 @@ msgstr ""
 "                             (-a 또는 -A가 더 우선함)\n"
 "\n"
 
-#: src/ls.c:5511
+#: src/ls.c:5514
 msgid "      --hyperlink[=WHEN]     hyperlink file names WHEN\n"
 msgstr "      --hyperlink[=<시기>]   <시기>에 맞춰 파일 이름의 하이퍼링크를 만듭니다\n"
 
-#: src/ls.c:5514
+#: src/ls.c:5517
 msgid ""
 "      --indicator-style=WORD\n"
 "                             append indicator with style WORD to entry names:\n"
@@ -5933,7 +5945,7 @@ msgstr ""
 "                               file-type (--file-type), classify (-F)\n"
 "\n"
 
-#: src/ls.c:5521
+#: src/ls.c:5524
 msgid ""
 "  -i, --inode                print the index number of each file\n"
 "  -I, --ignore=PATTERN       do not list implied entries matching shell PATTERN\n"
@@ -5941,7 +5953,7 @@ msgstr ""
 "  -i, --inode                각 파일의 인덱스 번호를 출력합니다\n"
 "  -I, --ignore=<패턴>        셸 <패턴>에 일치하는 암시 항목을 나타내지 않습니다\n"
 
-#: src/ls.c:5526
+#: src/ls.c:5529
 msgid ""
 "  -k, --kibibytes            default to 1024-byte blocks for file system usage;\n"
 "                             used only with -s and per directory totals\n"
@@ -5951,11 +5963,11 @@ msgstr ""
 "                             디렉터리별 총계를 나타낼 때는 -s 옵션만 함께 사용합니다\n"
 "\n"
 
-#: src/ls.c:5532
+#: src/ls.c:5535
 msgid "  -l                         use a long listing format\n"
 msgstr "  -l                         긴 목록 형식으로 보여줍니다\n"
 
-#: src/ls.c:5535
+#: src/ls.c:5538
 msgid ""
 "  -L, --dereference          when showing file information for a symbolic\n"
 "                             link, show information for the file the link\n"
@@ -5966,11 +5978,11 @@ msgstr ""
 "                               보여주기 보다는 링크 참조의 파일 정보를 보여줍니다\n"
 "\n"
 
-#: src/ls.c:5541
+#: src/ls.c:5544
 msgid "  -m                         fill width with a comma separated list of entries\n"
 msgstr "  -m                         쉼표로 구분한 항목 목록으로 너비를 채웁니다\n"
 
-#: src/ls.c:5545
+#: src/ls.c:5548
 msgid ""
 "  -n, --numeric-uid-gid      like -l, but list numeric user and group IDs\n"
 "  -N, --literal              print entry names without quoting\n"
@@ -5984,11 +5996,11 @@ msgstr ""
 "  -p, --indicator-style=slash\n"
 "                             디렉터리 뒤에 / 표시를 붙입니다\n"
 
-#: src/ls.c:5552
+#: src/ls.c:5555
 msgid "  -q, --hide-control-chars   print ? instead of nongraphic characters\n"
 msgstr "  -q, --hide-control-chars   출력할 수 없는 문자 대신 ? 문자를 출력합니다\n"
 
-#: src/ls.c:5555
+#: src/ls.c:5558
 msgid ""
 "      --show-control-chars   show nongraphic characters as-is (the default,\n"
 "                             unless program is 'ls' and output is a terminal)\n"
@@ -5998,11 +6010,11 @@ msgstr ""
 "                             프로그램이 'ls'이며 출력 대상이 터미널인 경우가 아닐 경우)\n"
 "\n"
 
-#: src/ls.c:5561
+#: src/ls.c:5564
 msgid "  -Q, --quote-name           enclose entry names in double quotes\n"
 msgstr "  -Q, --quote-name           목록 이름을 큰따옴표 안에 넣습니다\n"
 
-#: src/ls.c:5564
+#: src/ls.c:5567
 msgid ""
 "      --quoting-style=WORD   use quoting style WORD for entry names:\n"
 "                             literal, locale, shell, shell-always,\n"
@@ -6015,7 +6027,7 @@ msgstr ""
 "                               (QUOTING_STYLE 환경 변수 값을 덮어씀)\n"
 "\n"
 
-#: src/ls.c:5571
+#: src/ls.c:5574
 msgid ""
 "  -r, --reverse              reverse order while sorting\n"
 "  -R, --recursive            list subdirectories recursively\n"
@@ -6025,11 +6037,11 @@ msgstr ""
 "  -R, --recursive            하위 디렉터리를 연속으로 조회합니다\n"
 "  -s, --size                 각 파일의 블록 단위 할당 크기를 출력합니다\n"
 
-#: src/ls.c:5576
+#: src/ls.c:5579
 msgid "  -S                         sort by file size, largest first\n"
 msgstr "  -S                         큰 파일부터 파일 크기 순서대로 정렬합니다\n"
 
-#: src/ls.c:5579
+#: src/ls.c:5582
 msgid ""
 "      --sort=WORD            sort by WORD instead of name: none (-U), size (-S),\n"
 "                             time (-t), version (-v), extension (-X), width\n"
@@ -6039,7 +6051,7 @@ msgstr ""
 "                             time (-t), version (-v), extension (-X), width\n"
 "\n"
 
-#: src/ls.c:5585
+#: src/ls.c:5588
 msgid ""
 "      --time=WORD            select which timestamp used to display or sort;\n"
 "                               access time (-u): atime, access, use;\n"
@@ -6059,7 +6071,7 @@ msgstr ""
 "                             정렬합니다 (최신 항목 우선)\n"
 "\n"
 
-#: src/ls.c:5595
+#: src/ls.c:5598
 msgid ""
 "      --time-style=TIME_STYLE\n"
 "                             time/date format with -l; see TIME_STYLE below\n"
@@ -6067,7 +6079,7 @@ msgstr ""
 "      --time-style=<시각_형식>\n"
 "                             -l 옵션이 붙은 날짜/시각 형식입니다 아래 <시각_형식> 참조\n"
 
-#: src/ls.c:5599
+#: src/ls.c:5602
 msgid ""
 "  -t                         sort by time, newest first; see --time\n"
 "  -T, --tabsize=COLS         assume tab stops at each COLS instead of 8\n"
@@ -6075,7 +6087,7 @@ msgstr ""
 "  -t                         시간순으로 정렬. 최신이 먼저옵니다. --time 참조\n"
 "  -T, --tabsize=<열>         8 대신 <열> 길이만큼 탭 간격을 지정합니다\n"
 
-#: src/ls.c:5603
+#: src/ls.c:5606
 msgid ""
 "  -u                         with -lt: sort by, and show, access time;\n"
 "                             with -l: show access time and sort by name;\n"
@@ -6087,15 +6099,15 @@ msgstr ""
 "                             기타: 접근 시간순 정렬 후, 최신 항목부터 표시\n"
 "\n"
 
-#: src/ls.c:5609
+#: src/ls.c:5612
 msgid "  -U                         do not sort; list entries in directory order\n"
 msgstr "  -U                         정렬하지 않고 디렉터리 순서대로 보여줍니다\n"
 
-#: src/ls.c:5612
+#: src/ls.c:5615
 msgid "  -v                         natural sort of (version) numbers within text\n"
 msgstr "  -v                         텍스트 내의 (버전) 번호를 자연스레 정렬합니다\n"
 
-#: src/ls.c:5615
+#: src/ls.c:5618
 msgid ""
 "  -w, --width=COLS           set output width to COLS.  0 means no limit\n"
 "  -x                         list entries by lines instead of by columns\n"
@@ -6111,7 +6123,7 @@ msgstr ""
 "      --zero                 각 출력 행 끝을 개행문자가 아닌 NUL 문자로 끝내기\n"
 "  -1                         한 줄당 파일 하나 나열\n"
 
-#: src/ls.c:5626
+#: src/ls.c:5629
 msgid ""
 "\n"
 "The TIME_STYLE argument can be full-iso, long-iso, iso, locale, or +FORMAT.\n"
@@ -6127,7 +6139,7 @@ msgstr ""
 "<시각_형식> 앞에 'posix-' 접두부를 붙이면 POSIX 로캘이 아닐 경우에만 동작합니다.\n"
 "<시각_형식> 환경 변수는 또한 활용 기본 모양새를 설정하기도 합니다.\n"
 
-#: src/ls.c:5634
+#: src/ls.c:5637
 msgid ""
 "\n"
 "The WHEN argument defaults to 'always' and can also be 'auto' or 'never'.\n"
@@ -6135,7 +6147,7 @@ msgstr ""
 "\n"
 "<시기> 인자에는 'always'가 기본값으로 들어가며, 'auto' 또는 'never' 값이 들어갈 수 있습니다.\n"
 
-#: src/ls.c:5638
+#: src/ls.c:5641
 msgid ""
 "\n"
 "Using color to distinguish file types is disabled both by default and\n"
@@ -6149,7 +6161,7 @@ msgstr ""
 "했을 경우에만 ls 명령에서 색상 코드를 출력합니다.  LS_COLORS 환경 변수에서\n"
 "설정을 바꿀 수 있습니다.  이 값을 설정하려면 dircolors(1) 명령을 사용하십시오.\n"
 
-#: src/ls.c:5645
+#: src/ls.c:5648
 msgid ""
 "\n"
 "Exit status:\n"
