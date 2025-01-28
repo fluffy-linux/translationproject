@@ -7,16 +7,16 @@
 # Funda Wang <fundawang@linux.net.cn>, 2004, 2005.
 # Ji ZhengYu <zhengyuji@gmail.com>, 2009.
 # Aron Xu <happyaron.xu@gmail.com>, 2009, 2010, 2011, 2015.
-# Boyuan Yang <073plan@gmail.com>, 2018, 2019, 2020, 2021.
-# Wenbin Lv <wenbin816@gmail.com>, 2022, 2023, 2024.
+# Boyuan Yang <073plan@gmail.com>, 2018, 2019, 2020, 2021, 2025.
+# Wenbin Lv <wenbin816@gmail.com>, 2022, 2023, 2024, 2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: coreutils 9.5-pre2\n"
+"Project-Id-Version: coreutils 9.6-pre1\n"
 "Report-Msgid-Bugs-To: bug-coreutils@gnu.org\n"
-"POT-Creation-Date: 2024-03-26 21:45+0000\n"
-"PO-Revision-Date: 2024-03-28 00:19+0800\n"
-"Last-Translator: Wenbin Lv <wenbin816@gmail.com>\n"
+"POT-Creation-Date: 2025-01-13 14:11+0000\n"
+"PO-Revision-Date: 2025-01-16 13:32-0500\n"
+"Last-Translator: Boyuan Yang <073plan@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.5\n"
 
 #: lib/argmatch.c:145
 #, c-format
@@ -140,17 +140,17 @@ msgstr "奇怪的文件"
 msgid "error closing file"
 msgstr "关闭文件时出错"
 
-#: lib/closeout.c:121 src/mktemp.c:342 src/od.c:1021 src/system.h:773
+#: lib/closeout.c:121 src/mktemp.c:342 src/od.c:1022 src/system.h:749
 #, c-format
 msgid "write error"
 msgstr "写入错误"
 
-#: lib/copy-acl.c:54 src/copy.c:1692 src/copy.c:3309
+#: lib/copy-acl.c:54 src/copy.c:1691 src/copy.c:3307
 #, c-format
 msgid "preserving permissions for %s"
 msgstr "保留 %s 的权限"
 
-#: lib/error.c:194
+#: lib/error.c:208
 msgid "Unknown system error"
 msgstr "未知的系统错误"
 
@@ -265,9 +265,9 @@ msgstr "%s: 无效的选项 -- \"%c\"\n"
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: 选项必须带参数 -- \"%c\"\n"
 
-#: lib/mkdir-p.c:162 src/copy.c:2244 src/copy.c:2338 src/copy.c:2924
-#: src/copy.c:3295 src/find-mount-point.c:82 src/install.c:661
-#: src/realpath.c:144 src/stat.c:1481 src/truncate.c:322
+#: lib/mkdir-p.c:162 src/copy.c:2243 src/copy.c:2335 src/copy.c:2921
+#: src/copy.c:3293 src/find-mount-point.c:82 src/install.c:661
+#: src/realpath.c:144 src/stat.c:1480 src/truncate.c:322
 #, c-format
 msgid "cannot stat %s"
 msgstr "对 %s 调用 stat 失败"
@@ -277,17 +277,16 @@ msgstr "对 %s 调用 stat 失败"
 msgid "cannot change permissions of %s"
 msgstr "无法更改 %s 的权限"
 
-#: lib/mkdir-p.c:200 src/copy.c:2913 src/install.c:699 src/install.c:712
+#: lib/mkdir-p.c:200 src/copy.c:2910 src/install.c:699 src/install.c:712
 #, c-format
 msgid "cannot create directory %s"
 msgstr "无法创建目录 %s"
 
-#: lib/obstack.c:317 lib/obstack.c:319 lib/xalloc-die.c:34 src/csplit.c:226
+#: lib/obstack.c:320 lib/obstack.c:322 lib/xalloc-die.c:34 src/csplit.c:227
 msgid "memory exhausted"
 msgstr "内存耗尽"
 
 #: lib/openat-die.c:38
-#, c-format
 msgid "unable to record current working directory"
 msgstr "无法记录当前工作目录"
 
@@ -330,9 +329,9 @@ msgstr "\""
 msgid "%s: end of file"
 msgstr "%s: 文件结束"
 
-#: lib/randread.c:109 src/date.c:369 src/dircolors.c:303 src/du.c:1073
-#: src/digest.c:1291 src/tac.c:238 src/tac.c:342 src/tac.c:393 src/tac.c:474
-#: src/tsort.c:454 src/wc.c:921
+#: lib/randread.c:109 src/date.c:369 src/dircolors.c:303 src/du.c:1057
+#: src/digest.c:1295 src/tac.c:238 src/tac.c:342 src/tac.c:393 src/tac.c:474
+#: src/tsort.c:454 src/wc.c:919
 #, c-format
 msgid "%s: read error"
 msgstr "%s: 读取错误"
@@ -444,7 +443,7 @@ msgstr "^[yY]"
 msgid "^[nN]"
 msgstr "^[nN]"
 
-#: lib/set-acl.c:46 src/copy.c:2936 src/cp.c:562
+#: lib/set-acl.c:46 src/copy.c:2933 src/cp.c:562
 #, c-format
 msgid "setting permissions for %s"
 msgstr "设置 %s 的权限"
@@ -607,12 +606,12 @@ msgstr "iconv 函数不存在"
 msgid "character out of range"
 msgstr "字符超出范围"
 
-#: lib/unicodeio.c:198
+#: lib/unicodeio.c:191
 #, c-format
 msgid "cannot convert U+%04X to local character set"
 msgstr "无法将 U+%04X 转换为本地的字符集"
 
-#: lib/unicodeio.c:200
+#: lib/unicodeio.c:193
 #, c-format
 msgid "cannot convert U+%04X to local character set: %s"
 msgstr "无法将 U+%04X 转换为本地的字符集：%s"
@@ -632,11 +631,6 @@ msgstr "无效的组"
 #: lib/userspec.c:279
 msgid "warning: '.' should be ':'"
 msgstr "警告：\".\" 应为 \":\""
-
-#: lib/verror.c:76
-#, c-format
-msgid "unable to display error message"
-msgstr "无法显示错误信息"
 
 #: lib/version-etc.c:73
 #, c-format
@@ -806,7 +800,7 @@ msgstr "GNU 软件一般性帮助：<%s>\n"
 msgid "failed to set file descriptor text/binary mode"
 msgstr "设置文件描述符为文本/二进制模式时失败"
 
-#: lib/xmemcoll.c:39 src/expr.c:911
+#: lib/xmemcoll.c:39 src/expr.c:912
 #, c-format
 msgid "string comparison failed"
 msgstr "字符串比较失败"
@@ -821,37 +815,37 @@ msgstr "请设置 LC_ALL='C' 以临时解决问题。"
 msgid "The strings compared were %s and %s."
 msgstr "比较的字符串为 %s 和 %s。"
 
-#: lib/xprintf.c:50 lib/xprintf.c:76
+#: lib/xprintf.c:48 lib/xprintf.c:70
 #, c-format
 msgid "cannot perform formatted output"
 msgstr "不能执行格式化输出"
 
-#: lib/xstrtol-error.c:63
+#: lib/xstrtol-error.c:64
 #, c-format
 msgid "invalid %s%s argument '%s'"
 msgstr "无效的 %s%s 参数 \"%s\""
 
-#: lib/xstrtol-error.c:68
+#: lib/xstrtol-error.c:69
 #, c-format
 msgid "invalid suffix in %s%s argument '%s'"
 msgstr "%s%s 参数 \"%s\" 的后缀无效"
 
-#: lib/xstrtol-error.c:72
+#: lib/xstrtol-error.c:73
 #, c-format
 msgid "%s%s argument '%s' too large"
 msgstr "%s%s 参数 \"%s\" 太大"
 
 #. This is a proper name. See the gettext manual, section Names.
 #: src/basename.c:28 src/chmod.c:38 src/chown.c:36 src/comm.c:37 src/cp.c:44
-#: src/csplit.c:43 src/cut.c:43 src/date.c:38 src/dd.c:43 src/df.c:45
+#: src/csplit.c:44 src/cut.c:43 src/date.c:38 src/dd.c:42 src/df.c:46
 #: src/dirname.c:31 src/du.c:53 src/env.c:36 src/expand.c:47 src/fold.c:35
 #: src/groups.c:35 src/head.c:46 src/id.c:40 src/install.c:50 src/ln.c:44
-#: src/ls.c:131 src/digest.c:140 src/mkdir.c:37 src/mkfifo.c:34 src/mknod.c:35
-#: src/mv.c:43 src/nice.c:38 src/nl.c:40 src/paste.c:51 src/pathchk.c:31
-#: src/pinky.c:37 src/printenv.c:44 src/printf.c:68 src/rm.c:39 src/rmdir.c:36
-#: src/stty.c:66 src/tac.c:57 src/tail.c:73 src/tee.c:38 src/touch.c:43
+#: src/ls.c:133 src/digest.c:140 src/mkdir.c:37 src/mkfifo.c:34 src/mknod.c:35
+#: src/mv.c:43 src/nice.c:39 src/nl.c:40 src/paste.c:51 src/pathchk.c:31
+#: src/pinky.c:37 src/printenv.c:44 src/printf.c:33 src/rm.c:39 src/rmdir.c:36
+#: src/stty.c:66 src/tac.c:57 src/tail.c:74 src/tee.c:38 src/touch.c:43
 #: src/tty.c:43 src/uname.c:54 src/unexpand.c:48 src/uniq.c:41 src/uptime.c:36
-#: src/users.c:34 src/wc.c:44 src/who.c:48 src/yes.c:31
+#: src/users.c:34 src/wc.c:45 src/who.c:48 src/yes.c:31
 msgid "David MacKenzie"
 msgstr "David MacKenzie"
 
@@ -900,24 +894,24 @@ msgstr ""
 "  %s -a any/str1 any/str2   -> \"str1\" 然后是 \"str2\"\n"
 
 #: src/basename.c:169 src/chcon.c:536 src/chmod.c:611 src/chown.c:288
-#: src/chroot.c:279 src/comm.c:495 src/csplit.c:1361 src/dirname.c:115
-#: src/expr.c:332 src/join.c:1171 src/link.c:74 src/mkdir.c:259
+#: src/chroot.c:279 src/comm.c:495 src/csplit.c:1353 src/dirname.c:115
+#: src/expr.c:333 src/join.c:1171 src/link.c:74 src/mkdir.c:259
 #: src/mkfifo.c:133 src/mknod.c:174 src/nohup.c:113 src/pathchk.c:146
-#: src/printf.c:705 src/readlink.c:144 src/realpath.c:235 src/rm.c:339
-#: src/rmdir.c:234 src/seq.c:631 src/sleep.c:114 src/stat.c:1956
-#: src/stdbuf.c:368 src/tr.c:1741 src/unlink.c:72
+#: src/printf.c:732 src/readlink.c:144 src/realpath.c:235 src/rm.c:339
+#: src/rmdir.c:234 src/seq.c:611 src/sleep.c:113 src/stat.c:1956
+#: src/stdbuf.c:368 src/tr.c:1742 src/unlink.c:72
 #, c-format
 msgid "missing operand"
 msgstr "缺少操作对象"
 
-#: src/basename.c:175 src/basenc.c:1369 src/comm.c:503 src/cp.c:641
-#: src/date.c:534 src/dircolors.c:482 src/du.c:1018 src/hostid.c:71
+#: src/basename.c:175 src/basenc.c:1367 src/comm.c:503 src/cp.c:641
+#: src/date.c:534 src/dircolors.c:482 src/du.c:1002 src/hostid.c:71
 #: src/hostname.c:91 src/install.c:961 src/join.c:971 src/link.c:82
-#: src/ln.c:593 src/logname.c:68 src/mknod.c:185 src/mv.c:466 src/nproc.c:114
-#: src/od.c:1931 src/ptx.c:1980 src/seq.c:637 src/shuf.c:495 src/sort.c:4721
-#: src/split.c:1594 src/tr.c:1756 src/tsort.c:547 src/tty.c:112 src/uname.c:265
+#: src/ln.c:593 src/logname.c:68 src/mknod.c:185 src/mv.c:439 src/nproc.c:115
+#: src/od.c:1930 src/ptx.c:1954 src/seq.c:617 src/shuf.c:489 src/sort.c:4730
+#: src/split.c:1593 src/tr.c:1757 src/tsort.c:547 src/tty.c:112 src/uname.c:265
 #: src/uniq.c:503 src/uniq.c:520 src/unlink.c:78 src/uptime.c:202
-#: src/users.c:143 src/wc.c:816 src/who.c:828 src/whoami.c:76
+#: src/users.c:143 src/wc.c:814 src/who.c:828 src/whoami.c:76
 #, c-format
 msgid "extra operand %s"
 msgstr "多余的操作对象 %s"
@@ -1023,52 +1017,52 @@ msgstr ""
 "换行符。使用 --ignore-garbage 来使程序在已编码的流中遇到字母表以外的\n"
 "字节后尝试恢复执行。\n"
 
-#: src/basenc.c:740
+#: src/basenc.c:738
 #, c-format
 msgid "invalid input (length must be multiple of 4 characters)"
 msgstr "无效的输入（长度必须为 4 字符的整数倍）"
 
-#: src/basenc.c:1082 src/cat.c:799 src/fmt.c:449
+#: src/basenc.c:1080 src/cat.c:810 src/fmt.c:449
 #, c-format
 msgid "closing standard input"
 msgstr "关闭标准输入"
 
-#: src/basenc.c:1129 src/basenc.c:1174 src/csplit.c:270 src/csplit.c:1428
-#: src/fmt.c:501 src/join.c:473 src/shuf.c:230 src/shuf.c:276 src/shuf.c:564
-#: src/tac-pipe.c:74 src/tee.c:328 src/tr.c:1599
+#: src/basenc.c:1127 src/basenc.c:1172 src/csplit.c:269 src/csplit.c:1420
+#: src/fmt.c:501 src/join.c:473 src/shuf.c:224 src/shuf.c:270 src/shuf.c:558
+#: src/tac-pipe.c:73 src/tee.c:328 src/tr.c:1600
 #, c-format
 msgid "read error"
 msgstr "读取错误"
 
-#: src/basenc.c:1208
+#: src/basenc.c:1206
 #, c-format
 msgid "invalid input"
 msgstr "无效的输入"
 
-#: src/basenc.c:1255
+#: src/basenc.c:1253
 msgid "invalid wrap size"
 msgstr "无效的自动换行字符数"
 
-#: src/basenc.c:1362
+#: src/basenc.c:1360
 #, c-format
 msgid "missing encoding type"
 msgstr "缺少编码类型"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/cat.c:47 src/cp.c:43 src/df.c:44 src/du.c:52 src/factor.c:121
+#: src/cat.c:47 src/cp.c:43 src/df.c:45 src/du.c:52 src/factor.c:123
 #: src/split.c:51
 msgid "Torbjorn Granlund"
-msgstr "Torbjorn Granlund"
+msgstr "Torbjörn Granlund"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/cat.c:48 src/comm.c:36 src/ls.c:130 src/rm.c:40 src/split.c:52
+#: src/cat.c:48 src/comm.c:36 src/ls.c:132 src/rm.c:40 src/split.c:52
 #: src/tee.c:37 src/uniq.c:40
 msgid "Richard M. Stallman"
 msgstr "Richard M. Stallman"
 
-#: src/cat.c:90 src/df.c:1529 src/expand.c:67 src/fold.c:65 src/head.c:109
-#: src/ls.c:5433 src/digest.c:420 src/nl.c:177 src/paste.c:423 src/pr.c:2755
-#: src/rm.c:131 src/tac.c:119 src/tail.c:267 src/tee.c:87 src/unexpand.c:76
+#: src/cat.c:90 src/df.c:1510 src/expand.c:67 src/fold.c:65 src/head.c:109
+#: src/ls.c:5380 src/digest.c:423 src/nl.c:177 src/paste.c:423 src/pr.c:2758
+#: src/rm.c:131 src/tac.c:119 src/tail.c:268 src/tee.c:87 src/unexpand.c:76
 #, c-format
 msgid "Usage: %s [OPTION]... [FILE]...\n"
 msgstr "用法：%s [选项]... [文件]...\n"
@@ -1125,13 +1119,13 @@ msgstr ""
 msgid "cannot do ioctl on %s"
 msgstr "对 %s 调用 ioctl 失败"
 
-#: src/cat.c:643 src/dd.c:2464 src/sort.c:406 src/tail.c:2450 src/tee.c:255
+#: src/cat.c:643 src/dd.c:2463 src/sort.c:407 src/tail.c:2471 src/tee.c:255
 #: src/yes.c:127
 #, c-format
 msgid "standard output"
 msgstr "标准输出"
 
-#: src/cat.c:712
+#: src/cat.c:722
 #, c-format
 msgid "%s: input file is output file"
 msgstr "%s: 输入文件是输出文件"
@@ -1144,9 +1138,9 @@ msgstr "Russell Coker"
 #. This is a proper name. See the gettext manual, section Names.
 #: src/chcon.c:36 src/chmod.c:39 src/chown.c:37 src/cp.c:45 src/cut.c:44
 #: src/dirname.c:32 src/du.c:55 src/head.c:47 src/hostid.c:31 src/hostname.c:31
-#: src/mktemp.c:34 src/mv.c:44 src/nohup.c:33 src/od.c:40 src/pathchk.c:32
-#: src/pwd.c:30 src/rm.c:41 src/sleep.c:32 src/sync.c:30 src/tail.c:75
-#: src/tr.c:37 src/true.c:33
+#: src/mktemp.c:34 src/mv.c:44 src/nohup.c:33 src/od.c:41 src/pathchk.c:32
+#: src/pwd.c:30 src/rm.c:41 src/sleep.c:32 src/sync.c:30 src/tail.c:76
+#: src/tr.c:38 src/true.c:33
 msgid "Jim Meyering"
 msgstr "Jim Meyering"
 
@@ -1160,8 +1154,8 @@ msgstr "创建安全上下文失败：%s"
 msgid "failed to set %s security context component to %s"
 msgstr "设置 %s 安全上下文组件为 %s 失败"
 
-#: src/chcon.c:155 src/chcon.c:547 src/copy.c:1046 src/runcon.c:215
-#: src/stat.c:845
+#: src/chcon.c:155 src/chcon.c:547 src/copy.c:1045 src/runcon.c:215
+#: src/stat.c:844
 #, c-format
 msgid "failed to get security context of %s"
 msgstr "无法取得 %s 的安全上下文"
@@ -1176,13 +1170,13 @@ msgstr "无法对无标签的文件 %s 只应用一部分上下文"
 msgid "failed to change context of %s to %s"
 msgstr "修改 %s 的上下文为 %s 失败"
 
-#: src/chcon.c:254 src/chmod.c:239 src/chown-core.c:336 src/copy.c:833
-#: src/du.c:531 src/ls.c:3512
+#: src/chcon.c:254 src/chmod.c:239 src/chown-core.c:336 src/copy.c:832
+#: src/du.c:517 src/ls.c:3492
 #, c-format
 msgid "cannot access %s"
 msgstr "无法访问 %s"
 
-#: src/chcon.c:265 src/chmod.c:250 src/chown-core.c:349 src/du.c:511
+#: src/chcon.c:265 src/chmod.c:250 src/chown-core.c:349 src/du.c:497
 #, c-format
 msgid "cannot read directory %s"
 msgstr "无法读取目录 %s"
@@ -1197,7 +1191,7 @@ msgstr "正在更改 %s 的安全上下文\n"
 msgid "fts_read failed"
 msgstr "fts_read 失败"
 
-#: src/chcon.c:337 src/chmod.c:399 src/chown-core.c:574 src/du.c:712
+#: src/chcon.c:337 src/chmod.c:399 src/chown-core.c:574 src/du.c:696
 #: src/remove.c:642
 #, c-format
 msgid "fts_close failed"
@@ -1303,8 +1297,8 @@ msgid "-R -h requires -P"
 msgstr "-R -h 需要 -P"
 
 #: src/chcon.c:538 src/chmod.c:613 src/chown.c:290 src/comm.c:497
-#: src/csplit.c:1363 src/join.c:1173 src/link.c:76 src/mknod.c:176
-#: src/tr.c:1744
+#: src/csplit.c:1355 src/join.c:1173 src/link.c:76 src/mknod.c:176
+#: src/tr.c:1745
 #, c-format
 msgid "missing operand after %s"
 msgstr "%s 后缺少操作对象"
@@ -1571,10 +1565,10 @@ msgstr ""
 
 #: src/chown.c:123
 msgid ""
-"      --reference=RFILE  use RFILE's ownership rather than specifying values\n"
+"      --reference=RFILE  use RFILE's ownership rather than specifying values.\n"
 "                         RFILE is always dereferenced if a symbolic link.\n"
 msgstr ""
-"      --reference=参考文件  使用 <参考文件> 的所有者和组，而非指定一个值\n"
+"      --reference=参考文件  使用 <参考文件> 的所有者和组，而非指定一个值。\n"
 "                            如果 <参考文件> 是符号链接，则总是解引用它。\n"
 
 #: src/chown.c:134
@@ -1687,41 +1681,67 @@ msgstr "无法切换到根目录"
 
 #: src/chroot.c:378
 #, c-format
-msgid "no group specified for unknown uid: %d"
-msgstr "没有为未知的 UID (%d) 指定组"
+msgid "no group specified for unknown uid: %ju"
+msgstr "没有为未知的 UID (%ju) 指定组"
 
-#: src/chroot.c:403
+#: src/chroot.c:404
 #, c-format
 msgid "failed to get supplemental groups"
 msgstr "获取附加组失败"
 
-#: src/chroot.c:415
+#: src/chroot.c:416
 #, c-format
 msgid "failed to set supplemental groups"
 msgstr "设置附加组失败"
 
-#: src/chroot.c:421
+#: src/chroot.c:422
 #, c-format
 msgid "failed to set group-ID"
 msgstr "设置组 ID 失败"
 
-#: src/chroot.c:424
+#: src/chroot.c:425
 #, c-format
 msgid "failed to set user-ID"
 msgstr "设置用户 ID 失败"
 
-#: src/chroot.c:430 src/nohup.c:228 src/stdbuf.c:389 src/timeout.c:570
+#: src/chroot.c:431 src/nohup.c:228 src/stdbuf.c:389 src/timeout.c:572
 #, c-format
 msgid "failed to run command %s"
 msgstr "无法运行命令 %s"
 
-#: src/cksum.c:155
+#: src/cksum.c:159
 msgid "using pclmul hardware support"
 msgstr "使用 pclmul 硬件支持"
 
-#: src/cksum.c:156
+#: src/cksum.c:160
 msgid "pclmul support not detected"
 msgstr "未探测到 pclmul 支持"
+
+#: src/cksum.c:180 src/wc.c:141
+#, c-format
+msgid "using avx2 hardware support"
+msgstr "正在使用 avx2 硬件支持"
+
+#: src/cksum.c:181 src/wc.c:142
+#, c-format
+msgid "avx2 support not detected"
+msgstr "未检测到 avx2 支持"
+
+#: src/cksum.c:202
+msgid "using avx512 hardware support"
+msgstr "正在使用 avx512 硬件支持"
+
+#: src/cksum.c:203
+msgid "avx512 support not detected"
+msgstr "未检测到 avx512 支持"
+
+#: src/cksum.c:221
+msgid "using vmull hardware support"
+msgstr "使用 vmull 硬件支持"
+
+#: src/cksum.c:222
+msgid "vmull support not detected"
+msgstr "未探测到 vmull 支持"
 
 #: src/comm.c:106 src/join.c:196
 #, c-format
@@ -1812,7 +1832,7 @@ msgstr ""
 msgid "file %d is not in sorted order"
 msgstr "文件 %d 没有被正确排序"
 
-#: src/comm.c:401 src/comm.c:409 src/du.c:1136 src/ls.c:3147 src/wc.c:971
+#: src/comm.c:401 src/comm.c:409 src/du.c:1120 src/ls.c:3164 src/wc.c:969
 msgid "total"
 msgstr "总计"
 
@@ -1826,336 +1846,336 @@ msgstr "输入没有被正确排序"
 msgid "multiple output delimiters specified"
 msgstr "指定了多个输出分隔符"
 
-#: src/copy.c:258 src/copy.c:670 src/copy.c:1554
+#: src/copy.c:257 src/copy.c:669 src/copy.c:1553
 #, c-format
 msgid "cannot lseek %s"
 msgstr "对 %s 调用 lseek 失败"
 
-#: src/copy.c:268 src/copy.c:663
+#: src/copy.c:267 src/copy.c:662
 #, c-format
 msgid "error deallocating %s"
 msgstr "取消分配 %s 时出错"
 
-#: src/copy.c:370
+#: src/copy.c:369
 #, c-format
 msgid "error copying %s to %s"
 msgstr "复制 %s 到 %s 时出错"
 
-#: src/copy.c:396 src/dd.c:1888 src/dd.c:2212 src/du.c:1133 src/head.c:156
-#: src/head.c:308 src/head.c:390 src/head.c:587 src/head.c:669 src/head.c:738
-#: src/head.c:788 src/head.c:811 src/tail.c:451 src/tail.c:561 src/tail.c:610
-#: src/tail.c:706 src/tail.c:833 src/tail.c:881 src/tail.c:918 src/tail.c:2041
-#: src/tail.c:2074 src/uniq.c:451
+#: src/copy.c:395 src/dd.c:1887 src/dd.c:2211 src/du.c:1117 src/head.c:156
+#: src/head.c:301 src/head.c:376 src/head.c:572 src/head.c:654 src/head.c:723
+#: src/head.c:772 src/head.c:795 src/tail.c:452 src/tail.c:558 src/tail.c:607
+#: src/tail.c:703 src/tail.c:831 src/tail.c:879 src/tail.c:916 src/tail.c:2064
+#: src/tail.c:2097 src/uniq.c:451
 #, c-format
 msgid "error reading %s"
 msgstr "读取 %s 时出错"
 
-#: src/copy.c:429 src/dd.c:2275 src/dd.c:2338 src/head.c:185 src/tail.c:425
+#: src/copy.c:428 src/dd.c:2274 src/dd.c:2337 src/head.c:185 src/tail.c:426
 #, c-format
 msgid "error writing %s"
 msgstr "写入 %s 时出错"
 
-#: src/copy.c:458
+#: src/copy.c:457
 #, c-format
 msgid "overflow reading %s"
 msgstr "读取 %s 时溢出"
 
-#: src/copy.c:606
+#: src/copy.c:605
 #, c-format
 msgid "%s: write failed"
 msgstr "%s: 写入失败"
 
-#: src/copy.c:656 src/copy.c:1616
+#: src/copy.c:655 src/copy.c:1615
 #, c-format
 msgid "failed to extend %s"
 msgstr "扩展 %s 失败"
 
-#: src/copy.c:946
+#: src/copy.c:945
 #, c-format
 msgid "clearing permissions for %s"
 msgstr "清除 %s 的权限"
 
-#: src/copy.c:963 src/copy.c:3151 src/cp.c:354
+#: src/copy.c:962 src/copy.c:3149 src/cp.c:354
 #, c-format
 msgid "failed to preserve ownership for %s"
 msgstr "无法保留 %s 的所有权"
 
-#: src/copy.c:989
+#: src/copy.c:988
 #, c-format
 msgid "failed to lookup file %s"
 msgstr "查找文件 %s 失败"
 
-#: src/copy.c:994
+#: src/copy.c:993
 #, c-format
 msgid "failed to preserve authorship for %s"
 msgstr "无法保留 %s 的作者"
 
-#: src/copy.c:1031 src/cp.c:1290 src/install.c:935 src/mkdir.c:276
+#: src/copy.c:1030 src/cp.c:1266 src/install.c:935 src/mkdir.c:276
 #: src/mkfifo.c:147 src/mknod.c:203
 #, c-format
 msgid "failed to set default file creation context to %s"
 msgstr "无法设置默认文件创建上下文为 %s"
 
-#: src/copy.c:1061
+#: src/copy.c:1060
 #, c-format
 msgid "failed to set default file creation context for %s"
 msgstr "无法设置 %s 的默认文件创建上下文"
 
-#: src/copy.c:1087
+#: src/copy.c:1086
 #, c-format
 msgid "failed to set the security context of %s"
 msgstr "设置 %s 的安全上下文失败"
 
-#: src/copy.c:1189
+#: src/copy.c:1188
 #, c-format
 msgid "failed to clone %s from %s"
 msgstr "从 %2$s 克隆到 %1$s 失败"
 
-#: src/copy.c:1198 src/copy.c:1320 src/copy.c:2551 src/remove.c:268
+#: src/copy.c:1197 src/copy.c:1319 src/copy.c:2548 src/remove.c:268
 #: src/remove.c:285 src/remove.c:305 src/remove.c:430 src/remove.c:458
 #, c-format
 msgid "cannot remove %s"
 msgstr "无法删除 %s"
 
-#: src/copy.c:1254 src/csplit.c:612 src/du.c:1025 src/fmt.c:440 src/head.c:890
-#: src/split.c:1610 src/tail.c:2015 src/wc.c:828
+#: src/copy.c:1253 src/csplit.c:612 src/du.c:1009 src/fmt.c:440 src/head.c:878
+#: src/split.c:1609 src/tail.c:2038 src/wc.c:826
 #, c-format
 msgid "cannot open %s for reading"
 msgstr "无法以读模式打开 %s"
 
-#: src/copy.c:1260 src/copy.c:1529 src/dd.c:1811 src/dd.c:2350 src/dd.c:2509
-#: src/head.c:849 src/tail.c:1855 src/tail.c:1918 src/truncate.c:113
+#: src/copy.c:1259 src/copy.c:1528 src/dd.c:1810 src/dd.c:2349 src/dd.c:2508
+#: src/head.c:837 src/tail.c:1854 src/tail.c:1930 src/truncate.c:113
 #, c-format
 msgid "cannot fstat %s"
 msgstr "对 %s 调用 fstat 失败"
 
-#: src/copy.c:1270
+#: src/copy.c:1269
 #, c-format
 msgid "skipping file %s, as it was replaced while being copied"
 msgstr "跳过文件 %s，因为它在复制过程中被其他文件替换了"
 
-#: src/copy.c:1316 src/copy.c:2139 src/copy.c:2556 src/remove.c:400
+#: src/copy.c:1315 src/copy.c:2138 src/copy.c:2553 src/remove.c:400
 #, c-format
 msgid "removed %s\n"
 msgstr "已删除 %s\n"
 
-#: src/copy.c:1403
+#: src/copy.c:1402
 #, c-format
 msgid "updating times for %s"
 msgstr "更新 %s 的时间"
 
-#: src/copy.c:1479
+#: src/copy.c:1478
 #, c-format
 msgid "not writing through dangling symlink %s"
 msgstr "不写入悬空符号链接 %s 的目标"
 
-#: src/copy.c:1500
+#: src/copy.c:1499
 #, c-format
 msgid "cannot create regular file %s"
 msgstr "无法创建普通文件 %s"
 
-#: src/copy.c:1630 src/copy.c:3223
+#: src/copy.c:1629 src/copy.c:3221
 #, c-format
 msgid "preserving times for %s"
 msgstr "保留 %s 的时间"
 
-#: src/copy.c:1705 src/copy.c:1711 src/head.c:898 src/sync.c:161
+#: src/copy.c:1704 src/copy.c:1710 src/head.c:886 src/sync.c:161
 #: src/touch.c:166 src/truncate.c:375
 #, c-format
 msgid "failed to close %s"
 msgstr "关闭 %s 失败"
 
-#: src/copy.c:1996
+#: src/copy.c:1995
 #, c-format
 msgid "%s: replace %s, overriding mode %04lo (%s)? "
 msgstr "%s: 是否替换 %s，而忽略模式 %04lo (%s)？"
 
-#: src/copy.c:1997
+#: src/copy.c:1996
 #, c-format
 msgid "%s: unwritable %s (mode %04lo, %s); try anyway? "
 msgstr "%s: %s 不可写（模式 %04lo，%s）；仍然尝试？"
 
-#: src/copy.c:2004
+#: src/copy.c:2003
 #, c-format
 msgid "%s: overwrite %s? "
 msgstr "%s: 是否覆盖 %s？"
 
-#: src/copy.c:2083
+#: src/copy.c:2082
 #, c-format
 msgid " (backup: %s)"
 msgstr "（备份：%s）"
 
-#: src/copy.c:2093
+#: src/copy.c:2092
 #, c-format
 msgid "failed to restore the default file creation context"
 msgstr "恢复默认的文件创建上下文失败"
 
-#: src/copy.c:2133
+#: src/copy.c:2132
 #, c-format
 msgid "cannot create hard link %s to %s"
 msgstr "无法创建指向 %2$s 的硬链接 %1$s"
 
-#: src/copy.c:2253
+#: src/copy.c:2252
 #, c-format
 msgid "-r not specified; omitting directory %s"
 msgstr "未指定 -r；略过目录 %s"
 
-#: src/copy.c:2254
+#: src/copy.c:2253
 #, c-format
 msgid "omitting directory %s"
 msgstr "略过目录 %s"
 
-#: src/copy.c:2277
+#: src/copy.c:2276
 #, c-format
 msgid "warning: source file %s specified more than once"
 msgstr "警告：源文件 %s 被指定了超过一次"
 
-#: src/copy.c:2353 src/ln.c:267
+#: src/copy.c:2350 src/ln.c:267
 #, c-format
 msgid "%s and %s are the same file"
 msgstr "%s 与 %s 为同一文件"
 
-#: src/copy.c:2443
+#: src/copy.c:2440
 #, c-format
 msgid "not replacing %s"
 msgstr "不替换 %s"
 
-#: src/copy.c:2445
+#: src/copy.c:2442
 #, c-format
 msgid "skipped %s\n"
 msgstr "已跳过 %s\n"
 
-#: src/copy.c:2480 src/ln.c:238
+#: src/copy.c:2477 src/ln.c:238
 #, c-format
 msgid "will not overwrite just-created %s with %s"
 msgstr "不会以 %2$s 覆盖刚创建的 %1$s"
 
-#: src/copy.c:2507
+#: src/copy.c:2504
 #, c-format
 msgid "backing up %s might destroy source;  %s not moved"
 msgstr "备份 %s 可能破坏源文件；未移动 %s"
 
-#: src/copy.c:2508
+#: src/copy.c:2505
 #, c-format
 msgid "backing up %s might destroy source;  %s not copied"
 msgstr "备份 %s 可能破坏源文件；未复制 %s"
 
-#: src/copy.c:2534 src/ln.c:300
+#: src/copy.c:2531 src/ln.c:300
 #, c-format
 msgid "cannot backup %s"
 msgstr "无法备份 %s"
 
-#: src/copy.c:2582
+#: src/copy.c:2579
 #, c-format
 msgid "will not copy %s through just-created symlink %s"
 msgstr "不会将 %s 复制到刚创建的符号链接 %s 的目标"
 
-#: src/copy.c:2664
+#: src/copy.c:2661
 #, c-format
 msgid "cannot copy a directory, %s, into itself, %s"
 msgstr "无法将目录 %s 复制到自身 %s 内"
 
-#: src/copy.c:2673
+#: src/copy.c:2670
 #, c-format
 msgid "warning: source directory %s specified more than once"
 msgstr "警告：源目录 %s 被指定了超过一次"
 
-#: src/copy.c:2701
+#: src/copy.c:2698
 #, c-format
 msgid "will not create hard link %s to directory %s"
 msgstr "不会创建指向目录 %2$s 的硬链接 %1$s"
 
-#: src/copy.c:2730
+#: src/copy.c:2727
 #, c-format
 msgid "exchanged %s <-> %s"
 msgstr "已交换 %s <-> %s"
 
-#: src/copy.c:2731
+#: src/copy.c:2728
 #, c-format
 msgid "renamed %s -> %s"
 msgstr "已重命名 %s -> %s"
 
-#: src/copy.c:2768
+#: src/copy.c:2765
 #, c-format
 msgid "cannot move %s to a subdirectory of itself, %s"
 msgstr "无法将目录 %s 移动至自身的子目录 %s"
 
-#: src/copy.c:2812
+#: src/copy.c:2809
 #, c-format
 msgid "cannot exchange %s and %s"
 msgstr "无法交换 %s 和 %s"
 
-#: src/copy.c:2825
+#: src/copy.c:2822
 #, c-format
 msgid "cannot overwrite %s"
 msgstr "无法覆盖 %s"
 
-#: src/copy.c:2830
+#: src/copy.c:2827
 #, c-format
 msgid "cannot move %s to %s"
 msgstr "无法将 %s 移动至 %s"
 
-#: src/copy.c:2850
+#: src/copy.c:2847
 #, c-format
 msgid "inter-device move failed: %s to %s; unable to remove target"
 msgstr "无法进行跨设备的移动：%s 至 %s；无法删除目标"
 
-#: src/copy.c:2857
+#: src/copy.c:2854
 #, c-format
 msgid "copied %s -> %s"
 msgstr "已复制 %s -> %s"
 
-#: src/copy.c:2892
+#: src/copy.c:2889
 #, c-format
 msgid "cannot copy cyclic symbolic link %s"
 msgstr "无法复制循环的符号链接 %s"
 
-#: src/copy.c:2955
+#: src/copy.c:2952
 #, c-format
 msgid "created directory %s\n"
 msgstr "已创建目录 %s\n"
 
-#: src/copy.c:3019
+#: src/copy.c:3016
 #, c-format
 msgid "%s: can make relative symbolic links only in current directory"
 msgstr "%s: 只能在当前目录中创建相对的符号链接"
 
-#: src/copy.c:3029
+#: src/copy.c:3026
 #, c-format
 msgid "cannot create symbolic link %s to %s"
 msgstr "无法创建指向 %2$s 的符号链接 %1$s"
 
-#: src/copy.c:3087 src/mkfifo.c:173
+#: src/copy.c:3084 src/mkfifo.c:173
 #, c-format
 msgid "cannot create fifo %s"
 msgstr "无法创建先进先出文件 %s"
 
-#: src/copy.c:3096
+#: src/copy.c:3093
 #, c-format
 msgid "cannot create special file %s"
 msgstr "无法创建特殊文件 %s"
 
-#: src/copy.c:3107 src/ls.c:3725 src/stat.c:1526
+#: src/copy.c:3104 src/ls.c:3696 src/stat.c:1525
 #, c-format
 msgid "cannot read symbolic link %s"
 msgstr "无法读取符号链接 %s"
 
-#: src/copy.c:3133
+#: src/copy.c:3131
 #, c-format
 msgid "cannot create symbolic link %s"
 msgstr "无法创建符号链接 %s"
 
-#: src/copy.c:3167
+#: src/copy.c:3165
 #, c-format
 msgid "%s has unknown file type"
 msgstr "%s 的文件类型未知"
 
-#: src/copy.c:3337 src/ln.c:388
+#: src/copy.c:3335 src/ln.c:388
 #, c-format
 msgid "cannot un-backup %s"
 msgstr "无法将 %s 的备份还原"
 
-#: src/copy.c:3341
+#: src/copy.c:3339
 #, c-format
 msgid "%s -> %s (unbackup)\n"
 msgstr "%s -> %s（还原备份）\n"
@@ -2310,12 +2330,12 @@ msgstr ""
 
 #: src/cp.c:229 src/mv.c:296
 msgid ""
-"  --update[=UPDATE]            control which existing files are updated;\n"
-"                                 UPDATE={all,none,none-fail,older(default)}.\n"
+"      --update[=UPDATE]        control which existing files are updated;\n"
+"                                 UPDATE={all,none,none-fail,older(default)}\n"
 "  -u                           equivalent to --update[=older].  See below\n"
 msgstr ""
-"  --update[=更新]              控制更新哪些已存在的文件；\n"
-"                                 <更新>={all,none,none-fail,older（默认）}。\n"
+"      --update[=更新]          控制更新哪些已存在的文件；\n"
+"                                 <更新>={all,none,none-fail,older（默认）}\n"
 "  -u                           等价于 --update[=older]。见下\n"
 
 #: src/cp.c:234
@@ -2415,28 +2435,28 @@ msgstr "无法创建目录 %s"
 msgid "%s exists but is not a directory"
 msgstr "%s 存在但并非目录"
 
-#: src/cp.c:624 src/install.c:944 src/ln.c:567 src/mv.c:448 src/shred.c:1242
+#: src/cp.c:624 src/install.c:944 src/ln.c:567 src/mv.c:421 src/shred.c:1242
 #: src/touch.c:429 src/truncate.c:313
 #, c-format
 msgid "missing file operand"
 msgstr "缺少要操作的文件"
 
-#: src/cp.c:626 src/install.c:946 src/ln.c:590 src/mv.c:450
+#: src/cp.c:626 src/install.c:946 src/ln.c:590 src/mv.c:423
 #, c-format
 msgid "missing destination file operand after %s"
 msgstr "在 %s 后缺少要操作的目标文件"
 
-#: src/cp.c:637 src/install.c:957 src/mv.c:462
+#: src/cp.c:637 src/install.c:957 src/mv.c:435
 #, c-format
 msgid "cannot combine --target-directory (-t) and --no-target-directory (-T)"
 msgstr "无法同时使用 --target-directory (-t) 和 --no-target-directory (-T)"
 
-#: src/cp.c:649 src/mv.c:474
+#: src/cp.c:649 src/mv.c:447
 #, c-format
 msgid "target directory %s"
 msgstr "目标目录 %s"
 
-#: src/cp.c:681 src/install.c:984 src/ln.c:632 src/mv.c:510
+#: src/cp.c:681 src/install.c:984 src/ln.c:632 src/mv.c:483
 #, c-format
 msgid "target %s"
 msgstr "目标 %s"
@@ -2446,64 +2466,59 @@ msgstr "目标 %s"
 msgid "with --parents, the destination must be a directory"
 msgstr "使用 --parents 时，目标必须是目录"
 
-#: src/cp.c:1135 src/install.c:868 src/ln.c:531 src/mv.c:380
+#: src/cp.c:1132 src/install.c:868 src/ln.c:531 src/mv.c:377
 #, c-format
 msgid "multiple target directories specified"
 msgstr "指定了多个目标目录"
 
-#: src/cp.c:1197 src/mkdir.c:240 src/mkfifo.c:114 src/mknod.c:131 src/mv.c:432
+#: src/cp.c:1170 src/mkdir.c:240 src/mkfifo.c:114 src/mknod.c:131 src/mv.c:405
 #, c-format
 msgid "warning: ignoring --context"
 msgstr "警告：已忽略 --context"
 
-#: src/cp.c:1203 src/install.c:904
+#: src/cp.c:1176 src/install.c:904
 #, c-format
 msgid "warning: ignoring --context; it requires an SELinux-enabled kernel"
 msgstr "警告：已忽略 --context；它需要启用 SELinux 的内核"
 
-#: src/cp.c:1231
+#: src/cp.c:1204
 #, c-format
 msgid "cannot make both hard and symbolic links"
 msgstr "无法同时创建硬链接及符号链接"
 
-#: src/cp.c:1240
+#: src/cp.c:1216
 #, c-format
 msgid "--backup is mutually exclusive with -n or --update=none-fail"
 msgstr "--backup 和 -n 或 --update=none-fail 互斥"
 
-#: src/cp.c:1246
+#: src/cp.c:1222
 #, c-format
 msgid "--reflink can be used only with --sparse=auto"
 msgstr "--reflink 只能与 --sparse=auto 同时使用"
 
-#: src/cp.c:1251 src/install.c:924 src/ln.c:637 src/mv.c:536
+#: src/cp.c:1227 src/install.c:924 src/ln.c:637 src/mv.c:512
 msgid "backup type"
 msgstr "备份类型"
 
-#: src/cp.c:1275 src/install.c:931
+#: src/cp.c:1251 src/install.c:931
 #, c-format
 msgid "cannot set target context and preserve it"
 msgstr "无法同时设置目标上下文并保留它"
 
-#: src/cp.c:1279
+#: src/cp.c:1255
 #, c-format
 msgid "cannot preserve security context without an SELinux-enabled kernel"
 msgstr "无法在内核未启用 SELinux 的情况下保留安全上下文"
 
-#: src/cp.c:1295
+#: src/cp.c:1271
 #, c-format
 msgid "cannot preserve extended attributes, cp is built without xattr support"
 msgstr "无法保留扩展属性，此 cp 程序编译时没有启用 xattr 支持"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/csplit.c:42 src/dd.c:44
+#: src/csplit.c:43 src/dd.c:43
 msgid "Stuart Kemp"
 msgstr "Stuart Kemp"
-
-#: src/csplit.c:504
-#, c-format
-msgid "input disappeared"
-msgstr "输入已消失"
 
 #: src/csplit.c:633 src/csplit.c:645
 #, c-format
@@ -2517,109 +2532,109 @@ msgstr "%s: %s: 行号超出范围"
 
 #: src/csplit.c:676 src/csplit.c:731
 #, c-format
-msgid " on repetition %s\n"
-msgstr "，在第 %s 次重复时\n"
+msgid " on repetition %jd\n"
+msgstr "，在第 %jd 次重复时\n"
 
-#: src/csplit.c:725
+#: src/csplit.c:727
 #, c-format
 msgid "%s: %s: match not found"
 msgstr "%s: %s: 未找到匹配"
 
-#: src/csplit.c:789 src/csplit.c:829 src/nl.c:370 src/tac.c:272
+#: src/csplit.c:788 src/csplit.c:828 src/nl.c:370 src/tac.c:272
 #, c-format
 msgid "error in regular expression search"
 msgstr "正则表达式搜索时出错"
 
-#: src/csplit.c:962 src/csplit.c:1009
+#: src/csplit.c:961 src/csplit.c:1005
 #, c-format
 msgid "write error for %s"
 msgstr "写入 %s 时出错"
 
-#: src/csplit.c:1044
+#: src/csplit.c:1040
 #, c-format
 msgid "%s: integer expected after delimiter"
 msgstr "%s: 分隔符后需要整数"
 
-#: src/csplit.c:1060
+#: src/csplit.c:1056
 #, c-format
 msgid "%s: '}' is required in repeat count"
 msgstr "%s: 在重复计数中需要 \"}\""
 
-#: src/csplit.c:1073
+#: src/csplit.c:1069
 #, c-format
 msgid "%s}: integer required between '{' and '}'"
 msgstr "%s}: 在 \"{\" 和 \"}\" 之间需要一个整数"
 
-#: src/csplit.c:1100
+#: src/csplit.c:1096
 #, c-format
 msgid "%s: closing delimiter '%c' missing"
 msgstr "%s: 缺少右分隔符 \"%c\""
 
-#: src/csplit.c:1117
+#: src/csplit.c:1113
 #, c-format
 msgid "%s: invalid regular expression: %s"
 msgstr "%s: 无效的正则表达式：%s"
 
-#: src/csplit.c:1150
+#: src/csplit.c:1146
 #, c-format
 msgid "%s: invalid pattern"
 msgstr "%s: 无效的模式"
 
-#: src/csplit.c:1153
+#: src/csplit.c:1149
 #, c-format
 msgid "%s: line number must be greater than zero"
 msgstr "%s: 行号必须大于 0"
 
-#: src/csplit.c:1158
+#: src/csplit.c:1152
 #, c-format
-msgid "line number %s is smaller than preceding line number, %s"
-msgstr "行号 %s 小于前一个行号 %s"
+msgid "line number %s is smaller than preceding line number, %jd"
+msgstr "行号 %s 小于前一个行号 %jd"
 
-#: src/csplit.c:1165
+#: src/csplit.c:1157
 #, c-format
 msgid "warning: line number %s is the same as preceding line number"
 msgstr "警告：行号 %s 和前一个行号相同"
 
-#: src/csplit.c:1243
+#: src/csplit.c:1235
 #, c-format
 msgid "missing conversion specifier in suffix"
 msgstr "后缀中缺少转换说明符"
 
-#: src/csplit.c:1248
+#: src/csplit.c:1240
 #, c-format
 msgid "invalid conversion specifier in suffix: %c"
 msgstr "后缀中包含无效的转换说明符：%c"
 
-#: src/csplit.c:1251
+#: src/csplit.c:1243
 #, c-format
 msgid "invalid conversion specifier in suffix: \\%.3o"
 msgstr "后缀中包含无效的转换说明符：\\%.3o"
 
-#: src/csplit.c:1256
+#: src/csplit.c:1248
 #, c-format
 msgid "invalid flags in conversion specification: %%%c%c"
 msgstr "转换说明符中包含无效的标志：%%%c%c"
 
-#: src/csplit.c:1273
+#: src/csplit.c:1265
 #, c-format
 msgid "too many %% conversion specifications in suffix"
 msgstr "后缀中包含过多的 %% 转换说明符"
 
-#: src/csplit.c:1287
+#: src/csplit.c:1279
 #, c-format
 msgid "missing %% conversion specification in suffix"
 msgstr "后缀中缺少 %% 转换说明符"
 
-#: src/csplit.c:1334 src/dd.c:1586 src/nproc.c:104 src/tail.c:2167
+#: src/csplit.c:1326 src/dd.c:1585 src/nproc.c:105 src/tail.c:2190
 msgid "invalid number"
 msgstr "无效的数字"
 
-#: src/csplit.c:1442
+#: src/csplit.c:1434
 #, c-format
 msgid "Usage: %s [OPTION]... FILE PATTERN...\n"
 msgstr "用法：%s [选项]... 文件 模式...\n"
 
-#: src/csplit.c:1446
+#: src/csplit.c:1438
 msgid ""
 "Output pieces of FILE separated by PATTERN(s) to files 'xx00', 'xx01', ...,\n"
 "and output byte counts of each piece to standard output.\n"
@@ -2627,7 +2642,7 @@ msgstr ""
 "按照 <模式> 将 <文件> 分块为文件 \"xx00\"、\"xx01\"、...，\n"
 "并将每个分块文件的字节数输出到标准输出。\n"
 
-#: src/csplit.c:1450
+#: src/csplit.c:1442
 msgid ""
 "\n"
 "Read standard input if FILE is -\n"
@@ -2635,7 +2650,7 @@ msgstr ""
 "\n"
 "如果 <文件> 为 -，则读取标准输入。\n"
 
-#: src/csplit.c:1457
+#: src/csplit.c:1449
 #, c-format
 msgid ""
 "  -b, --suffix-format=FORMAT  use sprintf FORMAT instead of %02d\n"
@@ -2646,11 +2661,11 @@ msgstr ""
 "  -f, --prefix=前缀          使用 <前缀> 代替 \"xx\"\n"
 "  -k, --keep-files           出错时不删除输出文件\n"
 
-#: src/csplit.c:1462
+#: src/csplit.c:1454
 msgid "      --suppress-matched     suppress the lines matching PATTERN\n"
 msgstr "      --suppress-matched     不显示匹配 <模式> 的行\n"
 
-#: src/csplit.c:1465
+#: src/csplit.c:1457
 msgid ""
 "  -n, --digits=DIGITS        use specified number of digits instead of 2\n"
 "  -s, --quiet, --silent      do not print counts of output file sizes\n"
@@ -2660,7 +2675,7 @@ msgstr ""
 "  -s, --quiet, --silent      不打印输出文件的大小\n"
 "  -z, --elide-empty-files    删除空的输出文件\n"
 
-#: src/csplit.c:1472
+#: src/csplit.c:1464
 msgid ""
 "\n"
 "Each PATTERN may be:\n"
@@ -2763,7 +2778,7 @@ msgstr ""
 msgid "only one list may be specified"
 msgstr "只能指定一个列表"
 
-#: src/cut.c:523 src/numfmt.c:1520
+#: src/cut.c:523 src/numfmt.c:1519
 #, c-format
 msgid "the delimiter must be a single character"
 msgstr "分隔符必须是单个字符"
@@ -2909,23 +2924,23 @@ msgstr ""
 msgid ""
 "  %C   century; like %Y, except omit last two digits (e.g., 20)\n"
 "  %d   day of month (e.g., 01)\n"
-"  %D   date; same as %m/%d/%y\n"
+"  %D   date (ambiguous); same as %m/%d/%y\n"
 "  %e   day of month, space padded; same as %_d\n"
 msgstr ""
 "  %C   世纪（指年份的最高两位）；类似 %Y，但省略最后两位数（例如：20）\n"
 "  %d   日（例如：01）\n"
-"  %D   日期；等于 %m/%d/%y\n"
+"  %D   日期（有歧义）；等于 %m/%d/%y\n"
 "  %e   日，以空格填充；等于 %_d\n"
 
 #: src/date.c:206
 msgid ""
 "  %F   full date; like %+4Y-%m-%d\n"
-"  %g   last two digits of year of ISO week number (see %G)\n"
-"  %G   year of ISO week number (see %V); normally useful only with %V\n"
+"  %g   last two digits of year of ISO week number (ambiguous; 00-99); see %G\n"
+"  %G   year of ISO week number; normally useful only with %V\n"
 msgstr ""
-"  %F   完整的日期；等于 %+4Y-%m-%d\n"
-"  %g   ISO 周数年的最后两位（参见 %G）\n"
-"  %G   ISO 周数年（参见 %V）；一般只和 %V 一起使用\n"
+"  %F   完整的日期；类似 %+4Y-%m-%d\n"
+"  %g   ISO 周数年的最后两位（有歧义；00-99）；参见 %G\n"
+"  %G   ISO 周数年；一般要和 %V 一起使用\n"
 
 #: src/date.c:211
 msgid ""
@@ -2997,14 +3012,14 @@ msgstr ""
 
 #: src/date.c:245
 msgid ""
-"  %x   locale's date representation (e.g., 12/31/99)\n"
+"  %x   locale's date (can be ambiguous; e.g., 12/31/99)\n"
 "  %X   locale's time representation (e.g., 23:13:48)\n"
-"  %y   last two digits of year (00..99)\n"
+"  %y   last two digits of year (ambiguous; 00..99)\n"
 "  %Y   year\n"
 msgstr ""
 "  %x   当前区域设置的日期表示法（例如：1999年12月31日）\n"
 "  %X   当前区域设置的时间表示法（例如：23时13分48秒）\n"
-"  %y   年的最后两位 (00..99)\n"
+"  %y   年的最后两位（有歧义；00..99）\n"
 "  %Y   年\n"
 
 #: src/date.c:251
@@ -3083,10 +3098,10 @@ msgstr ""
 "显示美国西海岸当地时间为下一个星期五早上九点时，此计算机的本地时间\n"
 "  $ date --date='TZ=\"America/Los_Angeles\" 09:00 next Fri'\n"
 
-#: src/date.c:350 src/dd.c:2447 src/head.c:882 src/digest.c:1157
-#: src/digest.c:1631 src/od.c:967 src/od.c:2043 src/pr.c:1148 src/pr.c:1362
-#: src/pr.c:1485 src/stty.c:1390 src/tac.c:452 src/tail.c:374 src/tee.c:179
-#: src/tr.c:1899 src/tsort.c:525 src/wc.c:310
+#: src/date.c:350 src/dd.c:2446 src/head.c:870 src/digest.c:1161
+#: src/digest.c:1638 src/od.c:968 src/od.c:2042 src/pr.c:1151 src/pr.c:1365
+#: src/pr.c:1488 src/stty.c:1389 src/tac.c:452 src/tail.c:375 src/tee.c:179
+#: src/tr.c:1900 src/tsort.c:525 src/wc.c:308
 #, c-format
 msgid "standard input"
 msgstr "标准输入"
@@ -3137,23 +3152,18 @@ msgstr ""
 msgid "cannot set date"
 msgstr "无法设置日期"
 
-#: src/date.c:661
+#: src/date.c:656
 #, c-format
 msgid "output format: %s"
 msgstr "输出格式：%s"
 
-#: src/date.c:676 src/du.c:387
-#, c-format
-msgid "time %s is out of range"
-msgstr "时间 %s 超出范围"
-
 #. This is a proper name. See the gettext manual, section Names.
-#: src/dd.c:42 src/factor.c:120 src/rm.c:38 src/tail.c:72 src/touch.c:40
-#: src/wc.c:43
+#: src/dd.c:41 src/factor.c:122 src/rm.c:38 src/tail.c:73 src/touch.c:40
+#: src/wc.c:44
 msgid "Paul Rubin"
 msgstr "Paul Rubin"
 
-#: src/dd.c:538
+#: src/dd.c:537
 #, c-format
 msgid ""
 "Usage: %s [OPERAND]...\n"
@@ -3162,7 +3172,7 @@ msgstr ""
 "用法：%s [操作数] ...\n"
 "　或：%s 选项\n"
 
-#: src/dd.c:543
+#: src/dd.c:542
 msgid ""
 "Copy a file, converting and formatting according to the operands.\n"
 "\n"
@@ -3182,7 +3192,7 @@ msgstr ""
 "  count=N        只复制 N 个输入块\n"
 "  ibs=字节数     一次读取的字节数（默认：512)\n"
 
-#: src/dd.c:553
+#: src/dd.c:552
 msgid ""
 "  if=FILE         read from FILE instead of stdin\n"
 "  iflag=FLAGS     read as per the comma separated symbol list\n"
@@ -3208,7 +3218,7 @@ msgstr ""
 "                  \"noxfer\" 将不输出最终的传输统计信息，\n"
 "                  \"progress\" 将周期性显示传输统计信息\n"
 
-#: src/dd.c:566
+#: src/dd.c:565
 msgid ""
 "\n"
 "N and BYTES may be followed by the following multiplicative suffixes:\n"
@@ -3230,7 +3240,7 @@ msgstr ""
 "每个 <转换> 符号可以是：\n"
 "\n"
 
-#: src/dd.c:577
+#: src/dd.c:576
 msgid ""
 "  ascii     from EBCDIC to ASCII\n"
 "  ebcdic    from ASCII to EBCDIC\n"
@@ -3256,7 +3266,7 @@ msgstr ""
 "  sync      将每个输入块以 NUL 空字符填充至 ibs 大小；当配合\n"
 "            block 或 unblock 使用时，会以空格代替 NUL 空字符来填充\n"
 
-#: src/dd.c:590
+#: src/dd.c:589
 msgid ""
 "  excl      fail if the output file already exists\n"
 "  nocreat   do not create the output file\n"
@@ -3272,7 +3282,7 @@ msgstr ""
 "  fdatasync  结束前将输出文件数据从物理上写入磁盘\n"
 "  fsync     与上一个类似，但也将元数据一同写入\n"
 
-#: src/dd.c:598
+#: src/dd.c:597
 msgid ""
 "\n"
 "Each FLAG symbol may be:\n"
@@ -3284,63 +3294,63 @@ msgstr ""
 "\n"
 "  append    追加模式（仅对输出有意义；隐含了 conv=notrunc）\n"
 
-#: src/dd.c:605
+#: src/dd.c:604
 msgid "  cio       use concurrent I/O for data\n"
 msgstr "  cio       使用并发 I/O 存取数据\n"
 
-#: src/dd.c:607
+#: src/dd.c:606
 msgid "  direct    use direct I/O for data\n"
 msgstr "  direct    使用直接 I/O 存取数据\n"
 
-#: src/dd.c:609
+#: src/dd.c:608
 msgid "  directory  fail unless a directory\n"
 msgstr "  directory  除非是目录，否则操作失败\n"
 
-#: src/dd.c:611
+#: src/dd.c:610
 msgid "  dsync     use synchronized I/O for data\n"
 msgstr "  dsync     使用同步 I/O 存取数据\n"
 
-#: src/dd.c:613
+#: src/dd.c:612
 msgid "  sync      likewise, but also for metadata\n"
 msgstr "  sync      与上一个类似，但同时也对元数据生效\n"
 
-#: src/dd.c:614
+#: src/dd.c:613
 msgid "  fullblock  accumulate full blocks of input (iflag only)\n"
 msgstr "  fullblock  累积完整的输入块（仅限 iflag）\n"
 
-#: src/dd.c:617
+#: src/dd.c:616
 msgid "  nonblock  use non-blocking I/O\n"
 msgstr "  nonblock  使用无阻塞 I/O\n"
 
-#: src/dd.c:619
+#: src/dd.c:618
 msgid "  noatime   do not update access time\n"
 msgstr "  noatime   不更新访问时间\n"
 
-#: src/dd.c:622
+#: src/dd.c:621
 msgid "  nocache   Request to drop cache.  See also oflag=sync\n"
 msgstr "  nocache   请求不使用缓存。也请参见 oflag=sync\n"
 
-#: src/dd.c:626
+#: src/dd.c:625
 msgid "  noctty    do not assign controlling terminal from file\n"
 msgstr "  noctty    不根据文件指派控制终端\n"
 
-#: src/dd.c:629
+#: src/dd.c:628
 msgid "  nofollow  do not follow symlinks\n"
 msgstr "  nofollow  不跟随符号链接\n"
 
-#: src/dd.c:631
+#: src/dd.c:630
 msgid "  nolinks   fail if multiply-linked\n"
 msgstr "  nolinks   如果被多重链接，则操作失败\n"
 
-#: src/dd.c:633
+#: src/dd.c:632
 msgid "  binary    use binary I/O for data\n"
 msgstr "  binary    使用二进制 I/O 存取数据\n"
 
-#: src/dd.c:635
+#: src/dd.c:634
 msgid "  text      use text I/O for data\n"
 msgstr "  text      使用文本 I/O 存取数据\n"
 
-#: src/dd.c:638
+#: src/dd.c:637
 #, c-format
 msgid ""
 "\n"
@@ -3357,37 +3367,37 @@ msgstr ""
 "选项有：\n"
 "\n"
 
-#: src/dd.c:674
+#: src/dd.c:673
 #, c-format
 msgid "memory exhausted by input buffer of size %td bytes (%s)"
 msgstr "%td 字节 (%s) 的输入缓冲区导致内存耗尽"
 
-#: src/dd.c:696
+#: src/dd.c:695
 #, c-format
 msgid "memory exhausted by output buffer of size %td bytes (%s)"
 msgstr "%td 字节 (%s) 的输出缓冲区导致内存耗尽"
 
-#: src/dd.c:762 src/du.c:399
+#: src/dd.c:761 src/du.c:380
 msgid "Infinity"
 msgstr "无穷大"
 
-#: src/dd.c:781
+#: src/dd.c:780
 #, c-format
 msgid "%jd byte copied, %s, %s"
 msgid_plural "%jd bytes copied, %s, %s"
 msgstr[0] "%jd 字节已复制，%s，%s"
 
-#: src/dd.c:787
+#: src/dd.c:786
 #, c-format
 msgid "%jd bytes (%s) copied, %s, %s"
 msgstr "%jd 字节 (%s) 已复制，%s，%s"
 
-#: src/dd.c:790
+#: src/dd.c:789
 #, c-format
 msgid "%jd bytes (%s, %s) copied, %s, %s"
 msgstr "%jd 字节 (%s, %s) 已复制，%s，%s"
 
-#: src/dd.c:824
+#: src/dd.c:823
 #, c-format
 msgid ""
 "%jd+%jd records in\n"
@@ -3396,235 +3406,235 @@ msgstr ""
 "输入了 %jd+%jd 块记录\n"
 "输出了 %jd+%jd 块记录\n"
 
-#: src/dd.c:830
+#: src/dd.c:829
 #, c-format
 msgid "%jd truncated record\n"
 msgid_plural "%jd truncated records\n"
 msgstr[0] "截断了 %jd 块记录\n"
 
-#: src/dd.c:941
+#: src/dd.c:940
 #, c-format
 msgid "closing input file %s"
 msgstr "关闭输入文件 %s"
 
-#: src/dd.c:949
+#: src/dd.c:948
 #, c-format
 msgid "closing output file %s"
 msgstr "关闭输出文件 %s"
 
-#: src/dd.c:1185
+#: src/dd.c:1184
 #, c-format
 msgid "failed to turn off O_DIRECT: %s"
 msgstr "无法关闭 O_DIRECT：%s"
 
-#: src/dd.c:1260 src/dd.c:2149
+#: src/dd.c:1259 src/dd.c:2148
 #, c-format
 msgid "writing to %s"
 msgstr "写入 %s"
 
-#: src/dd.c:1454
+#: src/dd.c:1453
 #, c-format
 msgid "warning: %s is a zero multiplier; use %s if that is intended"
 msgstr "警告：%s 是一个零乘数；如果这符合您的预期，请使用 %s"
 
-#: src/dd.c:1497 src/dd.c:1575
+#: src/dd.c:1496 src/dd.c:1574
 #, c-format
 msgid "unrecognized operand %s"
 msgstr "无法识别的操作数 %s"
 
-#: src/dd.c:1508
+#: src/dd.c:1507
 msgid "invalid conversion"
 msgstr "无效的转换"
 
-#: src/dd.c:1511
+#: src/dd.c:1510
 msgid "invalid input flag"
 msgstr "无效的输入标志"
 
-#: src/dd.c:1514 src/dd.c:1613
+#: src/dd.c:1513 src/dd.c:1612
 msgid "invalid output flag"
 msgstr "无效的输出标志"
 
-#: src/dd.c:1517
+#: src/dd.c:1516
 msgid "invalid status level"
 msgstr "无效的 status 等级"
 
-#: src/dd.c:1663
+#: src/dd.c:1662
 #, c-format
 msgid "cannot combine any two of {ascii,ebcdic,ibm}"
 msgstr "不可将 {ascii,ebcdic,idm} 中的任意两个结合使用"
 
-#: src/dd.c:1665
+#: src/dd.c:1664
 #, c-format
 msgid "cannot combine block and unblock"
 msgstr "不可将 block 和 unblock 结合使用"
 
-#: src/dd.c:1667
+#: src/dd.c:1666
 #, c-format
 msgid "cannot combine lcase and ucase"
 msgstr "不可将 lcase 和 ucase 结合使用"
 
-#: src/dd.c:1669
+#: src/dd.c:1668
 #, c-format
 msgid "cannot combine excl and nocreat"
 msgstr "不可将 excl 和 nocreat 结合使用"
 
-#: src/dd.c:1672
+#: src/dd.c:1671
 #, c-format
 msgid "cannot combine direct and nocache"
 msgstr "不可将 direct 和 nocache 结合使用"
 
-#: src/dd.c:1860
+#: src/dd.c:1859
 #, c-format
 msgid "%s: cannot skip"
 msgstr "%s: 无法跳过 (skip)"
 
-#: src/dd.c:1861 src/dd.c:1893 src/dd.c:1953
+#: src/dd.c:1860 src/dd.c:1892 src/dd.c:1952
 #, c-format
 msgid "%s: cannot seek"
 msgstr "%s: 无法寻址 (seek)"
 
-#: src/dd.c:1933
+#: src/dd.c:1932
 #, c-format
 msgid "offset overflow while reading file %s"
 msgstr "读取文件 %s 时偏移量溢出"
 
-#: src/dd.c:1945
+#: src/dd.c:1944
 msgid "warning: invalid file offset after failed read"
 msgstr "警告：读取失败后，文件的偏移量无效"
 
-#: src/dd.c:1949
+#: src/dd.c:1948
 msgid "cannot work around kernel bug after all"
 msgstr "然而还是无法解决内核的错误"
 
-#: src/dd.c:2088
+#: src/dd.c:2087
 #, c-format
 msgid "setting flags for %s"
 msgstr "设置 %s 的标志"
 
-#: src/dd.c:2129
+#: src/dd.c:2128
 #, c-format
 msgid "%s: cannot skip to specified offset"
 msgstr "%s: 无法跳至指定偏移量"
 
-#: src/dd.c:2360 src/dd.c:2518
+#: src/dd.c:2359 src/dd.c:2517
 #, c-format
 msgid "failed to truncate to %jd bytes in output file %s"
 msgstr "无法将输出文件 %2$s 截断为 %1$jd 字节"
 
-#: src/dd.c:2396
+#: src/dd.c:2395
 #, c-format
 msgid "fdatasync failed for %s"
 msgstr "对 %s 调用 fdatasync 失败"
 
-#: src/dd.c:2404
+#: src/dd.c:2403
 #, c-format
 msgid "fsync failed for %s"
 msgstr "对 %s 调用 fsync 失败"
 
-#: src/dd.c:2453 src/dd.c:2493 src/nohup.c:163 src/nohup.c:165
+#: src/dd.c:2452 src/dd.c:2492 src/nohup.c:163 src/nohup.c:165
 #, c-format
 msgid "failed to open %s"
 msgstr "打开 %s 失败"
 
-#: src/dd.c:2481
+#: src/dd.c:2480
 #, c-format
 msgid "offset too large: cannot truncate to a length of seek=%jd (%td-byte) blocks"
 msgstr "偏移量过大：无法截断为 seek=%jd 块（每块 %td 字节）的长度"
 
-#: src/dd.c:2541 src/dd.c:2547
+#: src/dd.c:2540 src/dd.c:2546
 #, c-format
 msgid "failed to discard cache for: %s"
 msgstr "无法丢弃 %s 的缓存"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/df.c:46 src/du.c:54 src/expr.c:53 src/kill.c:33 src/pathchk.c:30
-#: src/shuf.c:38 src/sleep.c:33 src/sort.c:66
+#: src/df.c:47 src/du.c:54 src/expr.c:54 src/kill.c:34 src/pathchk.c:30
+#: src/shuf.c:38 src/sleep.c:33 src/sort.c:67
 msgid "Paul Eggert"
 msgstr "Paul Eggert"
 
-#: src/df.c:178
+#: src/df.c:179
 msgid "Filesystem"
 msgstr "文件系统"
 
-#: src/df.c:181
+#: src/df.c:182
 msgid "Type"
 msgstr "类型"
 
-#: src/df.c:184 src/df.c:616
+#: src/df.c:185 src/df.c:613
 msgid "blocks"
 msgstr "块"
 
-#: src/df.c:187
+#: src/df.c:188
 msgid "Used"
 msgstr "已用"
 
-#: src/df.c:190
+#: src/df.c:191
 msgid "Available"
 msgstr "可用"
 
-#: src/df.c:193
+#: src/df.c:194
 msgid "Use%"
 msgstr "已用%"
 
-#: src/df.c:196
+#: src/df.c:197
 msgid "Inodes"
 msgstr "Inodes"
 
-#: src/df.c:199
+#: src/df.c:200
 msgid "IUsed"
 msgstr "已用I"
 
-#: src/df.c:202
+#: src/df.c:203
 msgid "IFree"
 msgstr "可用I"
 
-#: src/df.c:205
+#: src/df.c:206
 msgid "IUse%"
 msgstr "已用I%"
 
-#: src/df.c:208
+#: src/df.c:209
 msgid "Mounted on"
 msgstr "挂载点"
 
-#: src/df.c:211
+#: src/df.c:212
 msgid "File"
 msgstr "文件"
 
-#: src/df.c:456
+#: src/df.c:455
 #, c-format
 msgid "option --output: field %s unknown"
 msgstr "--output 选项：字段 %s 未知"
 
-#: src/df.c:463
+#: src/df.c:462
 #, c-format
 msgid "option --output: field %s used more than once"
 msgstr "--output 选项：字段 %s 使用了超过一次"
 
-#: src/df.c:484 src/df.c:523
+#: src/df.c:483 src/df.c:522
 msgid "Size"
 msgstr "大小"
 
-#: src/df.c:488 src/df.c:525
+#: src/df.c:487 src/df.c:524
 msgid "Avail"
 msgstr "可用"
 
-#: src/df.c:548
+#: src/df.c:547
 msgid "Capacity"
 msgstr "容量"
 
 #. TRANSLATORS: this is the "1K-blocks" header in "df" output.
 #. TRANSLATORS: this is the "1024-blocks" header in "df -P".
-#: src/df.c:619 src/df.c:628
+#: src/df.c:616 src/df.c:624
 #, c-format
 msgid "%s-%s"
 msgstr "%s的%s"
 
-#: src/df.c:1360
+#: src/df.c:1341
 #, c-format
 msgid "cannot access %s: over-mounted by another device"
 msgstr "无法访问 %s：已由另一个设备挂载"
 
-#: src/df.c:1530
+#: src/df.c:1511
 msgid ""
 "Show information about the file system on which each FILE resides,\n"
 "or all file systems by default.\n"
@@ -3632,7 +3642,7 @@ msgstr "显示每个 <文件> 所在的文件系统的信息，默认显示所�
 
 #. TRANSLATORS: The thousands and decimal separators are best
 #. adjusted to an appropriate default for your locale.
-#: src/df.c:1539
+#: src/df.c:1520
 msgid ""
 "  -a, --all             include pseudo, duplicate, inaccessible file systems\n"
 "  -B, --block-size=SIZE  scale sizes by SIZE before printing them; e.g.,\n"
@@ -3648,7 +3658,7 @@ msgstr ""
 "  -h, --human-readable  以 1024 进制的单位显示大小（例如：1023M）\n"
 "  -H, --si              以 1000 进制的单位显示大小（例如：1.1G）\n"
 
-#: src/df.c:1547
+#: src/df.c:1528
 msgid ""
 "  -i, --inodes          list inode information instead of block usage\n"
 "  -k                    like --block-size=1K\n"
@@ -3660,25 +3670,29 @@ msgstr ""
 "  -l, --local           只列出本地的文件系统\n"
 "      --no-sync         获取使用量信息前不调用 sync（默认）\n"
 
-#: src/df.c:1554
+#: src/df.c:1535
 msgid ""
 "      --output[=FIELD_LIST]  use the output format defined by FIELD_LIST,\n"
-"                               or print all fields if FIELD_LIST is omitted.\n"
-"  -P, --portability     use the POSIX output format\n"
-"      --sync            invoke sync before getting usage info\n"
+"                               or print all fields if FIELD_LIST is omitted\n"
 msgstr ""
-"      --output[=字段列表]  使用 <字段列表> 定义的输出格式，\n"
-"                             若省略 <字段列表>，则输出所有字段。\n"
-"  -P, --portability     使用 POSIX 输出格式\n"
-"      --sync            获取使用量信息前调用 sync\n"
+"      --output[=字段列表]    使用 <字段列表> 定义的输出格式，\n"
+"                               若省略 <字段列表>，则打印所有字段\n"
 
-#: src/df.c:1560
+#: src/df.c:1539
+msgid "  -P, --portability     use the POSIX output format\n"
+msgstr "  -P, --portability     使用 POSIX 输出格式\n"
+
+#: src/df.c:1542
+msgid "      --sync            invoke sync before getting usage info\n"
+msgstr "      --sync            获取使用量信息前调用 sync\n"
+
+#: src/df.c:1545
 msgid ""
 "      --total           elide all entries insignificant to available space,\n"
 "                          and produce a grand total\n"
 msgstr "      --total           省略所有对可用空间无显著影响的项，并生成总计值\n"
 
-#: src/df.c:1564
+#: src/df.c:1549
 msgid ""
 "  -t, --type=TYPE       limit listing to file systems of type TYPE\n"
 "  -T, --print-type      print file system type\n"
@@ -3690,7 +3704,7 @@ msgstr ""
 "  -x, --exclude-type=类型   只显示不是指定 <类型> 的文件系统的信息\n"
 "  -v                    （被忽略）\n"
 
-#: src/df.c:1574
+#: src/df.c:1559
 msgid ""
 "\n"
 "FIELD_LIST is a comma-separated list of columns to be included.  Valid\n"
@@ -3702,25 +3716,25 @@ msgstr ""
 "\"source\"、\"fstype\"、\"itotal\"、\"iused\"、\"iavail\"、\"ipcent\"、\"size\"、\n"
 "\"used\"、\"avail\"、\"pcent\"、\"file\" 和 \"target\"（请参考 info 信息页）。\n"
 
-#: src/df.c:1611
+#: src/df.c:1596
 #, c-format
 msgid "options %s and %s are mutually exclusive"
 msgstr "选项 %s 和 %s 是互斥的"
 
-#: src/df.c:1761
+#: src/df.c:1746
 #, c-format
 msgid "file system type %s both selected and excluded"
 msgstr "不能同时选择和排除文件系统类型 %s"
 
-#: src/df.c:1812
+#: src/df.c:1797
 msgid "Warning: "
 msgstr "警告："
 
-#: src/df.c:1814 src/stat.c:959
+#: src/df.c:1799 src/stat.c:958
 msgid "cannot read table of mounted file systems"
-msgstr "无法读取已挂载的文件系统列表"
+msgstr "无法读取已挂载的文件系统的表格"
 
-#: src/df.c:1849
+#: src/df.c:1834
 #, c-format
 msgid "no file systems processed"
 msgstr "未处理文件系统"
@@ -3831,7 +3845,7 @@ msgstr ""
 "  %s dir1/str dir2/str  -> \"dir1\" 然后是 \"dir2\"\n"
 "  %s stdio.h            -> \".\"\n"
 
-#: src/du.c:283 src/sort.c:416 src/wc.c:157
+#: src/du.c:283 src/sort.c:417 src/wc.c:155
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [FILE]...\n"
@@ -3955,51 +3969,51 @@ msgstr ""
 "      --exclude=模式       排除和 <模式> 匹配的文件\n"
 "  -x, --one-file-system    跳过位于不同文件系统上的目录\n"
 
-#: src/du.c:694
+#: src/du.c:678
 #, c-format
 msgid "fts_read failed: %s"
 msgstr "fts_read 失败：%s"
 
-#: src/du.c:818
+#: src/du.c:802
 #, c-format
 msgid "invalid maximum depth %s"
 msgstr "无效的最大深度 %s"
 
-#: src/du.c:848
+#: src/du.c:832
 #, c-format
 msgid "invalid --threshold argument '-0'"
 msgstr "无效的 --threshold 参数 '-0'"
 
-#: src/du.c:931
+#: src/du.c:915
 #, c-format
 msgid "cannot both summarize and show all entries"
 msgstr "不能既显示总使用量，同时又显示每个项目"
 
-#: src/du.c:938
+#: src/du.c:922
 #, c-format
 msgid "warning: summarizing is the same as using --max-depth=0"
 msgstr "警告：显示总使用量等价于使用 --max-depth=0"
 
-#: src/du.c:943
+#: src/du.c:927
 #, c-format
 msgid "warning: summarizing conflicts with --max-depth=%td"
 msgstr "警告：显示总使用量的选项和 --max-depth=%td 冲突"
 
-#: src/du.c:955
+#: src/du.c:939
 #, c-format
 msgid "warning: options --apparent-size and -b are ineffective with --inodes"
 msgstr "警告：指定了 --inodes 时，--apparent-size 和 -b 选项没有效果"
 
-#: src/du.c:1020 src/sort.c:4723 src/wc.c:818
+#: src/du.c:1004 src/sort.c:4732 src/wc.c:816
 msgid "file operands cannot be combined with --files0-from"
 msgstr "不能同时指定要操作的文件和 --files0-from 选项"
 
-#: src/du.c:1087 src/sort.c:4744 src/wc.c:882
+#: src/du.c:1071 src/sort.c:4753 src/wc.c:880
 #, c-format
 msgid "when reading file names from stdin, no file name of %s allowed"
 msgstr "当从标准输入读取文件名时，不允许指定文件名 %s"
 
-#: src/du.c:1104 src/du.c:1112 src/wc.c:895 src/wc.c:902
+#: src/du.c:1088 src/du.c:1096 src/wc.c:893 src/wc.c:900
 msgid "invalid zero-length file name"
 msgstr "无效的零长度文件名"
 
@@ -4058,7 +4072,7 @@ msgstr ""
 "若 -e 生效，则以下序列可被识别：\n"
 "\n"
 
-#: src/echo.c:67 src/printf.c:110
+#: src/echo.c:67 src/printf.c:70
 msgid ""
 "  \\\\      backslash\n"
 "  \\a      alert (BEL)\n"
@@ -4093,11 +4107,11 @@ msgstr ""
 #: src/echo.c:84
 msgid ""
 "\n"
-"Consider using the 'printf' command instead,\n"
+"Consider using the printf(1) command instead,\n"
 "as it avoids problems when outputting option-like strings.\n"
 msgstr ""
 "\n"
-"请考虑使用 \"printf\" 命令替代本命令，\n"
+"请考虑使用 printf(1) 命令替代本命令，\n"
 "因为它在输出与选项相似的字符串时不会出问题。\n"
 
 #. This is a proper name. See the gettext manual, section Names.
@@ -4210,7 +4224,7 @@ msgstr "只支持 ${变量名} 扩展，错误位于：%s"
 msgid "no terminating quote in -S string"
 msgstr "-S 字符串中缺少结束的引号"
 
-#: src/env.c:566 src/env.c:655 src/operand2sig.c:87
+#: src/env.c:566 src/env.c:655 src/operand2sig.c:88
 #, c-format
 msgid "%s: invalid signal"
 msgstr "%s: 无效的信号"
@@ -4275,7 +4289,7 @@ msgstr "使用 --argv0 (-a) 时必须指定命令"
 msgid "cannot change directory to %s"
 msgstr "无法变更目录为 %s"
 
-#: src/expand-common.c:87
+#: src/expand-common.c:88
 #, c-format
 msgid "tabs are too far apart"
 msgstr "制表符间距太大"
@@ -4325,11 +4339,16 @@ msgstr "制表符宽度必须是升序的"
 msgid "'/' specifier is mutually exclusive with '+'"
 msgstr "\"/\" 说明符和 \"+\" 说明符互斥"
 
-#: src/expand-common.c:386
+#: src/expand-common.c:318 src/expand.c:154 src/unexpand.c:221
+#, c-format
+msgid "input line is too long"
+msgstr "输入行太长"
+
+#: src/expand-common.c:396
 msgid "  -t, --tabs=LIST  use comma separated list of tab positions.\n"
 msgstr "  -t, --tabs=列表  指定制表符位置列表，用逗号分隔。\n"
 
-#: src/expand-common.c:389
+#: src/expand-common.c:399
 msgid ""
 "                     The last specified position can be prefixed with '/'\n"
 "                     to specify a tab size to use after the last\n"
@@ -4354,22 +4373,17 @@ msgstr ""
 "  -i, --initial    不转换非空白字符后的制表符\n"
 "  -t, --tabs=N     设置制表符宽度为 N，而不是 8\n"
 
-#: src/expand.c:144 src/expand.c:163 src/unexpand.c:179 src/unexpand.c:224
-#, c-format
-msgid "input line is too long"
-msgstr "输入行太长"
-
 #. This is a proper name. See the gettext manual, section Names.
-#: src/expr.c:51 src/ln.c:43 src/mv.c:42 src/tee.c:36
+#: src/expr.c:52 src/ln.c:43 src/mv.c:42 src/tee.c:36
 msgid "Mike Parker"
 msgstr "Mike Parker"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/expr.c:52 src/groups.c:36
+#: src/expr.c:53 src/groups.c:36
 msgid "James Youngman"
 msgstr "James Youngman"
 
-#: src/expr.c:233
+#: src/expr.c:234
 #, c-format
 msgid ""
 "Usage: %s EXPRESSION\n"
@@ -4378,7 +4392,7 @@ msgstr ""
 "用法：%s 表达式\n"
 "　或：%s 选项\n"
 
-#: src/expr.c:241
+#: src/expr.c:242
 msgid ""
 "\n"
 "Print the value of EXPRESSION to standard output.  A blank line below\n"
@@ -4397,7 +4411,7 @@ msgstr ""
 "\n"
 "  参数1 & 参数2     若两边的值都不为 0 或 null，则返回 <参数1>，否则返回 0\n"
 
-#: src/expr.c:250
+#: src/expr.c:251
 msgid ""
 "\n"
 "  ARG1 < ARG2       ARG1 is less than ARG2\n"
@@ -4415,7 +4429,7 @@ msgstr ""
 "  参数1 >= 参数2    <参数1> 大于或等于 <参数2>\n"
 "  参数1 > 参数2     <参数1> 大于 <参数2>\n"
 
-#: src/expr.c:259
+#: src/expr.c:260
 msgid ""
 "\n"
 "  ARG1 + ARG2       arithmetic sum of ARG1 and ARG2\n"
@@ -4425,7 +4439,7 @@ msgstr ""
 "  参数1 + 参数2     计算 <参数1> 加 <参数2> 的和\n"
 "  参数1 - 参数2     计算 <参数1> 减 <参数2> 的差\n"
 
-#: src/expr.c:266
+#: src/expr.c:267
 #, no-c-format
 msgid ""
 "\n"
@@ -4438,7 +4452,7 @@ msgstr ""
 "  参数1 / 参数2     计算 <参数1> 除以 <参数2> 的商\n"
 "  参数1 % 参数2     计算 <参数1> 除以 <参数2> 的余数\n"
 
-#: src/expr.c:272
+#: src/expr.c:273
 msgid ""
 "\n"
 "  STRING : REGEXP   anchored pattern match of REGEXP in STRING\n"
@@ -4457,7 +4471,7 @@ msgstr ""
 "                               如未找到则返回 0\n"
 "  length 字符串              <字符串> 的长度\n"
 
-#: src/expr.c:281
+#: src/expr.c:282
 msgid ""
 "  + TOKEN                    interpret TOKEN as a string, even if it is a\n"
 "                               keyword like 'match' or an operator like '/'\n"
@@ -4469,7 +4483,7 @@ msgstr ""
 "\n"
 "  ( 表达式 )                 <表达式> 的值\n"
 
-#: src/expr.c:287
+#: src/expr.c:288
 msgid ""
 "\n"
 "Beware that many operators need to be escaped or quoted for shells.\n"
@@ -4483,7 +4497,7 @@ msgstr ""
 "模式匹配会返回 \\( 和 \\) 之间的字符串匹配的字符串，若没有匹配则返回 null；\n"
 "如果未使用 \\( 和 \\)，则会返回匹配的字符的个数，若没有匹配则返回 0。\n"
 
-#: src/expr.c:294
+#: src/expr.c:295
 msgid ""
 "\n"
 "Exit status is 0 if EXPRESSION is neither null nor 0, 1 if EXPRESSION is null\n"
@@ -4494,77 +4508,77 @@ msgstr ""
 "或者 0，则退出状态为 1；如果 <表达式> 的句法无效，则退出状态为 2；如果有错误\n"
 "发生，则退出状态为 3。\n"
 
-#: src/expr.c:340
+#: src/expr.c:341
 #, c-format
 msgid "syntax error: unexpected argument %s"
 msgstr "语法错误：未预期的参数 %s"
 
-#: src/expr.c:545
+#: src/expr.c:546
 #, c-format
 msgid "syntax error: missing argument after %s"
 msgstr "语法错误：%s 后缺少参数"
 
-#: src/expr.c:633 src/ptx.c:289
+#: src/expr.c:634 src/ptx.c:291
 #, c-format
 msgid "error in regular expression matcher"
 msgstr "正则表达式匹配器出错"
 
-#: src/expr.c:661
+#: src/expr.c:662
 #, c-format
 msgid "syntax error: expecting ')' after %s"
 msgstr "语法错误：%s 后需要 \")\""
 
-#: src/expr.c:664
+#: src/expr.c:665
 #, c-format
 msgid "syntax error: expecting ')' instead of %s"
 msgstr "语法错误：需要 \")\" 而不是 %s"
 
-#: src/expr.c:670
+#: src/expr.c:671
 #, c-format
 msgid "syntax error: unexpected ')'"
 msgstr "语法错误：未预期的 \")\""
 
-#: src/expr.c:816 src/expr.c:853
+#: src/expr.c:817 src/expr.c:854
 #, c-format
 msgid "non-integer argument"
 msgstr "参数不是整数"
 
-#: src/expr.c:818 src/truncate.c:273
+#: src/expr.c:819 src/truncate.c:273
 #, c-format
 msgid "division by zero"
 msgstr "除以零"
 
-#: src/expr.c:912 src/sort.c:2168
+#: src/expr.c:913 src/sort.c:2177
 #, c-format
 msgid "set LC_ALL='C' to work around the problem"
 msgstr "请设置 LC_ALL='C' 以避免出现问题"
 
-#: src/expr.c:914
+#: src/expr.c:915
 #, c-format
 msgid "the strings compared were %s and %s"
 msgstr "被比较的字符串为 %s 和 %s"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/factor.c:122
+#: src/factor.c:124
 msgid "Niels Moller"
 msgstr "Niels Moller"
 
-#: src/factor.c:2099
+#: src/factor.c:2072
 #, c-format
 msgid "squfof queue overflow"
 msgstr "squfof 队列溢出"
 
-#: src/factor.c:2516
+#: src/factor.c:2543
 #, c-format
 msgid "%s is not a valid positive integer"
 msgstr "%s 不是有效的正整数"
 
-#: src/factor.c:2556
+#: src/factor.c:2583
 #, c-format
 msgid "Usage: %s [OPTION] [NUMBER]...\n"
 msgstr "用法：%s [选项] [数字]...\n"
 
-#: src/factor.c:2560
+#: src/factor.c:2587
 msgid ""
 "Print the prime factors of each specified integer NUMBER.  If none\n"
 "are specified on the command line, read them from standard input.\n"
@@ -4574,7 +4588,7 @@ msgstr ""
 "则从标准输入读取。\n"
 "\n"
 
-#: src/factor.c:2590 src/numfmt.c:1627
+#: src/factor.c:2617 src/numfmt.c:1626
 #, c-format
 msgid "error reading input"
 msgstr "读取输入时出错"
@@ -4663,7 +4677,7 @@ msgstr ""
 "  -s, --spaces        在空格处换行\n"
 "  -w, --width=宽度    设置每行的列数为 <宽度>，而不是 80\n"
 
-#: src/fold.c:283 src/pr.c:841
+#: src/fold.c:281 src/pr.c:841
 msgid "invalid number of columns"
 msgstr "无效的列数"
 
@@ -4686,22 +4700,22 @@ msgstr ""
 "以适合在 shell 脚本中使用的格式，输出和平台相关的限制值。\n"
 "\n"
 
-#: src/group-list.c:67 src/id.c:397
+#: src/group-list.c:67 src/id.c:376
 #, c-format
 msgid "failed to get groups for user %s"
 msgstr "获取用户 %s 的组失败"
 
-#: src/group-list.c:72 src/id.c:400
+#: src/group-list.c:72 src/id.c:379
 #, c-format
 msgid "failed to get groups for the current process"
 msgstr "获取当前进程的组失败"
 
-#: src/group-list.c:115
+#: src/group-list.c:104
 #, c-format
 msgid "cannot find name for group ID %jd"
 msgstr "无法根据组 ID %jd 找到组名称"
 
-#: src/group-list.c:120
+#: src/group-list.c:109
 #, c-format
 msgid "cannot find name for group ID %ju"
 msgstr "无法根据组 ID %ju 找到组名称"
@@ -4773,7 +4787,7 @@ msgstr ""
 "  -q, --quiet, --silent    不打印文件名作为头部\n"
 "  -v, --verbose            总是打印文件名作为头部\n"
 
-#: src/head.c:133 src/numfmt.c:936 src/paste.c:439 src/tail.c:318
+#: src/head.c:133 src/numfmt.c:935 src/paste.c:439 src/tail.c:319
 msgid "  -z, --zero-terminated    line delimiter is NUL, not newline\n"
 msgstr "  -z, --zero-terminated    以 NUL 空字符而非换行符作为行分隔符\n"
 
@@ -4796,30 +4810,25 @@ msgstr ""
 msgid "%s: file has shrunk too much"
 msgstr "%s: 文件大小缩小太多"
 
-#: src/head.c:232 src/tail.c:494
+#: src/head.c:230 src/tail.c:492
 #, c-format
-msgid "%s: cannot seek to offset %s"
-msgstr "%s: 无法寻址 (seek) 至偏移量 %s"
+msgid "%s: cannot seek to offset %jd"
+msgstr "%s: 无法寻址 (seek) 至偏移量 %jd"
 
-#: src/head.c:233 src/tail.c:498
+#: src/head.c:231 src/tail.c:496
 #, c-format
-msgid "%s: cannot seek to relative offset %s"
-msgstr "%s: 无法寻址 (seek) 至相对偏移量 %s"
+msgid "%s: cannot seek to relative offset %jd"
+msgstr "%s: 无法寻址 (seek) 至相对偏移量 %jd"
 
-#: src/head.c:275
-#, c-format
-msgid "%s: number of bytes is too large"
-msgstr "%s: 字节数过大"
-
-#: src/head.c:914 src/split.c:1414 src/split.c:1422 src/tail.c:2207
+#: src/head.c:904 src/split.c:1412 src/split.c:1420 src/tail.c:2230
 msgid "invalid number of lines"
 msgstr "无效的行数"
 
-#: src/head.c:915 src/head.c:1080 src/split.c:1407 src/tail.c:2208
+#: src/head.c:905 src/split.c:1405 src/tail.c:2231
 msgid "invalid number of bytes"
 msgstr "无效的字节数"
 
-#: src/head.c:1005 src/head.c:1068
+#: src/head.c:997 src/head.c:1060
 #, c-format
 msgid "invalid trailing option -- %c"
 msgstr "无效的附加选项 -- %c"
@@ -4947,36 +4956,36 @@ msgstr "无法获取进程上下文"
 msgid "cannot get effective UID"
 msgstr "无法获取有效 UID"
 
-#: src/id.c:340
+#: src/id.c:318 src/whoami.c:84
 #, c-format
-msgid "cannot find name for user ID %s"
-msgstr "无法找到 ID 为 %s 的用户的名称"
+msgid "cannot find name for user ID %ju"
+msgstr "无法找到 ID 为 %ju 的用户的名称"
 
-#: src/id.c:358
+#: src/id.c:337
 #, c-format
-msgid "uid=%s"
-msgstr "uid=%s"
+msgid "uid=%ju"
+msgstr "uid=%ju"
 
-#: src/id.c:363
+#: src/id.c:342
 #, c-format
-msgid " gid=%s"
-msgstr " gid=%s"
+msgid " gid=%ju"
+msgstr " gid=%ju"
 
-#: src/id.c:370
+#: src/id.c:349
 #, c-format
-msgid " euid=%s"
-msgstr " euid=%s"
+msgid " euid=%ju"
+msgstr " euid=%ju"
 
-#: src/id.c:378
+#: src/id.c:357
 #, c-format
-msgid " egid=%s"
-msgstr " egid=%s"
+msgid " egid=%ju"
+msgstr " egid=%ju"
 
-#: src/id.c:406
+#: src/id.c:385
 msgid " groups="
 msgstr " 组="
 
-#: src/id.c:422
+#: src/id.c:401
 #, c-format
 msgid " context=%s"
 msgstr " 上下文=%s"
@@ -5021,7 +5030,7 @@ msgstr "无法更改 %s 的所有权"
 msgid "cannot set timestamps for %s"
 msgstr "无法设置 %s 的时间戳"
 
-#: src/install.c:500 src/split.c:545 src/timeout.c:550
+#: src/install.c:500 src/split.c:543 src/timeout.c:552
 #, c-format
 msgid "fork system call failed"
 msgstr "fork 系统调用失败"
@@ -5213,7 +5222,7 @@ msgid "the --compare (-C) option is ignored when you specify a mode with non-per
 msgstr "--compare (-C) 选项被忽略，因为您指定的模式中含有非权限的位"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/join.c:41 src/sort.c:65
+#: src/join.c:41 src/sort.c:66
 msgid "Mike Haertel"
 msgstr "Mike Haertel"
 
@@ -5314,7 +5323,7 @@ msgstr ""
 msgid "%s:%ju: is not sorted: %.*s"
 msgstr "%s:%ju: 未排序：%.*s"
 
-#: src/join.c:854 src/join.c:1048
+#: src/join.c:854
 #, c-format
 msgid "invalid field number: %s"
 msgstr "无效的字段编号：%s"
@@ -5334,17 +5343,22 @@ msgstr "字段说明符中出现无效的文件编号：%s"
 msgid "incompatible join fields %td, %td"
 msgstr "连接字段 %td、%td 有冲突"
 
+#: src/join.c:1048
+#, c-format
+msgid "invalid file number: %s"
+msgstr "无效的文件编号：%s"
+
 #: src/join.c:1059
 #, c-format
 msgid "conflicting empty-field replacement strings"
 msgstr "空字段的替换字符串有冲突"
 
-#: src/join.c:1119 src/sort.c:4660
+#: src/join.c:1119 src/sort.c:4669
 #, c-format
 msgid "multi-character tab %s"
 msgstr "分隔符 %s 含有多个字符"
 
-#: src/join.c:1124 src/sort.c:4665
+#: src/join.c:1124 src/sort.c:4674
 #, c-format
 msgid "incompatible tabs"
 msgstr "分隔符有冲突"
@@ -5354,7 +5368,7 @@ msgstr "分隔符有冲突"
 msgid "both files cannot be standard input"
 msgstr "不能从标准输入同时读取两个文件"
 
-#: src/kill.c:58
+#: src/kill.c:59
 #, c-format
 msgid ""
 "Usage: %s [-s SIGNAL | -SIGNAL] PID...\n"
@@ -5365,11 +5379,11 @@ msgstr ""
 "　或：%s -l [信号]...\n"
 "　或：%s -t [信号]...\n"
 
-#: src/kill.c:64
+#: src/kill.c:65
 msgid "Send signals to processes, or list signals.\n"
 msgstr "向进程发送信号，或是列出可用的信号。\n"
 
-#: src/kill.c:70
+#: src/kill.c:71
 msgid ""
 "  -s, --signal=SIGNAL, -SIGNAL\n"
 "                   specify the name or number of the signal to be sent\n"
@@ -5381,7 +5395,7 @@ msgstr ""
 "  -l, --list       列出可用的信号名称，或者在信号名称和信号编号之间进行转换\n"
 "  -t, --table      显示一个含有信号相关信息的表格\n"
 
-#: src/kill.c:78
+#: src/kill.c:79
 msgid ""
 "\n"
 "SIGNAL may be a signal name like 'HUP', or a signal number like '1',\n"
@@ -5393,32 +5407,32 @@ msgstr ""
 "还可以是进程被信号终止后的退出状态。\n"
 "PID 是一个整数；如果为负数则表示一个进程组。\n"
 
-#: src/kill.c:194
+#: src/kill.c:195
 #, c-format
 msgid "%s: invalid process id"
 msgstr "%s: 无效的进程 id"
 
-#: src/kill.c:250
+#: src/kill.c:251
 #, c-format
 msgid "invalid option -- %c"
 msgstr "无效的选项 -- %c"
 
-#: src/kill.c:259
+#: src/kill.c:260
 #, c-format
 msgid "%s: multiple signals specified"
 msgstr "%s: 同时指定了多个信号"
 
-#: src/kill.c:274
+#: src/kill.c:275
 #, c-format
 msgid "multiple -l or -t options specified"
 msgstr "同时指定了多个 -l 或 -t 选项"
 
-#: src/kill.c:291
+#: src/kill.c:292
 #, c-format
 msgid "cannot combine signal with -l or -t"
 msgstr "无法同时指定信号和 -l 或 -t 选项"
 
-#: src/kill.c:297
+#: src/kill.c:298
 #, c-format
 msgid "no process ID specified"
 msgstr "未指定进程 ID"
@@ -5638,7 +5652,7 @@ msgstr "无登录名"
 #. Note %b is handled specially by ls and aligned correctly.
 #. Note also that specifying a width as in %5b is erroneous as strftime
 #. will count bytes rather than characters in multibyte locales.
-#: src/ls.c:778
+#: src/ls.c:810
 msgid "%b %e  %Y"
 msgstr "%Y年%b%e日"
 
@@ -5647,97 +5661,97 @@ msgstr "%Y年%b%e日"
 #. Note %b is handled specially by ls and aligned correctly.
 #. Note also that specifying a width as in %5b is erroneous as strftime
 #. will count bytes rather than characters in multibyte locales.
-#: src/ls.c:791
+#: src/ls.c:823
 msgid "%b %e %H:%M"
 msgstr "%b%e日 %H:%M"
 
-#: src/ls.c:2034
+#: src/ls.c:2067
 msgid "invalid line width"
 msgstr "无效的行宽"
 
-#: src/ls.c:2114
+#: src/ls.c:2147
 msgid "invalid tab size"
 msgstr "无效的制表符宽度"
 
-#: src/ls.c:2302
+#: src/ls.c:2336
 #, c-format
 msgid "ignoring invalid width in environment variable COLUMNS: %s"
 msgstr "忽略环境变量 COLUMNS 中的无效的宽度：%s"
 
-#: src/ls.c:2333
+#: src/ls.c:2367
 #, c-format
 msgid "ignoring invalid tab size in environment variable TABSIZE: %s"
 msgstr "忽略环境变量 TABSIZE 中的无效的制表符宽度：%s"
 
-#: src/ls.c:2378
+#: src/ls.c:2412
 #, c-format
 msgid "--dired and --zero are incompatible"
 msgstr "--dired 和 --zero 冲突"
 
-#: src/ls.c:2421
+#: src/ls.c:2449
 #, c-format
 msgid "invalid time style format %s"
 msgstr "无效的 --time-style 格式 %s"
 
-#: src/ls.c:2446
+#: src/ls.c:2474
 msgid "Valid arguments are:\n"
 msgstr "有效的参数有：\n"
 
-#: src/ls.c:2450
+#: src/ls.c:2478
 msgid "  - +FORMAT (e.g., +%H:%M) for a 'date'-style format\n"
 msgstr "  - +格式（例如：+%H:%M）使用 \"date\" 风格的格式字符串\n"
 
-#: src/ls.c:2825
+#: src/ls.c:2852
 #, c-format
 msgid "unrecognized prefix: %s"
 msgstr "无法识别的前缀：%s"
 
-#: src/ls.c:2855
+#: src/ls.c:2883
 #, c-format
 msgid "unparsable value for LS_COLORS environment variable"
 msgstr "无法分析 LS_COLORS 环境变量的值"
 
-#: src/ls.c:2927 src/stat.c:1062
+#: src/ls.c:2955 src/stat.c:1061
 #, c-format
 msgid "ignoring invalid value of environment variable QUOTING_STYLE: %s"
 msgstr "忽略环境变量 QUOTING_STYLE 中的无效的值：%s"
 
-#: src/ls.c:2996 src/pwd.c:162
+#: src/ls.c:3024 src/pwd.c:162
 #, c-format
 msgid "cannot open directory %s"
 msgstr "无法打开目录 %s"
 
-#: src/ls.c:3011
+#: src/ls.c:3039
 #, c-format
 msgid "cannot determine device and inode of %s"
 msgstr "无法确定 %s 所在的设备及 inode"
 
-#: src/ls.c:3020
+#: src/ls.c:3048
 #, c-format
 msgid "%s: not listing already-listed directory"
 msgstr "%s: 不会再列出已经列出的目录"
 
-#: src/ls.c:3045 src/ls.c:3465
+#: src/ls.c:3073 src/ls.c:3445
 #, c-format
 msgid "error canonicalizing %s"
 msgstr "规范化 %s 出错"
 
-#: src/ls.c:3110 src/pwd.c:230
+#: src/ls.c:3127 src/pwd.c:230
 #, c-format
 msgid "reading directory %s"
 msgstr "读取目录 %s"
 
-#: src/ls.c:3125
+#: src/ls.c:3142
 #, c-format
 msgid "closing directory %s"
 msgstr "关闭目录 %s"
 
-#: src/ls.c:3810
+#: src/ls.c:3781
 #, c-format
 msgid "cannot compare file names %s and %s"
 msgstr "无法比较文件名 %s 和 %s"
 
-#: src/ls.c:5434
+#: src/ls.c:5381
 msgid ""
 "List information about the FILEs (the current directory by default).\n"
 "Sort entries alphabetically if none of -cftuvSUX nor --sort is specified.\n"
@@ -5745,7 +5759,7 @@ msgstr ""
 "列出 <文件>（默认为当前目录）的信息。\n"
 "如果既没有指定 -cftuvSUX 中任何一个，也没有指定 --sort，则按字母排序项目。\n"
 
-#: src/ls.c:5441
+#: src/ls.c:5388
 msgid ""
 "  -a, --all                  do not ignore entries starting with .\n"
 "  -A, --almost-all           do not list implied . and ..\n"
@@ -5757,7 +5771,7 @@ msgstr ""
 "      --author               与 -l 同时使用时，列出每个文件的作者\n"
 "  -b, --escape               以 C 风格的转义序列表示不可打印的字符\n"
 
-#: src/ls.c:5447
+#: src/ls.c:5394
 msgid ""
 "      --block-size=SIZE      with -l, scale sizes by SIZE when printing them;\n"
 "                             e.g., '--block-size=M'; see SIZE format below\n"
@@ -5767,11 +5781,11 @@ msgstr ""
 "                             例如：\"--block-size=M\"；参见下方的 <大小> 格式\n"
 "\n"
 
-#: src/ls.c:5452
+#: src/ls.c:5399
 msgid "  -B, --ignore-backups       do not list implied entries ending with ~\n"
 msgstr "  -B, --ignore-backups       不要列出以 ~ 结尾的项目\n"
 
-#: src/ls.c:5455
+#: src/ls.c:5402
 msgid ""
 "  -c                         with -lt: sort by, and show, ctime (time of last\n"
 "                             change of file status information);\n"
@@ -5785,7 +5799,7 @@ msgstr ""
 "                             其它情况：按照 ctime 排序，最新的最前\n"
 "\n"
 
-#: src/ls.c:5462
+#: src/ls.c:5409
 msgid ""
 "  -C                         list entries by columns\n"
 "      --color[=WHEN]         color the output WHEN; more info below\n"
@@ -5797,17 +5811,17 @@ msgstr ""
 "  -d, --directory            列出目录本身，而不是目录的内容\n"
 "  -D, --dired                产生适合 Emacs 的 dired 模式使用的输出\n"
 
-#: src/ls.c:5468
+#: src/ls.c:5415
 msgid ""
-"  -f                         do not sort, enable -aU, disable -ls --color\n"
+"  -f                         same as -a -U\n"
 "  -F, --classify[=WHEN]      append indicator (one of */=>@|) to entries WHEN\n"
 "      --file-type            likewise, except do not append '*'\n"
 msgstr ""
-"  -f                         不进行排序、启用 -aU、禁用 -ls --color\n"
+"  -f                         等于 -a -U\n"
 "  -F, --classify[=何时]      指定 <何时> 在项目后追加指示符号（*/=>@| 中的一个）\n"
 "      --file-type            类似，但不追加 \"*\" 字符\n"
 
-#: src/ls.c:5473
+#: src/ls.c:5420
 msgid ""
 "      --format=WORD          across -x, commas -m, horizontal -x, long -l,\n"
 "                             single-column -1, verbose -l, vertical -C\n"
@@ -5818,33 +5832,27 @@ msgstr ""
 "                               vertical 同 -C\n"
 "\n"
 
-#: src/ls.c:5478
+#: src/ls.c:5425
 msgid "      --full-time            like -l --time-style=full-iso\n"
 msgstr "      --full-time            等于 -l --time-style=full-iso\n"
 
-#: src/ls.c:5481
+#: src/ls.c:5428
 msgid "  -g                         like -l, but do not list owner\n"
 msgstr "  -g                         类似 -l，但不列出所有者\n"
 
-#: src/ls.c:5484
+#: src/ls.c:5431
 msgid ""
 "      --group-directories-first\n"
-"                             group directories before files;\n"
-"                             can be augmented with a --sort option, but any\n"
-"                             use of --sort=none (-U) disables grouping\n"
-"\n"
+"                             group directories before files\n"
 msgstr ""
 "      --group-directories-first\n"
-"                             将目录排在文件前面；\n"
-"                             此选项可与 --sort 一起使用，但是一旦使用\n"
-"                             --sort=none (-U) 则禁用此选项\n"
-"\n"
+"                             将目录排在文件前面\n"
 
-#: src/ls.c:5491
+#: src/ls.c:5435
 msgid "  -G, --no-group             in a long listing, don't print group names\n"
 msgstr "  -G, --no-group             使用长列表格式时，不输出组名\n"
 
-#: src/ls.c:5494
+#: src/ls.c:5438
 msgid ""
 "  -h, --human-readable       with -l and -s, print sizes like 1K 234M 2G etc.\n"
 "      --si                   likewise, but use powers of 1000 not 1024\n"
@@ -5852,7 +5860,7 @@ msgstr ""
 "  -h, --human-readable       同时使用 -l 或 -s 时，将大小表示为 1K 234M 2G 等\n"
 "      --si                   类似，但是使用 1000 的幂，而不是 1024\n"
 
-#: src/ls.c:5498
+#: src/ls.c:5442
 msgid ""
 "  -H, --dereference-command-line\n"
 "                             follow symbolic links listed on the command line\n"
@@ -5860,7 +5868,7 @@ msgstr ""
 "  -H, --dereference-command-line\n"
 "                             跟随命令行中列出的符号链接\n"
 
-#: src/ls.c:5502
+#: src/ls.c:5446
 msgid ""
 "      --dereference-command-line-symlink-to-dir\n"
 "                             follow each command line symbolic link\n"
@@ -5871,7 +5879,7 @@ msgstr ""
 "                             跟随命令行中列出的、指向目录的符号链接\n"
 "\n"
 
-#: src/ls.c:5508
+#: src/ls.c:5452
 msgid ""
 "      --hide=PATTERN         do not list implied entries matching shell PATTERN\n"
 "                             (overridden by -a or -A)\n"
@@ -5881,11 +5889,11 @@ msgstr ""
 "                             （-a 或 -A 使此选项失效）\n"
 "\n"
 
-#: src/ls.c:5514
+#: src/ls.c:5458
 msgid "      --hyperlink[=WHEN]     hyperlink file names WHEN\n"
 msgstr "      --hyperlink[=何时]     指定 <何时> 使用超链接显示文件名\n"
 
-#: src/ls.c:5517
+#: src/ls.c:5461
 msgid ""
 "      --indicator-style=WORD\n"
 "                             append indicator with style WORD to entry names:\n"
@@ -5898,7 +5906,7 @@ msgstr ""
 "                                file-type（同 --file-type）、classify（同 -F）\n"
 "\n"
 
-#: src/ls.c:5524
+#: src/ls.c:5468
 msgid ""
 "  -i, --inode                print the index number of each file\n"
 "  -I, --ignore=PATTERN       do not list implied entries matching shell PATTERN\n"
@@ -5906,7 +5914,7 @@ msgstr ""
 "  -i, --inode                显示每个文件的索引编号（inode 号）\n"
 "  -I, --ignore=模式          隐藏符合 shell <模式> 的项目\n"
 
-#: src/ls.c:5529
+#: src/ls.c:5473
 msgid ""
 "  -k, --kibibytes            default to 1024-byte blocks for file system usage;\n"
 "                             used only with -s and per directory totals\n"
@@ -5916,11 +5924,11 @@ msgstr ""
 "                             只用于 -s 和每个目录的总计\n"
 "\n"
 
-#: src/ls.c:5535
+#: src/ls.c:5479
 msgid "  -l                         use a long listing format\n"
 msgstr "  -l                         使用长列表格式\n"
 
-#: src/ls.c:5538
+#: src/ls.c:5482
 msgid ""
 "  -L, --dereference          when showing file information for a symbolic\n"
 "                             link, show information for the file the link\n"
@@ -5931,11 +5939,11 @@ msgstr ""
 "                             的文件的信息，而非符号链接本身的信息\n"
 "\n"
 
-#: src/ls.c:5544
+#: src/ls.c:5488
 msgid "  -m                         fill width with a comma separated list of entries\n"
 msgstr "  -m                         所有项目以逗号分隔，并填满整行行宽\n"
 
-#: src/ls.c:5548
+#: src/ls.c:5492
 msgid ""
 "  -n, --numeric-uid-gid      like -l, but list numeric user and group IDs\n"
 "  -N, --literal              print entry names without quoting\n"
@@ -5949,11 +5957,11 @@ msgstr ""
 "  -p, --indicator-style=slash\n"
 "                             对目录追加 \"/\" 作为指示符号\n"
 
-#: src/ls.c:5555
+#: src/ls.c:5499
 msgid "  -q, --hide-control-chars   print ? instead of nongraphic characters\n"
 msgstr "  -q, --hide-control-chars   以 \"?\" 字符代替不可打印的字符\n"
 
-#: src/ls.c:5558
+#: src/ls.c:5502
 msgid ""
 "      --show-control-chars   show nongraphic characters as-is (the default,\n"
 "                             unless program is 'ls' and output is a terminal)\n"
@@ -5963,11 +5971,11 @@ msgstr ""
 "                             时的程序名是 \"ls\" 且在终端中进行输出）\n"
 "\n"
 
-#: src/ls.c:5564
+#: src/ls.c:5508
 msgid "  -Q, --quote-name           enclose entry names in double quotes\n"
 msgstr "  -Q, --quote-name           在项目名称两侧加上双引号\n"
 
-#: src/ls.c:5567
+#: src/ls.c:5511
 msgid ""
 "      --quoting-style=WORD   use quoting style WORD for entry names:\n"
 "                             literal, locale, shell, shell-always,\n"
@@ -5981,7 +5989,7 @@ msgstr ""
 "                              （该选项优先于 QUOTING_STYLE 环境变量）\n"
 "\n"
 
-#: src/ls.c:5574
+#: src/ls.c:5518
 msgid ""
 "  -r, --reverse              reverse order while sorting\n"
 "  -R, --recursive            list subdirectories recursively\n"
@@ -5991,22 +5999,23 @@ msgstr ""
 "  -R, --recursive            递归地列出子目录\n"
 "  -s, --size                 显示给每个文件分配的大小，单位为块\n"
 
-#: src/ls.c:5579
+#: src/ls.c:5523
 msgid "  -S                         sort by file size, largest first\n"
 msgstr "  -S                         根据文件大小排序，最大的最前\n"
 
-#: src/ls.c:5582
+#: src/ls.c:5526
 msgid ""
-"      --sort=WORD            sort by WORD instead of name: none (-U), size (-S),\n"
-"                             time (-t), version (-v), extension (-X), width\n"
+"      --sort=WORD            change default 'name' sort to WORD:\n"
+"                               none (-U), size (-S), time (-t),\n"
+"                               version (-v), extension (-X), name, width\n"
 "\n"
 msgstr ""
-"      --sort=关键字          按照 <关键字> 而非名称进行排序：none（同 -U）、\n"
-"                               size（同 -S）、time（同 -t）、version（同 -v）、\n"
-"                               extension（同 -X）、width\n"
+"      --sort=关键字          按照 <关键字> 而非名称 (name) 进行排序：\n"
+"                               none（同 -U）、size（同 -S）、time（同 -t）、\n"
+"                               version（同 -v）、extension（同 -X）、name、width\n"
 "\n"
 
-#: src/ls.c:5588
+#: src/ls.c:5532
 msgid ""
 "      --time=WORD            select which timestamp used to display or sort;\n"
 "                               access time (-u): atime, access, use;\n"
@@ -6027,7 +6036,7 @@ msgstr ""
 "                               （最新的最前）\n"
 "\n"
 
-#: src/ls.c:5598
+#: src/ls.c:5542
 msgid ""
 "      --time-style=TIME_STYLE\n"
 "                             time/date format with -l; see TIME_STYLE below\n"
@@ -6036,7 +6045,7 @@ msgstr ""
 "                             使用 -l 时显示的时间/日期格式；参见下面\n"
 "                             <时间风格> 的相关内容\n"
 
-#: src/ls.c:5602
+#: src/ls.c:5546
 msgid ""
 "  -t                         sort by time, newest first; see --time\n"
 "  -T, --tabsize=COLS         assume tab stops at each COLS instead of 8\n"
@@ -6044,7 +6053,7 @@ msgstr ""
 "  -t                         按时间排序，最新的最前；参见 --time\n"
 "  -T, --tabsize=列数         指定制表符宽度为 <列数>，而非默认的 8\n"
 
-#: src/ls.c:5606
+#: src/ls.c:5550
 msgid ""
 "  -u                         with -lt: sort by, and show, access time;\n"
 "                             with -l: show access time and sort by name;\n"
@@ -6057,15 +6066,15 @@ msgstr ""
 "\n"
 "\n"
 
-#: src/ls.c:5612
-msgid "  -U                         do not sort; list entries in directory order\n"
-msgstr "  -U                         不进行排序；按照目录顺序列出项目\n"
+#: src/ls.c:5556
+msgid "  -U                         do not sort directory entries\n"
+msgstr "  -U                         不对目录项目进行排序\n"
 
-#: src/ls.c:5615
+#: src/ls.c:5559
 msgid "  -v                         natural sort of (version) numbers within text\n"
 msgstr "  -v                         对文本中的数字（或版本号）进行自然排序\n"
 
-#: src/ls.c:5618
+#: src/ls.c:5562
 msgid ""
 "  -w, --width=COLS           set output width to COLS.  0 means no limit\n"
 "  -x                         list entries by lines instead of by columns\n"
@@ -6081,7 +6090,7 @@ msgstr ""
 "      --zero                 以 NUL 字符而非换行结束每个输出行\n"
 "  -1                         每行只列出一个文件\n"
 
-#: src/ls.c:5629
+#: src/ls.c:5573
 msgid ""
 "\n"
 "The TIME_STYLE argument can be full-iso, long-iso, iso, locale, or +FORMAT.\n"
@@ -6097,7 +6106,7 @@ msgstr ""
 "<时间风格> 如果带有 \"posix-\" 前缀，则它只会在区域设置非 POSIX 时生效。\n"
 "另外，可以使用 TIME_STYLE 环境变量设置默认使用的风格。\n"
 
-#: src/ls.c:5637
+#: src/ls.c:5581
 msgid ""
 "\n"
 "The WHEN argument defaults to 'always' and can also be 'auto' or 'never'.\n"
@@ -6105,7 +6114,7 @@ msgstr ""
 "\n"
 "<何时> 参数的默认值是 \"always\"，也可以设为 \"auto\" 或 \"never\"。\n"
 
-#: src/ls.c:5641
+#: src/ls.c:5585
 msgid ""
 "\n"
 "Using color to distinguish file types is disabled both by default and\n"
@@ -6118,7 +6127,7 @@ msgstr ""
 "若使用 --color=auto 选项，ls 只在标准输出连接至终端时才生成颜色代码。\n"
 "LS_COLORS 环境变量可以改变颜色设置。可以使用 dircolors(1) 命令来设置它。\n"
 
-#: src/ls.c:5648
+#: src/ls.c:5592
 msgid ""
 "\n"
 "Exit status:\n"
@@ -6148,7 +6157,7 @@ msgid "Samuel Neves"
 msgstr "Samuel Neves"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:151 src/seq.c:47
+#: src/digest.c:151 src/seq.c:49
 msgid "Ulrich Drepper"
 msgstr "Ulrich Drepper"
 
@@ -6162,7 +6171,7 @@ msgstr "Scott Miller"
 msgid "David Madore"
 msgstr "David Madore"
 
-#: src/digest.c:424
+#: src/digest.c:427
 msgid ""
 "Print or verify checksums.\n"
 "By default use the 32 bit CRC algorithm.\n"
@@ -6170,12 +6179,12 @@ msgstr ""
 "显示或验证校验和。\n"
 "默认使用 32 位 CRC 算法。\n"
 
-#: src/digest.c:429
+#: src/digest.c:432
 #, c-format
 msgid "Print or check %s (%d-bit) checksums.\n"
 msgstr "显示或检验 %s（%d 位）校验和。\n"
 
-#: src/digest.c:438
+#: src/digest.c:441
 msgid ""
 "\n"
 "  -r              use BSD sum algorithm (the default), use 1K blocks\n"
@@ -6185,27 +6194,27 @@ msgstr ""
 "  -r              使用 BSD 校验和算法（默认），使用 1K 的块\n"
 "  -s, --sysv      使用 System V 校验和算法，使用 512 字节的块\n"
 
-#: src/digest.c:448
-msgid "  -a, --algorithm=TYPE  select the digest type to use.  See DIGEST below.\n"
-msgstr "  -a, --algorithm=摘要  选择要使用的摘要类型。参见下文中的 <摘要> 一段。\n"
+#: src/digest.c:451
+msgid "  -a, --algorithm=TYPE  select the digest type to use.  See DIGEST below\n"
+msgstr "  -a, --algorithm=摘要  选择要使用的摘要类型。参见下文中的 <摘要> 一段\n"
 
-#: src/digest.c:452
+#: src/digest.c:455
 msgid "      --base64          emit base64-encoded digests, not hexadecimal\n"
 msgstr "      --base64          生成 base64 编码的摘要，而不是十六进制\n"
 
-#: src/digest.c:460
+#: src/digest.c:463
 msgid "  -b, --binary          read in binary mode (default unless reading tty stdin)\n"
 msgstr "  -b, --binary          以二进制模式读取（除非从 tty 标准输入读取，否则为默认）\n"
 
-#: src/digest.c:465
+#: src/digest.c:468
 msgid "  -b, --binary          read in binary mode\n"
 msgstr "  -b, --binary          以二进制模式读取\n"
 
-#: src/digest.c:469
+#: src/digest.c:472
 msgid "  -c, --check           read checksums from the FILEs and check them\n"
 msgstr "  -c, --check           从 <文件> 中读取校验和并进行检验\n"
 
-#: src/digest.c:473
+#: src/digest.c:476
 msgid ""
 "  -l, --length=BITS     digest length in bits; must not exceed the max for\n"
 "                          the blake2 algorithm and must be a multiple of 8\n"
@@ -6213,31 +6222,31 @@ msgstr ""
 "  -l, --length=位数     指定摘要长度（位数）；不能超过 blake2 算法的最大值\n"
 "                          且必须是 8 的倍数\n"
 
-#: src/digest.c:479
+#: src/digest.c:482
 msgid "      --raw             emit a raw binary digest, not hexadecimal\n"
 msgstr "      --raw             生成原始的二进制摘要，而不是十六进制\n"
 
-#: src/digest.c:483
+#: src/digest.c:486
 msgid "      --tag             create a BSD-style checksum (the default)\n"
 msgstr "      --tag             输出 BSD 风格的校验和（默认）\n"
 
-#: src/digest.c:486
+#: src/digest.c:489
 msgid "      --untagged        create a reversed style checksum, without digest type\n"
 msgstr "      --untagged        输出逆序风格的校验和，且不带摘要类型\n"
 
-#: src/digest.c:490
+#: src/digest.c:493
 msgid "      --tag             create a BSD-style checksum\n"
 msgstr "      --tag             输出 BSD 风格的校验和\n"
 
-#: src/digest.c:496
+#: src/digest.c:499
 msgid "  -t, --text            read in text mode (default if reading tty stdin)\n"
 msgstr "  -t, --text            以纯文本模式读取（从 tty 标准输入读取时为默认）\n"
 
-#: src/digest.c:500
+#: src/digest.c:503
 msgid "  -t, --text            read in text mode (default)\n"
 msgstr "  -t, --text            以纯文本模式读取（默认）\n"
 
-#: src/digest.c:504
+#: src/digest.c:507
 msgid ""
 "  -z, --zero            end each output line with NUL, not newline,\n"
 "                          and disable file name escaping\n"
@@ -6245,7 +6254,7 @@ msgstr ""
 "  -z, --zero            以 NUL 空字符而非换行符结束每个输出行，\n"
 "                          同时禁用文件名转义\n"
 
-#: src/digest.c:508
+#: src/digest.c:511
 msgid ""
 "\n"
 "The following five options are useful only when verifying checksums:\n"
@@ -6265,17 +6274,18 @@ msgstr ""
 "  -w, --warn            遇到格式不正确的校验和行时显示警告\n"
 "\n"
 
-#: src/digest.c:520
+#: src/digest.c:523
 msgid "      --debug           indicate which implementation used\n"
 msgstr "      --debug           提示使用了哪一个实现\n"
 
-#: src/digest.c:527
+#: src/digest.c:530
 msgid ""
 "\n"
 "DIGEST determines the digest algorithm and default output format:\n"
 "  sysv      (equivalent to sum -s)\n"
 "  bsd       (equivalent to sum -r)\n"
 "  crc       (equivalent to cksum)\n"
+"  crc32b    (only available through cksum)\n"
 "  md5       (equivalent to md5sum)\n"
 "  sha1      (equivalent to sha1sum)\n"
 "  sha224    (equivalent to sha224sum)\n"
@@ -6291,6 +6301,7 @@ msgstr ""
 "  sysv      （等价于 sum -s）\n"
 "  bsd       （等价于 sum -r）\n"
 "  crc       （等价于 cksum）\n"
+"  crc32b    （只能通过 cksum 使用）\n"
 "  md5       （等价于 md5sum）\n"
 "  sha1      （等价于 sha1sum）\n"
 "  sha224    （等价于 sha224sum）\n"
@@ -6301,7 +6312,7 @@ msgstr ""
 "  sm3       （只能通过 cksum 使用）\n"
 "\n"
 
-#: src/digest.c:544
+#: src/digest.c:548
 #, c-format
 msgid ""
 "\n"
@@ -6310,7 +6321,7 @@ msgstr ""
 "\n"
 "校验和会按照 %s 所描述的算法生成。\n"
 
-#: src/digest.c:547
+#: src/digest.c:551
 msgid ""
 "When checking, the input should be a former output of this program.\n"
 "The default mode is to print a line with: checksum, a space,\n"
@@ -6326,147 +6337,147 @@ msgstr ""
 "\n"
 "GNU 系统上二进制模式和文本模式没有区别。\n"
 
-#: src/digest.c:557
+#: src/digest.c:561
 msgid ""
 "When checking, the input should be a former output of this program,\n"
 "or equivalent standalone program.\n"
 msgstr "在进行检验时，应当使用本程序（或等价的独立程序）之前的输出结果作为输入。\n"
 
-#: src/digest.c:1182
+#: src/digest.c:1186
 #, c-format
 msgid "%s: too many checksum lines"
 msgstr "%s: 校验和的行数过多"
 
-#: src/digest.c:1213
+#: src/digest.c:1217
 #, c-format
 msgid "%s: %ju: improperly formatted %s checksum line"
 msgstr "%s: %ju: %s 校验和行的格式不正确"
 
-#: src/digest.c:1238
+#: src/digest.c:1242
 msgid "FAILED open or read"
 msgstr "打开或读取失败"
 
-#: src/digest.c:1272
+#: src/digest.c:1276
 msgid "FAILED"
 msgstr "失败"
 
-#: src/digest.c:1274
+#: src/digest.c:1278
 msgid "OK"
 msgstr "成功"
 
-#: src/digest.c:1299
+#: src/digest.c:1303
 #, c-format
 msgid "%s: no properly formatted checksum lines found"
 msgstr "%s: 找不到格式正确的校验和行"
 
-#: src/digest.c:1309
+#: src/digest.c:1313
 #, c-format
 msgid "WARNING: %ju line is improperly formatted"
 msgid_plural "WARNING: %ju lines are improperly formatted"
 msgstr[0] "警告：%ju 行的格式不正确"
 
-#: src/digest.c:1317
+#: src/digest.c:1321
 #, c-format
 msgid "WARNING: %ju listed file could not be read"
 msgid_plural "WARNING: %ju listed files could not be read"
 msgstr[0] "警告：%ju 个列出的文件无法读取"
 
-#: src/digest.c:1325
+#: src/digest.c:1329
 #, c-format
 msgid "WARNING: %ju computed checksum did NOT match"
 msgid_plural "WARNING: %ju computed checksums did NOT match"
 msgstr[0] "警告：%ju 个校验和不匹配"
 
-#: src/digest.c:1331
+#: src/digest.c:1335
 #, c-format
 msgid "%s: no file was verified"
 msgstr "%s: 未验证任何文件"
 
-#: src/digest.c:1398
+#: src/digest.c:1402
 msgid "invalid length"
 msgstr "无效的长度"
 
-#: src/digest.c:1474
+#: src/digest.c:1479
 #, c-format
 msgid "--length is only supported with --algorithm=blake2b"
 msgstr "--length 只支持与 --algorithm=blake2b 同时使用"
 
-#: src/digest.c:1478 src/digest.c:1483
+#: src/digest.c:1483 src/digest.c:1491
 #, c-format
 msgid "invalid length: %s"
 msgstr "无效的长度：%s"
-
-#: src/digest.c:1479
-#, c-format
-msgid "length is not a multiple of 8"
-msgstr "长度不是 8 的倍数"
 
 #: src/digest.c:1485
 #, c-format
 msgid "maximum digest length for %s is %d bits"
 msgstr "%s 的最大摘要长度为 %d 位"
 
-#: src/digest.c:1510
+#: src/digest.c:1492
 #, c-format
-msgid "--check is not supported with --algorithm={bsd,sysv,crc}"
-msgstr "--check 不支持与 --algorithm={bsd,sysv,crc} 同时使用"
+msgid "length is not a multiple of 8"
+msgstr "长度不是 8 的倍数"
 
-#: src/digest.c:1518
+#: src/digest.c:1516
+#, c-format
+msgid "--check is not supported with --algorithm={bsd,sysv,crc,crc32b}"
+msgstr "--check 不支持与 --algorithm={bsd,sysv,crc,crc32b} 同时使用"
+
+#: src/digest.c:1525
 #, c-format
 msgid "--base64 and --raw are mutually exclusive"
 msgstr "选项 --base64 和 --raw 互斥"
 
-#: src/digest.c:1534
+#: src/digest.c:1541
 #, c-format
 msgid "--tag does not support --text mode"
 msgstr "--tag 不支持 --text 模式"
 
-#: src/digest.c:1536
+#: src/digest.c:1543
 #, c-format
 msgid "--text mode is only supported with --untagged"
 msgstr "--text 模式只支持与 --untagged 同时使用"
 
-#: src/digest.c:1543
+#: src/digest.c:1550
 #, c-format
 msgid "the --zero option is not supported when verifying checksums"
 msgstr "在验证校验和时不支持 --zero 选项"
 
-#: src/digest.c:1550
+#: src/digest.c:1557
 #, c-format
 msgid "the --tag option is meaningless when verifying checksums"
 msgstr "在验证校验和时 --tag 选项无意义"
 
-#: src/digest.c:1558
+#: src/digest.c:1565
 #, c-format
 msgid "the --binary and --text options are meaningless when verifying checksums"
 msgstr "在验证校验和时 --binary 和 --text 选项无意义"
 
-#: src/digest.c:1566
+#: src/digest.c:1573
 #, c-format
 msgid "the --ignore-missing option is meaningful only when verifying checksums"
 msgstr "仅在验证校验和时 --ignore-missing 选项才有意义"
 
-#: src/digest.c:1574
+#: src/digest.c:1581
 #, c-format
 msgid "the --status option is meaningful only when verifying checksums"
 msgstr "仅在验证校验和时 --status 选项才有意义"
 
-#: src/digest.c:1581
+#: src/digest.c:1588
 #, c-format
 msgid "the --warn option is meaningful only when verifying checksums"
 msgstr "仅在验证校验和时 --warn 选项才有意义"
 
-#: src/digest.c:1588
+#: src/digest.c:1595
 #, c-format
 msgid "the --quiet option is meaningful only when verifying checksums"
 msgstr "仅在验证校验和时 --quiet 选项才有意义"
 
-#: src/digest.c:1595
+#: src/digest.c:1602
 #, c-format
 msgid "the --strict option is meaningful only when verifying checksums"
 msgstr "仅在验证校验和时 --strict 选项才有意义"
 
-#: src/digest.c:1607
+#: src/digest.c:1614
 #, c-format
 msgid "the --raw option is not supported with multiple files"
 msgstr "有多个文件时不支持 --raw 选项"
@@ -6484,12 +6495,12 @@ msgstr "若 <目录> 不存在，则创建 <目录>。\n"
 msgid ""
 "  -m, --mode=MODE   set file mode (as in chmod), not a=rwx - umask\n"
 "  -p, --parents     no error if existing, make parent directories as needed,\n"
-"                    with their file modes unaffected by any -m option.\n"
+"                    with their file modes unaffected by any -m option\n"
 "  -v, --verbose     print a message for each created directory\n"
 msgstr ""
 "  -m, --mode=模式   设置文件模式（格式同 chmod），而不是 a=rwx - umask\n"
 "  -p, --parents     需要时创建目标目录的父目录，但即使这些目录已存在\n"
-"                    也不视为错误，且其文件模式也不受 -m 选项影响。\n"
+"                    也不视为错误，且其文件模式也不受任何 -m 选项影响\n"
 "  -v, --verbose     每次创建新目录时，打印一条消息\n"
 
 #: src/mkdir.c:70
@@ -6700,7 +6711,7 @@ msgstr "模板过多"
 msgid "with --suffix, template %s must end in X"
 msgstr "使用 --suffix 时，模板 %s 必须以 X 结尾"
 
-#: src/mktemp.c:253 src/split.c:1394
+#: src/mktemp.c:253 src/split.c:1392
 #, c-format
 msgid "invalid suffix %s, contains directory separator"
 msgstr "无效的后缀 %s，含有目录分隔符"
@@ -6787,17 +6798,17 @@ msgstr ""
 "  -Z, --context                将目标文件的 SELinux 安全上下文设置为\n"
 "                                 默认类型\n"
 
-#: src/mv.c:530
+#: src/mv.c:506
 #, c-format
 msgid "cannot combine --backup with --exchange, -n, or --update=none-fail"
 msgstr "--backup 不能与 --exchange、-n 或 --update=none-fail 同时使用"
 
-#: src/nice.c:71
+#: src/nice.c:72
 #, c-format
 msgid "Usage: %s [OPTION] [COMMAND [ARG]...]\n"
 msgstr "用法：%s [选项] [命令 [参数]...]\n"
 
-#: src/nice.c:72
+#: src/nice.c:73
 #, c-format
 msgid ""
 "Run COMMAND with an adjusted niceness, which affects process scheduling.\n"
@@ -6808,26 +6819,26 @@ msgstr ""
 "如果不指定 <命令>，程序会显示当前的优先级。优先级的范围是\n"
 "从 %d（最高优先级）到 %d（最低优先级）。\n"
 
-#: src/nice.c:81
+#: src/nice.c:82
 msgid "  -n, --adjustment=N   add integer N to the niceness (default 10)\n"
 msgstr "  -n, --adjustment=N   在优先级数值上加上整数 N（默认为 10）\n"
 
-#: src/nice.c:172
+#: src/nice.c:173
 #, c-format
 msgid "invalid adjustment %s"
 msgstr "无效的调整值 %s"
 
-#: src/nice.c:181
+#: src/nice.c:182
 #, c-format
 msgid "a command must be given with an adjustment"
 msgstr "指定调整值时，必须同时指定命令"
 
-#: src/nice.c:188 src/nice.c:199
+#: src/nice.c:189 src/nice.c:200
 #, c-format
 msgid "cannot get niceness"
 msgstr "无法获取优先级"
 
-#: src/nice.c:205
+#: src/nice.c:206
 #, c-format
 msgid "cannot set niceness"
 msgstr "无法设置优先级"
@@ -6961,11 +6972,11 @@ msgstr "无效的行号递增值"
 msgid "invalid line number of blank lines"
 msgstr "无效的空行数"
 
-#: src/nl.c:542
+#: src/nl.c:543
 msgid "invalid line number field width"
 msgstr "无效的行号字段宽度"
 
-#: src/nl.c:553
+#: src/nl.c:555
 #, c-format
 msgid "invalid line numbering format: %s"
 msgstr "无效的行号格式：%s"
@@ -7066,54 +7077,54 @@ msgstr ""
 "      --all      打印已安装的处理器数量\n"
 "      --ignore=N  可能的话，排除 N 个处理器\n"
 
-#: src/numfmt.c:708
+#: src/numfmt.c:707
 #, c-format
 msgid "value too large to be converted: %s"
 msgstr "值过大，无法转换：%s"
 
-#: src/numfmt.c:712
+#: src/numfmt.c:711
 #, c-format
 msgid "invalid number: %s"
 msgstr "无效的数字：%s"
 
-#: src/numfmt.c:716
+#: src/numfmt.c:715
 #, c-format
 msgid "rejecting suffix in input: %s (consider using --from)"
 msgstr "拒绝输入中的后缀：%s（请考虑使用 --from）"
 
-#: src/numfmt.c:720
+#: src/numfmt.c:719
 #, c-format
 msgid "invalid suffix in input: %s"
 msgstr "输入中存在无效后缀：%s"
 
-#: src/numfmt.c:724
+#: src/numfmt.c:723
 #, c-format
 msgid "missing 'i' suffix in input: %s (e.g Ki/Mi/Gi)"
 msgstr "输入中缺少 \"i\" 后缀：%s（例如：Ki/Mi/Gi）"
 
-#: src/numfmt.c:860
+#: src/numfmt.c:859
 #, c-format
 msgid "invalid unit size: %s"
 msgstr "无效的单位大小：%s"
 
-#: src/numfmt.c:875
+#: src/numfmt.c:874
 #, c-format
 msgid "Usage: %s [OPTION]... [NUMBER]...\n"
 msgstr "用法: %s [选项]... [数字]...\n"
 
-#: src/numfmt.c:878
+#: src/numfmt.c:877
 msgid "Reformat NUMBER(s), or the numbers from standard input if none are specified.\n"
 msgstr "对 <数字> 进行重新格式化，如果未指定 <数字>，则从标准输入读取数字。\n"
 
-#: src/numfmt.c:882
+#: src/numfmt.c:881
 msgid "      --debug          print warnings about invalid input\n"
 msgstr "      --debug          对无效的输入内容打印警告信息\n"
 
-#: src/numfmt.c:885
+#: src/numfmt.c:884
 msgid "  -d, --delimiter=X    use X instead of whitespace for field delimiter\n"
 msgstr "  -d, --delimiter=X    使用 X 而不是空格作为字段分隔符\n"
 
-#: src/numfmt.c:888
+#: src/numfmt.c:887
 msgid ""
 "      --field=FIELDS   replace the numbers in these input fields (default=1);\n"
 "                         see FIELDS below\n"
@@ -7121,7 +7132,7 @@ msgstr ""
 "      --field=字段     替换这些输入字段中的数字（默认值为 1）\n"
 "                         参见下文 <字段> 部分\n"
 
-#: src/numfmt.c:892
+#: src/numfmt.c:891
 msgid ""
 "      --format=FORMAT  use printf style floating-point FORMAT;\n"
 "                         see FORMAT below for details\n"
@@ -7129,7 +7140,7 @@ msgstr ""
 "      --format=格式    使用 printf 风格的浮点 <格式>；\n"
 "                         参见下文 <格式> 部分以了解细节\n"
 
-#: src/numfmt.c:896
+#: src/numfmt.c:895
 msgid ""
 "      --from=UNIT      auto-scale input numbers to UNITs; default is 'none';\n"
 "                         see UNIT below\n"
@@ -7137,11 +7148,11 @@ msgstr ""
 "      --from=单位      使用 <单位> 对输入数字进行自动缩放；默认值为 \"none\"；\n"
 "                         参见下文 <单位> 部分\n"
 
-#: src/numfmt.c:900
+#: src/numfmt.c:899
 msgid "      --from-unit=N    specify the input unit size (instead of the default 1)\n"
 msgstr "      --from-unit=N    指定输入的单位大小（而非默认值 1）\n"
 
-#: src/numfmt.c:903
+#: src/numfmt.c:902
 msgid ""
 "      --grouping       use locale-defined grouping of digits, e.g. 1,000,000\n"
 "                         (which means it has no effect in the C/POSIX locale)\n"
@@ -7149,7 +7160,7 @@ msgstr ""
 "      --grouping       使用区域设置中定义的方法对数字进行分组，例如 1,000,000\n"
 "                         （意味着该选项在 C/POSIX 区域设置下无效果）\n"
 
-#: src/numfmt.c:907
+#: src/numfmt.c:906
 msgid ""
 "      --header[=N]     print (without converting) the first N header lines;\n"
 "                         N defaults to 1 if not specified\n"
@@ -7157,7 +7168,7 @@ msgstr ""
 "      --header[=N]     将前 N 行视为头部，原样输出（不进行转换）；\n"
 "                         如未指定 N，默认值为 1\n"
 
-#: src/numfmt.c:911
+#: src/numfmt.c:910
 msgid ""
 "      --invalid=MODE   failure mode for invalid numbers: MODE can be:\n"
 "                         abort (default), fail, warn, ignore\n"
@@ -7165,7 +7176,7 @@ msgstr ""
 "      --invalid=模式   遇到无效数字时的处理模式： <模式> 可以是：\n"
 "                         abort（默认）、fail、warn、ignore\n"
 
-#: src/numfmt.c:915
+#: src/numfmt.c:914
 msgid ""
 "      --padding=N      pad the output to N characters; positive N will\n"
 "                         right-align; negative N will left-align;\n"
@@ -7178,7 +7189,7 @@ msgstr ""
 "                         若输出宽度大于 N 的绝对值，则不填充；\n"
 "                         默认行为是如果输入含有空格，则自动填充\n"
 
-#: src/numfmt.c:922
+#: src/numfmt.c:921
 msgid ""
 "      --round=METHOD   use METHOD for rounding when scaling; METHOD can be:\n"
 "                         up, down, from-zero (default), towards-zero, nearest\n"
@@ -7186,7 +7197,7 @@ msgstr ""
 "      --round=方法     缩放时使用指定 <方法> 进行舍入；<方法> 可以是：\n"
 "                         up、down、from-zero（默认）、towards-zero、nearest\n"
 
-#: src/numfmt.c:926
+#: src/numfmt.c:925
 msgid ""
 "      --suffix=SUFFIX  add SUFFIX to output numbers, and accept optional\n"
 "                         SUFFIX in input numbers\n"
@@ -7194,15 +7205,15 @@ msgstr ""
 "      --suffix=后缀    将 <后缀> 添加到输出数字之后，并允许输入数字中\n"
 "                         含有该 <后缀>\n"
 
-#: src/numfmt.c:930
+#: src/numfmt.c:929
 msgid "      --to=UNIT        auto-scale output numbers to UNITs; see UNIT below\n"
 msgstr "      --to=单位        使用 <单位> 对输出数字进行自动缩放；参见下文 <单位> 部分\n"
 
-#: src/numfmt.c:933
+#: src/numfmt.c:932
 msgid "      --to-unit=N      the output unit size (instead of the default 1)\n"
 msgstr "      --to-unit=N      指定输出的单位大小（而非默认值 1）\n"
 
-#: src/numfmt.c:942
+#: src/numfmt.c:941
 msgid ""
 "\n"
 "UNIT options:\n"
@@ -7210,11 +7221,11 @@ msgstr ""
 "\n"
 "<单位> 选项：\n"
 
-#: src/numfmt.c:945
+#: src/numfmt.c:944
 msgid "  none       no auto-scaling is done; suffixes will trigger an error\n"
 msgstr "  none       不进行自动缩放；带后缀会触发错误\n"
 
-#: src/numfmt.c:948
+#: src/numfmt.c:947
 msgid ""
 "  auto       accept optional single/two letter suffix:\n"
 "               1K = 1000, 1k = 1000,\n"
@@ -7228,7 +7239,7 @@ msgstr ""
 "               1M = 1000000,\n"
 "               1Mi = 1048576,\n"
 
-#: src/numfmt.c:954
+#: src/numfmt.c:953
 msgid ""
 "  si         accept optional single letter suffix:\n"
 "               1k = 1000, 1K = 1000,\n"
@@ -7240,7 +7251,7 @@ msgstr ""
 "               1M = 1000000,\n"
 "               ...\n"
 
-#: src/numfmt.c:959
+#: src/numfmt.c:958
 msgid ""
 "  iec        accept optional single letter suffix:\n"
 "               1K = 1024, 1k = 1024,\n"
@@ -7252,7 +7263,7 @@ msgstr ""
 "               1M = 1048576,\n"
 "               ...\n"
 
-#: src/numfmt.c:964
+#: src/numfmt.c:963
 msgid ""
 "  iec-i      accept optional two-letter suffix:\n"
 "               1Ki = 1024, 1ki = 1024,\n"
@@ -7264,7 +7275,7 @@ msgstr ""
 "               1Mi = 1048576,\n"
 "               ...\n"
 
-#: src/numfmt.c:970
+#: src/numfmt.c:969
 msgid ""
 "\n"
 "FIELDS supports cut(1) style field ranges:\n"
@@ -7284,7 +7295,7 @@ msgstr ""
 "  -    所有字段\n"
 "多个字段或字段范围可以使用逗号分隔\n"
 
-#: src/numfmt.c:980
+#: src/numfmt.c:979
 #, c-format
 msgid ""
 "\n"
@@ -7301,7 +7312,7 @@ msgstr ""
 "会使用 0 对数字进行填充。可选的负值 (%-10f) 会启用左对齐。\n"
 "可选的精度 (%.1f) 会覆盖由输入所确定的精度。\n"
 
-#: src/numfmt.c:988
+#: src/numfmt.c:987
 #, c-format
 msgid ""
 "\n"
@@ -7321,7 +7332,7 @@ msgstr ""
 "--invalid='ignore'，程序在遇到转换错误时将不输出诊断信息，最后的\n"
 "退出状态也将为 0。\n"
 
-#: src/numfmt.c:997
+#: src/numfmt.c:996
 #, c-format
 msgid ""
 "\n"
@@ -7358,117 +7369,117 @@ msgstr ""
 "  $ ls -lh | %s --header --field 5 --from=iec --padding=10\n"
 "  $ ls -lh | %s --header --field 5 --from=iec --format %%10f\n"
 
-#: src/numfmt.c:1049 src/seq.c:247
+#: src/numfmt.c:1048 src/seq.c:249
 #, c-format
 msgid "format %s has no %% directive"
 msgstr "格式 %s 没有 %% 指令"
 
-#: src/numfmt.c:1077
+#: src/numfmt.c:1076
 #, c-format
 msgid "--format padding overriding --padding"
 msgstr "--format 的填充设置将覆盖 --padding"
 
-#: src/numfmt.c:1095 src/seq.c:264
+#: src/numfmt.c:1094 src/seq.c:266
 #, c-format
 msgid "format %s ends in %%"
 msgstr "格式 %s 以 %% 结束"
 
-#: src/numfmt.c:1111
+#: src/numfmt.c:1110
 #, c-format
 msgid "invalid precision in format %s"
 msgstr "格式 %s 中存在无效的精度"
 
-#: src/numfmt.c:1117
+#: src/numfmt.c:1116
 #, c-format
 msgid "invalid format %s, directive must be %%[0]['][-][N][.][N]f"
 msgstr "无效的格式 %s，指令必须为 %%[0]['][-][N][.][N]f"
 
-#: src/numfmt.c:1125 src/seq.c:271
+#: src/numfmt.c:1124 src/seq.c:273
 #, c-format
 msgid "format %s has too many %% directives"
 msgstr "格式 %s 中 %% 指令过多"
 
-#: src/numfmt.c:1167
+#: src/numfmt.c:1166
 #, c-format
 msgid "invalid suffix in input %s: %s"
 msgstr "输入 %s 中有无效后缀：%s"
 
-#: src/numfmt.c:1195
+#: src/numfmt.c:1194
 #, c-format
 msgid "value/precision too large to be printed: '%Lg/%zu' (consider using --to)"
 msgstr "值或精度过大，无法输出：\"%Lg/%zu\"（请考虑使用 --to）"
 
-#: src/numfmt.c:1199
+#: src/numfmt.c:1198
 #, c-format
 msgid "value too large to be printed: '%Lg' (consider using --to)"
 msgstr "值过大，无法输出：\"%Lg\"（请考虑使用 --to）"
 
-#: src/numfmt.c:1208
+#: src/numfmt.c:1207
 #, c-format
 msgid "value too large to be printed: '%Lg' (cannot handle values > 999Q)"
 msgstr "值过大，无法输出：\"%Lg\"（无法处理 > 999Q 的值）"
 
-#: src/numfmt.c:1221
+#: src/numfmt.c:1220
 #, c-format
 msgid "failed to prepare value '%Lf' for printing"
 msgstr "无法准备值 \"%Lf\" 以供输出"
 
-#: src/numfmt.c:1308
+#: src/numfmt.c:1307
 #, c-format
 msgid "large input value %s: possible precision loss"
 msgstr "较大的输入值 %s：可能丢失精度"
 
-#: src/numfmt.c:1504
+#: src/numfmt.c:1503
 #, c-format
 msgid "invalid padding value %s"
 msgstr "无效的填充值 %s"
 
-#: src/numfmt.c:1512
+#: src/numfmt.c:1511
 #, c-format
 msgid "multiple field specifications"
 msgstr "多个字段说明符"
 
-#: src/numfmt.c:1546
+#: src/numfmt.c:1545
 #, c-format
 msgid "invalid header value %s"
 msgstr "无效的头部值 %s"
 
-#: src/numfmt.c:1573
+#: src/numfmt.c:1572
 #, c-format
 msgid "--grouping cannot be combined with --format"
 msgstr "--grouping 不能与 --format 同时使用"
 
-#: src/numfmt.c:1576 src/sort.c:4811
+#: src/numfmt.c:1575 src/sort.c:4820
 #, c-format
 msgid "failed to set locale"
 msgstr "无法设定区域设置"
 
-#: src/numfmt.c:1581
+#: src/numfmt.c:1580
 #, c-format
 msgid "no conversion option specified"
 msgstr "未指定转换选项"
 
-#: src/numfmt.c:1589
+#: src/numfmt.c:1588
 #, c-format
 msgid "grouping cannot be combined with --to"
 msgstr "分组操作不能和 --to 同时使用"
 
-#: src/numfmt.c:1591
+#: src/numfmt.c:1590
 #, c-format
 msgid "grouping has no effect in this locale"
 msgstr "当前区域设置下分组没有效果"
 
-#: src/numfmt.c:1602
+#: src/numfmt.c:1601
 #, c-format
 msgid "--header ignored with command-line input"
 msgstr "由于从命令行获取输入，--header 已被忽略"
 
-#: src/numfmt.c:1631
+#: src/numfmt.c:1630
 #, c-format
 msgid "failed to convert some of the input numbers"
 msgstr "转换某些输入数字时失败"
 
-#: src/od.c:353
+#: src/od.c:354
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [FILE]...\n"
@@ -7479,7 +7490,7 @@ msgstr ""
 "　或：%s [-abcdfilosx]... [文件] [[+]偏移量[.][b]]\n"
 "　或：%s --traditional [选项]... [文件] [[+]偏移量[.][b] [+][标签][.][b]]\n"
 
-#: src/od.c:359
+#: src/od.c:360
 msgid ""
 "\n"
 "Write an unambiguous representation, octal bytes by default,\n"
@@ -7490,7 +7501,7 @@ msgstr ""
 "以无歧义的表示方式将 <文件> 输出至标准输出，默认为八进制字节形式。\n"
 "如果指定了多于一个 <文件>，则将它们按照列出的顺序连接起来作为输入。\n"
 
-#: src/od.c:367
+#: src/od.c:368
 msgid ""
 "\n"
 "If first and second call formats both apply, the second format is assumed\n"
@@ -7507,7 +7518,7 @@ msgstr ""
 "转储过程的进行而递增。<偏移量> 和 <标签> 如果冠以 \"0x\" 或 \"0X\" 前缀则\n"
 "表示十六进制数；后缀 \".\" 代表八进制数，后缀 \"b\" 表示乘以 512。\n"
 
-#: src/od.c:379
+#: src/od.c:380
 msgid ""
 "  -A, --address-radix=RADIX   output format for file offsets; RADIX is one\n"
 "                                of [doxn], for Decimal, Octal, Hex or None\n"
@@ -7520,7 +7531,7 @@ msgstr ""
 "      --endian={big|little}   按照指定的字节序交换输入字节\n"
 "  -j, --skip-bytes=字节数     处理前先跳过 <字节数> 个输入字节\n"
 
-#: src/od.c:385
+#: src/od.c:386
 msgid ""
 "  -N, --read-bytes=BYTES      limit dump to BYTES input bytes\n"
 "  -S BYTES, --strings[=BYTES]  show only NUL terminated strings\n"
@@ -7540,7 +7551,7 @@ msgstr ""
 "                                  如未指定 <字节数>，则默认为 32\n"
 "      --traditional           接受以上述第三种格式提供的参数\n"
 
-#: src/od.c:397
+#: src/od.c:398
 msgid ""
 "\n"
 "\n"
@@ -7558,7 +7569,7 @@ msgstr ""
 "  -c   即 -t c， 输出可打印字符或者使用反斜杠转义\n"
 "  -d   即 -t u2，输出无符号十进制数，两个字节为一个输出单位\n"
 
-#: src/od.c:406
+#: src/od.c:407
 msgid ""
 "  -f   same as -t fF, select floats\n"
 "  -i   same as -t dI, select decimal ints\n"
@@ -7574,7 +7585,7 @@ msgstr ""
 "  -s   即 -t d2，输出十进制数，两个字节为一个输出单位\n"
 "  -x   即 -t x2，输出十六进制数，两个字节为一个输出单位\n"
 
-#: src/od.c:414
+#: src/od.c:415
 msgid ""
 "\n"
 "\n"
@@ -7588,7 +7599,7 @@ msgstr ""
 "  a          字符名称，忽略最高位\n"
 "  c          可打印字符或者使用反斜杠转义\n"
 
-#: src/od.c:421
+#: src/od.c:422
 msgid ""
 "  d[SIZE]    signed decimal, SIZE bytes per integer\n"
 "  f[SIZE]    floating point, SIZE bytes per float\n"
@@ -7602,7 +7613,7 @@ msgstr ""
 "  u[大小]    无符号十进制数，每个整数占 <大小> 个字节\n"
 "  x[大小]    十六进制数，每个整数占 <大小> 个字节\n"
 
-#: src/od.c:428
+#: src/od.c:429
 msgid ""
 "\n"
 "SIZE is a number.  For TYPE in [doux], SIZE may also be C for\n"
@@ -7618,7 +7629,7 @@ msgstr ""
 "B 代表 Brain 16 位浮点、H 代表半精度浮点、F 代表 sizeof(float)、\n"
 "D 代表 sizeof(double)，或 L 代表 sizeof(long double)。\n"
 
-#: src/od.c:436
+#: src/od.c:437
 msgid ""
 "\n"
 "Adding a z suffix to any type displays printable characters at the end of\n"
@@ -7627,7 +7638,7 @@ msgstr ""
 "\n"
 "在任何类型后面加上 \"z\" 后缀，将会在每个输出行的末尾显示可打印字符。\n"
 
-#: src/od.c:441
+#: src/od.c:442
 msgid ""
 "\n"
 "\n"
@@ -7652,12 +7663,12 @@ msgstr ""
 "G、T、P、E、Z、Y、R、Q 以此类推。\n"
 "也可以使用二进制前缀：KiB=K、MiB=M，以此类推。\n"
 
-#: src/od.c:711 src/od.c:841
+#: src/od.c:712 src/od.c:842
 #, c-format
 msgid "invalid type string %s"
 msgstr "无效的类型字符串 %s"
 
-#: src/od.c:721
+#: src/od.c:722
 #, c-format
 msgid ""
 "invalid type string %s;\n"
@@ -7666,7 +7677,7 @@ msgstr ""
 "无效的类型字符串 %s；\n"
 "此系统没有提供 %d 字节整数类型"
 
-#: src/od.c:855
+#: src/od.c:856
 #, c-format
 msgid ""
 "invalid type string %s;\n"
@@ -7675,46 +7686,46 @@ msgstr ""
 "无效的类型字符串 %s；\n"
 "此系统没有提供 %d 字节浮点类型"
 
-#: src/od.c:871
+#: src/od.c:872
 #, c-format
 msgid "this system doesn't provide a %s floating point type"
 msgstr "此系统没有提供 %s 浮点类型"
 
-#: src/od.c:928
+#: src/od.c:929
 #, c-format
 msgid "invalid character '%c' in type string %s"
 msgstr "类型字符串 %2$s 中有无效字符 \"%1$c\""
 
-#: src/od.c:1160
+#: src/od.c:1161
 #, c-format
 msgid "cannot skip past end of combined input"
 msgstr "无法跳过，超过了组合后的输入的末尾"
 
-#: src/od.c:1720
+#: src/od.c:1718
 #, c-format
 msgid "invalid output address radix '%c'; it must be one character from [doxn]"
 msgstr "无效的输出地址基数 \"%c\"；它必须是 [doxn] 四个字符中的一个"
 
-#: src/od.c:1758 src/od.c:1839
+#: src/od.c:1757 src/od.c:1838
 #, c-format
 msgid "%s is too large"
 msgstr "%s 太大"
 
-#: src/od.c:1858
+#: src/od.c:1857
 #, c-format
 msgid "no type may be specified when dumping strings"
 msgstr "在转储字符串时不能指定类型"
 
-#: src/od.c:1933
+#: src/od.c:1932
 msgid "compatibility mode supports at most one file"
 msgstr "兼容模式最多只支持一个文件"
 
-#: src/od.c:1954
+#: src/od.c:1953
 #, c-format
 msgid "skip-bytes + read-bytes is too large"
 msgstr "\"跳过的字节数 + 读取的字节数\" 过大"
 
-#: src/od.c:1997
+#: src/od.c:1996
 #, c-format
 msgid "warning: invalid width %td; using %d instead"
 msgstr "警告：无效的宽度值 %td；已使用 %d 代替"
@@ -7920,12 +7931,12 @@ msgid "no username specified; at least one must be specified when using -l"
 msgstr "没有指定用户名；当使用 -l 选项时至少需要指定一个"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/pr.c:331
+#: src/pr.c:332
 msgid "Pete TerMaat"
 msgstr "Pete TerMaat"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/pr.c:332
+#: src/pr.c:333
 msgid "Roland Huebner"
 msgstr "Roland Huebner"
 
@@ -7944,71 +7955,71 @@ msgstr "\"--pages=首页[:末页]\" 缺少参数"
 msgid "invalid page range %s"
 msgstr "页码范围 %s 无效"
 
-#: src/pr.c:979
+#: src/pr.c:980
 msgid "'-l PAGE_LENGTH' invalid number of lines"
 msgstr "\"-l 页面长度\" 中含有无效的行数"
 
-#: src/pr.c:994
+#: src/pr.c:996
 msgid "'-N NUMBER' invalid starting line number"
 msgstr "\"-N 编号\" 中含有无效的起始行号"
 
-#: src/pr.c:998
+#: src/pr.c:1000
 msgid "'-o MARGIN' invalid line offset"
 msgstr "\"-o 页边距\" 中含有无效的行偏移量"
 
-#: src/pr.c:1035
+#: src/pr.c:1037
 msgid "'-w PAGE_WIDTH' invalid number of characters"
 msgstr "\"-w 页面宽度\" 中含有无效的字符数"
 
-#: src/pr.c:1044
+#: src/pr.c:1047
 msgid "'-W PAGE_WIDTH' invalid number of characters"
 msgstr "\"-W 页面宽度\" 中含有无效的字符数"
 
-#: src/pr.c:1073
+#: src/pr.c:1076
 #, c-format
 msgid "cannot specify number of columns when printing in parallel"
 msgstr "并排打印各文件时不能指定列数"
 
-#: src/pr.c:1077
+#: src/pr.c:1080
 #, c-format
 msgid "cannot specify both printing across and printing in parallel"
 msgstr "无法同时指定横向打印和并排打印"
 
-#: src/pr.c:1172
+#: src/pr.c:1175
 #, c-format
 msgid "'-%c': Invalid argument: %s"
 msgstr "\"-%c\": 无效的参数：%s"
 
-#: src/pr.c:1192
+#: src/pr.c:1195
 #, c-format
 msgid "'-%c' extra characters or invalid number in the argument: %s"
 msgstr "\"-%c\" 的参数 %s 中有多余的字符或无效的数字"
 
-#: src/pr.c:1296
+#: src/pr.c:1299
 #, c-format
 msgid "page width too narrow"
 msgstr "页宽过窄"
 
-#: src/pr.c:2357
+#: src/pr.c:2360
 #, c-format
 msgid "starting page number %ju exceeds page count %ju"
 msgstr "起始页码 %ju 超出了总页数 %ju"
 
-#: src/pr.c:2383
+#: src/pr.c:2386
 #, c-format
 msgid "page number overflow"
 msgstr "页码溢出"
 
-#: src/pr.c:2388
+#: src/pr.c:2391
 #, c-format
 msgid "Page %ju"
 msgstr "第 %ju 页"
 
-#: src/pr.c:2760
+#: src/pr.c:2763
 msgid "Paginate or columnate FILE(s) for printing.\n"
 msgstr "对 <文件> 进行分页或分列以便后续打印使用。\n"
 
-#: src/pr.c:2767
+#: src/pr.c:2770
 msgid ""
 "  +FIRST_PAGE[:LAST_PAGE], --pages=FIRST_PAGE[:LAST_PAGE]\n"
 "                    begin [stop] printing with page FIRST_[LAST_]PAGE\n"
@@ -8023,7 +8034,7 @@ msgstr ""
 "                    将输出分为 <列数> 列，且从上到下打印，除非指定\n"
 "                    了 -a 选项。程序会自动平衡每一页中每列占用的行数。\n"
 
-#: src/pr.c:2775
+#: src/pr.c:2778
 msgid ""
 "  -a, --across      print columns across rather than down, used together\n"
 "                    with -COLUMN\n"
@@ -8038,7 +8049,7 @@ msgstr ""
 "  -d, --double-space\n"
 "                    使用双倍行距进行输出\n"
 
-#: src/pr.c:2783
+#: src/pr.c:2786
 msgid ""
 "  -D, --date-format=FORMAT\n"
 "                    use FORMAT for the header date\n"
@@ -8058,7 +8069,7 @@ msgstr ""
 "                    使用换页符代替换行符作为页面分隔符\n"
 "                    （使用 -F 选项时页眉为 3 行，不使用时页眉和页脚为 5 行）\n"
 
-#: src/pr.c:2793
+#: src/pr.c:2796
 msgid ""
 "  -h, --header=HEADER\n"
 "                    use a centered HEADER instead of filename in page header,\n"
@@ -8078,7 +8089,7 @@ msgstr ""
 "                    完整地合并行，关闭 -W 选项的行截断，不使用列对齐，使用\n"
 "                    --sep-string[=字符串] 设置分隔符\n"
 
-#: src/pr.c:2802
+#: src/pr.c:2805
 msgid ""
 "  -l, --length=PAGE_LENGTH\n"
 "                    set the page length to PAGE_LENGTH (66) lines\n"
@@ -8090,7 +8101,7 @@ msgstr ""
 "                    （默认文本行数为 56，当启用 -F 时为 63）。\n"
 "                    如果 <页面长度> 小于或等于 10，则隐含启用 -t\n"
 
-#: src/pr.c:2808
+#: src/pr.c:2811
 msgid ""
 "  -m, --merge       print all files in parallel, one in each column,\n"
 "                    truncate lines, but join lines of full length with -J\n"
@@ -8098,7 +8109,7 @@ msgstr ""
 "  -m, --merge       并排打印所有文件，每个文件占用一列，会截断行，但是如果\n"
 "                    指定了 -J，则完整地合并行\n"
 
-#: src/pr.c:2812
+#: src/pr.c:2815
 msgid ""
 "  -n[SEP[DIGITS]], --number-lines[=SEP[DIGITS]]\n"
 "                    number lines, use DIGITS (5) digits, then SEP (TAB),\n"
@@ -8113,7 +8124,7 @@ msgstr ""
 "  -N, --first-line-number=编号\n"
 "                    从打印的首页的首行以指定的 <编号> 开始计数（参见 \"+首页\"）\n"
 
-#: src/pr.c:2820
+#: src/pr.c:2823
 msgid ""
 "  -o, --indent=MARGIN\n"
 "                    offset each line with MARGIN (zero) spaces, do not\n"
@@ -8127,7 +8138,7 @@ msgstr ""
 "  -r, --no-file-warnings\n"
 "                    当文件无法打开时不显示警告\n"
 
-#: src/pr.c:2827
+#: src/pr.c:2830
 msgid ""
 "  -s[CHAR], --separator[=CHAR]\n"
 "                    separate columns by a single character, default for CHAR\n"
@@ -8140,7 +8151,7 @@ msgstr ""
 "                    时默认没有分隔符。除非使用了 -w，否则 -s[字符] 会禁用全部\n"
 "                    3 种分列选项（-列数|-a -列数|-m）的行截断\n"
 
-#: src/pr.c:2835
+#: src/pr.c:2838
 msgid ""
 "  -S[STRING], --sep-string[=STRING]\n"
 "                    separate columns by STRING,\n"
@@ -8152,7 +8163,7 @@ msgstr ""
 "                    不使用 -S 时：使用 -J 时，使用默认的制表符作为分隔符，\n"
 "                    否则使用空格作为分隔符（等于 -S\" \"），对分列选项无影响\n"
 
-#: src/pr.c:2841
+#: src/pr.c:2844
 msgid ""
 "  -t, --omit-header  omit page headers and trailers;\n"
 "                     implied if PAGE_LENGTH <= 10\n"
@@ -8160,7 +8171,7 @@ msgstr ""
 "  -t, --omit-header  省略页眉和页脚；\n"
 "                     在 <页长> 小于或等于 10 时被隐含启用\n"
 
-#: src/pr.c:2845
+#: src/pr.c:2848
 msgid ""
 "  -T, --omit-pagination\n"
 "                    omit page headers and trailers, eliminate any pagination\n"
@@ -8179,7 +8190,7 @@ msgstr ""
 "                    仅将多列文本输出的页宽设置为 <页面宽度>（默认为 72）个\n"
 "                    字符，-s[字符] 选项会禁用此选项默认的页宽限制 72。\n"
 
-#: src/pr.c:2855
+#: src/pr.c:2858
 msgid ""
 "  -W, --page-width=PAGE_WIDTH\n"
 "                    set page width to PAGE_WIDTH (72) characters always,\n"
@@ -8207,12 +8218,12 @@ msgstr ""
 msgid "  -0, --null     end each output line with NUL, not newline\n"
 msgstr "  -0, --null     以 NUL 字符而非换行符结束每一输出行\n"
 
-#: src/printf.c:84
+#: src/printf.c:44
 #, c-format
 msgid "warning: %s: character(s) following character constant have been ignored"
 msgstr "警告：%s: 跟随在字符常量后的其它字符已被忽略"
 
-#: src/printf.c:93
+#: src/printf.c:53
 #, c-format
 msgid ""
 "Usage: %s FORMAT [ARGUMENT]...\n"
@@ -8221,7 +8232,7 @@ msgstr ""
 "用法：%s 格式 [参数]\n"
 "　或：%s 选项\n"
 
-#: src/printf.c:98
+#: src/printf.c:58
 msgid ""
 "Print ARGUMENT(s) according to FORMAT, or execute according to OPTION:\n"
 "\n"
@@ -8229,7 +8240,7 @@ msgstr ""
 "按照指定 <格式> 打印 <参数>，或执行以下 <选项> 对应的功能：\n"
 "\n"
 
-#: src/printf.c:104
+#: src/printf.c:64
 msgid ""
 "\n"
 "FORMAT controls the output as in C printf.  Interpreted sequences are:\n"
@@ -8241,7 +8252,7 @@ msgstr ""
 "\n"
 "  \\\"      双引号\n"
 
-#: src/printf.c:122
+#: src/printf.c:82
 msgid ""
 "  \\NNN    byte with octal value NNN (1 to 3 digits)\n"
 "  \\xHH    byte with hexadecimal value HH (1 to 2 digits)\n"
@@ -8253,62 +8264,62 @@ msgstr ""
 "  \\uHHHH  以 4 位十六进制数 HHHH 表示的 Unicode (ISO/IEC 10646) 字符\n"
 "  \\UHHHHHHHH  以 8 位十六进制数 HHHHHHHH 表示的 Unicode 字符\n"
 
-#: src/printf.c:128
+#: src/printf.c:88
 msgid ""
 "  %%      a single %\n"
 "  %b      ARGUMENT as a string with '\\' escapes interpreted,\n"
-"          except that octal escapes are of the form \\0 or \\0NNN\n"
+"          except that octal escapes should have a leading 0 like \\0NNN\n"
 "  %q      ARGUMENT is printed in a format that can be reused as shell input,\n"
-"          escaping non-printable characters with the proposed POSIX $'' syntax.\n"
+"          escaping non-printable characters with the POSIX $'' syntax\n"
 "\n"
 "and all C format specifications ending with one of diouxXfeEgGcs, with\n"
 "ARGUMENTs converted to proper type first.  Variable widths are handled.\n"
 msgstr ""
 "  %%      一个 \"%\"\n"
 "  %b      将 <参数> 视为字符串打印，且解释以 \"\\\" 开头的转义序列，\n"
-"          例外：八进制字节的转义序列的格式是 \"\\0\" 或 \"\\0NNN\"\n"
+"          例外：八进制字节的转义序列要有前导 0，例如 \\0NNN\n"
 "  %q      <参数> 以可重用作 shell 输入的格式打印，\n"
 "          不可打印字符按照 POSIX $'' 语法进行转义。\n"
 "\n"
 "以及所有以 diouxXfeEgGcs 之一结尾的 C 格式说明符，这种情况下将首先把 <参数>\n"
 "转换为合适的类型。支持指定变量的宽度。\n"
 
-#: src/printf.c:155
+#: src/printf.c:109
 #, c-format
 msgid "%s: expected a numeric value"
 msgstr "%s: 需要一个数值"
 
-#: src/printf.c:157
+#: src/printf.c:119
 #, c-format
 msgid "%s: value not completely converted"
 msgstr "%s: 给定值不能被完全转换"
 
-#: src/printf.c:270 src/printf.c:297
+#: src/printf.c:232 src/printf.c:259
 #, c-format
 msgid "missing hexadecimal number in escape"
 msgstr "转义序列中缺少十六进制数"
 
-#: src/printf.c:304
+#: src/printf.c:266
 #, c-format
 msgid "invalid universal character name \\%c%0*x"
 msgstr "无效的 Unicode 字符名称 \\%c%0*x"
 
-#: src/printf.c:577
+#: src/printf.c:607
 #, c-format
 msgid "invalid field width: %s"
 msgstr "无效的字段宽度：%s"
 
-#: src/printf.c:612
+#: src/printf.c:638
 #, c-format
 msgid "invalid precision: %s"
 msgstr "无效的精度：%s"
 
-#: src/printf.c:640
+#: src/printf.c:663
 #, c-format
 msgid "%.*s: invalid conversion specification"
 msgstr "%.*s: 无效的转换说明符"
 
-#: src/printf.c:723
+#: src/printf.c:750
 #, c-format
 msgid "warning: ignoring excess arguments, starting with %s"
 msgstr "警告：已忽略从 %s 开始的过多的参数"
@@ -8321,17 +8332,17 @@ msgstr "警告：已忽略从 %s 开始的过多的参数"
 msgid "F. Pinard"
 msgstr "François Pinard"
 
-#: src/ptx.c:417
+#: src/ptx.c:411
 #, c-format
 msgid "%s (for regexp %s)"
 msgstr "%s（正则表达式 %s）"
 
-#: src/ptx.c:820
+#: src/ptx.c:803
 #, c-format
 msgid "error: regular expression has a match of length zero: %s"
 msgstr "错误：正则表达式匹配的长度为零：%s"
 
-#: src/ptx.c:1709
+#: src/ptx.c:1683
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [INPUT]...   (without -G)\n"
@@ -8340,11 +8351,11 @@ msgstr ""
 "用法：%s [选项]... [输入]...  （不带 -G 选项时）\n"
 "　或：%s -G [选项]... [输入 [输出]]\n"
 
-#: src/ptx.c:1713
+#: src/ptx.c:1687
 msgid "Output a permuted index, including context, of the words in the input files.\n"
 msgstr "输出输入文件内的单词的轮排索引，包括上下文。\n"
 
-#: src/ptx.c:1720
+#: src/ptx.c:1694
 msgid ""
 "  -A, --auto-reference           output automatically generated references\n"
 "  -G, --traditional              behave more like System V 'ptx'\n"
@@ -8352,7 +8363,7 @@ msgstr ""
 "  -A, --auto-reference           输出自动生成的参照\n"
 "  -G, --traditional              使程序的行为更接近 System V 的 \"ptx\"\n"
 
-#: src/ptx.c:1724
+#: src/ptx.c:1698
 msgid ""
 "  -F, --flag-truncation=STRING   use STRING for flagging line truncations.\n"
 "                                 The default is '/'\n"
@@ -8360,7 +8371,7 @@ msgstr ""
 "  -F, --flag-truncation=字符串   使用 <字符串> 标记行的截断位置。\n"
 "                                 默认值为 \"/\"\n"
 
-#: src/ptx.c:1728
+#: src/ptx.c:1702
 msgid ""
 "  -M, --macro-name=STRING        macro name to use instead of 'xx'\n"
 "  -O, --format=roff              generate output as roff directives\n"
@@ -8374,7 +8385,7 @@ msgstr ""
 "  -S, --sentence-regexp=正则     用于匹配行末或句末\n"
 "  -T, --format=tex               生成 TeX 格式输出\n"
 
-#: src/ptx.c:1735
+#: src/ptx.c:1709
 msgid ""
 "  -W, --word-regexp=REGEXP       use REGEXP to match each keyword\n"
 "  -b, --break-file=FILE          word break characters in this FILE\n"
@@ -8390,7 +8401,7 @@ msgstr ""
 "  -i, --ignore-file=文件         从 <文件> 中读取忽略单词列表\n"
 "  -o, --only-file=文件           从 <文件> 中读取仅限单词列表\n"
 
-#: src/ptx.c:1743
+#: src/ptx.c:1717
 msgid ""
 "  -r, --references               first field of each line is a reference\n"
 "  -t, --typeset-mode               - not implemented -\n"
@@ -8400,12 +8411,12 @@ msgstr ""
 "  -t, --typeset-mode               - 此功能尚未实现 -\n"
 "  -w, --width=数值               输出的宽度（最大列数），不计参照占用的宽度\n"
 
-#: src/ptx.c:1840
+#: src/ptx.c:1814
 #, c-format
 msgid "invalid gap width: %s"
 msgstr "无效的间隙宽度：%s"
 
-#: src/ptx.c:1867
+#: src/ptx.c:1841
 #, c-format
 msgid "invalid line width: %s"
 msgstr "无效的行宽：%s"
@@ -8419,14 +8430,14 @@ msgstr ""
 "\n"
 
 #: src/pwd.c:60
-msgid ""
-"  -L, --logical   use PWD from environment, even if it contains symlinks\n"
-"  -P, --physical  avoid all symlinks\n"
-msgstr ""
-"  -L, --logical   使用环境变量 PWD 的值，即使其中包含符号链接\n"
-"  -P, --physical  避免所有符号链接\n"
+msgid "  -L, --logical   use PWD from environment, even if it contains symlinks\n"
+msgstr "  -L, --logical   使用环境变量 PWD 的值，即使其中包含符号链接\n"
 
-#: src/pwd.c:66
+#: src/pwd.c:63
+msgid "  -P, --physical  resolve all symlinks\n"
+msgstr "  -P, --physical  解析所有符号链接\n"
+
+#: src/pwd.c:68
 msgid ""
 "\n"
 "If no option is specified, -P is assumed.\n"
@@ -8904,7 +8915,7 @@ msgstr "设置新角色失败：%s"
 msgid "unable to set security context %s"
 msgstr "无法设置安全上下文 %s"
 
-#: src/seq.c:79
+#: src/seq.c:81
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... LAST\n"
@@ -8915,11 +8926,11 @@ msgstr ""
 "　或：%s [选项]... 首数 尾数\n"
 "　或：%s [选项]... 首数 增量 尾数\n"
 
-#: src/seq.c:84
+#: src/seq.c:86
 msgid "Print numbers from FIRST to LAST, in steps of INCREMENT.\n"
 msgstr "打印从 <首数> 到 <尾数> 的数字，且每两个数字间的步长为 <增量>。\n"
 
-#: src/seq.c:90
+#: src/seq.c:92
 msgid ""
 "  -f, --format=FORMAT      use printf style floating-point FORMAT\n"
 "  -s, --separator=STRING   use STRING to separate numbers (default: \\n)\n"
@@ -8929,7 +8940,7 @@ msgstr ""
 "  -s, --separator=字符串   使用 <字符串> 分隔数字（默认为 \\n）\n"
 "  -w, --equal-width        填充前导 0 以使宽度相同\n"
 
-#: src/seq.c:97
+#: src/seq.c:99
 msgid ""
 "\n"
 "If FIRST or INCREMENT is omitted, it defaults to 1.  That is, an\n"
@@ -8950,7 +8961,7 @@ msgstr ""
 "当 <首数> 大于 <尾数> 时 <增量> 一般为负值。\n"
 "<增量> 不能为 0；<首数>、<尾数>、<增量> 都不能为 NaN。\n"
 
-#: src/seq.c:108
+#: src/seq.c:110
 msgid ""
 "FORMAT must be suitable for printing one argument of type 'double';\n"
 "it defaults to %.PRECf if FIRST, INCREMENT, and LAST are all fixed point\n"
@@ -8960,52 +8971,52 @@ msgstr ""
 "均为定点十进制数时，<格式> 默认值为 \"%.精度f\"，其中 \"精度\" 是三个数的\n"
 "精度的最大值；否则，<格式> 默认值为 \"%g\"。\n"
 
-#: src/seq.c:154
+#: src/seq.c:156
 #, c-format
 msgid "invalid floating point argument: %s"
 msgstr "无效的浮点参数：%s"
 
-#: src/seq.c:160
+#: src/seq.c:162
 #, c-format
 msgid "invalid %s argument: %s"
 msgstr "无效的 %s 参数：%s"
 
-#: src/seq.c:267
+#: src/seq.c:269
 #, c-format
 msgid "format %s has unknown %%%c directive"
 msgstr "格式 %s 中包含未知的 %%%c 指令"
 
-#: src/seq.c:646
+#: src/seq.c:626
 #, c-format
 msgid "format string may not be specified when printing equal width strings"
 msgstr "打印等宽字符串时不能再指定格式字符串"
 
-#: src/seq.c:690
+#: src/seq.c:668
 #, c-format
 msgid "invalid Zero increment value: %s"
 msgstr "无效的零增量：%s"
 
-#: src/set-fields.c:165
+#: src/set-fields.c:166
 msgid "invalid byte or character range"
 msgstr "无效的字节或字符范围"
 
-#: src/set-fields.c:166
+#: src/set-fields.c:167
 msgid "invalid field range"
 msgstr "无效的字段范围"
 
-#: src/set-fields.c:173 src/set-fields.c:219
+#: src/set-fields.c:174 src/set-fields.c:220
 msgid "byte/character positions are numbered from 1"
 msgstr "字节或字符位置从 1 开始计数"
 
-#: src/set-fields.c:174 src/set-fields.c:220
+#: src/set-fields.c:175 src/set-fields.c:221
 msgid "fields are numbered from 1"
 msgstr "字段从 1 开始计数"
 
-#: src/set-fields.c:194
+#: src/set-fields.c:195
 msgid "invalid range with no endpoint: -"
 msgstr "缺少端点的无效的范围：-"
 
-#: src/set-fields.c:208
+#: src/set-fields.c:209
 msgid "invalid decreasing range"
 msgstr "无效的递减的范围"
 
@@ -9036,6 +9047,11 @@ msgstr "缺少字节或字符位置列表"
 #: src/set-fields.c:279
 msgid "missing list of fields"
 msgstr "缺少字段列表"
+
+#: src/show-date.c:32
+#, c-format
+msgid "time %s is out of range"
+msgstr "时间 %s 超出范围"
 
 #. This is a proper name. See the gettext manual, section Names.
 #: src/shred.c:74
@@ -9141,8 +9157,8 @@ msgstr "%s: 第 %lu 次，共 %lu 次 (%s)..."
 
 #: src/shred.c:501
 #, c-format
-msgid "%s: error writing at offset %s"
-msgstr "%s: 在位置 %s 写入时出现错误"
+msgid "%s: error writing at offset %ju"
+msgstr "%s: 在位置 %ju 写入时出现错误"
 
 #: src/shred.c:522
 #, c-format
@@ -9179,7 +9195,7 @@ msgstr "%s: 无效的文件类型"
 msgid "%s: file has negative size"
 msgstr "%s: 文件的大小为负数"
 
-#: src/shred.c:944 src/sort.c:974 src/split.c:496
+#: src/shred.c:944 src/sort.c:977 src/split.c:494
 #, c-format
 msgid "%s: error truncating"
 msgstr "%s: 截断文件时出错"
@@ -9228,7 +9244,7 @@ msgstr "%s: 无法以写模式打开"
 msgid "invalid number of passes"
 msgstr "无效的覆盖次数"
 
-#: src/shred.c:1199 src/shuf.c:466 src/sort.c:4633
+#: src/shred.c:1199 src/shuf.c:460 src/sort.c:4642
 #, c-format
 msgid "multiple random sources specified"
 msgstr "指定了多个随机源"
@@ -9237,7 +9253,7 @@ msgstr "指定了多个随机源"
 msgid "invalid file size"
 msgstr "无效的文件大小"
 
-#: src/shuf.c:59
+#: src/shuf.c:56
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [FILE]\n"
@@ -9248,11 +9264,11 @@ msgstr ""
 "　或：%s -e [选项]... [参数]...\n"
 "　或：%s -i 低值-高值 [选项]...\n"
 
-#: src/shuf.c:65
+#: src/shuf.c:62
 msgid "Write a random permutation of the input lines to standard output.\n"
 msgstr "把输入行按随机顺序输出到标准输出。\n"
 
-#: src/shuf.c:72
+#: src/shuf.c:69
 msgid ""
 "  -e, --echo                treat each ARG as an input line\n"
 "  -i, --input-range=LO-HI   treat each number LO through HI as an input line\n"
@@ -9269,40 +9285,40 @@ msgstr ""
 "  -r, --repeat              输出行可以重复\n"
 "\n"
 
-#: src/shuf.c:80 src/sort.c:502 src/uniq.c:193
+#: src/shuf.c:77 src/sort.c:505 src/uniq.c:193
 msgid "  -z, --zero-terminated     line delimiter is NUL, not newline\n"
 msgstr "  -z, --zero-terminated     以 NUL 空字符而非换行符作为行分隔符\n"
 
-#: src/shuf.c:223
+#: src/shuf.c:217
 #, c-format
 msgid "too many input lines"
 msgstr "输入行过多"
 
-#: src/shuf.c:412
+#: src/shuf.c:406
 #, c-format
 msgid "multiple -i options specified"
 msgstr "指定了多个 -i 选项"
 
-#: src/shuf.c:441
+#: src/shuf.c:435
 msgid "invalid input range"
 msgstr "无效的输入范围"
 
-#: src/shuf.c:453
+#: src/shuf.c:447
 #, c-format
 msgid "invalid line count: %s"
 msgstr "无效的行数：%s"
 
-#: src/shuf.c:460 src/sort.c:4627
+#: src/shuf.c:454 src/sort.c:4636
 #, c-format
 msgid "multiple output files specified"
 msgstr "指定了多个输出文件"
 
-#: src/shuf.c:490
+#: src/shuf.c:484
 #, c-format
 msgid "cannot combine -e and -i options"
 msgstr "不能同时指定 -e 和 -i 选项"
 
-#: src/shuf.c:580
+#: src/shuf.c:574
 #, c-format
 msgid "no lines to repeat"
 msgstr "没有可重复的行"
@@ -9312,34 +9328,33 @@ msgstr "没有可重复的行"
 msgid ""
 "Usage: %s NUMBER[SUFFIX]...\n"
 "  or:  %s OPTION\n"
-"Pause for NUMBER seconds.  SUFFIX may be 's' for seconds (the default),\n"
-"'m' for minutes, 'h' for hours or 'd' for days.  NUMBER need not be an\n"
-"integer.  Given two or more arguments, pause for the amount of time\n"
-"specified by the sum of their values.\n"
+"Pause for NUMBER seconds, where NUMBER is an integer or floating-point.\n"
+"SUFFIX may be 's','m','h', or 'd', for seconds, minutes, hours, days.\n"
+"With multiple arguments, pause for the sum of their values.\n"
 "\n"
 msgstr ""
 "用法：%s 数字[后缀]...\n"
 "　或：%s 选项\n"
-"暂停 <数字> 秒。<后缀> 可以是 s 表示秒（默认设置）、m 表示分钟、\n"
-"h 表示小时、d 表示天。<数字> 可以不是整数。如果参数个数大于等于 2 个，\n"
-"暂停的总时间为各个参数的值的和。\n"
+"暂停 <数字> 秒，<数字> 可以是整数或浮点数。\n"
+"<后缀> 可以是 \"s\"、\"m\"、\"h\"、\"d\"，分别表示秒、分钟、小时、天。\n"
+"如果有多个参数，暂停的总时间为各个参数的值的和。\n"
 "\n"
 
-#: src/sleep.c:130 src/timeout.c:369
+#: src/sleep.c:129 src/timeout.c:370
 #, c-format
 msgid "invalid time interval %s"
 msgstr "无效的时间间隔 %s"
 
-#: src/sleep.c:141 src/tail.c:1331
+#: src/sleep.c:140 src/tail.c:1329
 #, c-format
 msgid "cannot read realtime clock"
 msgstr "无法读取实时时钟"
 
-#: src/sort.c:421
+#: src/sort.c:422
 msgid "Write sorted concatenation of all FILE(s) to standard output.\n"
 msgstr "连接所有 <文件>，然后排序，并将结果写到标准输出。\n"
 
-#: src/sort.c:428
+#: src/sort.c:429
 msgid ""
 "Ordering options:\n"
 "\n"
@@ -9347,7 +9362,7 @@ msgstr ""
 "排序选项：\n"
 "\n"
 
-#: src/sort.c:432
+#: src/sort.c:433
 msgid ""
 "  -b, --ignore-leading-blanks  ignore leading blanks\n"
 "  -d, --dictionary-order      consider only blanks and alphanumeric characters\n"
@@ -9357,7 +9372,7 @@ msgstr ""
 "  -d, --dictionary-order      只考虑空白字符、字母和数字\n"
 "  -f, --ignore-case           忽略大小写\n"
 
-#: src/sort.c:438
+#: src/sort.c:439
 msgid ""
 "  -g, --general-numeric-sort  compare according to general numerical value\n"
 "  -i, --ignore-nonprinting    consider only printable characters\n"
@@ -9368,25 +9383,29 @@ msgstr ""
 "  -M, --month-sort            对月份进行排序：（未知）< \"1月\" < ... < \"12月\"\n"
 "                                 LC_ALL=C 时：（未知）< \"JAN\" < ... < \"DEC\"\n"
 
-#: src/sort.c:443
+#: src/sort.c:444
 msgid "  -h, --human-numeric-sort    compare human readable numbers (e.g., 2K 1G)\n"
 msgstr "  -h, --human-numeric-sort    对可读性较好的数字（例如：2K 1G）进行排序\n"
 
-#: src/sort.c:446
+#: src/sort.c:447
 msgid ""
 "  -n, --numeric-sort          compare according to string numerical value;\n"
-"                                see manual for which strings are supported\n"
+"                                see full documentation for supported strings\n"
+msgstr ""
+"  -n, --numeric-sort          根据字符串表示的数字的值进行排序；\n"
+"                                支持的字符串请参见完整文档\n"
+
+#: src/sort.c:451
+msgid ""
 "  -R, --random-sort           shuffle, but group identical keys.  See shuf(1)\n"
 "      --random-source=FILE    get random bytes from FILE\n"
 "  -r, --reverse               reverse the result of comparisons\n"
 msgstr ""
-"  -n, --numeric-sort          根据字符串表示的数字的值进行排序；\n"
-"                                参见手册以了解支持哪些字符串\n"
 "  -R, --random-sort           随机排序，但是相等的键会排序到一起。参见 shuf(1)\n"
 "      --random-source=文件    从 <文件> 中获得随机字节\n"
 "  -r, --reverse               逆序输出排序结果\n"
 
-#: src/sort.c:453
+#: src/sort.c:456
 msgid ""
 "      --sort=WORD             sort according to WORD:\n"
 "                                general-numeric -g, human-numeric -h, month -M,\n"
@@ -9401,7 +9420,7 @@ msgstr ""
 "  -V, --version-sort          对文本中的数字（或版本号）进行自然排序\n"
 "\n"
 
-#: src/sort.c:461
+#: src/sort.c:464
 msgid ""
 "Other options:\n"
 "\n"
@@ -9409,7 +9428,7 @@ msgstr ""
 "其他选项：\n"
 "\n"
 
-#: src/sort.c:465
+#: src/sort.c:468
 msgid ""
 "      --batch-size=NMERGE   merge at most NMERGE inputs at once;\n"
 "                            for more use temp files\n"
@@ -9417,7 +9436,7 @@ msgstr ""
 "      --batch-size=归并数   一次最多归并 <归并数> 个输入；如果需要归并\n"
 "                            更多的输入，则使用临时文件\n"
 
-#: src/sort.c:469
+#: src/sort.c:472
 msgid ""
 "  -c, --check, --check=diagnose-first  check for sorted input; do not sort\n"
 "  -C, --check=quiet, --check=silent  like -c, but do not report first bad line\n"
@@ -9429,7 +9448,7 @@ msgstr ""
 "      --compress-program=程序  使用 <程序> 压缩临时文件；\n"
 "                              使用该程序的 -d 选项解压缩临时文件\n"
 
-#: src/sort.c:476
+#: src/sort.c:479
 msgid ""
 "      --debug               annotate the part of the line used to sort,\n"
 "                              and warn about questionable usage to stderr\n"
@@ -9443,7 +9462,7 @@ msgstr ""
 "                            输入文件的名称；\n"
 "                            如果 F 是 \"-\"，则从标准输入读取文件名\n"
 
-#: src/sort.c:483
+#: src/sort.c:486
 msgid ""
 "  -k, --key=KEYDEF          sort via a key; KEYDEF gives location and type\n"
 "  -m, --merge               merge already sorted files; do not sort\n"
@@ -9451,7 +9470,7 @@ msgstr ""
 "  -k, --key=键定义          根据某个键进行排序；<键定义> 指定键的位置及类型\n"
 "  -m, --merge               归并已排序的文件；不进行排序\n"
 
-#: src/sort.c:487
+#: src/sort.c:490
 msgid ""
 "  -o, --output=FILE         write result to FILE instead of standard output\n"
 "  -s, --stable              stabilize sort by disabling last-resort comparison\n"
@@ -9461,7 +9480,7 @@ msgstr ""
 "  -s, --stable              禁用最终的比较，以使排序算法成为稳定排序\n"
 "  -S, --buffer-size=大小    指定内存缓冲区 <大小>\n"
 
-#: src/sort.c:493
+#: src/sort.c:496
 #, c-format
 msgid ""
 "  -t, --field-separator=SEP  use SEP instead of non-blank to blank transition\n"
@@ -9479,7 +9498,7 @@ msgstr ""
 "  -u, --unique              与 -c 同时使用时，检查输入是否严格递增/递减；\n"
 "                              不与 -c 同时使用时，比较后相等的行只输出第一行\n"
 
-#: src/sort.c:507
+#: src/sort.c:510
 msgid ""
 "\n"
 "KEYDEF is F[.C][OPTS][,F[.C][OPTS]] for start and stop position, where F is a\n"
@@ -9502,7 +9521,7 @@ msgstr ""
 "\n"
 "<大小> 后面可以加上下列乘数后缀：\n"
 
-#: src/sort.c:520
+#: src/sort.c:523
 msgid ""
 "% 1% of memory, b 1, K 1024 (default), and so on for M, G, T, P, E, Z, Y, R, Q.\n"
 "\n"
@@ -9518,256 +9537,256 @@ msgstr ""
 "环境变量里的区域设置会影响排序结果。\n"
 "如果希望按照字节的原始值进行传统的排序，请设置环境变量 LC_ALL=C。\n"
 
-#: src/sort.c:718
+#: src/sort.c:721
 #, c-format
 msgid "waiting for %s [-d]"
 msgstr "等待 %s [-d]"
 
-#: src/sort.c:723
+#: src/sort.c:726
 #, c-format
 msgid "%s [-d] terminated abnormally"
 msgstr "%s [-d] 异常终止"
 
-#: src/sort.c:878
+#: src/sort.c:881
 #, c-format
 msgid "cannot create temporary file in %s"
 msgstr "无法在 %s 创建临时文件"
 
-#: src/sort.c:993 src/sort.c:2148 src/sort.c:3270 src/sort.c:3913
-#: src/sort.c:4004 src/sort.c:4007
+#: src/sort.c:996 src/sort.c:2157 src/sort.c:3279 src/sort.c:3922
+#: src/sort.c:4013 src/sort.c:4016
 msgid "open failed"
 msgstr "打开失败"
 
-#: src/sort.c:1012
+#: src/sort.c:1015
 msgid "fflush failed"
 msgstr "fflush 失败"
 
-#: src/sort.c:1017 src/sort.c:2151 src/sort.c:4895
+#: src/sort.c:1020 src/sort.c:2160 src/sort.c:4904
 msgid "close failed"
 msgstr "关闭失败"
 
-#: src/sort.c:1156
+#: src/sort.c:1159
 msgid "couldn't create temporary file"
 msgstr "无法创建临时文件"
 
-#: src/sort.c:1195
+#: src/sort.c:1198
 #, c-format
 msgid "couldn't create process for %s -d"
 msgstr "无法为 %s -d 创建进程"
 
-#: src/sort.c:1268
+#: src/sort.c:1271
 #, c-format
 msgid "warning: cannot remove: %s"
 msgstr "警告：无法删除：%s"
 
-#: src/sort.c:1354
+#: src/sort.c:1357
 #, c-format
 msgid "invalid --%s argument %s"
 msgstr "无效的 --%s 参数 %s"
 
-#: src/sort.c:1357
+#: src/sort.c:1360
 #, c-format
 msgid "minimum --%s argument is %s"
 msgstr "--%s 参数的最小值是 %s"
 
-#: src/sort.c:1372
+#: src/sort.c:1374
 #, c-format
 msgid "--%s argument %s too large"
 msgstr "--%s 参数 %s 太长"
 
-#: src/sort.c:1375
+#: src/sort.c:1377
 #, c-format
-msgid "maximum --%s argument with current rlimit is %s"
-msgstr "在当前 rlimit 限制下，--%s 参数的最大值是 %s"
+msgid "maximum --%s argument with current rlimit is %u"
+msgstr "在当前 rlimit 限制下，--%s 参数的最大值是 %u"
 
-#: src/sort.c:1457
+#: src/sort.c:1458
 #, c-format
 msgid "number in parallel must be nonzero"
 msgstr "并行执行的线程数必须不为零"
 
-#: src/sort.c:1540
+#: src/sort.c:1541
 msgid "stat failed"
 msgstr "stat 失败"
 
-#: src/sort.c:1803
+#: src/sort.c:1804
 msgid "read failed"
 msgstr "读取失败"
 
-#: src/sort.c:2167
+#: src/sort.c:2176
 #, c-format
 msgid "string transformation failed"
 msgstr "字符串转换失败"
 
-#: src/sort.c:2170
+#: src/sort.c:2179
 #, c-format
 msgid "the original string was %s"
 msgstr "原始字符串为 %s"
 
-#: src/sort.c:2333
+#: src/sort.c:2342
 #, c-format
 msgid "^ no match for key\n"
 msgstr "^ 没有匹配到键\n"
 
-#: src/sort.c:2517
+#: src/sort.c:2526
 #, c-format
 msgid "obsolescent key %s used; consider %s instead"
 msgstr "使用了过时的键 %s；请考虑使用 %s"
 
-#: src/sort.c:2524
+#: src/sort.c:2533
 #, c-format
 msgid "key %lu has zero width and will be ignored"
 msgstr "键 %lu 宽度为零，将被忽略"
 
-#: src/sort.c:2533
+#: src/sort.c:2542
 #, c-format
 msgid "leading blanks are significant in key %lu; consider also specifying 'b'"
 msgstr "键 %lu 开头的空白字符在排序时是有意义的；请考虑同时指定 \"b\""
 
-#: src/sort.c:2547
+#: src/sort.c:2556
 #, c-format
 msgid "key %lu is numeric and spans multiple fields"
 msgstr "键 %lu 为数字且跨多个字段"
 
-#: src/sort.c:2582
+#: src/sort.c:2591
 #, c-format
 msgid "field separator %s is treated as a group separator in numbers"
 msgstr "字段分隔符 %s 被视为数字的组分隔符"
 
-#: src/sort.c:2595
+#: src/sort.c:2604
 #, c-format
 msgid "field separator %s is treated as a decimal point in numbers"
 msgstr "字段分隔符 %s 被视为数字的小数点"
 
-#: src/sort.c:2603
+#: src/sort.c:2612
 #, c-format
 msgid "field separator %s is treated as a minus sign in numbers"
 msgstr "字段分隔符 %s 被视为数字的负号"
 
-#: src/sort.c:2610
+#: src/sort.c:2619
 #, c-format
 msgid "field separator %s is treated as a plus sign in numbers"
 msgstr "字段分隔符 %s 被视为数字的正号"
 
-#: src/sort.c:2622
+#: src/sort.c:2631
 #, c-format
 msgid "%snumbers use %s as a decimal point in this locale"
 msgstr "%s此区域设置中，数字中的小数点是 %s"
 
-#: src/sort.c:2623
+#: src/sort.c:2632
 msgid "note "
 msgstr "注意，"
 
-#: src/sort.c:2631
+#: src/sort.c:2640
 #, c-format
 msgid "the multi-byte number group separator in this locale is not supported"
 msgstr "不支持此区域设置中的多字节的数字的组分隔符"
 
-#: src/sort.c:2647
+#: src/sort.c:2656
 #, c-format
 msgid "option '-%s' is ignored"
 msgid_plural "options '-%s' are ignored"
 msgstr[0] "选项 \"-%s\" 已被忽略"
 
-#: src/sort.c:2653
+#: src/sort.c:2662
 #, c-format
 msgid "option '-r' only applies to last-resort comparison"
 msgstr "选项 \"-r\" 仅用于最终的比较"
 
-#: src/sort.c:2930 src/sort.c:2939
+#: src/sort.c:2939 src/sort.c:2948
 msgid "write failed"
 msgstr "写入失败"
 
-#: src/sort.c:2982
+#: src/sort.c:2991
 #, c-format
 msgid "%s: %s:%s: disorder: "
 msgstr "%s: %s:%s: 无序："
 
-#: src/sort.c:2985
+#: src/sort.c:2994
 msgid "standard error"
 msgstr "标准错误"
 
-#: src/sort.c:3897
+#: src/sort.c:3906
 msgid "cannot read"
 msgstr "无法读取"
 
-#: src/sort.c:4171
+#: src/sort.c:4180
 #, c-format
 msgid "%s: invalid field specification %s"
 msgstr "%s: 无效的字段说明符 %s"
 
-#: src/sort.c:4180
+#: src/sort.c:4189
 #, c-format
 msgid "options '-%s' are incompatible"
 msgstr "选项 \"-%s\" 有冲突"
 
-#: src/sort.c:4230
+#: src/sort.c:4239
 #, c-format
 msgid "%s: invalid count at start of %s"
 msgstr "%s: 在 %s 起始位置的计数无效"
 
-#: src/sort.c:4491
+#: src/sort.c:4500
 msgid "invalid number after '-'"
 msgstr "在 \"-\" 后的数字无效"
 
-#: src/sort.c:4494 src/sort.c:4580 src/sort.c:4608
+#: src/sort.c:4503 src/sort.c:4589 src/sort.c:4617
 msgid "invalid number after '.'"
 msgstr "在 \".\" 后的数字无效"
 
-#: src/sort.c:4507 src/sort.c:4613
+#: src/sort.c:4516 src/sort.c:4622
 msgid "stray character in field spec"
 msgstr "字段说明符中有孤立字符"
 
-#: src/sort.c:4554
+#: src/sort.c:4563
 #, c-format
 msgid "multiple compress programs specified"
 msgstr "指定了多个压缩程序"
 
-#: src/sort.c:4571
+#: src/sort.c:4580
 msgid "invalid number at field start"
 msgstr "字段起始处的数字无效"
 
-#: src/sort.c:4575 src/sort.c:4603
+#: src/sort.c:4584 src/sort.c:4612
 msgid "field number is zero"
 msgstr "字段编号为零"
 
-#: src/sort.c:4584
+#: src/sort.c:4593
 msgid "character offset is zero"
 msgstr "字符偏移量为零"
 
-#: src/sort.c:4599
+#: src/sort.c:4608
 msgid "invalid number after ','"
 msgstr "在 \",\" 后的数字无效"
 
-#: src/sort.c:4649
+#: src/sort.c:4658
 #, c-format
 msgid "empty tab"
 msgstr "分隔符为空"
 
-#: src/sort.c:4732 src/wc.c:842
+#: src/sort.c:4741 src/wc.c:840
 #, c-format
 msgid "cannot read file names from %s"
 msgstr "无法从 %s 中读取文件名"
 
-#: src/sort.c:4754
+#: src/sort.c:4763
 #, c-format
 msgid "%s:%lu: invalid zero-length file name"
 msgstr "%s:%lu: 无效的零长度文件名"
 
-#: src/sort.c:4760
+#: src/sort.c:4769
 #, c-format
 msgid "no input from %s"
 msgstr "没有来自 %s 的输入"
 
-#: src/sort.c:4813
+#: src/sort.c:4822
 #, c-format
 msgid "text ordering performed using %s sorting rules"
 msgstr "使用 %s 排序规则进行了文本排序"
 
-#: src/sort.c:4817
+#: src/sort.c:4826
 msgid "text ordering performed using simple byte comparison"
 msgstr "使用简单字节比较进行了文本排序"
 
-#: src/sort.c:4849
+#: src/sort.c:4858
 #, c-format
 msgid "extra operand %s not allowed with -%c"
 msgstr "使用 -%2$c 时不允许指定额外的操作对象 %1$s"
@@ -9866,185 +9885,185 @@ msgstr "正在创建文件 %s\n"
 msgid "%s would overwrite input; aborting"
 msgstr "%s 将会覆盖输入；中止"
 
-#: src/split.c:509
+#: src/split.c:507
 #, c-format
 msgid "failed to set FILE environment variable"
 msgstr "设置 FILE 环境变量失败"
 
-#: src/split.c:511
+#: src/split.c:509
 #, c-format
 msgid "executing with FILE=%s\n"
 msgstr "正在设置 FILE=%s 并执行\n"
 
-#: src/split.c:513
+#: src/split.c:511
 #, c-format
 msgid "failed to create pipe"
 msgstr "无法创建管道"
 
-#: src/split.c:527
+#: src/split.c:525
 #, c-format
 msgid "closing prior pipe"
 msgstr "关闭先前的管道"
 
-#: src/split.c:529
+#: src/split.c:527
 #, c-format
 msgid "closing output pipe"
 msgstr "关闭输出管道"
 
-#: src/split.c:533
+#: src/split.c:531
 #, c-format
 msgid "moving input pipe"
 msgstr "移动输入管道"
 
-#: src/split.c:535
+#: src/split.c:533
 #, c-format
 msgid "closing input pipe"
 msgstr "关闭输入管道"
 
-#: src/split.c:541
+#: src/split.c:539
 #, c-format
 msgid "failed to run command: \"%s -c %s\""
 msgstr "运行命令 \"%s -c %s\" 失败"
 
-#: src/split.c:547
+#: src/split.c:545
 #, c-format
 msgid "failed to close input pipe"
 msgstr "无法关闭输入管道"
 
-#: src/split.c:583
+#: src/split.c:581
 #, c-format
 msgid "waiting for child process"
 msgstr "等待子进程"
 
-#: src/split.c:593
+#: src/split.c:591
 #, c-format
 msgid "with FILE=%s, signal %s from command: %s"
 msgstr "FILE=%1$s 时，命令 %3$s 收到了信号 %2$s"
 
-#: src/split.c:601
+#: src/split.c:599
 #, c-format
 msgid "with FILE=%s, exit %d from command: %s"
 msgstr "FILE=%1$s 时，命令 %3$s 的退出状态为 %2$d"
 
-#: src/split.c:608
+#: src/split.c:606
 #, c-format
 msgid "unknown status from command (0x%X)"
 msgstr "来自命令的未知状态 (0x%X)"
 
-#: src/split.c:1290
+#: src/split.c:1288
 #, c-format
 msgid "cannot split in more than one way"
 msgstr "无法以多种方式进行拆分"
 
-#: src/split.c:1333 src/split.c:1339
+#: src/split.c:1331 src/split.c:1337
 msgid "invalid number of chunks"
 msgstr "无效的块数"
 
-#: src/split.c:1335
+#: src/split.c:1333
 msgid "invalid chunk number"
 msgstr "无效的块编号"
 
-#: src/split.c:1384
+#: src/split.c:1382
 msgid "invalid suffix length"
 msgstr "无效的后缀长度"
 
-#: src/split.c:1454
+#: src/split.c:1452
 #, c-format
 msgid "empty record separator"
 msgstr "记录分隔符为空"
 
-#: src/split.c:1465
+#: src/split.c:1463
 #, c-format
 msgid "multi-character separator %s"
 msgstr "分隔符 %s 含有多个字符"
 
-#: src/split.c:1473
+#: src/split.c:1471
 #, c-format
 msgid "multiple separator characters specified"
 msgstr "指定了多个分隔符"
 
-#: src/split.c:1517
+#: src/split.c:1515
 #, c-format
 msgid "%s: invalid start value for numerical suffix"
 msgstr "%s: 无效的数字后缀初值"
 
-#: src/split.c:1518
+#: src/split.c:1516
 #, c-format
 msgid "%s: invalid start value for hexadecimal suffix"
 msgstr "%s: 无效的十六进制数后缀初值"
 
-#: src/split.c:1544
+#: src/split.c:1542
 msgid "invalid IO block size"
 msgstr "无效的 IO 块大小"
 
-#: src/split.c:1562
+#: src/split.c:1561
 #, c-format
 msgid "--filter does not process a chunk extracted to stdout"
 msgstr "不能使用 --filter 处理被输出到标准输出的块"
 
-#: src/split.c:1575
+#: src/split.c:1574
 #, c-format
 msgid "invalid number of lines: %s"
 msgstr "无效的行数：%s"
 
-#: src/split.c:1602
+#: src/split.c:1601
 #, c-format
 msgid "numerical suffix start value is too large for the suffix length"
 msgstr "数字后缀的初值对后缀长度而言太大了"
 
-#: src/split.c:1639
+#: src/split.c:1638
 #, c-format
 msgid "%s: cannot determine file size"
 msgstr "%s: 无法确定文件大小"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/stat.c:195
+#: src/stat.c:190
 msgid "Michael Meskes"
 msgstr "Michael Meskes"
 
-#: src/stat.c:1005
+#: src/stat.c:1004
 #, c-format
 msgid "failed to canonicalize %s"
 msgstr "规范化 %s 失败"
 
-#: src/stat.c:1108
+#: src/stat.c:1107
 #, c-format
 msgid "warning: unrecognized escape '\\%c'"
 msgstr "警告：无法识别的转义字符 \"\\%c\""
 
-#: src/stat.c:1172
+#: src/stat.c:1171
 #, c-format
 msgid "%s: invalid directive"
 msgstr "%s: 无效的指令"
 
-#: src/stat.c:1234
+#: src/stat.c:1233
 #, c-format
 msgid "warning: backslash at end of format"
 msgstr "警告：格式末尾有反斜杠"
 
-#: src/stat.c:1266
+#: src/stat.c:1265
 #, c-format
 msgid "using %s to denote standard input does not work in file system mode"
 msgstr "在文件系统模式下，不支持用 %s 表示标准输入"
 
-#: src/stat.c:1273
+#: src/stat.c:1272
 #, c-format
 msgid "cannot read file system information for %s"
 msgstr "无法读取 %s 的文件系统信息"
 
-#: src/stat.c:1402 src/stat.c:1470
+#: src/stat.c:1401 src/stat.c:1469
 #, c-format
 msgid "cannot stat standard input"
 msgstr "对标准输入调用 stat 失败"
 
-#: src/stat.c:1404
+#: src/stat.c:1403
 #, c-format
 msgid "cannot statx %s"
 msgstr "对 %s 调用 statx 失败"
 
 #. TRANSLATORS: This string uses format specifiers from
 #. 'stat --help' with --file-system, and NOT from printf.
-#: src/stat.c:1673
+#: src/stat.c:1672
 msgid ""
 "  File: \"%n\"\n"
 "    ID: %-8i Namelen: %-7l Type: %T\n"
@@ -10060,7 +10079,7 @@ msgstr ""
 
 #. TRANSLATORS: This string uses format specifiers from
 #. 'stat --help' without --file-system, and NOT from printf.
-#: src/stat.c:1694
+#: src/stat.c:1693
 msgid ""
 "  File: %N\n"
 "  Size: %-10s\tBlocks: %-10b IO Block: %-6o %F\n"
@@ -10070,29 +10089,32 @@ msgstr ""
 
 #. TRANSLATORS: This string uses format specifiers from
 #. 'stat --help' without --file-system, and NOT from printf.
-#: src/stat.c:1704
+#: src/stat.c:1703
 msgid "Device: %Hd,%Ld\tInode: %-10i  Links: %-5h Device type: %Hr,%Lr\n"
 msgstr "设备：%Hd,%Ld\tInode: %-10i  硬链接：%-5h 设备类型：%Hr,%Lr\n"
 
 #. TRANSLATORS: This string uses format specifiers from
 #. 'stat --help' without --file-system, and NOT from printf.
-#: src/stat.c:1712
+#: src/stat.c:1711
 msgid "Device: %Hd,%Ld\tInode: %-10i  Links: %h\n"
 msgstr "设备：%Hd,%Ld\tInode: %-10i  硬链接：%h\n"
 
 #. TRANSLATORS: This string uses format specifiers from
 #. 'stat --help' without --file-system, and NOT from printf.
-#: src/stat.c:1721
+#: src/stat.c:1720
 msgid "Access: (%04a/%10.10A)  Uid: (%5u/%8U)   Gid: (%5g/%8G)\n"
 msgstr "权限：(%04a/%10.10A)  Uid: (%5u/%8U)   Gid: (%5g/%8G)\n"
 
 #. TRANSLATORS: This string uses format specifiers from
 #. 'stat --help' without --file-system, and NOT from printf.
-#: src/stat.c:1731
+#: src/stat.c:1730
 #, c-format
 msgid "Context: %C\n"
 msgstr "上下文：%C\n"
 
+#. TRANSLATORS: This string uses format specifiers
+#. from 'stat --help' without --file-system, and
+#. NOT from printf.
 #: src/stat.c:1739
 msgid ""
 "Access: %x\n"
@@ -10514,10 +10536,10 @@ msgstr ""
 
 #: src/stty.c:634
 msgid ""
-" * cols N        tell the kernel that the terminal has N columns\n"
+"   cols N        tell the kernel that the terminal has N columns\n"
 " * columns N     same as cols N\n"
 msgstr ""
-" * cols N        告知内核此终端有 N 列\n"
+"   cols N        告知内核此终端有 N 列\n"
 " * columns N     同 cols N\n"
 
 #: src/stty.c:639
@@ -10551,11 +10573,11 @@ msgstr ""
 
 #: src/stty.c:655
 msgid ""
-" * rows N        tell the kernel that the terminal has N rows\n"
-" * size          print the number of rows and columns according to the kernel\n"
+"   rows N        tell the kernel that the terminal has N rows\n"
+"   size          print the number of rows and columns according to the kernel\n"
 msgstr ""
-" * rows N        告知内核此终端有 N 行\n"
-" * size          根据内核提供的信息，输出此终端的行数和列数\n"
+"   rows N        告知内核此终端有 N 行\n"
+"   size          根据内核提供的信息，输出此终端的行数和列数\n"
 
 #: src/stty.c:660
 msgid ""
@@ -10962,7 +10984,7 @@ msgstr ""
 msgid "missing argument to %s"
 msgstr "%s 缺少参数"
 
-#: src/stty.c:1151 src/stty.c:1274
+#: src/stty.c:1151 src/stty.c:1273
 #, c-format
 msgid "invalid argument %s"
 msgstr "无效的参数 %s"
@@ -10982,64 +11004,64 @@ msgstr "无效的 ospeed %s"
 msgid "%s: error setting %s"
 msgstr "%s: 设置 %s 时出错"
 
-#: src/stty.c:1251
+#: src/stty.c:1250
 #, c-format
 msgid "invalid line discipline %s"
 msgstr "无效的行规则 %s"
 
-#: src/stty.c:1344
+#: src/stty.c:1343
 #, c-format
 msgid "only one device may be specified"
 msgstr "只能指定一个设备"
 
-#: src/stty.c:1382
+#: src/stty.c:1381
 #, c-format
 msgid ""
 "the options for verbose and stty-readable output styles are\n"
 "mutually exclusive"
 msgstr "\"可读性较好\" 和 \"stty 可读取\" 两种输出风格的选项是互斥的"
 
-#: src/stty.c:1388
+#: src/stty.c:1387
 #, c-format
 msgid "when specifying an output style, modes may not be set"
 msgstr "当指定了输出风格时，不能再设置模式"
 
-#: src/stty.c:1406
+#: src/stty.c:1405
 #, c-format
 msgid "%s: couldn't reset non-blocking mode"
 msgstr "%s: 无法重置非阻塞模式"
 
-#: src/stty.c:1448
+#: src/stty.c:1447
 #, c-format
 msgid "indx: mode: actual mode"
 msgstr "索引：模式：实际模式"
 
-#: src/stty.c:1459
+#: src/stty.c:1458
 #, c-format
 msgid "%s: unable to perform all requested operations"
 msgstr "%s: 无法执行所有请求的操作"
 
-#: src/stty.c:1731
+#: src/stty.c:1730
 #, c-format
 msgid "unsupported ispeed %s"
 msgstr "不支持 ispeed %s"
 
-#: src/stty.c:1737
+#: src/stty.c:1736
 #, c-format
 msgid "unsupported ospeed %s"
 msgstr "不支持 ospeed %s"
 
-#: src/stty.c:1823
+#: src/stty.c:1822
 #, c-format
 msgid "%s: no size information for this device"
 msgstr "%s: 此设备没有大小信息"
 
-#: src/stty.c:2085
+#: src/stty.c:2084
 #, c-format
 msgid "asymmetric input (%lu), output (%lu) speeds not supported"
 msgstr "不支持不对称的输入速度 (%lu) 和输出速度 (%lu)"
 
-#: src/stty.c:2365
+#: src/stty.c:2364
 msgid "invalid integer argument"
 msgstr "无效的整数参数"
 
@@ -11094,7 +11116,7 @@ msgstr "无法同时指定 --data 和 --file-system"
 msgid "--data needs at least one argument"
 msgstr "--data 需要至少一个参数"
 
-#: src/system.h:347
+#: src/system.h:323
 #, c-format
 msgid ""
 "\n"
@@ -11106,15 +11128,15 @@ msgstr ""
 "您的 shell 可能内置了自己的 %s 程序版本，它通常会取代这里所描述的\n"
 "版本。请查阅您的 shell 的文档以了解内置版本所支持的选项。\n"
 
-#: src/system.h:353
+#: src/system.h:329
 msgid "      --help        display this help and exit\n"
 msgstr "      --help        显示此帮助信息并退出\n"
 
-#: src/system.h:355
+#: src/system.h:331
 msgid "      --version     output version information and exit\n"
 msgstr "      --version     显示版本信息并退出\n"
 
-#: src/system.h:559
+#: src/system.h:535
 msgid ""
 "\n"
 "With no FILE, or when FILE is -, read standard input.\n"
@@ -11122,7 +11144,7 @@ msgstr ""
 "\n"
 "如果没有指定 <文件>，或者 <文件> 为 \"-\"，则从标准输入读取。\n"
 
-#: src/system.h:566
+#: src/system.h:542
 msgid ""
 "\n"
 "Mandatory arguments to long options are mandatory for short options too.\n"
@@ -11130,7 +11152,7 @@ msgstr ""
 "\n"
 "长选项的必选参数对于短选项也是必选的。\n"
 
-#: src/system.h:574
+#: src/system.h:550
 msgid ""
 "\n"
 "The SIZE argument is an integer and optional unit (example: 10K is 10*1024).\n"
@@ -11143,7 +11165,7 @@ msgstr ""
 "以及 KB、MB、...（1000 的幂）。\n"
 "也可以使用二进制前缀：KiB=K、MiB=M，以此类推。\n"
 
-#: src/system.h:584
+#: src/system.h:560
 #, c-format
 msgid ""
 "\n"
@@ -11156,7 +11178,7 @@ msgstr ""
 "和 BLOCKSIZE 环境变量的值中，第一个可用的 <大小>。\n"
 "否则，默认单位是 1024 字节（如果 POSIXLY_CORRECT 被设定，则为 512 字节）。\n"
 
-#: src/system.h:594
+#: src/system.h:570
 msgid ""
 "\n"
 "UPDATE controls which existing files in the destination are replaced.\n"
@@ -11179,7 +11201,7 @@ msgstr ""
 "\"older\" 在指定了 --update 选项时是默认操作，会替换目标中比对应的源文件\n"
 "更旧的文件。\n"
 
-#: src/system.h:611
+#: src/system.h:587
 msgid ""
 "\n"
 "The backup suffix is '~', unless set with --suffix or SIMPLE_BACKUP_SUFFIX.\n"
@@ -11193,7 +11215,7 @@ msgstr ""
 "来选择。以下是可用的设置值：\n"
 "\n"
 
-#: src/system.h:618
+#: src/system.h:594
 msgid ""
 "  none, off       never make backups (even if --backup is given)\n"
 "  numbered, t     make numbered backups\n"
@@ -11205,13 +11227,13 @@ msgstr ""
 "  existing, nil   若带数字的备份文件已经存在则使用 numbered，否则使用 simple\n"
 "  simple, never   总是使用简单方式进行备份\n"
 
-#: src/system.h:629
+#: src/system.h:605
 #, c-format
 msgid ""
 "\n"
 "The following options modify how a hierarchy is traversed when the -R\n"
 "option is also specified.  If more than one is specified, only the final\n"
-"one takes effect. '%s' is the default.\n"
+"one takes effect. %s is the default.\n"
 "\n"
 "  -H                     if a command line argument is a symbolic link\n"
 "                         to a directory, traverse it\n"
@@ -11222,7 +11244,7 @@ msgid ""
 msgstr ""
 "\n"
 "指定了 -R 选项时，以下选项设置如何遍历目录层次。\n"
-"如果您指定了多于一个选项，那么只有最后一个会生效。默认值是 \"%s\"。\n"
+"如果您指定了多于一个选项，那么只有最后一个会生效。默认值是 %s。\n"
 "\n"
 "  -H                     如果命令行参数是一个指向目录的符号链接，则对其\n"
 "                         进行遍历\n"
@@ -11230,7 +11252,7 @@ msgstr ""
 "  -P                     不遍历任何符号链接\n"
 "\n"
 
-#: src/system.h:647
+#: src/system.h:623
 #, c-format
 msgid ""
 "\n"
@@ -11247,7 +11269,7 @@ msgstr ""
 "  127  如果未找到 <命令>\n"
 "  -    其他情况下，退出状态是 <命令> 的退出状态\n"
 
-#: src/system.h:678
+#: src/system.h:654
 #, c-format
 msgid ""
 "\n"
@@ -11260,26 +11282,26 @@ msgstr ""
 #. <https://translationproject.org/team/LANG_CODE.html> to form one of
 #. the URLs at https://translationproject.org/team/.  Otherwise, replace
 #. the entire URL with your translation team's email address.
-#: src/system.h:689
+#: src/system.h:665
 msgid "Report any translation bugs to <https://translationproject.org/team/>\n"
 msgstr "请向 <http://translationproject.org/team/zh_CN.html> 报告任何翻译错误\n"
 
-#: src/system.h:696
+#: src/system.h:672
 #, c-format
 msgid "Full documentation <%s%s>\n"
 msgstr "完整文档 <%s%s>\n"
 
-#: src/system.h:698
+#: src/system.h:674
 #, c-format
 msgid "or available locally via: info '(coreutils) %s%s'\n"
 msgstr "或者在本地使用：info '(coreutils) %s%s'\n"
 
-#: src/system.h:709
+#: src/system.h:685
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "请尝试执行 \"%s --help\" 来获取更多信息。\n"
 
-#: src/system.h:755
+#: src/system.h:731
 #, c-format
 msgid ""
 "WARNING: Circular directory structure.\n"
@@ -11339,11 +11361,11 @@ msgid "separator cannot be empty"
 msgstr "分隔符不能为空"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/tail.c:74
+#: src/tail.c:75
 msgid "Ian Lance Taylor"
 msgstr "Ian Lance Taylor"
 
-#: src/tail.c:271
+#: src/tail.c:272
 #, c-format
 msgid ""
 "Print the last %d lines of each FILE to standard output.\n"
@@ -11352,7 +11374,7 @@ msgstr ""
 "将每个 <文件> 的最后 %d 行输出到标准输出。\n"
 "如果指定了多个 <文件>，程序会在每个文件的开头添加文件名作为头部。\n"
 
-#: src/tail.c:279
+#: src/tail.c:280
 msgid ""
 "  -c, --bytes=[+]NUM       output the last NUM bytes; or use -c +NUM to\n"
 "                             output starting with byte NUM of each file\n"
@@ -11360,7 +11382,7 @@ msgstr ""
 "  -c, --bytes=[+]数字      输出最后 <数字> 个字节；或者使用 -c +数字 以输出\n"
 "                             每个文件第 <数字> 个字节起的全部内容\n"
 
-#: src/tail.c:283
+#: src/tail.c:284
 msgid ""
 "  -f, --follow[={name|descriptor}]\n"
 "                           output appended data as the file grows;\n"
@@ -11372,7 +11394,7 @@ msgstr ""
 "                             若未指定选项参数，则默认使用 \"descriptor\"\n"
 "  -F                       同 --follow=name --retry\n"
 
-#: src/tail.c:289
+#: src/tail.c:290
 #, c-format
 msgid ""
 "  -n, --lines=[+]NUM       output the last NUM lines, instead of the last %d;\n"
@@ -11381,7 +11403,7 @@ msgstr ""
 "  -n, --lines=[+]数字      输出最后 <数字> 行，而非最后 %d 行；\n"
 "                             或者使用 -n +数字 以跳过开头的 <数字>-1 行\n"
 
-#: src/tail.c:295
+#: src/tail.c:296
 #, c-format
 msgid ""
 "      --max-unchanged-stats=N\n"
@@ -11398,7 +11420,7 @@ msgstr ""
 "                             日志文件而言，这种情况很常见）；\n"
 "                             如果内核支持 inotify，则此选项通常没有用处\n"
 
-#: src/tail.c:305
+#: src/tail.c:306
 msgid ""
 "      --pid=PID            with -f, terminate after process ID, PID dies;\n"
 "                             can be repeated to watch multiple processes\n"
@@ -11410,7 +11432,7 @@ msgstr ""
 "  -q, --quiet, --silent    不输出含有文件名的头\n"
 "      --retry              即使目标文件无法访问，仍然不断尝试打开\n"
 
-#: src/tail.c:311
+#: src/tail.c:312
 msgid ""
 "  -s, --sleep-interval=N   with -f, sleep for approximately N seconds\n"
 "                             (default 1.0) between iterations;\n"
@@ -11424,7 +11446,7 @@ msgstr ""
 "                             至少检查一次进程 P\n"
 "  -v, --verbose            总是输出含有文件名的头\n"
 
-#: src/tail.c:323
+#: src/tail.c:324
 msgid ""
 "\n"
 "NUM may have a multiplier suffix:\n"
@@ -11440,7 +11462,7 @@ msgstr ""
 "也可以使用二进制前缀：KiB=K、MiB=M，以此类推。\n"
 "\n"
 
-#: src/tail.c:331
+#: src/tail.c:332
 msgid ""
 "With --follow (-f), tail defaults to following the file descriptor, which\n"
 "means that even if a tail'ed file is renamed, tail will continue to track\n"
@@ -11455,164 +11477,164 @@ msgstr ""
 "情况下，请使用 --follow=name 选项。这会使 tail 一直跟踪指定名称的文件，并且\n"
 "不受文件重命名、删除和创建操作的影响。\n"
 
-#: src/tail.c:403
+#: src/tail.c:404
 #, c-format
 msgid "closing %s (fd=%d)"
 msgstr "关闭 %s (fd=%d)"
 
-#: src/tail.c:503
+#: src/tail.c:501
 #, c-format
-msgid "%s: cannot seek to end-relative offset %s"
-msgstr "%s: 无法寻址 (seek) 至相对于末尾的偏移量 %s"
+msgid "%s: cannot seek to end-relative offset %jd"
+msgstr "%s: 无法寻址 (seek) 至相对于末尾的偏移量 %jd"
 
-#: src/tail.c:957
+#: src/tail.c:955
 #, c-format
 msgid "cannot determine location of %s. reverting to polling"
 msgstr "无法确定 %s 的位置。回退到轮询机制"
 
-#: src/tail.c:1002
+#: src/tail.c:1000
 #, c-format
 msgid "%s has been replaced with an untailable symbolic link"
 msgstr "%s 已被替换为 tail 无法处理的符号链接"
 
-#: src/tail.c:1017
+#: src/tail.c:1015
 #, c-format
 msgid "%s has become inaccessible"
 msgstr "%s 已无法访问"
 
-#: src/tail.c:1035
+#: src/tail.c:1033
 #, c-format
 msgid "%s has been replaced with an untailable file%s"
 msgstr "%s 已被替换为 tail 无法处理的文件%s"
 
-#: src/tail.c:1037 src/tail.c:2052
+#: src/tail.c:1035 src/tail.c:2075
 msgid "; giving up on this name"
 msgstr "；放弃处理该名称"
 
-#: src/tail.c:1043
+#: src/tail.c:1041
 #, c-format
 msgid "%s has been replaced with an untailable remote file"
 msgstr "%s 已被替换为 tail 无法处理的远程文件"
 
-#: src/tail.c:1064
+#: src/tail.c:1062
 #, c-format
 msgid "%s has become accessible"
 msgstr "%s 已经可以访问"
 
-#: src/tail.c:1076
+#: src/tail.c:1074
 #, c-format
 msgid "%s has appeared;  following new file"
 msgstr "%s 已被建立；正在跟随新文件的末尾"
 
-#: src/tail.c:1086
+#: src/tail.c:1084
 #, c-format
 msgid "%s has been replaced;  following new file"
 msgstr "%s 已被替换；正在跟随新文件的末尾"
 
-#: src/tail.c:1221
+#: src/tail.c:1219
 #, c-format
 msgid "%s: cannot change nonblocking mode"
 msgstr "%s: 无法更改非阻塞模式"
 
-#: src/tail.c:1274 src/tail.c:1447
+#: src/tail.c:1272 src/tail.c:1445
 #, c-format
 msgid "%s: file truncated"
 msgstr "%s: 文件已截断"
 
-#: src/tail.c:1311 src/tail.c:1641
+#: src/tail.c:1309 src/tail.c:1639
 #, c-format
 msgid "no files remaining"
 msgstr "没有剩余文件"
 
-#: src/tail.c:1544
+#: src/tail.c:1541
 #, c-format
 msgid "cannot watch parent directory of %s"
 msgstr "无法监视 %s 的父目录"
 
-#: src/tail.c:1547 src/tail.c:1564 src/tail.c:1758
+#: src/tail.c:1544 src/tail.c:1561 src/tail.c:1756
 #, c-format
 msgid "inotify resources exhausted"
 msgstr "inotify 资源耗尽"
 
-#: src/tail.c:1568 src/tail.c:1764
+#: src/tail.c:1565 src/tail.c:1762
 #, c-format
 msgid "cannot watch %s"
 msgstr "无法监视 %s"
 
-#: src/tail.c:1612
+#: src/tail.c:1609
 #, c-format
 msgid "%s was replaced"
 msgstr "%s 已被替换"
 
-#: src/tail.c:1684
+#: src/tail.c:1682
 #, c-format
 msgid "error waiting for inotify and output events"
 msgstr "等待 inotify 和输出事件时出错"
 
-#: src/tail.c:1703
+#: src/tail.c:1701
 #, c-format
 msgid "error reading inotify event"
 msgstr "读取 inotify 事件出错"
 
-#: src/tail.c:1721
+#: src/tail.c:1719
 #, c-format
 msgid "directory containing watched file was removed"
 msgstr "包含所监视文件的目录已被删除"
 
-#: src/tail.c:2050
+#: src/tail.c:2073
 #, c-format
 msgid "%s: cannot follow end of this type of file%s"
 msgstr "%s: 无法跟随此类型文件的末尾%s"
 
-#: src/tail.c:2229
+#: src/tail.c:2253
 msgid "invalid maximum number of unchanged stats between opens"
 msgstr "--max-unchanged-stats 选项的参数无效"
 
-#: src/tail.c:2241
+#: src/tail.c:2267
 msgid "invalid PID"
 msgstr "无效的 PID"
 
-#: src/tail.c:2257
+#: src/tail.c:2283
 #, c-format
 msgid "invalid number of seconds: %s"
 msgstr "无效的秒数：%s"
 
-#: src/tail.c:2276
+#: src/tail.c:2302
 #, c-format
 msgid "option used in invalid context -- %c"
 msgstr "在无效的上下文中使用了选项 -- %c"
 
-#: src/tail.c:2288
+#: src/tail.c:2314
 #, c-format
 msgid "warning: --retry ignored; --retry is useful only when following"
 msgstr "警告：已忽略 --retry；只有在跟随模式下 --retry 选项才是有用的"
 
-#: src/tail.c:2292
+#: src/tail.c:2318
 #, c-format
 msgid "warning: --retry only effective for the initial open"
 msgstr "警告：--retry 仅对首次打开操作有效"
 
-#: src/tail.c:2297
+#: src/tail.c:2323
 #, c-format
 msgid "warning: PID ignored; --pid=PID is useful only when following"
 msgstr "警告：已忽略 PID；只有在跟随模式下 --pid=PID 选项才是有用的"
 
-#: src/tail.c:2300
+#: src/tail.c:2326
 #, c-format
 msgid "warning: --pid=PID is not supported on this system"
 msgstr "警告：此系统不支持 --pid=PID"
 
-#: src/tail.c:2407
+#: src/tail.c:2428
 #, c-format
 msgid "cannot follow %s by name"
 msgstr "无法按名称跟随 %s"
 
-#: src/tail.c:2422
+#: src/tail.c:2443
 #, c-format
 msgid "warning: following standard input indefinitely is ineffective"
 msgstr "警告：无限期跟随标准输入是无效的"
 
-#: src/tail.c:2517
+#: src/tail.c:2538
 #, c-format
 msgid "inotify cannot be used, reverting to polling"
 msgstr "无法使用 inotify 机制，回退为轮询机制"
@@ -11631,10 +11653,10 @@ msgstr ""
 
 #: src/tee.c:94
 msgid ""
-"  -p                        operate in a more appropriate MODE with pipes.\n"
+"  -p                        operate in a more appropriate MODE with pipes\n"
 "      --output-error[=MODE]   set behavior on write error.  See MODE below\n"
 msgstr ""
-"  -p                        使用一个更适合用于管道的 <模式>。\n"
+"  -p                        使用一个更适合用于管道的 <模式>\n"
 "      --output-error[=模式]   设置写入出错时的行为。见下面 <模式> 部分\n"
 
 #: src/tee.c:100
@@ -11667,22 +11689,22 @@ msgstr ""
 msgid "iopoll error"
 msgstr "iopoll 错误"
 
-#: src/temp-stream.c:98 src/temp-stream.c:108
+#: src/temp-stream.c:97 src/temp-stream.c:107
 #, c-format
 msgid "failed to make temporary file name"
 msgstr "生成临时文件名失败"
 
-#: src/temp-stream.c:129
+#: src/temp-stream.c:128
 #, c-format
 msgid "failed to create temporary file %s"
 msgstr "无法创建临时文件 %s"
 
-#: src/temp-stream.c:137
+#: src/temp-stream.c:136
 #, c-format
 msgid "failed to open %s for writing"
 msgstr "以写模式打开 %s 时失败"
 
-#: src/temp-stream.c:155
+#: src/temp-stream.c:154
 #, c-format
 msgid "failed to rewind stream for %s"
 msgstr "无法将 %s 的流倒回到起点"
@@ -11724,17 +11746,17 @@ msgstr "-ot 不能与 -l 同时使用"
 msgid "%s: unknown binary operator"
 msgstr "%s: 未知的二元运算符"
 
-#: src/test.c:387
+#: src/test.c:401
 #, c-format
 msgid "%s: unary operator expected"
 msgstr "%s: 需要一元运算符"
 
-#: src/test.c:622
+#: src/test.c:637
 #, c-format
 msgid "%s: binary operator expected"
 msgstr "%s: 需要二元运算符"
 
-#: src/test.c:680
+#: src/test.c:695
 msgid ""
 "Usage: test EXPRESSION\n"
 "  or:  test\n"
@@ -11748,7 +11770,7 @@ msgstr ""
 "　或：[ ]\n"
 "　或：[ 选项\n"
 
-#: src/test.c:687
+#: src/test.c:702
 msgid ""
 "Exit with the status determined by EXPRESSION.\n"
 "\n"
@@ -11756,7 +11778,7 @@ msgstr ""
 "根据 <表达式> 确定退出状态，并以该状态退出。\n"
 "\n"
 
-#: src/test.c:693
+#: src/test.c:708
 msgid ""
 "\n"
 "An omitted EXPRESSION defaults to false.  Otherwise,\n"
@@ -11766,7 +11788,7 @@ msgstr ""
 "如果省略 <表达式> ，则退出状态默认为假。否则，<表达式> 可能为真也可能\n"
 "为假，并且它的值会被设置为退出状态值。<表达式> 可以是下列之一：\n"
 
-#: src/test.c:698
+#: src/test.c:713
 msgid ""
 "\n"
 "  ( EXPRESSION )               EXPRESSION is true\n"
@@ -11780,7 +11802,7 @@ msgstr ""
 "  表达式1 -a 表达式2           <表达式1> 和 <表达式2> 都为真\n"
 "  表达式1 -o 表达式2           <表达式1> 和 <表达式2> 至少有一个为真\n"
 
-#: src/test.c:705
+#: src/test.c:720
 msgid ""
 "\n"
 "  -n STRING            the length of STRING is nonzero\n"
@@ -11788,15 +11810,20 @@ msgid ""
 "  -z STRING            the length of STRING is zero\n"
 "  STRING1 = STRING2    the strings are equal\n"
 "  STRING1 != STRING2   the strings are not equal\n"
+"  STRING1 > STRING2    STRING1 is greater than STRING2 in the current locale\n"
+"  STRING1 < STRING2    STRING1 is less than STRING2 in the current locale\n"
 msgstr ""
 "\n"
 "  -n 字符串            <字符串> 的长度非零\n"
-"  字符串               等价于 \"-n 字符串\"\n"
+"  字符串               等价于 -n 字符串\n"
 "  -z 字符串            <字符串> 的长度为零\n"
 "  字符串1 = 字符串2    两个字符串相等\n"
 "  字符串1 != 字符串2   两个字符串不等\n"
+"  字符串1 > 字符串2    在当前区域设置中，<字符串1> 大于 <字符串2>\n"
+"  字符串1 < 字符串2    在当前区域设置中，<字符串1> 小于 <字符串2>\n"
+"\n"
 
-#: src/test.c:713
+#: src/test.c:730
 msgid ""
 "\n"
 "  INTEGER1 -eq INTEGER2   INTEGER1 is equal to INTEGER2\n"
@@ -11814,7 +11841,7 @@ msgstr ""
 "  整数1 -lt 整数2         <整数1> 小于 <整数2>\n"
 "  整数1 -ne 整数2         <整数1> 不等于 <整数2>\n"
 
-#: src/test.c:722
+#: src/test.c:739
 msgid ""
 "\n"
 "  FILE1 -ef FILE2   FILE1 and FILE2 have the same device and inode numbers\n"
@@ -11826,7 +11853,7 @@ msgstr ""
 "  文件1 -nt 文件2   <文件1> 比 <文件2> 更新（按修改时间）\n"
 "  文件1 -ot 文件2   <文件1> 比 <文件2> 更旧\n"
 
-#: src/test.c:728
+#: src/test.c:745
 msgid ""
 "\n"
 "  -b FILE     FILE exists and is block special\n"
@@ -11840,7 +11867,7 @@ msgstr ""
 "  -d 文件     <文件> 存在且为目录\n"
 "  -e 文件     <文件> 存在\n"
 
-#: src/test.c:735
+#: src/test.c:752
 msgid ""
 "  -f FILE     FILE exists and is a regular file\n"
 "  -g FILE     FILE exists and is set-group-ID\n"
@@ -11854,7 +11881,7 @@ msgstr ""
 "  -h 文件     <文件> 存在且为符号链接（同 -L）\n"
 "  -k 文件     <文件> 存在且设置了粘滞位\n"
 
-#: src/test.c:742
+#: src/test.c:759
 msgid ""
 "  -L FILE     FILE exists and is a symbolic link (same as -h)\n"
 "  -N FILE     FILE exists and has been modified since it was last read\n"
@@ -11870,7 +11897,7 @@ msgstr ""
 "  -r 文件     <文件> 存在且用户有读取权限\n"
 "  -s 文件     <文件> 存在且大小大于零\n"
 
-#: src/test.c:750
+#: src/test.c:767
 msgid ""
 "  -S FILE     FILE exists and is a socket\n"
 "  -t FD       file descriptor FD is opened on a terminal\n"
@@ -11884,7 +11911,7 @@ msgstr ""
 "  -w 文件     <文件> 存在且用户有写入权限\n"
 "  -x 文件     <文件> 存在且用户有执行（或搜索）权限\n"
 
-#: src/test.c:757
+#: src/test.c:774
 msgid ""
 "\n"
 "Except for -h and -L, all FILE-related tests dereference symbolic links.\n"
@@ -11896,7 +11923,7 @@ msgstr ""
 "请注意，由于 shell 这一层的存在，您需要对圆括号进行转义（例如使用反斜杠）。\n"
 "<整数> 也可换成 \"-l 字符串\"，该表达式的值是 <字符串> 的长度。\n"
 
-#: src/test.c:763
+#: src/test.c:780
 msgid ""
 "\n"
 "Binary -a and -o are ambiguous.  Use 'test EXPR1 && test EXPR2'\n"
@@ -11906,7 +11933,7 @@ msgstr ""
 "二元运算符 -a 和 -o 是有歧义的。请用 \"test 表达式1 &&\n"
 "test 表达式2\" 或者 \"test 表达式1 || test 表达式2\" 代替。\n"
 
-#: src/test.c:768
+#: src/test.c:785
 msgid ""
 "\n"
 "'[' honors --help and --version, but 'test' treats them as STRINGs.\n"
@@ -11914,51 +11941,51 @@ msgstr ""
 "\n"
 "\"[\" 支持 --help 和 --version 选项，但 \"test\" 会将它们视为 <字符串>。\n"
 
-#: src/test.c:772
+#: src/test.c:789
 msgid "test and/or ["
 msgstr "test 和/或 ["
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/test.c:784
+#: src/test.c:801
 msgid "Kevin Braunsdorf"
 msgstr "Kevin Braunsdorf"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/test.c:785
+#: src/test.c:802
 msgid "Matthew Bradburn"
 msgstr "Matthew Bradburn"
 
-#: src/test.c:839
+#: src/test.c:856
 #, c-format
 msgid "missing %s"
 msgstr "缺少 %s"
 
-#: src/test.c:853
+#: src/test.c:870
 #, c-format
 msgid "extra argument %s"
 msgstr "多余的参数 %s"
 
-#: src/timeout.c:129
+#: src/timeout.c:122
 #, c-format
 msgid "warning: timer_settime"
 msgstr "警告：timer_settime"
 
-#: src/timeout.c:134
+#: src/timeout.c:127
 #, c-format
 msgid "warning: timer_create"
 msgstr "警告：timer_create"
 
-#: src/timeout.c:160
+#: src/timeout.c:153
 #, c-format
 msgid "warning: setitimer"
 msgstr "警告：setitimer"
 
-#: src/timeout.c:230
+#: src/timeout.c:223
 #, c-format
 msgid "sending signal %s to command %s"
 msgstr "正在发送信号 %s 至命令 %s"
 
-#: src/timeout.c:263
+#: src/timeout.c:256
 #, c-format
 msgid ""
 "Usage: %s [OPTION] DURATION COMMAND [ARG]...\n"
@@ -11967,37 +11994,49 @@ msgstr ""
 "用法：%s [选项] 持续时间 命令 [参数]...\n"
 "　或：%s [选项]\n"
 
-#: src/timeout.c:267
+#: src/timeout.c:260
 msgid "Start COMMAND, and kill it if still running after DURATION.\n"
 msgstr "运行 <命令>，若该命令在 <持续时间> 后仍在运行，则将其杀死。\n"
 
-#: src/timeout.c:273
+#: src/timeout.c:266
 msgid ""
-"      --preserve-status\n"
-"                 exit with the same status as COMMAND, even when the\n"
-"                   command times out\n"
-"      --foreground\n"
+"  -f, --foreground\n"
 "                 when not running timeout directly from a shell prompt,\n"
 "                   allow COMMAND to read from the TTY and get TTY signals;\n"
 "                   in this mode, children of COMMAND will not be timed out\n"
+msgstr ""
+"      --foreground\n"
+"                 当不是直接在 shell 提示符调用 timeout 时，允许 <命令>\n"
+"                   从 TTY 读取输入并获取 TTY 信号；在此模式下，<命令>\n"
+"                   的子进程不会超时\n"
+
+#: src/timeout.c:272
+msgid ""
 "  -k, --kill-after=DURATION\n"
 "                 also send a KILL signal if COMMAND is still running\n"
 "                   this long after the initial signal was sent\n"
+msgstr ""
+"  -k, --kill-after=持续时间\n"
+"                 如果 <命令> 在首个信号发出后再经过 <持续时间> 后仍然\n"
+"                   在运行，则再向其发送一个 KILL 信号\n"
+
+#: src/timeout.c:277
+msgid ""
+"  -p, --preserve-status\n"
+"                 exit with the same status as COMMAND,\n"
+"                   even when the command times out\n"
+msgstr ""
+"      --preserve-status\n"
+"                 退出时的退出状态与 <命令> 的退出状态相同，即使命令超时也\n"
+"                   如此\n"
+
+#: src/timeout.c:282
+msgid ""
 "  -s, --signal=SIGNAL\n"
 "                 specify the signal to be sent on timeout;\n"
 "                   SIGNAL may be a name like 'HUP' or a number;\n"
 "                   see 'kill -l' for a list of signals\n"
 msgstr ""
-"      --preserve-status\n"
-"                 退出时的退出状态与 <命令> 的退出状态相同，即使命令超时也\n"
-"                   如此\n"
-"      --foreground\n"
-"                 当不是直接在 shell 提示符调用 timeout 时，允许 <命令>\n"
-"                   从 TTY 读取输入并获取 TTY 信号；在此模式下，<命令>\n"
-"                   的子进程不会超时\n"
-"  -k, --kill-after=持续时间\n"
-"                 如果 <命令> 在首个信号发出后再经过 <持续时间> 后仍然\n"
-"                   在运行，则再向其发送一个 KILL 信号\n"
 "  -s, --signal=信号\n"
 "                 指定超时后发送的信号；\n"
 "                   <信号> 可以是如 \"HUP\" 这样的名称，也可以是一个数字；\n"
@@ -12007,7 +12046,7 @@ msgstr ""
 msgid "  -v, --verbose  diagnose to stderr any signal sent upon timeout\n"
 msgstr "  -v, --verbose  对任何超时后发送的信号，向标准错误输出诊断信息\n"
 
-#: src/timeout.c:294
+#: src/timeout.c:295
 msgid ""
 "\n"
 "DURATION is a floating point number with an optional suffix:\n"
@@ -12020,7 +12059,7 @@ msgstr ""
 "若 <持续时间> 为 0，则禁用对应的超时设置。\n"
 "\n"
 
-#: src/timeout.c:299
+#: src/timeout.c:300
 msgid ""
 "\n"
 "Upon timeout, send the TERM signal to COMMAND, if no other SIGNAL specified.\n"
@@ -12032,7 +12071,7 @@ msgstr ""
 "TERM 信号将杀死没有阻塞或捕获该信号的进程。\n"
 "有时可能需要使用 KILL 信号，因为此信号无法被捕获。\n"
 
-#: src/timeout.c:305
+#: src/timeout.c:306
 msgid ""
 "\n"
 "Exit status:\n"
@@ -12052,32 +12091,32 @@ msgstr ""
 "  137  如果 <命令>（或 timeout 命令本身）收到了 KILL (9) 信号（即 128+9）\n"
 "  -    其他情况下，退出状态是 <命令> 的退出状态\n"
 
-#: src/timeout.c:383 src/timeout.c:440
+#: src/timeout.c:384 src/timeout.c:441
 #, c-format
 msgid "warning: sigprocmask"
 msgstr "警告：sigprocmask"
 
-#: src/timeout.c:462
+#: src/timeout.c:463
 #, c-format
 msgid "warning: disabling core dumps failed"
 msgstr "警告：禁用核心转储失败"
 
-#: src/timeout.c:558
+#: src/timeout.c:560
 #, c-format
 msgid "child failed to reset signal mask"
 msgstr "子进程重置信号掩码失败"
 
-#: src/timeout.c:590
+#: src/timeout.c:592
 #, c-format
 msgid "error waiting for command"
 msgstr "等待命令出错"
 
-#: src/timeout.c:601
+#: src/timeout.c:603
 #, c-format
 msgid "the monitored command dumped core"
 msgstr "被监视的命令已核心转储"
 
-#: src/timeout.c:619
+#: src/timeout.c:621
 #, c-format
 msgid "unknown status from command (%d)"
 msgstr "来自命令的未知状态 (%d)"
@@ -12176,12 +12215,12 @@ msgstr "无法同时指定多个时间来源"
 msgid "warning: 'touch %s' is obsolete; use 'touch -t %04ld%02d%02d%02d%02d.%02d'"
 msgstr "警告：\"touch %s\" 已过时；请使用 \"touch -t %04ld%02d%02d%02d%02d.%02d\" 代替"
 
-#: src/tr.c:286
+#: src/tr.c:287
 #, c-format
 msgid "Usage: %s [OPTION]... STRING1 [STRING2]\n"
 msgstr "用法：%s [选项]... 字符串1 [字符串2]\n"
 
-#: src/tr.c:290
+#: src/tr.c:291
 msgid ""
 "Translate, squeeze, and/or delete characters from standard input,\n"
 "writing to standard output.  STRING1 and STRING2 specify arrays of\n"
@@ -12204,7 +12243,7 @@ msgstr ""
 "                            形成的序列，缩减为仅有一个这个字符\n"
 "  -t, --truncate-set1     先将 <数组1> 截断为和 <数组2> 长度相同\n"
 
-#: src/tr.c:304
+#: src/tr.c:305
 msgid ""
 "\n"
 "ARRAYs are specified as strings of characters.  Most represent themselves.\n"
@@ -12224,14 +12263,14 @@ msgstr ""
 "\n"
 "  \\NNN            值为 NNN（1 至 3 位八进制数）的字符\n"
 "  \\\\              反斜杠\n"
-"  \a              响铃字符 BEL\n"
+"  \\a              响铃字符 BEL\n"
 "  \\b              退格\n"
 "  \\f              换页\n"
 "  \\n              换行\n"
 "  \\r              回车\n"
 "  \\t              水平制表符\n"
 
-#: src/tr.c:318
+#: src/tr.c:319
 msgid ""
 "  \\v              vertical tab\n"
 "  CHAR1-CHAR2     all characters from CHAR1 to CHAR2 in ascending order\n"
@@ -12253,7 +12292,7 @@ msgstr ""
 "  [:cntrl:]       所有的控制字符\n"
 "  [:digit:]       所有的数字\n"
 
-#: src/tr.c:329
+#: src/tr.c:330
 msgid ""
 "  [:graph:]       all printable characters, not including space\n"
 "  [:lower:]       all lower case letters\n"
@@ -12274,7 +12313,7 @@ msgstr ""
 "  [=字符=]        所有和 <字符> 等价的字符\n"
 
 # ## Forward to here.
-#: src/tr.c:339
+#: src/tr.c:340
 msgid ""
 "\n"
 "Translation occurs if -d is not given and both STRING1 and STRING2 appear.\n"
@@ -12291,7 +12330,7 @@ msgstr ""
 "顺序是未指定的；在进行替换操作时，可以成对使用 [:lower:] 和 [:upper:]，\n"
 "以表示大小写转换。缩减操作将在替换或删除完成之后进行。\n"
 
-#: src/tr.c:507
+#: src/tr.c:508
 #, c-format
 msgid ""
 "warning: the ambiguous octal escape \\%c%c%c is being\n"
@@ -12300,86 +12339,86 @@ msgstr ""
 "警告：有歧义的八进制转义序列 \\%c%c%c\n"
 "\t已被解释为双字节序列 \\0%c%c, %c"
 
-#: src/tr.c:516
+#: src/tr.c:517
 #, c-format
 msgid "warning: an unescaped backslash at end of string is not portable"
 msgstr "警告：在字符串结尾使用未转义的反斜杠是一种不可移植的做法"
 
-#: src/tr.c:666
+#: src/tr.c:667
 #, c-format
 msgid "range-endpoints of '%s-%s' are in reverse collating sequence order"
 msgstr "范围 \"%s-%s\" 的两个端点没有按照字符定序序列的升序排列"
 
-#: src/tr.c:808
+#: src/tr.c:809
 #, c-format
 msgid "invalid repeat count %s in [c*n] construct"
 msgstr "[字符*个数] 结构中的个数 %s 无效"
 
-#: src/tr.c:885
+#: src/tr.c:886
 #, c-format
 msgid "missing character class name '[::]'"
 msgstr "\"[::]\" 中缺少字符类名称"
 
-#: src/tr.c:888
+#: src/tr.c:889
 #, c-format
 msgid "missing equivalence class character '[==]'"
 msgstr "\"[==]\" 中缺少等价类字符"
 
-#: src/tr.c:903
+#: src/tr.c:904
 #, c-format
 msgid "invalid character class %s"
 msgstr "无效的字符类 %s"
 
-#: src/tr.c:922
+#: src/tr.c:923
 #, c-format
 msgid "%s: equivalence class operand must be a single character"
 msgstr "%s: 等价类操作数必须是单个字符"
 
-#: src/tr.c:1201
+#: src/tr.c:1202
 #, c-format
 msgid "misaligned [:upper:] and/or [:lower:] construct"
 msgstr "[:upper:] 和/或 [:lower:] 结构没有对齐"
 
-#: src/tr.c:1305
+#: src/tr.c:1306
 #, c-format
 msgid "too many characters in set"
 msgstr "集合中的字符数量过多"
 
-#: src/tr.c:1389
+#: src/tr.c:1390
 #, c-format
 msgid ""
 "when translating with string1 longer than string2,\n"
 "the latter string must not end with a character class"
 msgstr "进行替换操作时，字符串1 长度大于 字符串2 时，后者不能以字符类结尾"
 
-#: src/tr.c:1444
+#: src/tr.c:1445
 #, c-format
 msgid "the [c*] repeat construct may not appear in string1"
 msgstr "在 字符串1 中不能出现 [字符*] 重复结构"
 
-#: src/tr.c:1452
+#: src/tr.c:1453
 #, c-format
 msgid "only one [c*] repeat construct may appear in string2"
 msgstr "在 字符串2 中只能出现一次 [字符*] 重复结构"
 
-#: src/tr.c:1458
+#: src/tr.c:1459
 #, c-format
 msgid "[=c=] expressions may not appear in string2 when translating"
 msgstr "进行替换操作时，字符串2 里不允许出现 [=字符=] 表达式"
 
-#: src/tr.c:1463
+#: src/tr.c:1464
 #, c-format
 msgid ""
 "when translating, the only character classes that may appear in\n"
 "string2 are 'upper' and 'lower'"
 msgstr "进行替换操作时，字符串2 里只允许出现 \"upper\" 和 \"lower\" 字符类"
 
-#: src/tr.c:1478
+#: src/tr.c:1479
 #, c-format
 msgid "when not truncating set1, string2 must be non-empty"
 msgstr "不截断 集合1 时，字符串2 不能为空"
 
-#: src/tr.c:1487
+#: src/tr.c:1488
 #, c-format
 msgid ""
 "when translating with complemented character classes,\n"
@@ -12388,20 +12427,20 @@ msgstr ""
 "进行替换操作时，使用字符类的补集时，字符串2 必须将\n"
 "域中的所有字符映射为同一个字符"
 
-#: src/tr.c:1495
+#: src/tr.c:1496
 #, c-format
 msgid "the [c*] construct may appear in string2 only when translating"
 msgstr "[字符*] 结构仅允许在进行替换操作时出现在 字符串2 中"
 
-#: src/tr.c:1747
+#: src/tr.c:1748
 msgid "Two strings must be given when both deleting and squeezing repeats."
 msgstr "同时指定了删除和缩减操作时，必须给定两个字符串。"
 
-#: src/tr.c:1749
+#: src/tr.c:1750
 msgid "Two strings must be given when translating."
 msgstr "进行替换操作时，必须给定两个字符串。"
 
-#: src/tr.c:1759
+#: src/tr.c:1760
 msgid "Only one string may be given when deleting without squeezing repeats."
 msgstr "指定了删除操作而未指定缩减操作时，只能给定一个字符串。"
 
@@ -12629,7 +12668,7 @@ msgstr ""
 "      --first-only  仅转换行首空格（使 -a 选项失效）\n"
 "  -t, --tabs=N     设置制表符宽度为 N 字符而非默认的 8（启用 -a 选项）\n"
 
-#: src/unexpand.c:304
+#: src/unexpand.c:301
 #, c-format
 msgid "tab stop value is too large"
 msgstr "制表符宽度过大"
@@ -12845,17 +12884,7 @@ msgstr ""
 "如果没有指定 <文件>，则使用 %s。%s 也是常用的 <文件>。\n"
 "\n"
 
-#: src/wc.c:143
-#, c-format
-msgid "using avx2 hardware support"
-msgstr "正在使用 avx2 硬件支持"
-
-#: src/wc.c:144
-#, c-format
-msgid "avx2 support not detected"
-msgstr "未检测到 avx2 支持"
-
-#: src/wc.c:162
+#: src/wc.c:160
 msgid ""
 "Print newline, word, and byte counts for each FILE, and a total line if\n"
 "more than one FILE is specified.  A word is a nonempty sequence of non white\n"
@@ -12865,7 +12894,7 @@ msgstr ""
 "则还会打印一个 \"总计\" 行。此处的 \"单词\" 是指由空白字符或者输入的开始\n"
 "或结束分隔的、非空的、由非空白字符构成的字符序列。\n"
 
-#: src/wc.c:170
+#: src/wc.c:168
 msgid ""
 "\n"
 "The options below may be used to select which counts are printed, always in\n"
@@ -12881,7 +12910,7 @@ msgstr ""
 "  -m, --chars            输出字符数\n"
 "  -l, --lines            输出换行符数\n"
 
-#: src/wc.c:178
+#: src/wc.c:176
 msgid ""
 "      --files0-from=F    read input from the files specified by\n"
 "                           NUL-terminated names in file F;\n"
@@ -12895,7 +12924,7 @@ msgstr ""
 "  -L, --max-line-length  输出最长行的长度\n"
 "  -w, --words            输出单词数\n"
 
-#: src/wc.c:185
+#: src/wc.c:183
 msgid ""
 "      --total=WHEN       when to print a line with total counts;\n"
 "                           WHEN can be: auto, always, only, never\n"
@@ -12903,22 +12932,22 @@ msgstr ""
 "      --total=何时       何时打印含有 \"总计\" 的行；\n"
 "                           <何时> 可以是：auto、always、only、never\n"
 
-#: src/wc.c:947
+#: src/wc.c:945
 #, c-format
 msgid "total lines"
 msgstr "总行数"
 
-#: src/wc.c:953
+#: src/wc.c:951
 #, c-format
 msgid "total words"
 msgstr "总单词数"
 
-#: src/wc.c:959
+#: src/wc.c:957
 #, c-format
 msgid "total characters"
 msgstr "总字符数"
 
-#: src/wc.c:965
+#: src/wc.c:963
 #, c-format
 msgid "total bytes"
 msgstr "总字节数"
@@ -13090,11 +13119,6 @@ msgstr ""
 "与 id -un 相同。\n"
 "\n"
 
-#: src/whoami.c:84
-#, c-format
-msgid "cannot find name for user ID %lu"
-msgstr "无法找到 ID 为 %lu 的用户的名称"
-
 #: src/yes.c:40
 #, c-format
 msgid ""
@@ -13111,6 +13135,66 @@ msgid ""
 msgstr ""
 "重复地输出含有全部指定的 <字符串> 或者 \"y\" 的行。\n"
 "\n"
+
+#, c-format
+#~ msgid "unable to display error message"
+#~ msgstr "无法显示错误信息"
+
+#, c-format
+#~ msgid "input disappeared"
+#~ msgstr "输入已消失"
+
+#, c-format
+#~ msgid "%s: number of bytes is too large"
+#~ msgstr "%s: 字节数过大"
+
+#, c-format
+#~ msgid "cannot find name for user ID %s"
+#~ msgstr "无法找到 ID 为 %s 的用户的名称"
+
+#~ msgid ""
+#~ "      --group-directories-first\n"
+#~ "                             group directories before files;\n"
+#~ "                             can be augmented with a --sort option, but any\n"
+#~ "                             use of --sort=none (-U) disables grouping\n"
+#~ "\n"
+#~ msgstr ""
+#~ "      --group-directories-first\n"
+#~ "                             将目录排在文件前面；\n"
+#~ "                             此选项可与 --sort 一起使用，但是一旦使用\n"
+#~ "                             --sort=none (-U) 则禁用此选项\n"
+#~ "\n"
+
+#~ msgid ""
+#~ "      --preserve-status\n"
+#~ "                 exit with the same status as COMMAND, even when the\n"
+#~ "                   command times out\n"
+#~ "      --foreground\n"
+#~ "                 when not running timeout directly from a shell prompt,\n"
+#~ "                   allow COMMAND to read from the TTY and get TTY signals;\n"
+#~ "                   in this mode, children of COMMAND will not be timed out\n"
+#~ "  -k, --kill-after=DURATION\n"
+#~ "                 also send a KILL signal if COMMAND is still running\n"
+#~ "                   this long after the initial signal was sent\n"
+#~ "  -s, --signal=SIGNAL\n"
+#~ "                 specify the signal to be sent on timeout;\n"
+#~ "                   SIGNAL may be a name like 'HUP' or a number;\n"
+#~ "                   see 'kill -l' for a list of signals\n"
+#~ msgstr ""
+#~ "      --preserve-status\n"
+#~ "                 退出时的退出状态与 <命令> 的退出状态相同，即使命令超时也\n"
+#~ "                   如此\n"
+#~ "      --foreground\n"
+#~ "                 当不是直接在 shell 提示符调用 timeout 时，允许 <命令>\n"
+#~ "                   从 TTY 读取输入并获取 TTY 信号；在此模式下，<命令>\n"
+#~ "                   的子进程不会超时\n"
+#~ "  -k, --kill-after=持续时间\n"
+#~ "                 如果 <命令> 在首个信号发出后再经过 <持续时间> 后仍然\n"
+#~ "                   在运行，则再向其发送一个 KILL 信号\n"
+#~ "  -s, --signal=信号\n"
+#~ "                 指定超时后发送的信号；\n"
+#~ "                   <信号> 可以是如 \"HUP\" 这样的名称，也可以是一个数字；\n"
+#~ "                   请参见 \"kill -l\" 以获取可用信号列表\n"
 
 #, c-format
 #~ msgid "invalid group: %s"
