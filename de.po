@@ -7,10 +7,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: m4 1.4.18d\n"
+"Project-Id-Version: m4 1.4.19.60\n"
 "Report-Msgid-Bugs-To: bug-m4@gnu.org\n"
-"POT-Creation-Date: 2021-05-11 09:07-0500\n"
-"PO-Revision-Date: 2023-04-10 17:25+0200\n"
+"POT-Creation-Date: 2025-04-13 06:35-0500\n"
+"PO-Revision-Date: 2025-04-13 23:26+0200\n"
 "Last-Translator: Roland Illig <roland.illig@gmx.de>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
 "Language: de\n"
@@ -18,36 +18,36 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.6\n"
 
-#: lib/clean-temp.c:235
+#: lib/clean-temp.c:234
 #, c-format
 msgid "cannot find a temporary directory, try setting $TMPDIR"
 msgstr "Temporäres Verzeichnis nicht gefunden, probieren Sie, $TMPDIR festzulegen"
 
-#: lib/clean-temp.c:250
+#: lib/clean-temp.c:249
 #, c-format
 msgid "cannot create a temporary directory using template \"%s\""
 msgstr "Fehler beim Anlegen eines temporären Verzeichnisses mit Muster „%s“"
 
-#: lib/clean-temp.c:371
+#: lib/clean-temp.c:370
 #, c-format
 msgid "cannot remove temporary directory %s"
 msgstr "Fehler beim Löschen des temporären Verzeichnisses „%s“"
 
-#: lib/closein.c:100
+#: lib/closein.c:99
 msgid "error closing file"
 msgstr "Fehler beim Schließen einer Datei"
 
-#: lib/closeout.c:122
+#: lib/closeout.c:121
 msgid "write error"
 msgstr "Schreibfehler"
 
-#: lib/c-stack.c:227 lib/c-stack.c:340
+#: lib/c-stack.c:190
 msgid "program error"
 msgstr "Programmfehler"
 
-#: lib/c-stack.c:228 lib/c-stack.c:341
+#: lib/c-stack.c:191
 msgid "stack overflow"
 msgstr "Stack-Überlauf"
 
@@ -56,71 +56,69 @@ msgstr "Stack-Überlauf"
 msgid "cannot remove temporary file %s"
 msgstr "Fehler beim Löschen der temporären Datei „%s“"
 
-#: lib/error.c:195
+#: lib/error.c:208
 msgid "Unknown system error"
 msgstr "Unbekannter Systemfehler"
 
-#: lib/execute.c:348 lib/spawn-pipe.c:597 lib/wait-process.c:291
-#: lib/wait-process.c:365
+#: lib/execute.c:377 lib/spawn-pipe.c:599 lib/wait-process.c:326
+#: lib/wait-process.c:400
 #, c-format
 msgid "%s subprocess failed"
 msgstr "Fehler im Unterprozess „%s“"
 
-#: lib/getopt.c:278
+#: lib/getopt.c:282
 #, c-format
 msgid "%s: option '%s%s' is ambiguous\n"
 msgstr "%s: Option „%s%s“ ist mehrdeutig\n"
 
-#: lib/getopt.c:284
+#: lib/getopt.c:288
 #, c-format
 msgid "%s: option '%s%s' is ambiguous; possibilities:"
 msgstr "%s: die Option „%s%s“ ist mehrdeutig; Mögliche Bedeutungen:"
 
-#: lib/getopt.c:319
+#: lib/getopt.c:322
 #, c-format
 msgid "%s: unrecognized option '%s%s'\n"
 msgstr "%s: unbekannte Option „%s%s“\n"
 
-#: lib/getopt.c:345
+#: lib/getopt.c:348
 #, c-format
 msgid "%s: option '%s%s' doesn't allow an argument\n"
 msgstr "%s: Option „%s%s“ erlaubt kein Argument\n"
 
-#: lib/getopt.c:360
+#: lib/getopt.c:363
 #, c-format
 msgid "%s: option '%s%s' requires an argument\n"
 msgstr "%s: Option „%s%s“ benötigt ein Argument\n"
 
-#: lib/getopt.c:621
+#: lib/getopt.c:624
 #, c-format
 msgid "%s: invalid option -- '%c'\n"
 msgstr "%s: ungültige Option -- „%c“\n"
 
-#: lib/getopt.c:636 lib/getopt.c:682
+#: lib/getopt.c:639 lib/getopt.c:685
 #, c-format
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: Option erfordert ein Argument -- „%c“\n"
 
-#: lib/obstack.c:338 lib/obstack.c:340 lib/xalloc-die.c:34
+#: lib/obstack.c:320 lib/obstack.c:322 lib/xalloc-die.c:34
 msgid "memory exhausted"
 msgstr "Speicher erschöpft"
 
 #: lib/openat-die.c:38
-#, c-format
 msgid "unable to record current working directory"
 msgstr "Fehler beim Aufzeichnen des aktuelle Verzeichnisses"
 
 #: lib/openat-die.c:57
-#, c-format
 msgid "failed to return to initial working directory"
 msgstr "Fehler bei Rückkehr in das ursprüngliche Arbeitsverzeichnis"
 
-#: lib/os2-spawn.c:46
+#: lib/os2-spawn.c:51
 #, c-format
 msgid "_open_osfhandle failed"
 msgstr "Fehler beim Aufruf von _open_osfhandle"
 
-#: lib/os2-spawn.c:83
+#: lib/os2-spawn.c:88
 #, c-format
 msgid "cannot restore fd %d: dup2 failed"
 msgstr "Fehler in dup2 beim Wiederherstellen des Dateideskriptors %d"
@@ -146,83 +144,83 @@ msgstr "Fehler in dup2 beim Wiederherstellen des Dateideskriptors %d"
 #. If you don't know what to put here, please see
 #. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:355
+#: lib/quotearg.c:354
 msgid "`"
 msgstr "„"
 
-#: lib/quotearg.c:356
+#: lib/quotearg.c:355
 msgid "'"
 msgstr "“"
 
-#: lib/regcomp.c:135
+#: lib/regcomp.c:122
 msgid "Success"
 msgstr "Erfolg"
 
-#: lib/regcomp.c:138
+#: lib/regcomp.c:125
 msgid "No match"
 msgstr "Keine Übereinstimmung"
 
-#: lib/regcomp.c:141
+#: lib/regcomp.c:128
 msgid "Invalid regular expression"
 msgstr "Ungültiger regulärer Ausdruck"
 
-#: lib/regcomp.c:144
+#: lib/regcomp.c:131
 msgid "Invalid collation character"
 msgstr "Ungültiges Vergleichszeichen"
 
-#: lib/regcomp.c:147
+#: lib/regcomp.c:134
 msgid "Invalid character class name"
 msgstr "Ungültiger Name für eine Zeichenklasse"
 
-#: lib/regcomp.c:150
+#: lib/regcomp.c:137
 msgid "Trailing backslash"
 msgstr "Angehängter Backslash „\\“"
 
-#: lib/regcomp.c:153
+#: lib/regcomp.c:140
 msgid "Invalid back reference"
 msgstr "Ungültiger Rückverweis"
 
-#: lib/regcomp.c:156
+#: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
 msgstr "Kein Gegenstück für [, [^, [:, [., oder [="
 
-#: lib/regcomp.c:159
+#: lib/regcomp.c:146
 msgid "Unmatched ( or \\("
 msgstr "„(“ oder „\\(“ ohne schließende Klammer"
 
-#: lib/regcomp.c:162
+#: lib/regcomp.c:149
 msgid "Unmatched \\{"
 msgstr "„\\{“ ohne schließende Klammer"
 
-#: lib/regcomp.c:165
+#: lib/regcomp.c:152
 msgid "Invalid content of \\{\\}"
 msgstr "Ungültiger Inhalt von \\{\\}"
 
-#: lib/regcomp.c:168
+#: lib/regcomp.c:155
 msgid "Invalid range end"
 msgstr "Ungültiges Bereichsende"
 
-#: lib/regcomp.c:171
+#: lib/regcomp.c:158
 msgid "Memory exhausted"
 msgstr "Speicher erschöpft"
 
-#: lib/regcomp.c:174
+#: lib/regcomp.c:161
 msgid "Invalid preceding regular expression"
 msgstr "Der vorherige reguläre Ausdruck ist nicht korrekt"
 
-#: lib/regcomp.c:177
+#: lib/regcomp.c:164
 msgid "Premature end of regular expression"
 msgstr "Unerwartetes Ende des regulären Ausdrucks"
 
-#: lib/regcomp.c:180
+#: lib/regcomp.c:167
 msgid "Regular expression too big"
 msgstr "Regulärer Ausdruck zu groß"
 
-#: lib/regcomp.c:183
+#: lib/regcomp.c:170
 msgid "Unmatched ) or \\)"
 msgstr "„)“ oder „\\)“ ohne öffnende Klammer"
 
-#: lib/regcomp.c:676
+#: lib/regcomp.c:650
 msgid "No previous regular expression"
 msgstr "Kein vorangehender regulärer Ausdruck"
 
@@ -405,8 +403,7 @@ msgstr "Fehler in der Stromversorgung"
 msgid "Resource lost"
 msgstr "Die Ressource ist verlorengegangen"
 
-#: lib/spawn-pipe.c:217 lib/spawn-pipe.c:220 lib/spawn-pipe.c:459
-#: lib/spawn-pipe.c:462
+#: lib/spawn-pipe.c:218 lib/spawn-pipe.c:221
 #, c-format
 msgid "cannot create pipe"
 msgstr "Kann die Pipeline nicht erzeugen"
@@ -420,11 +417,6 @@ msgstr "Echtzeitsignal %d"
 #, c-format
 msgid "Unknown signal %d"
 msgstr "Unbekanntes Signal %d"
-
-#: lib/verror.c:76
-#, c-format
-msgid "unable to display error message"
-msgstr "Fehler beim Anzeigen der Fehlermeldung"
 
 #: lib/version-etc.c:73
 #, c-format
@@ -589,18 +581,17 @@ msgstr "Homepage von %s: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Allgemeine Hilfe zur Benutzung von GNU-Software: <%s>\n"
 
-#: lib/wait-process.c:232 lib/wait-process.c:264 lib/wait-process.c:326
+#: lib/wait-process.c:267 lib/wait-process.c:299 lib/wait-process.c:361
 #, c-format
 msgid "%s subprocess"
 msgstr "Unterprozess „%s“"
 
-#: lib/wait-process.c:283 lib/wait-process.c:355
+#: lib/wait-process.c:318 lib/wait-process.c:390
 #, c-format
 msgid "%s subprocess got fatal signal %d"
 msgstr "Unterprozess „%s“ hat Signal %d empfangen"
 
-#: lib/xprintf.c:50 lib/xprintf.c:76
-#, c-format
+#: lib/xprintf.c:48 lib/xprintf.c:70
 msgid "cannot perform formatted output"
 msgstr "Fehler beim Formatieren der Ausgabe"
 
@@ -609,153 +600,158 @@ msgstr "Fehler beim Formatieren der Ausgabe"
 msgid "--warn-macro-sequence: bad regular expression `%s': %s"
 msgstr "--warn-macro-sequence: ungültiger regulärer Ausdruck „%s“: %s"
 
-#: src/builtin.c:320
+#: src/builtin.c:298
+#, c-format
+msgid "truncating macro `%s' definition to INT_MAX bytes"
+msgstr "Definition des Makros „%s“ wird auf INT_MAX Bytes abgeschnitten"
+
+#: src/builtin.c:333
 #, c-format
 msgid "Warning: definition of `%s' contains sequence `%s'"
 msgstr "Warnung: Definition von „%s“ enthält die Folge „%s“"
 
-#: src/builtin.c:327
+#: src/builtin.c:340
 #, c-format
 msgid "error checking --warn-macro-sequence for macro `%s'"
 msgstr "Fehler beim Prüfen von --warn-macro-sequence für Makro „%s“"
 
-#: src/builtin.c:388
+#: src/builtin.c:401
 #, c-format
 msgid "Warning: too few arguments to builtin `%s'"
 msgstr "Warnung: Zu wenig Argumente für eingebaute Funktion „%s“"
 
-#: src/builtin.c:394
+#: src/builtin.c:407
 #, c-format
 msgid "Warning: excess arguments to builtin `%s' ignored"
 msgstr "Warnung: Überschüssige Argumente für eingebaute Funktion „%s“ ignoriert"
 
-#: src/builtin.c:415 src/builtin.c:1114
+#: src/builtin.c:428 src/builtin.c:1153
 #, c-format
 msgid "empty string treated as 0 in builtin `%s'"
 msgstr "Leere Zeichenkette in eingebauter Funktion „%s“ wird wie 0 behandelt"
 
-#: src/builtin.c:425 src/builtin.c:1243
+#: src/builtin.c:438 src/builtin.c:1282
 #, c-format
 msgid "non-numeric argument to builtin `%s'"
 msgstr "Nicht-numerisches Argument in eingebauter Funktion „%s“"
 
-#: src/builtin.c:431
+#: src/builtin.c:444
 #, c-format
 msgid "leading whitespace ignored in builtin `%s'"
 msgstr "Führende Leerzeichen in eingebauter Funktion „%s“ ignoriert"
 
-#: src/builtin.c:435
+#: src/builtin.c:448
 #, c-format
 msgid "numeric overflow detected in builtin `%s'"
 msgstr "Numerischer Überlauf in eingebauter Funktion „%s“"
 
-#: src/builtin.c:552 src/builtin.c:815 src/builtin.c:856
+#: src/builtin.c:566 src/builtin.c:829 src/builtin.c:870
 #, c-format
 msgid "Warning: %s: invalid macro name ignored"
 msgstr "Warnung: %s: Ungültiger Makroname wird ignoriert"
 
-#: src/builtin.c:752 src/builtin.c:864
+#: src/builtin.c:765 src/builtin.c:877
 #, c-format
 msgid "undefined macro `%s'"
 msgstr "Undefiniertes Makro „%s“"
 
-#: src/builtin.c:823
+#: src/builtin.c:836
 #, c-format
 msgid "undefined builtin `%s'"
 msgstr "Undefinierte eingebaute Funktion „%s“"
 
-#: src/builtin.c:914 src/builtin.c:2208
+#: src/builtin.c:928 src/builtin.c:2255
 #, c-format
 msgid "builtin `%s' requested by frozen file is not supported"
 msgstr "Eingebaute Funktion „%s“ aus der eingefrorenen Datei wird nicht unterstützt"
 
-#: src/builtin.c:918
+#: src/builtin.c:932
 #, c-format
 msgid "Warning: cannot concatenate builtin `%s'"
 msgstr "Warnung: eingebaute Funktion „%s“ kann nicht verkettet werden"
 
-#: src/builtin.c:978 src/builtin.c:1015 src/builtin.c:1028 src/builtin.c:1063
+#: src/builtin.c:1003 src/builtin.c:1053 src/builtin.c:1066 src/builtin.c:1101
 #, c-format
 msgid "cannot run command `%s'"
 msgstr "Fehler beim Ausführen des Befehls „%s“"
 
-#: src/builtin.c:1051
+#: src/builtin.c:1089
 msgid "cannot read pipe"
 msgstr "Fehler beim Lesen aus der Pipeline"
 
-#: src/builtin.c:1098
+#: src/builtin.c:1138
 #, c-format
 msgid "radix %d in builtin `%s' out of range"
 msgstr "Basis %d in eingebauter Funktion „%s“ außerhalb des Gültigkeitsbereichs"
 
-#: src/builtin.c:1108
+#: src/builtin.c:1147
 #, c-format
 msgid "negative width to builtin `%s'"
 msgstr "Negative Breite in eingebauter Funktion „%s“"
 
-#: src/builtin.c:1252
+#: src/builtin.c:1291
 #, c-format
 msgid "error undiverting `%s'"
 msgstr "Fehler beim Wiederholen von „%s“"
 
-#: src/builtin.c:1256
+#: src/builtin.c:1295
 #, c-format
 msgid "cannot undivert `%s'"
 msgstr "Fehler beim Wiederholen von „%s“"
 
-#: src/builtin.c:1366 src/freeze.c:115 src/m4.c:379
+#: src/builtin.c:1404 src/freeze.c:115 src/m4.c:382
 #, c-format
 msgid "cannot open `%s'"
 msgstr "Fehler beim Öffnen von „%s“"
 
-#: src/builtin.c:1429
+#: src/builtin.c:1467
 #, c-format
 msgid "%s: cannot create tempfile `%s'"
 msgstr "%s: Es ist nicht möglich, die temporäre Datei „%s“ anzulegen"
 
-#: src/builtin.c:1464
+#: src/builtin.c:1503
 msgid "recommend using mkstemp instead"
 msgstr "Verwenden Sie stattdessen mkstemp"
 
-#: src/builtin.c:1557
+#: src/builtin.c:1596
 #, c-format
 msgid "exit status out of range: `%d'"
 msgstr "Beendigungsstatus %d außerhalb des gültigen Bereiches"
 
-#: src/builtin.c:1681
+#: src/builtin.c:1721
 #, c-format
 msgid "Debugmode: bad debug flags: `%s'"
 msgstr "Debugmodus: falsche Debug-Flags: „%s“"
 
-#: src/builtin.c:1722 src/m4.c:625 src/m4.c:689
+#: src/builtin.c:1762 src/m4.c:633 src/m4.c:700
 #, c-format
 msgid "cannot set debug file `%s'"
 msgstr "Fehler beim Festlegen der Debugdatei „%s“"
 
-#: src/builtin.c:1988
+#: src/builtin.c:2029
 msgid "Warning: \\0 will disappear, use \\& instead in replacements"
 msgstr "Warnung: \\0 wird wegfallen, verwenden Sie stattdessen \\& in Ersetzungen"
 
-#: src/builtin.c:2004
+#: src/builtin.c:2052
 #, c-format
 msgid "Warning: sub-expression %d not present"
 msgstr "Warnung: Teilausdruck %d ist nicht vorhanden"
 
-#: src/builtin.c:2013
+#: src/builtin.c:2061
 msgid "Warning: trailing \\ ignored in replacement"
 msgstr "Warnung: Abschließendes \\ in Ersetzung ignoriert"
 
-#: src/builtin.c:2079
+#: src/builtin.c:2127
 #, c-format
 msgid "bad regular expression: `%s': %s"
 msgstr "Ungültiger regulärer Ausdruck »%s«: %s"
 
-#: src/builtin.c:2091 src/builtin.c:2161
+#: src/builtin.c:2139 src/builtin.c:2209
 #, c-format
 msgid "error matching regular expression `%s'"
 msgstr "Fehler beim Erkennen des regulären Ausdrucks „%s“"
 
-#: src/builtin.c:2139 src/input.c:792
+#: src/builtin.c:2187 src/input.c:795
 #, c-format
 msgid "bad regular expression `%s': %s"
 msgstr "Ungültiger regulärer Ausdruck „%s“: %s"
@@ -764,112 +760,112 @@ msgstr "Ungültiger regulärer Ausdruck „%s“: %s"
 msgid "error writing to debug stream"
 msgstr "Fehler beim Schreiben der Debugausgaben"
 
-#: src/eval.c:318
+#: src/eval.c:466
+msgid "Warning: recommend ==, not =, for equality operator"
+msgstr "Warnung: als Gleich-Operator ist „==“ empfohlen, nicht „=“"
+
+#: src/eval.c:547
 #, c-format
 msgid "bad expression in eval (missing right parenthesis): %s"
 msgstr "Falscher Ausdruck in „eval“ (fehlende rechte Klammer): %s"
 
-#: src/eval.c:324
+#: src/eval.c:552
 #, c-format
 msgid "bad expression in eval: %s"
 msgstr "Falscher Ausdruck in „eval“: %s"
 
-#: src/eval.c:329
+#: src/eval.c:557
 #, c-format
 msgid "bad expression in eval (bad input): %s"
 msgstr "Falscher Ausdruck in „eval“ (ungültige Eingabe): %s"
 
-#: src/eval.c:334
+#: src/eval.c:562
 #, c-format
 msgid "bad expression in eval (excess input): %s"
 msgstr "Falscher Ausdruck in „eval“ (zu viel Eingabe): %s"
 
-#: src/eval.c:339
+#: src/eval.c:566
 #, c-format
 msgid "invalid operator in eval: %s"
 msgstr "ungültiger Operator in „eval“: %s"
 
-#: src/eval.c:345
+#: src/eval.c:571
 #, c-format
 msgid "divide by zero in eval: %s"
 msgstr "Division durch 0 in „eval“: %s"
 
-#: src/eval.c:350
+#: src/eval.c:575
 #, c-format
 msgid "modulo by zero in eval: %s"
 msgstr "Modulo durch 0 in „eval“: %s"
 
-#: src/eval.c:355
+#: src/eval.c:579
 #, c-format
 msgid "negative exponent in eval: %s"
 msgstr "Negativer Exponent in „eval“: %s"
 
-#: src/eval.c:538
-msgid "Warning: recommend ==, not =, for equality operator"
-msgstr "Warnung: als Gleich-Operator ist „==“ empfohlen, nicht „=“"
-
-#: src/format.c:40 src/format.c:64 src/format.c:88
+#: src/format.c:39 src/format.c:63 src/format.c:87
 msgid "empty string treated as 0"
 msgstr "leere Zeichenkette wird als 0 behandelt"
 
-#: src/format.c:46 src/format.c:70 src/format.c:94
+#: src/format.c:45 src/format.c:69 src/format.c:93
 #, c-format
 msgid "non-numeric argument %s"
 msgstr "Nicht-numerisches Argument %s"
 
-#: src/format.c:48 src/format.c:72 src/format.c:96
+#: src/format.c:47 src/format.c:71 src/format.c:95
 msgid "leading whitespace ignored"
 msgstr "Führende Leerzeichen ignoriert"
 
-#: src/format.c:50 src/format.c:74 src/format.c:98
+#: src/format.c:49 src/format.c:73 src/format.c:97
 msgid "numeric overflow detected"
 msgstr "numerischer Überlauf"
 
-#: src/format.c:308
+#: src/format.c:309
 #, c-format
 msgid "Warning: unrecognized specifier in `%s'"
 msgstr "Warnung: unbekannte Angabe in „%s“"
 
-#: src/freeze.c:156
+#: src/freeze.c:157
 msgid "unable to create frozen state"
 msgstr "Fehler beim Erzeugen des eingefrorenen Zustands"
 
-#: src/freeze.c:167
+#: src/freeze.c:168
 msgid "expecting line feed in frozen file"
 msgstr "Zeilenvorschub in eingefrorener Datei erwartet"
 
-#: src/freeze.c:169
+#: src/freeze.c:170
 #, c-format
 msgid "expecting character `%c' in frozen file"
 msgstr "Zeichen „%c“ in eingefrorener Datei erwartet"
 
-#: src/freeze.c:215
+#: src/freeze.c:216
 msgid "integer overflow in frozen file"
 msgstr "Ganzzahl-Überlauf in eingefrorener Datei"
 
-#: src/freeze.c:257
+#: src/freeze.c:258
 msgid "premature end of frozen file"
 msgstr "Vorzeitiges Ende der eingefrorenen Datei"
 
-#: src/freeze.c:270
+#: src/freeze.c:271
 #, c-format
 msgid "cannot open %s"
 msgstr "Fehler beim Öffnen von „%s“"
 
-#: src/freeze.c:285
+#: src/freeze.c:286
 #, c-format
 msgid "frozen file version %d greater than max supported of 1"
 msgstr "Dateiformat-Version %d größer als die maximal unterstützte 1"
 
-#: src/freeze.c:288
+#: src/freeze.c:289
 msgid "ill-formed frozen file, version directive expected"
 msgstr "Datenformatfehler in eingefrorener Datei, Versionsangabe erwartet"
 
-#: src/freeze.c:297
+#: src/freeze.c:298
 msgid "ill-formed frozen file"
 msgstr "Datenformatfehler in eingefrorener Datei"
 
-#: src/freeze.c:385
+#: src/freeze.c:387
 msgid "unable to read frozen state"
 msgstr "Fehler beim Einlesen des eingefrorenen Zustands"
 
@@ -881,15 +877,15 @@ msgstr "Lesefehler"
 msgid "error reading file"
 msgstr "Fehler beim Lesen der Datei"
 
-#: src/input.c:589
+#: src/input.c:590
 msgid "Warning: end of file treated as newline"
 msgstr "Warnung: Dateiende wird als Zeilenumbruch behandelt"
 
-#: src/input.c:881
+#: src/input.c:899
 msgid "ERROR: end of file in comment"
 msgstr "Fehler: Dateiende innerhalb eines Kommentars"
 
-#: src/input.c:1001
+#: src/input.c:1023
 msgid "ERROR: end of file in string"
 msgstr "Fehler: Dateiende innerhalb einer Zeichenkette"
 
@@ -968,7 +964,7 @@ msgstr ""
 msgid "  -W, --word-regexp=REGEXP     use REGEXP for macro name syntax\n"
 msgstr "  -W, --word-regexp=REGAUS     REGAUS für Makronamensyntax verwenden\n"
 
-#: src/m4.c:246
+#: src/m4.c:247
 msgid ""
 "Preprocessor features:\n"
 "  -D, --define=NAME[=VALUE]    define NAME as having VALUE, or empty\n"
@@ -988,13 +984,13 @@ msgid ""
 "Limits control:\n"
 "  -g, --gnu                    override -G to re-enable GNU extensions\n"
 "  -G, --traditional            suppress all GNU extensions\n"
-"  -H, --hashsize=PRIME         set symbol lookup hash table size [509]\n"
+"  -H, --hashsize=PRIME         set symbol lookup hash table size [%d]\n"
 "  -L, --nesting-limit=NUMBER   change nesting limit, 0 for unlimited [%d]\n"
 msgstr ""
 "Begrenzungssteuerung:\n"
 "  -g, --gnu                    -G übersteuern, GNU-Erweiterungen reaktivieren\n"
 "  -G, --traditional            alle GNU-Erweiterungen deaktivieren\n"
-"  -H, --hashsize=PRIMZAHL      Größe der Symbol-Hashtabelle festlegen [509]\n"
+"  -H, --hashsize=PRIMZAHL      Größe der Symbol-Hashtabelle festlegen [%d]\n"
 "  -L, --nesting-limit=ANZAHL   Begrenzung für Schachtelungstiefe festlegen [%d]\n"
 
 #: src/m4.c:263
@@ -1074,79 +1070,83 @@ msgstr ""
 "Version in eingefrorener Datei, oder der Wert, der an das Makro m4exit\n"
 "übergeben wurde.\n"
 
-#: src/m4.c:436
+#: src/m4.c:443
 #, c-format
 msgid "internal error detected; please report this bug to <%s>"
 msgstr "interner Fehler; bitte an <%s> melden"
 
-#: src/m4.c:489
+#: src/m4.c:497
 #, c-format
 msgid "warning: `m4 -%c' may be removed in a future release"
 msgstr "Warnung: „m4 -%c“ wird in einer zukünftigen Version entfernt"
 
-#: src/m4.c:496
+#: src/m4.c:504
 #, c-format
 msgid "warning: `m4 %s' is deprecated"
 msgstr "Warnung: „m4 %s“ ist veraltet"
 
-#: src/m4.c:572
+#: src/m4.c:580
 #, c-format
 msgid "bad debug flags: `%s'"
 msgstr "ungültige Debugflags „%s“"
 
-#: src/m4.c:578
+#: src/m4.c:586
 #, c-format
 msgid "warning: `m4 -e' is deprecated, use `-i' instead"
 msgstr "Warnung: „m4 -e“ ist veraltet, nutzen Sie stattdessen „-i“"
 
-#: src/m4.c:690
+#: src/m4.c:701
 msgid "stderr"
 msgstr "stderr"
 
-#: src/macro.c:196
+#: src/macro.c:199
 msgid "ERROR: end of file in argument list"
 msgstr "Fehler: Dateiende in Argumentliste"
 
-#: src/macro.c:332
+#: src/macro.c:338
 #, c-format
 msgid "recursion limit of %d exceeded, use -L<N> to change it"
 msgstr "maximale Rekursionstiefe %d überschritten, kann mit „-L <N>“ erhöht werden"
 
-#: src/output.c:172 src/output.c:898 src/output.c:901
+#: src/output.c:178 src/output.c:933 src/output.c:936
 msgid "cannot clean temporary file for diversion"
 msgstr "Fehler beim Aufräumen der temporären Datei für zeitweise Umleitung"
 
-#: src/output.c:222 src/output.c:231 src/output.c:265 src/output.c:360
+#: src/output.c:230 src/output.c:239 src/output.c:273 src/output.c:370
 msgid "cannot create temporary file for diversion"
 msgstr "Fehler beim Erzeugen der temporären Datei für zeitweise Umleitung"
 
-#: src/output.c:250 src/output.c:257 src/output.c:269
+#: src/output.c:258 src/output.c:265 src/output.c:277
 msgid "cannot seek within diversion"
 msgstr "Fehler beim Springen in der temporären Datei für zeitweise Umleitung"
 
-#: src/output.c:341 src/output.c:353 src/output.c:502 src/output.c:733
+#: src/output.c:350 src/output.c:363 src/output.c:512 src/output.c:768
 msgid "cannot close temporary file for diversion"
 msgstr "Fehler beim Schließen der temporären Datei für zeitweise Umleitung"
 
-#: src/output.c:474
+#: src/output.c:484
 msgid "ERROR: cannot flush diversion to temporary file"
 msgstr "Fehler beim Schreiben der temporären Datei für zeitweise Umleitung"
 
-#: src/output.c:568
+#: src/output.c:579
 msgid "ERROR: copying inserted file"
 msgstr "Fehler beim Kopieren einer eingefügten Datei"
 
-#: src/output.c:816
+#: src/output.c:851
 msgid "error reading inserted file"
 msgstr "Fehler beim Lesen einer eingefügten Datei"
 
-#: src/output.c:983
+#: src/output.c:1018
 msgid "cannot stat diversion"
 msgstr "Fehler beim Lesen der temporären Datei für zeitweise Umleitung"
 
-#: src/output.c:987
+#: src/output.c:1022
 msgid "diversion too large"
 msgstr "zeitweise Umleitung ist zu umfangreich"
+
+#, c-format
+#~ msgid "unable to display error message"
+#~ msgstr "Fehler beim Anzeigen der Fehlermeldung"
 
 #~ msgid "%s: option `%s' is ambiguous\n"
 #~ msgstr "%s: Die Option »%s« ist mehrdeutig.\n"
