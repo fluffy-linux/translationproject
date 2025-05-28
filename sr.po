@@ -1,13 +1,13 @@
 # Serbian translation of m4.
 # Copyright (C) 2012 Free Software Foundation, Inc.
 # This file is distributed under the same license as the m4 package.
-# Мирослав Николић <miroslavnikolic@rocketmail.com>, 2012–2021.
+# Мирослав Николић <miroslavnikolic@rocketmail.com>, 2012–2025.
 msgid ""
 msgstr ""
-"Project-Id-Version: m4-1.4.18d\n"
+"Project-Id-Version: m4-1.4.19.60\n"
 "Report-Msgid-Bugs-To: bug-m4@gnu.org\n"
-"POT-Creation-Date: 2021-05-11 09:07-0500\n"
-"PO-Revision-Date: 2021-07-27 21:14+0200\n"
+"POT-Creation-Date: 2025-04-13 06:35-0500\n"
+"PO-Revision-Date: 2025-05-18 07:09+0200\n"
 "Last-Translator: Мирослав Николић <miroslavnikolic@rocketmail.com>\n"
 "Language-Team: Serbian <(nothing)>\n"
 "Language: sr\n"
@@ -16,35 +16,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.5\n"
 
-#: lib/clean-temp.c:235
+#: lib/clean-temp.c:234
 #, c-format
 msgid "cannot find a temporary directory, try setting $TMPDIR"
 msgstr "не могу да нађем привремени директоријум, покушајте да поставите „$TMPDIR“"
 
-#: lib/clean-temp.c:250
+#: lib/clean-temp.c:249
 #, c-format
 msgid "cannot create a temporary directory using template \"%s\""
 msgstr "не могу да направим привремени директоријум користећи образац „%s“"
 
-#: lib/clean-temp.c:371
+#: lib/clean-temp.c:370
 #, c-format
 msgid "cannot remove temporary directory %s"
 msgstr "не могу да уклоним привремени директоријум „%s“"
 
-#: lib/closein.c:100
+#: lib/closein.c:99
 msgid "error closing file"
 msgstr "грешка затварања датотеке"
 
-#: lib/closeout.c:122
+#: lib/closeout.c:121
 msgid "write error"
 msgstr "грешка писања"
 
-#: lib/c-stack.c:227 lib/c-stack.c:340
+#: lib/c-stack.c:190
 msgid "program error"
 msgstr "грешка програма"
 
-#: lib/c-stack.c:228 lib/c-stack.c:341
+#: lib/c-stack.c:191
 msgid "stack overflow"
 msgstr "прекорачење спремника"
 
@@ -53,71 +54,69 @@ msgstr "прекорачење спремника"
 msgid "cannot remove temporary file %s"
 msgstr "не могу да уклоним привремену датотеку „%s“"
 
-#: lib/error.c:195
+#: lib/error.c:208
 msgid "Unknown system error"
 msgstr "Непозната системска грешка"
 
-#: lib/execute.c:348 lib/spawn-pipe.c:597 lib/wait-process.c:291
-#: lib/wait-process.c:365
+#: lib/execute.c:377 lib/spawn-pipe.c:599 lib/wait-process.c:326
+#: lib/wait-process.c:400
 #, c-format
 msgid "%s subprocess failed"
 msgstr "„%s“ подпроцес није успео"
 
-#: lib/getopt.c:278
+#: lib/getopt.c:282
 #, c-format
 msgid "%s: option '%s%s' is ambiguous\n"
 msgstr "%s: опција „%s%s“ је нејасна\n"
 
-#: lib/getopt.c:284
+#: lib/getopt.c:288
 #, c-format
 msgid "%s: option '%s%s' is ambiguous; possibilities:"
 msgstr "%s: опција „%s%s“ је нејасна; могућности:"
 
-#: lib/getopt.c:319
+#: lib/getopt.c:322
 #, c-format
 msgid "%s: unrecognized option '%s%s'\n"
 msgstr "%s: непрепознатљива опција „%s%s“\n"
 
-#: lib/getopt.c:345
+#: lib/getopt.c:348
 #, c-format
 msgid "%s: option '%s%s' doesn't allow an argument\n"
 msgstr "%s: опција „%s%s“ не дозвољава аргумент\n"
 
-#: lib/getopt.c:360
+#: lib/getopt.c:363
 #, c-format
 msgid "%s: option '%s%s' requires an argument\n"
 msgstr "%s: опција „%s%s“ захтева аргумент\n"
 
-#: lib/getopt.c:621
+#: lib/getopt.c:624
 #, c-format
 msgid "%s: invalid option -- '%c'\n"
 msgstr "%s: неисправна опција —— „%c“\n"
 
-#: lib/getopt.c:636 lib/getopt.c:682
+#: lib/getopt.c:639 lib/getopt.c:685
 #, c-format
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: опција захтева аргумент —— „%c“\n"
 
-#: lib/obstack.c:338 lib/obstack.c:340 lib/xalloc-die.c:34
+#: lib/obstack.c:320 lib/obstack.c:322 lib/xalloc-die.c:34
 msgid "memory exhausted"
 msgstr "меморија је потрошена"
 
 #: lib/openat-die.c:38
-#, c-format
 msgid "unable to record current working directory"
 msgstr "не могу да снимим тренутни радни директоријум"
 
 #: lib/openat-die.c:57
-#, c-format
 msgid "failed to return to initial working directory"
 msgstr "не могу да се вратим у почетни радни директоријум"
 
-#: lib/os2-spawn.c:46
+#: lib/os2-spawn.c:51
 #, c-format
 msgid "_open_osfhandle failed"
 msgstr "„_open_osfhandle“ није успело"
 
-#: lib/os2-spawn.c:83
+#: lib/os2-spawn.c:88
 #, c-format
 msgid "cannot restore fd %d: dup2 failed"
 msgstr "не могу да вратим описник датотеке %d: „dup2“ није успело"
@@ -143,83 +142,83 @@ msgstr "не могу да вратим описник датотеке %d: „d
 #. If you don't know what to put here, please see
 #. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:355
+#: lib/quotearg.c:354
 msgid "`"
 msgstr "„"
 
-#: lib/quotearg.c:356
+#: lib/quotearg.c:355
 msgid "'"
 msgstr "“"
 
-#: lib/regcomp.c:135
+#: lib/regcomp.c:122
 msgid "Success"
 msgstr "Успешно"
 
-#: lib/regcomp.c:138
+#: lib/regcomp.c:125
 msgid "No match"
 msgstr "Нема подударања"
 
-#: lib/regcomp.c:141
+#: lib/regcomp.c:128
 msgid "Invalid regular expression"
 msgstr "Неисправан регуларан израз"
 
-#: lib/regcomp.c:144
+#: lib/regcomp.c:131
 msgid "Invalid collation character"
 msgstr "Неисправан знак поретка"
 
-#: lib/regcomp.c:147
+#: lib/regcomp.c:134
 msgid "Invalid character class name"
 msgstr "Неисправан назив класе знака"
 
-#: lib/regcomp.c:150
+#: lib/regcomp.c:137
 msgid "Trailing backslash"
 msgstr "Водећа контра коса црта"
 
-#: lib/regcomp.c:153
+#: lib/regcomp.c:140
 msgid "Invalid back reference"
 msgstr "Неисправна повратна референца"
 
-#: lib/regcomp.c:156
+#: lib/regcomp.c:143
 msgid "Unmatched [, [^, [:, [., or [="
 msgstr "Не одговара [, [^, [:, [., или [="
 
-#: lib/regcomp.c:159
+#: lib/regcomp.c:146
 msgid "Unmatched ( or \\("
 msgstr "Не одговара ( или \\("
 
-#: lib/regcomp.c:162
+#: lib/regcomp.c:149
 msgid "Unmatched \\{"
 msgstr "Не одговара \\{"
 
-#: lib/regcomp.c:165
+#: lib/regcomp.c:152
 msgid "Invalid content of \\{\\}"
 msgstr "Неисправан садржај \\{\\}"
 
-#: lib/regcomp.c:168
+#: lib/regcomp.c:155
 msgid "Invalid range end"
 msgstr "Неисправан крај опсега"
 
-#: lib/regcomp.c:171
+#: lib/regcomp.c:158
 msgid "Memory exhausted"
 msgstr "Меморија је потрошена"
 
-#: lib/regcomp.c:174
+#: lib/regcomp.c:161
 msgid "Invalid preceding regular expression"
 msgstr "Неисправан регуларан израз који претходи"
 
-#: lib/regcomp.c:177
+#: lib/regcomp.c:164
 msgid "Premature end of regular expression"
 msgstr "Прерани крај регуларног израза"
 
-#: lib/regcomp.c:180
+#: lib/regcomp.c:167
 msgid "Regular expression too big"
 msgstr "Регуларни израз је превелик"
 
-#: lib/regcomp.c:183
+#: lib/regcomp.c:170
 msgid "Unmatched ) or \\)"
 msgstr "Не одговара ) или \\)"
 
-#: lib/regcomp.c:676
+#: lib/regcomp.c:650
 msgid "No previous regular expression"
 msgstr "Нема претходног регуларног израза"
 
@@ -359,8 +358,7 @@ msgstr "Неуспех напајања"
 msgid "Resource lost"
 msgstr "Губитак изворишта"
 
-#: lib/spawn-pipe.c:217 lib/spawn-pipe.c:220 lib/spawn-pipe.c:459
-#: lib/spawn-pipe.c:462
+#: lib/spawn-pipe.c:218 lib/spawn-pipe.c:221
 #, c-format
 msgid "cannot create pipe"
 msgstr "не могу да направим спојку"
@@ -374,11 +372,6 @@ msgstr "Сигнал у стварном времену %d"
 #, c-format
 msgid "Unknown signal %d"
 msgstr "Непознати сигнал %d"
-
-#: lib/verror.c:76
-#, c-format
-msgid "unable to display error message"
-msgstr "не могу да прикажем поруку грешке"
 
 #: lib/version-etc.c:73
 #, c-format
@@ -541,18 +534,17 @@ msgstr "%s матична страница: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Општа помоћ за Гнуов софтвер: <%s>\n"
 
-#: lib/wait-process.c:232 lib/wait-process.c:264 lib/wait-process.c:326
+#: lib/wait-process.c:267 lib/wait-process.c:299 lib/wait-process.c:361
 #, c-format
 msgid "%s subprocess"
 msgstr "„%s“ подпроцес"
 
-#: lib/wait-process.c:283 lib/wait-process.c:355
+#: lib/wait-process.c:318 lib/wait-process.c:390
 #, c-format
 msgid "%s subprocess got fatal signal %d"
 msgstr "„%s“ подпроцес је добио кобни сигнал %d"
 
-#: lib/xprintf.c:50 lib/xprintf.c:76
-#, c-format
+#: lib/xprintf.c:48 lib/xprintf.c:70
 msgid "cannot perform formatted output"
 msgstr "не могу да одрадим форматирани излаз"
 
@@ -561,153 +553,158 @@ msgstr "не могу да одрадим форматирани излаз"
 msgid "--warn-macro-sequence: bad regular expression `%s': %s"
 msgstr "--warn-macro-sequence: лош регуларни израз „%s“: %s"
 
-#: src/builtin.c:320
+#: src/builtin.c:298
+#, c-format
+msgid "truncating macro `%s' definition to INT_MAX bytes"
+msgstr "скраћује „%s“ дефиницију макроа на INT_MAX бајтова"
+
+#: src/builtin.c:333
 #, c-format
 msgid "Warning: definition of `%s' contains sequence `%s'"
 msgstr "Упозорење: дефиниција за „%s“ садржи низ „%s“"
 
-#: src/builtin.c:327
+#: src/builtin.c:340
 #, c-format
 msgid "error checking --warn-macro-sequence for macro `%s'"
 msgstr "грешка провере „--warn-macro-sequence“ за макро „%s“"
 
-#: src/builtin.c:388
+#: src/builtin.c:401
 #, c-format
 msgid "Warning: too few arguments to builtin `%s'"
 msgstr "Упозорење: премало аргумената за уградњу „%s“"
 
-#: src/builtin.c:394
+#: src/builtin.c:407
 #, c-format
 msgid "Warning: excess arguments to builtin `%s' ignored"
 msgstr "Упозорење: премашење аргумената за уградњу „%s“"
 
-#: src/builtin.c:415 src/builtin.c:1114
+#: src/builtin.c:428 src/builtin.c:1153
 #, c-format
 msgid "empty string treated as 0 in builtin `%s'"
 msgstr "празна нит ниске као 0 у угради-у „%s“"
 
-#: src/builtin.c:425 src/builtin.c:1243
+#: src/builtin.c:438 src/builtin.c:1282
 #, c-format
 msgid "non-numeric argument to builtin `%s'"
 msgstr "не-бројевни аргумент за угради-у „%s“"
 
-#: src/builtin.c:431
+#: src/builtin.c:444
 #, c-format
 msgid "leading whitespace ignored in builtin `%s'"
 msgstr "водећа празнина занемарена у угради-у „%s“"
 
-#: src/builtin.c:435
+#: src/builtin.c:448
 #, c-format
 msgid "numeric overflow detected in builtin `%s'"
 msgstr "бројевно прекорачење је откривено у угради-у „%s“"
 
-#: src/builtin.c:552 src/builtin.c:815 src/builtin.c:856
+#: src/builtin.c:566 src/builtin.c:829 src/builtin.c:870
 #, c-format
 msgid "Warning: %s: invalid macro name ignored"
 msgstr "Упозорење: %s: неисправан назив макроа је занемарен"
 
-#: src/builtin.c:752 src/builtin.c:864
+#: src/builtin.c:765 src/builtin.c:877
 #, c-format
 msgid "undefined macro `%s'"
 msgstr "недефинисани макро „%s“"
 
-#: src/builtin.c:823
+#: src/builtin.c:836
 #, c-format
 msgid "undefined builtin `%s'"
 msgstr "недефинисана уградња „%s“"
 
-#: src/builtin.c:914 src/builtin.c:2208
+#: src/builtin.c:928 src/builtin.c:2255
 #, c-format
 msgid "builtin `%s' requested by frozen file is not supported"
 msgstr "уградња „%s“ захтевана замрзнутом датотеком није подржана"
 
-#: src/builtin.c:918
+#: src/builtin.c:932
 #, c-format
 msgid "Warning: cannot concatenate builtin `%s'"
 msgstr "Упозорење: не могу да надовежем уградњу „%s“"
 
-#: src/builtin.c:978 src/builtin.c:1015 src/builtin.c:1028 src/builtin.c:1063
+#: src/builtin.c:1003 src/builtin.c:1053 src/builtin.c:1066 src/builtin.c:1101
 #, c-format
 msgid "cannot run command `%s'"
 msgstr "не могу да покренем наредбу „%s“"
 
-#: src/builtin.c:1051
+#: src/builtin.c:1089
 msgid "cannot read pipe"
 msgstr "не могу да прочитам спојку"
 
-#: src/builtin.c:1098
+#: src/builtin.c:1138
 #, c-format
 msgid "radix %d in builtin `%s' out of range"
 msgstr "корен %d у уградњи „%s“ је ван опсега"
 
-#: src/builtin.c:1108
+#: src/builtin.c:1147
 #, c-format
 msgid "negative width to builtin `%s'"
 msgstr "негативна ширина за уградњу „%s“"
 
-#: src/builtin.c:1252
+#: src/builtin.c:1291
 #, c-format
 msgid "error undiverting `%s'"
 msgstr "грешка поништавања скретања „%s“"
 
-#: src/builtin.c:1256
+#: src/builtin.c:1295
 #, c-format
 msgid "cannot undivert `%s'"
 msgstr "не могу да поништим скретање „%s“"
 
-#: src/builtin.c:1366 src/freeze.c:115 src/m4.c:379
+#: src/builtin.c:1404 src/freeze.c:115 src/m4.c:382
 #, c-format
 msgid "cannot open `%s'"
 msgstr "не могу да отворим „%s“"
 
-#: src/builtin.c:1429
+#: src/builtin.c:1467
 #, c-format
 msgid "%s: cannot create tempfile `%s'"
 msgstr "%s: не могу да направим привремену датотеку „%s“"
 
-#: src/builtin.c:1464
+#: src/builtin.c:1503
 msgid "recommend using mkstemp instead"
 msgstr "препоручује коришћење „mkstemp“"
 
-#: src/builtin.c:1557
+#: src/builtin.c:1596
 #, c-format
 msgid "exit status out of range: `%d'"
 msgstr "излазно стање је ван опсега: %d"
 
-#: src/builtin.c:1681
+#: src/builtin.c:1721
 #, c-format
 msgid "Debugmode: bad debug flags: `%s'"
 msgstr "Режим уклањања грешака: лоша опција уклањања грешака: „%s“"
 
-#: src/builtin.c:1722 src/m4.c:625 src/m4.c:689
+#: src/builtin.c:1762 src/m4.c:633 src/m4.c:700
 #, c-format
 msgid "cannot set debug file `%s'"
 msgstr "не могу да поставим датотеку прочишћавања „%s“"
 
-#: src/builtin.c:1988
+#: src/builtin.c:2029
 msgid "Warning: \\0 will disappear, use \\& instead in replacements"
 msgstr "Упозорење: \\0 ће нестати, уместо тога користите \\& у заменама"
 
-#: src/builtin.c:2004
+#: src/builtin.c:2052
 #, c-format
 msgid "Warning: sub-expression %d not present"
 msgstr "Упозорење: подизраз %d није присутан"
 
-#: src/builtin.c:2013
+#: src/builtin.c:2061
 msgid "Warning: trailing \\ ignored in replacement"
 msgstr "Упозорење: пратећа \\ је занемарена у замени"
 
-#: src/builtin.c:2079
+#: src/builtin.c:2127
 #, c-format
 msgid "bad regular expression: `%s': %s"
 msgstr "лош регуларни израз: „%s“: %s"
 
-#: src/builtin.c:2091 src/builtin.c:2161
+#: src/builtin.c:2139 src/builtin.c:2209
 #, c-format
 msgid "error matching regular expression `%s'"
 msgstr "грешка упоређивања регуларног израза „%s“"
 
-#: src/builtin.c:2139 src/input.c:792
+#: src/builtin.c:2187 src/input.c:795
 #, c-format
 msgid "bad regular expression `%s': %s"
 msgstr "лош регуларни израз „%s“: %s"
@@ -716,112 +713,112 @@ msgstr "лош регуларни израз „%s“: %s"
 msgid "error writing to debug stream"
 msgstr "гршка писања у ток прочишћавања"
 
-#: src/eval.c:318
+#: src/eval.c:466
+msgid "Warning: recommend ==, not =, for equality operator"
+msgstr "Упозорење: препоручује ==, а не =, за оператор једнакости"
+
+#: src/eval.c:547
 #, c-format
 msgid "bad expression in eval (missing right parenthesis): %s"
 msgstr "лош израз у процени (недостаје десна мала заграда): %s"
 
-#: src/eval.c:324
+#: src/eval.c:552
 #, c-format
 msgid "bad expression in eval: %s"
 msgstr "лош израз у процени: %s"
 
-#: src/eval.c:329
+#: src/eval.c:557
 #, c-format
 msgid "bad expression in eval (bad input): %s"
 msgstr "лош израз у процени (лош улаз): %s"
 
-#: src/eval.c:334
+#: src/eval.c:562
 #, c-format
 msgid "bad expression in eval (excess input): %s"
 msgstr "лош израз у процени (превише улаза): %s"
 
-#: src/eval.c:339
+#: src/eval.c:566
 #, c-format
 msgid "invalid operator in eval: %s"
 msgstr "неисправан оператор у процени: %s"
 
-#: src/eval.c:345
+#: src/eval.c:571
 #, c-format
 msgid "divide by zero in eval: %s"
 msgstr "дељење нулом у процени: %s"
 
-#: src/eval.c:350
+#: src/eval.c:575
 #, c-format
 msgid "modulo by zero in eval: %s"
 msgstr "основа нулом у процени: %s"
 
-#: src/eval.c:355
+#: src/eval.c:579
 #, c-format
 msgid "negative exponent in eval: %s"
 msgstr "негативан изложилац у процени: %s"
 
-#: src/eval.c:538
-msgid "Warning: recommend ==, not =, for equality operator"
-msgstr "Упозорење: препоручује ==, а не =, за оператор једнакости"
-
-#: src/format.c:40 src/format.c:64 src/format.c:88
+#: src/format.c:39 src/format.c:63 src/format.c:87
 msgid "empty string treated as 0"
 msgstr "празна нит ниске као 0"
 
-#: src/format.c:46 src/format.c:70 src/format.c:94
+#: src/format.c:45 src/format.c:69 src/format.c:93
 #, c-format
 msgid "non-numeric argument %s"
 msgstr "не бројевни аргумент „%s“"
 
-#: src/format.c:48 src/format.c:72 src/format.c:96
+#: src/format.c:47 src/format.c:71 src/format.c:95
 msgid "leading whitespace ignored"
 msgstr "водећа празнина је занемарена"
 
-#: src/format.c:50 src/format.c:74 src/format.c:98
+#: src/format.c:49 src/format.c:73 src/format.c:97
 msgid "numeric overflow detected"
 msgstr "бројевно прекорачење је откривено"
 
-#: src/format.c:308
+#: src/format.c:309
 #, c-format
 msgid "Warning: unrecognized specifier in `%s'"
 msgstr "Упозорење: непознат одредник у „%s“"
 
-#: src/freeze.c:156
+#: src/freeze.c:157
 msgid "unable to create frozen state"
 msgstr "не могу да направим замрзнуто стање"
 
-#: src/freeze.c:167
+#: src/freeze.c:168
 msgid "expecting line feed in frozen file"
 msgstr "ишчекујем приток реда у замрзнутој датотеци"
 
-#: src/freeze.c:169
+#: src/freeze.c:170
 #, c-format
 msgid "expecting character `%c' in frozen file"
 msgstr "ишчекујем знак „%c“ у замрзнутој датотеци"
 
-#: src/freeze.c:215
+#: src/freeze.c:216
 msgid "integer overflow in frozen file"
 msgstr "прекорачење целог броја у замрзнутој датотеци"
 
-#: src/freeze.c:257
+#: src/freeze.c:258
 msgid "premature end of frozen file"
 msgstr "превремен крај замрзнуте датотеке"
 
-#: src/freeze.c:270
+#: src/freeze.c:271
 #, c-format
 msgid "cannot open %s"
 msgstr "не могу да отворим „%s“"
 
-#: src/freeze.c:285
+#: src/freeze.c:286
 #, c-format
 msgid "frozen file version %d greater than max supported of 1"
 msgstr "издање замрзнуте датотеке %d је веће од највећег подржаног од 1"
 
-#: src/freeze.c:288
+#: src/freeze.c:289
 msgid "ill-formed frozen file, version directive expected"
 msgstr "лоше творена замрзнута датотека, очекивана је упута издања"
 
-#: src/freeze.c:297
+#: src/freeze.c:298
 msgid "ill-formed frozen file"
 msgstr "лоше творена замрзнута датотека"
 
-#: src/freeze.c:385
+#: src/freeze.c:387
 msgid "unable to read frozen state"
 msgstr "не могу да прочитам замрзнуто стање"
 
@@ -833,15 +830,15 @@ msgstr "грешка читања"
 msgid "error reading file"
 msgstr "грешка читања датотеке"
 
-#: src/input.c:589
+#: src/input.c:590
 msgid "Warning: end of file treated as newline"
 msgstr "Упозорење: крај датотеке је сматран новим редом"
 
-#: src/input.c:881
+#: src/input.c:899
 msgid "ERROR: end of file in comment"
 msgstr "ГРЕШКА: крај датотеке у напомени"
 
-#: src/input.c:1001
+#: src/input.c:1023
 msgid "ERROR: end of file in string"
 msgstr "ГРЕШКА: крај датотеке у ниски"
 
@@ -917,7 +914,7 @@ msgstr ""
 msgid "  -W, --word-regexp=REGEXP     use REGEXP for macro name syntax\n"
 msgstr "  -W, --word-regexp=РЕГ. ИЗРАЗ         користи РЕГУЛАРНИ ИЗРАЗ за садржај назива макроа\n"
 
-#: src/m4.c:246
+#: src/m4.c:247
 msgid ""
 "Preprocessor features:\n"
 "  -D, --define=NAME[=VALUE]    define NAME as having VALUE, or empty\n"
@@ -937,13 +934,13 @@ msgid ""
 "Limits control:\n"
 "  -g, --gnu                    override -G to re-enable GNU extensions\n"
 "  -G, --traditional            suppress all GNU extensions\n"
-"  -H, --hashsize=PRIME         set symbol lookup hash table size [509]\n"
+"  -H, --hashsize=PRIME         set symbol lookup hash table size [%d]\n"
 "  -L, --nesting-limit=NUMBER   change nesting limit, 0 for unlimited [%d]\n"
 msgstr ""
 "Управљање ограничењем:\n"
 "  -g, --gnu                            заобилази „-G“ да поново укључи ГНУ проширења\n"
 "  -G, --traditional                    потискује сва ГНУ проширења\n"
-"  -H, --hashsize=PRIME                 подешава величину хеш табеле потраге симбола [509]\n"
+"  -H, --hashsize=PRIME                 подешава величину хеш табеле потраге симбола [%d]\n"
 "  -L, --nesting-limit=БРОЈ             мења ограничење угнежђавања, 0 за неограничено [%d]\n"
 
 #: src/m4.c:263
@@ -1020,79 +1017,83 @@ msgstr ""
 "Излазно стање је 0 за успех, 1 за неуспех, 63 за непоклапање издања замрзнуте\n"
 "датотеке, или било која вредност прослеђена макроу „m4exit“.\n"
 
-#: src/m4.c:436
+#: src/m4.c:443
 #, c-format
 msgid "internal error detected; please report this bug to <%s>"
 msgstr "откривена је унутрашња грешка; пријавите ову грешку на <%s>"
 
-#: src/m4.c:489
+#: src/m4.c:497
 #, c-format
 msgid "warning: `m4 -%c' may be removed in a future release"
 msgstr "упозорење: „m4 -%c“ може бити уклоњено у будућем издању"
 
-#: src/m4.c:496
+#: src/m4.c:504
 #, c-format
 msgid "warning: `m4 %s' is deprecated"
 msgstr "упозорење: „m4 %s“ је застарело"
 
-#: src/m4.c:572
+#: src/m4.c:580
 #, c-format
 msgid "bad debug flags: `%s'"
 msgstr "лоше опције прочишћавања: „%s“"
 
-#: src/m4.c:578
+#: src/m4.c:586
 #, c-format
 msgid "warning: `m4 -e' is deprecated, use `-i' instead"
 msgstr "упозорење: „m4 -e“ је застарело; користите „-i“ уместо тога"
 
-#: src/m4.c:690
+#: src/m4.c:701
 msgid "stderr"
 msgstr "стандардна грешка"
 
-#: src/macro.c:196
+#: src/macro.c:199
 msgid "ERROR: end of file in argument list"
 msgstr "ГРЕШКА: крај датотеке на списку аргумената"
 
-#: src/macro.c:332
+#: src/macro.c:338
 #, c-format
 msgid "recursion limit of %d exceeded, use -L<N> to change it"
 msgstr "ограничење дубачења од %d је премашено, употребите „-L<N>“ да га измените"
 
-#: src/output.c:172 src/output.c:898 src/output.c:901
+#: src/output.c:178 src/output.c:933 src/output.c:936
 msgid "cannot clean temporary file for diversion"
 msgstr "не могу да очистим привремену датотеку за размимоилажење"
 
-#: src/output.c:222 src/output.c:231 src/output.c:265 src/output.c:360
+#: src/output.c:230 src/output.c:239 src/output.c:273 src/output.c:370
 msgid "cannot create temporary file for diversion"
 msgstr "не могу да направим привремену датотеку за размимоилажење"
 
-#: src/output.c:250 src/output.c:257 src/output.c:269
+#: src/output.c:258 src/output.c:265 src/output.c:277
 msgid "cannot seek within diversion"
 msgstr "не могу да премотам у размимоилажењу"
 
-#: src/output.c:341 src/output.c:353 src/output.c:502 src/output.c:733
+#: src/output.c:350 src/output.c:363 src/output.c:512 src/output.c:768
 msgid "cannot close temporary file for diversion"
 msgstr "не могу да затворим привремену датотеку за размимоилажење"
 
-#: src/output.c:474
+#: src/output.c:484
 msgid "ERROR: cannot flush diversion to temporary file"
 msgstr "ГРЕШКА: не могу да преточим размимоилажење у привремену датотеку"
 
-#: src/output.c:568
+#: src/output.c:579
 msgid "ERROR: copying inserted file"
 msgstr "ГРЕШКА: умножавам уметнуту датотеку"
 
-#: src/output.c:816
+#: src/output.c:851
 msgid "error reading inserted file"
 msgstr "грешка читања уметнуте датотеке"
 
-#: src/output.c:983
+#: src/output.c:1018
 msgid "cannot stat diversion"
 msgstr "не могу да добавим податке размимоилажења"
 
-#: src/output.c:987
+#: src/output.c:1022
 msgid "diversion too large"
 msgstr "размимоилажење је превелико"
+
+#, c-format
+#~ msgid "unable to display error message"
+#~ msgstr "не могу да прикажем поруку грешке"
 
 #~ msgid "%s: option `%s' is ambiguous\n"
 #~ msgstr "%s: опција „%s“ је нејасна\n"
