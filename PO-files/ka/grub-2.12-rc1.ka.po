@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: grub 2.12-rc1\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
 "POT-Creation-Date: 2023-07-10 17:58+0200\n"
-"PO-Revision-Date: 2023-08-10 18:21+0200\n"
+"PO-Revision-Date: 2025-08-07 12:24+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.3.2\n"
+"X-Generator: Poedit 3.6\n"
 
 #: grub-core/bus/usb/serial/ftdi.c:145 grub-core/bus/usb/serial/pl2303.c:158
 #: grub-core/term/ieee1275/escc.c:169 grub-core/term/ns8250.c:262
@@ -82,7 +82,7 @@ msgstr "RSDP-ის, XSDT-ის და RSDT-ის creator ველის რ�
 #. TRANSLATORS: "hangs" here is a noun, not a verb.
 #: grub-core/commands/acpi.c:59
 msgid "Don't update EBDA. May fix failures or hangs on some BIOSes but makes it ineffective with OS not receiving RSDP from GRUB."
-msgstr ""
+msgstr "EBDA არ განახლდება. შეიძლება, გაასწოროს შეცდომები და დაკიდებები ზოგიერთ BIOS-ებზე, მაგრამ ხდის არაეფექტურს ოს-ებთან, რომელიც GRUB-დან RSDP-ს არ მიიღებს."
 
 #: grub-core/commands/acpi.c:655 grub-core/commands/acpi.c:672
 #: grub-core/commands/i386/pc/play.c:105 grub-core/commands/keylayouts.c:230
@@ -90,8 +90,7 @@ msgstr ""
 #: grub-core/efiemu/loadcore.c:350 grub-core/kern/elf.c:117
 #: grub-core/kern/elfXX.c:29 grub-core/kern/elfXX.c:156
 #: grub-core/kern/verifiers.c:156 grub-core/loader/arm/linux.c:320
-#: grub-core/loader/arm64/xen_boot.c:342
-#: grub-core/loader/efi/chainloader.c:283
+#: grub-core/loader/arm64/xen_boot.c:342 grub-core/loader/efi/chainloader.c:283
 #: grub-core/loader/efi/chainloader.c:304
 #: grub-core/loader/efi/chainloader.c:336 grub-core/loader/efi/fdt.c:145
 #: grub-core/loader/efi/linux.c:527 grub-core/loader/i386/bsd.c:1282
@@ -104,32 +103,28 @@ msgstr ""
 #: grub-core/loader/i386/coreboot/chainloader.c:148
 #: grub-core/loader/i386/coreboot/chainloader.c:170
 #: grub-core/loader/i386/linux.c:675 grub-core/loader/i386/linux.c:791
-#: grub-core/loader/i386/linux.c:1011
-#: grub-core/loader/i386/multiboot_mbi.c:171
+#: grub-core/loader/i386/linux.c:1011 grub-core/loader/i386/multiboot_mbi.c:171
 #: grub-core/loader/i386/pc/chainloader.c:202
 #: grub-core/loader/i386/pc/linux.c:150 grub-core/loader/i386/pc/linux.c:326
 #: grub-core/loader/i386/pc/linux.c:368 grub-core/loader/i386/pc/plan9.c:457
 #: grub-core/loader/i386/pc/plan9.c:550 grub-core/loader/i386/pc/plan9.c:566
 #: grub-core/loader/i386/xen.c:941 grub-core/loader/i386/xen_file.c:72
-#: grub-core/loader/i386/xen_fileXX.c:43
-#: grub-core/loader/i386/xen_fileXX.c:186
-#: grub-core/loader/i386/xen_fileXX.c:339
-#: grub-core/loader/ia64/efi/linux.c:423 grub-core/loader/ia64/efi/linux.c:471
-#: grub-core/loader/linux.c:332 grub-core/loader/macho.c:84
-#: grub-core/loader/macho.c:109 grub-core/loader/machoXX.c:33
-#: grub-core/loader/machoXX.c:46 grub-core/loader/machoXX.c:76
-#: grub-core/loader/machoXX.c:116 grub-core/loader/machoXX.c:131
-#: grub-core/loader/machoXX.c:147 grub-core/loader/machoXX.c:196
-#: grub-core/loader/machoXX.c:317 grub-core/loader/multiboot.c:434
-#: grub-core/loader/multiboot_elfxx.c:198
+#: grub-core/loader/i386/xen_fileXX.c:43 grub-core/loader/i386/xen_fileXX.c:186
+#: grub-core/loader/i386/xen_fileXX.c:339 grub-core/loader/ia64/efi/linux.c:423
+#: grub-core/loader/ia64/efi/linux.c:471 grub-core/loader/linux.c:332
+#: grub-core/loader/macho.c:84 grub-core/loader/macho.c:109
+#: grub-core/loader/machoXX.c:33 grub-core/loader/machoXX.c:46
+#: grub-core/loader/machoXX.c:76 grub-core/loader/machoXX.c:116
+#: grub-core/loader/machoXX.c:131 grub-core/loader/machoXX.c:147
+#: grub-core/loader/machoXX.c:196 grub-core/loader/machoXX.c:317
+#: grub-core/loader/multiboot.c:434 grub-core/loader/multiboot_elfxx.c:198
 #: grub-core/loader/multiboot_elfxx.c:267
-#: grub-core/loader/multiboot_elfxx.c:315
-#: grub-core/loader/multiboot_mbi2.c:135 grub-core/loader/xnu.c:756
-#: grub-core/loader/xnu.c:814 grub-core/loader/xnu.c:835
-#: grub-core/loader/xnu.c:890 grub-core/loader/xnu.c:933
-#: grub-core/loader/xnu.c:971 grub-core/loader/xnu_resume.c:68
-#: grub-core/loader/xnu_resume.c:153 grub-core/loader/xnu_resume.c:165
-#: util/grub-mkimagexx.c:2417
+#: grub-core/loader/multiboot_elfxx.c:315 grub-core/loader/multiboot_mbi2.c:135
+#: grub-core/loader/xnu.c:756 grub-core/loader/xnu.c:814
+#: grub-core/loader/xnu.c:835 grub-core/loader/xnu.c:890
+#: grub-core/loader/xnu.c:933 grub-core/loader/xnu.c:971
+#: grub-core/loader/xnu_resume.c:68 grub-core/loader/xnu_resume.c:153
+#: grub-core/loader/xnu_resume.c:165 util/grub-mkimagexx.c:2417
 #, c-format
 msgid "premature end of file %s"
 msgstr "ფაილის მოულოდნელი დასასრული: %s"
@@ -156,12 +151,11 @@ msgstr "შეცდომა: %s.\n"
 #: grub-core/kern/mm.c:552 grub-core/lib/relocator.c:1286
 #: grub-core/lib/relocator.c:1443 grub-core/lib/relocator.c:1542
 #: grub-core/loader/arm/linux.c:260 grub-core/loader/arm64/xen_boot.c:330
-#: grub-core/loader/arm64/xen_boot.c:353
-#: grub-core/loader/efi/chainloader.c:296 grub-core/loader/efi/linux.c:408
-#: grub-core/loader/efi/linux.c:430 grub-core/loader/efi/linux.c:518
-#: grub-core/loader/efi/linux.c:537 grub-core/osdep/unix/dl.c:48
-#: grub-core/osdep/windows/dl.c:46 grub-core/script/lexer.c:161
-#: grub-core/script/lexer.c:197
+#: grub-core/loader/arm64/xen_boot.c:353 grub-core/loader/efi/chainloader.c:296
+#: grub-core/loader/efi/linux.c:408 grub-core/loader/efi/linux.c:430
+#: grub-core/loader/efi/linux.c:518 grub-core/loader/efi/linux.c:537
+#: grub-core/osdep/unix/dl.c:48 grub-core/osdep/windows/dl.c:46
+#: grub-core/script/lexer.c:161 grub-core/script/lexer.c:197
 msgid "out of memory"
 msgstr "არასაკმარისი მეხსიერება"
 
@@ -425,7 +419,7 @@ msgstr "ხაზების ნომრების ჩვენება."
 
 #: grub-core/commands/efi/efifwsetup.c:48
 msgid "reboot to firmware setup is not supported by the current firmware"
-msgstr ""
+msgstr "მიკროკოდის მორგებაში გადატვირთვა მიმდინარე მიკროკოდის მიერ მხარდაჭერილი არაა"
 
 #: grub-core/commands/efi/efifwsetup.c:95
 msgid "Reboot into firmware setup menu."
@@ -433,11 +427,11 @@ msgstr "მიკროკოდის მორგების მენიუ�
 
 #: grub-core/commands/efi/efitextmode.c:44
 msgid "device error: could not set requested mode"
-msgstr ""
+msgstr "მოწყობილობის შეცდომა: მოთხოვნილი რეჟიმი ვერ დავაყენე"
 
 #: grub-core/commands/efi/efitextmode.c:47
 msgid "invalid mode: number not valid"
-msgstr ""
+msgstr "არასწორი რეჟიმი: რიცხვი არასწორია"
 
 #: grub-core/commands/efi/efitextmode.c:50
 #, c-format
@@ -446,11 +440,11 @@ msgstr "მოულოდნელი EFI-ის შეცდომის ნ�
 
 #: grub-core/commands/efi/efitextmode.c:69
 msgid "no UEFI output console interface"
-msgstr ""
+msgstr "UEFI-ის გამოტანის კონსოლის ინტერფეისის გარეშე"
 
 #: grub-core/commands/efi/efitextmode.c:72
 msgid "no mode struct for UEFI output console"
-msgstr ""
+msgstr "UEFI-ის გამოტანის კონსოლისთვის რეჟიმის სტრუქტურის გარეშე"
 
 #: grub-core/commands/efi/efitextmode.c:75
 msgid "at most two arguments expected"
@@ -458,7 +452,7 @@ msgstr "საჭიროა სულ ორ არგუმენტამდ
 
 #: grub-core/commands/efi/efitextmode.c:79
 msgid "Available modes for console output device.\n"
-msgstr ""
+msgstr "ხელმისაწვდომი რეჟიმები კონსოლის გამოტანის მოწყობილობისთვის.\n"
 
 #: grub-core/commands/efi/efitextmode.c:83
 msgid " [%"
@@ -472,25 +466,25 @@ msgstr "არარიცხვითი ან არასწორი რე
 #: grub-core/commands/efi/efitextmode.c:111
 #, c-format
 msgid "invalid mode: `%lu' is greater than maximum mode `%lu'"
-msgstr ""
+msgstr "არასწორი რეჟიმი: `%lu' მეტია, ვიდრე მაქსიმალური რეჟიმი `%lu'"
 
 #: grub-core/commands/efi/efitextmode.c:122
 #, c-format
 msgid "non-numeric or invalid columns number `%s'"
-msgstr ""
+msgstr "არარიცხვითი ან არასწორი სვეტების რაოდენობა '%s'"
 
 #: grub-core/commands/efi/efitextmode.c:128
 #, c-format
 msgid "non-numeric or invalid rows number `%s'"
-msgstr ""
+msgstr "არარიცხვითი ან არასწორი მწკრივების რაოდენობა '%s'"
 
 #: grub-core/commands/efi/efitextmode.c:136
 msgid "no mode found with requested columns and rows"
-msgstr ""
+msgstr "მოთხოვნილი სვეტებით და მწკრივებით რეჟიმი ვერ ვიპოვე"
 
 #: grub-core/commands/efi/efitextmode.c:146
 msgid "[min | max | <mode_num> | <cols> <rows>]"
-msgstr ""
+msgstr "[მინ | მაქს | <რეჟიმის_ნომ> | <სვტები> <მწკრვები>]"
 
 #: grub-core/commands/efi/efitextmode.c:147
 msgid "Get or set EFI text mode."
@@ -510,7 +504,7 @@ msgstr "ROM-ის მეხსიერების ჩართვის შ�
 
 #: grub-core/commands/efi/loadbios.c:210
 msgid "Create BIOS-like structures for backward compatibility with existing OS."
-msgstr ""
+msgstr "BIOS-ის მსგავსი სტრუქტურების შექმნა არსებულ ოს-თან უკუთავსებადობისთვის."
 
 #: grub-core/commands/efi/loadbios.c:215
 msgid "BIOS_DUMP [INT10_DUMP]"
@@ -559,7 +553,7 @@ msgstr "არგუმენტების, როგორც GRUB-ის ბ
 #: grub-core/commands/extcmd.c:120 grub-core/kern/command.c:88
 #, c-format
 msgid "%s: the command is not allowed when lockdown is enforced"
-msgstr ""
+msgstr "%s: ბრძანება დაშვებული არაა, როცა ჩაკეტვა ნაძალადევია"
 
 #: grub-core/commands/file.c:41
 msgid "Check if FILE can be booted as i386 PAE Xen unprivileged guest kernel"
@@ -720,7 +714,7 @@ msgstr "'%s'-ზე ახალი MBR ჩაწერილია\n"
 
 #: grub-core/commands/gptsync.c:252
 msgid "DEVICE [PARTITION[+/-[TYPE]]] ..."
-msgstr ""
+msgstr "მოწყობილობა [დანაყოფი[+/-[ტიპი]]] ..."
 
 #. TRANSLATORS: MBR type is one-byte partition
 #. type id.
@@ -757,10 +751,9 @@ msgstr "ჰეშის სიის საბაზისო საქაღა
 #: util/grub-install.c:250 util/grub-install.c:252 util/grub-install.c:297
 #: util/grub-install.c:299 util/grub-mkimage.c:64 util/grub-mkimage.c:67
 #: util/grub-mknetdir.c:46 util/grub-mknetdir.c:48 util/grub-mkrescue.c:99
-#: util/grub-setup.c:82 util/grub-syslinux2cfg.c:63
-#: util/grub-syslinux2cfg.c:65 util/grub-syslinux2cfg.c:67
-#: util/grub-syslinux2cfg.c:71 util/grub-reboot.in:54
-#: util/grub-set-default.in:54
+#: util/grub-setup.c:82 util/grub-syslinux2cfg.c:63 util/grub-syslinux2cfg.c:65
+#: util/grub-syslinux2cfg.c:67 util/grub-syslinux2cfg.c:71
+#: util/grub-reboot.in:54 util/grub-set-default.in:54
 msgid "DIR"
 msgstr "საქაღალდე"
 
@@ -1528,7 +1521,7 @@ msgstr "თავისუფალი მეხსიერების ბლ�
 
 #: grub-core/commands/memtools.c:144
 msgid "Stress test large allocations."
-msgstr ""
+msgstr "დიდი გამოყოფების სტრესული შემოწმება."
 
 #: grub-core/commands/menuentry.c:31
 msgid "Menu entry type."
@@ -2057,7 +2050,7 @@ msgstr "სახელური"
 
 #: grub-core/commands/smbios.c:201
 msgid "Select a structure when several match."
-msgstr ""
+msgstr "სტრუქტურის არჩევა, როცა რამდენიმე დამთხვევაა."
 
 #: grub-core/commands/smbios.c:202
 msgid "match"
@@ -2087,15 +2080,16 @@ msgstr "8 ბაიტის მიღება მითითებული �
 
 #: grub-core/commands/smbios.c:211
 msgid "Get the string specified at the given offset."
-msgstr ""
+msgstr "მითითებულ წანაცვლებაზე არსებული სტრიქონის მიღება."
 
 #: grub-core/commands/smbios.c:213
+#, fuzzy
 msgid "Get the UUID's value at the given offset."
-msgstr ""
+msgstr "მითითებულ წანაცვლებაზე არსებული UUID-ის მნიშვნელობის მიღება."
 
 #: grub-core/commands/smbios.c:215
 msgid "Store the value in the given variable name."
-msgstr ""
+msgstr "მნიშვნელობის შენახვა მითითებულ ცვლადის სახელში."
 
 #: grub-core/commands/smbios.c:216 grub-core/commands/smbios.c:218
 msgid "variable"
@@ -2127,11 +2121,11 @@ msgstr ""
 
 #: grub-core/commands/smbios.c:330
 msgid "one of the --get options is required"
-msgstr ""
+msgstr "საჭიროა --get პარამეტრებიდან ერთ-ერთი"
 
 #: grub-core/commands/smbios.c:336
 msgid "no structure matched the given options"
-msgstr ""
+msgstr "მოცემულ პარამეტრებს სტრუქტურები არ დაემთხვა"
 
 #: grub-core/commands/smbios.c:342
 msgid "the given offset is outside the structure"
@@ -2337,7 +2331,7 @@ msgstr "პირდაპირი ფერი, ნიღაბი: %d/%d/%d/%
 #. in the palette. Synonyms include "packed pixel".
 #: grub-core/commands/videoinfo.c:78
 msgid "Paletted "
-msgstr ""
+msgstr "შეკუმშული პიქსელი "
 
 #: grub-core/commands/videoinfo.c:80
 msgid "YUV "
@@ -2904,8 +2898,9 @@ msgid "-c cipher -s key-size [-h hash] [-S sector-size] [-o offset] [-p password
 msgstr ""
 
 #: grub-core/disk/plainmount.c:451
+#, fuzzy
 msgid "Open partition encrypted in plain mode."
-msgstr ""
+msgstr "უბრალო რეჟიმში დაშიფრული დანაყოფის გახსნა."
 
 #: grub-core/efiemu/i386/loadcore32.c:111 grub-core/kern/arm/dl.c:256
 #: grub-core/kern/i386/dl.c:75 grub-core/kern/mips/dl.c:258
@@ -3054,8 +3049,7 @@ msgstr "ჩავთვალოთ, რომ შემოტანა თე�
 msgid "Assume input is passphrase."
 msgstr "ჩავთვალოთ, რომ შემოტანა პაროლია."
 
-#: grub-core/fs/zfs/zfscrypt.c:442 util/grub-fstest.c:559
-#: util/grub-mount.c:502
+#: grub-core/fs/zfs/zfscrypt.c:442 util/grub-fstest.c:559 util/grub-mount.c:502
 msgid "Enter ZFS password: "
 msgstr "შეიყვანეთ ZFS-ის პაროლი: "
 
@@ -3253,7 +3247,7 @@ msgstr ""
 #. in remote debugger, namely to tell it to establish connection.
 #: grub-core/gdb/gdb.c:48
 msgid "Now connect the remote debugger, please."
-msgstr "ახლა, გეთაყვა, დაშორებულ გამმართველს დაუკავშირდით"
+msgstr "ახლა, გეთაყვა, დაშორებულ გამმართველს დაუკავშირდით."
 
 #. TRANSLATORS: GDB stub is a small part of
 #. GDB functionality running on local host
@@ -3533,8 +3527,7 @@ msgid "DEVICE_NAME"
 msgstr "მოწყობილობის_სახელი"
 
 #: grub-core/kern/emu/main.c:99 grub-core/loader/i386/bsd.c:137
-#: grub-core/loader/i386/bsd.c:170 util/grub-fstest.c:522
-#: util/grub-mount.c:471
+#: grub-core/loader/i386/bsd.c:170 util/grub-fstest.c:522 util/grub-mount.c:471
 msgid "Set root device."
 msgstr "Root მოწყობილობის დაყენება."
 
@@ -3558,8 +3551,7 @@ msgstr ""
 #: util/grub-editenv.c:58 util/grub-fstest.c:531 util/grub-glue-efi.c:58
 #: util/grub-macbless.c:104 util/grub-mkfont.c:1008 util/grub-mkimage.c:86
 #: util/grub-mklayout.c:56 util/grub-mount.c:477 util/grub-render-label.c:74
-#: util/grub-script-check.c:52 util/grub-setup.c:90
-#: util/grub-syslinux2cfg.c:78
+#: util/grub-script-check.c:52 util/grub-setup.c:90 util/grub-syslinux2cfg.c:78
 msgid "print verbose messages."
 msgstr "დამატებითი შეტყობინებების დაბეჭდვა."
 
@@ -3683,7 +3675,7 @@ msgstr ""
 
 #: grub-core/lib/backtrace.c:64
 msgid "Print backtrace."
-msgstr "უკუტრეისის დაბეჭდვა"
+msgstr "უკუტრეისის დაბეჭდვა."
 
 #: grub-core/lib/datetime.c:27
 msgid "Sunday"
@@ -4383,7 +4375,7 @@ msgstr "მეხსირების გამოთავისუფლე�
 
 #: grub-core/net/http.c:75
 msgid "invalid HTTP header - LF without CR"
-msgstr ""
+msgstr "არასწორი HTTP თავსართი - LF CR-ის მაგიერ"
 
 #: grub-core/net/http.c:113
 msgid "unsupported HTTP response"
@@ -4455,12 +4447,12 @@ msgstr "ბარათი ნაპოვნი არაა"
 #: grub-core/net/net.c:1205
 #, c-format
 msgid "non-numeric or invalid number `%s'"
-msgstr ""
+msgstr "არარიცხვითი ან არასწორი რიცხვი '%s'"
 
 #: grub-core/net/net.c:1209
 #, c-format
 msgid "vlan id `%s' not in the valid range of 0-4094"
-msgstr ""
+msgstr "vlan id `%s' 0-4094 შუალედიდან არაა"
 
 #: grub-core/net/net.c:1222
 msgid "network interface not found"
@@ -4936,7 +4928,7 @@ msgstr ""
 
 #: grub-core/osdep/devmapper/getroot.c:297
 msgid "can't lookup hash sha256 by name"
-msgstr ""
+msgstr "sha256 ჰეში სახელით ვერ ვიპოვე"
 
 #. TRANSLATORS: geom is the name of (k)FreeBSD device framework.
 #. Usually left untranslated.
@@ -5452,15 +5444,15 @@ msgstr "Terminfo-ის მიმდინარე ტიპები:"
 
 #: grub-core/term/terminfo.c:702
 msgid "Terminal is ASCII-only [default]."
-msgstr ""
+msgstr "ტერმინალი, მხოლოდ, ASCII-ა [ნაგულისხმევი]."
 
 #: grub-core/term/terminfo.c:703
 msgid "Terminal is logical-ordered UTF-8."
-msgstr ""
+msgstr "ტერმინალი ლოგიკურად დალაგებული UTF-8-ია."
 
 #: grub-core/term/terminfo.c:704
 msgid "Terminal is visually-ordered UTF-8."
-msgstr ""
+msgstr "ტერმინალი თვალით დალაგებული UTF-8-ია."
 
 #: grub-core/term/terminfo.c:706
 msgid "Terminal has specified geometry."
@@ -5568,7 +5560,7 @@ msgstr ""
 
 #: include/grub/util/install.h:45
 msgid "compress GRUB files [optional]"
-msgstr ""
+msgstr "GRUB-ის ფაილების შეკუმშვა [არასავალდებულო]"
 
 #: include/grub/util/install.h:48 util/grub-mkimage.c:83
 msgid "choose the compression to use for core image"
@@ -5601,7 +5593,7 @@ msgstr "SBAT მეტამონაცემები"
 
 #: include/grub/util/install.h:69 util/grub-mkimage.c:85
 msgid "disable shim_lock verifier"
-msgstr ""
+msgstr "shim_lock-ის გადამმოწმებლის გათიშვა"
 
 #: util/editenv.c:71 util/grub-editenv.c:207 util/grub-install-common.c:705
 #: util/grub-mkimage.c:331 util/setup.c:794
@@ -5976,7 +5968,7 @@ msgstr "%s არ არსებობს. მიუთეთ --target ან -
 #: util/grub-install-common.c:1122 util/grub-install-common.c:1125
 #, c-format
 msgid "invalid modinfo file `%s'"
-msgstr ""
+msgstr "არასწორი modinfo ფაილი `%s'"
 
 #: util/grub-install-common.c:1140
 #, c-format
@@ -6978,8 +6970,7 @@ msgstr "GRUB-ის კონფიგურაციის ფაილის �
 msgid "output generated config to FILE [default=stdout]"
 msgstr ""
 
-#: util/grub-mkconfig.in:97 util/grub-reboot.in:104
-#: util/grub-set-default.in:98
+#: util/grub-mkconfig.in:97 util/grub-reboot.in:104 util/grub-set-default.in:98
 msgid "Unrecognized option `%s'\\n"
 msgstr "უცნობი პარამეტრი: %s\\n"
 
