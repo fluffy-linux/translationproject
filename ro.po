@@ -1,21 +1,22 @@
 # Romanian translation for gdbm.
 # Mesajele în limba română pentru pachetul gdbm.
-# Copyright © 2022, 2024 Free Software Foundation, Inc.
+# Copyright © 2022, 2024, 2025 Free Software Foundation, Inc.
 # This file is distributed under the same license as the gdbm package.
 #
-# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022, 2024.
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022, 2024, 2025.
 #
 # Cronologia traducerii fișierului „gdbm”:
 # Traducerea inițială, făcută de R-GC, pentru versiunea gdbm 1.23, aug-2022.
 # Actualizare a traducerii pentru versiunea 1.23.90, făcută de R-GC, iun-2024.
+# Actualizare a traducerii pentru versiunea 1.26, făcută de R-GC, iul-2025.
 # Actualizare a traducerii pentru versiunea Y, făcută de X, Z(anul).
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gdbm 1.23.90\n"
+"Project-Id-Version: gdbm 1.26\n"
 "Report-Msgid-Bugs-To: bug-gdbm@gnu.org\n"
-"POT-Creation-Date: 2024-06-17 17:56+0300\n"
-"PO-Revision-Date: 2024-06-18 11:26+0200\n"
+"POT-Creation-Date: 2025-07-30 13:18+0300\n"
+"PO-Revision-Date: 2025-07-30 18:29+0200\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
 "Language: ro\n"
@@ -24,7 +25,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=((n==1) ? 0 : (n==2) ? 1 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 2 : 3);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.4.3\n"
+"X-Generator: Poedit 3.6\n"
 
 #: src/bucket.c:399 src/bucket.c:685 src/falloc.c:211 src/falloc.c:337
 #: src/findkey.c:124 src/gdbmstore.c:168 src/update.c:36 src/update.c:76
@@ -229,51 +230,50 @@ msgstr "Legătura de referență, a eșuat"
 
 #: src/gdbmerrno.c:146
 msgid "Failed to resolve real path name"
-msgstr "Nu s-a putut rezolva numele real al căii"
+msgstr "Nu s-a putut rezolva numele real al rutei"
 
 #: src/gdbmerrno.c:147
 msgid "Function usage error"
 msgstr "Eroare de utilizare a funcției"
 
-#: src/recover.c:272
+#: src/recover.c:270
 #, c-format
 msgid "can't read bucket #%d: %s"
 msgstr "nu se poate citi compartimentul #%d: %s"
 
-#: src/recover.c:300
+#: src/recover.c:298
 #, c-format
 msgid "can't read key pair %d:%d (%lu:%d): %s"
 msgstr "nu se poate citi perechea de chei %d:%d (%lu:%d): %s"
 
-#: src/recover.c:330
+#: src/recover.c:328
 #, c-format
 msgid "ignoring duplicate key %d:%d (%lu:%d)"
 msgstr "se ignoră cheia duplicată %d:%d (%lu:%d)"
 
-#: src/recover.c:340
+#: src/recover.c:338
 #, c-format
 msgid "fatal: can't store element %d:%d (%lu:%d): %s"
 msgstr "fatal: nu se poate stoca elementul %d:%d (%lu:%d): %s"
 
 #: tools/datconv.c:291
-#, c-format
 msgid "(not enough data)"
 msgstr "(nu sunt suficiente date)"
 
-#: tools/datconv.c:383
+#: tools/datconv.c:391
 msgid "cannot convert"
 msgstr "nu se poate converti"
 
-#: tools/datconv.c:392
+#: tools/datconv.c:400
 #, c-format
 msgid "cannot convert value #%d: %s"
 msgstr "nu se poate converti valoarea #%d: %s"
 
-#: tools/datconv.c:418 tools/datconv.c:467
+#: tools/datconv.c:426 tools/datconv.c:475
 msgid "mixing tagged and untagged values is not allowed"
 msgstr "amestecarea valorilor etichetate și neetichetate nu este permisă"
 
-#: tools/datconv.c:472
+#: tools/datconv.c:480
 #, c-format
 msgid "%s: no such field in datum"
 msgstr "%s: nu există un astfel de câmp în date"
@@ -417,7 +417,7 @@ msgstr "gdbm_setopt a eșuat: %s"
 msgid "error restoring metadata: %s (%s)"
 msgstr "eroare la restabilirea metadatelor: %s (%s)"
 
-#: tools/gdbm_load.c:306 tools/gdbmshell.c:1674
+#: tools/gdbm_load.c:306 tools/gdbmshell.c:1810
 #, c-format
 msgid "cannot load from %s"
 msgstr "nu se poate încărca de la %s"
@@ -426,29 +426,29 @@ msgstr "nu se poate încărca de la %s"
 msgid "gdbm_setopt failed"
 msgstr "gdbm_setopt a eșuat"
 
-#: tools/gdbmshell.c:64 tools/gdbmshell.c:157 tools/gdbmshell.c:361
-#: tools/gdbmshell.c:497 tools/gdbmshell.c:905 tools/gdbmshell.c:942
-#: tools/gdbmshell.c:951
+#: tools/gdbmshell.c:65 tools/gdbmshell.c:158 tools/gdbmshell.c:331
+#: tools/gdbmshell.c:467 tools/gdbmshell.c:856 tools/gdbmshell.c:890
+#: tools/gdbmshell.c:899
 #, c-format
 msgid "%s failed"
 msgstr "%s a eșuat"
 
-#: tools/gdbmshell.c:120
+#: tools/gdbmshell.c:121
 #, c-format
 msgid "database %s already exists; overwrite"
 msgstr "baza de date %s există deja; suprascrie"
 
-#: tools/gdbmshell.c:151
+#: tools/gdbmshell.c:152
 #, c-format
 msgid "cannot open database %s"
 msgstr "nu se poate deschide baza de date %s"
 
-#: tools/gdbmshell.c:252
+#: tools/gdbmshell.c:247
 #, c-format
 msgid "Bucket #%d"
 msgstr "Compartiment #%d"
 
-#: tools/gdbmshell.c:255
+#: tools/gdbmshell.c:250
 #, c-format
 msgid ""
 "address     = %lu\n"
@@ -461,7 +461,7 @@ msgstr ""
 "prefix sumă_contr = %08x\n"
 "referințe         = %u"
 
-#: tools/gdbmshell.c:270
+#: tools/gdbmshell.c:265
 #, c-format
 msgid ""
 "count       = %d\n"
@@ -470,16 +470,15 @@ msgstr ""
 "număr             = %d\n"
 "factor încărcare  = %3d\n"
 
-#: tools/gdbmshell.c:275
+#: tools/gdbmshell.c:270
 msgid "Hash Table:\n"
 msgstr "Tabel sume de control:\n"
 
-#: tools/gdbmshell.c:277
-#, c-format
+#: tools/gdbmshell.c:272
 msgid "    #    hash value     key size    data size     data adr home  key start\n"
 msgstr "    #   sumă control   dim. cheie   dim. date     adr. dir. date  start cheie\n"
 
-#: tools/gdbmshell.c:295
+#: tools/gdbmshell.c:290
 #, c-format
 msgid ""
 "\n"
@@ -488,21 +487,20 @@ msgstr ""
 "\n"
 "Număr disp = %d\n"
 
-#: tools/gdbmshell.c:296
-#, c-format
+#: tools/gdbmshell.c:291
 msgid "Address           size\n"
 msgstr "Adresa           dimensiune\n"
 
-#: tools/gdbmshell.c:347
+#: tools/gdbmshell.c:317
 msgid "header block"
 msgstr "bloc de antet"
 
-#: tools/gdbmshell.c:349
+#: tools/gdbmshell.c:319
 #, c-format
 msgid "block = %lu"
 msgstr "bloc = %lu"
 
-#: tools/gdbmshell.c:350
+#: tools/gdbmshell.c:320
 #, c-format
 msgid ""
 "\n"
@@ -513,7 +511,7 @@ msgstr ""
 "dim.  = %d\n"
 "număr = %d\n"
 
-#: tools/gdbmshell.c:374
+#: tools/gdbmshell.c:344
 #, c-format
 msgid ""
 "Bucket Cache (size %zu/%zu):\n"
@@ -522,28 +520,27 @@ msgstr ""
 "Memorie tampon compartiment (dim. %zu/%zu):\n"
 "  Index:         Adresa  Modificat  SumăCtrl_Date \n"
 
-#: tools/gdbmshell.c:381
+#: tools/gdbmshell.c:351
 msgid "True"
 msgstr "Adevărat"
 
-#: tools/gdbmshell.c:381
+#: tools/gdbmshell.c:351
 msgid "False"
 msgstr "Fals"
 
-#: tools/gdbmshell.c:386
-#, c-format
-msgid "Bucket cache is empty.\n"
-msgstr "Memoria tampon a compartimentului este goală.\n"
+#: tools/gdbmshell.c:356
+msgid "Bucket cache is empty."
+msgstr "Memoria tampon a compartimentului este goală."
 
-#: tools/gdbmshell.c:463
+#: tools/gdbmshell.c:433
 msgid "nothing to close"
 msgstr "nimic de închis"
 
-#: tools/gdbmshell.c:506
+#: tools/gdbmshell.c:476
 msgid "count buffer overflow"
 msgstr "depășire a memoriei tampon de numerotare"
 
-#: tools/gdbmshell.c:509
+#: tools/gdbmshell.c:479
 #, c-format
 msgid "There is %s item in the database.\n"
 msgid_plural "There are %s items in the database.\n"
@@ -552,113 +549,114 @@ msgstr[1] "Există două elemente în baza de date.\n"
 msgstr[2] "Există %s elemente în baza de date.\n"
 msgstr[3] "Există %s de elemente în baza de date.\n"
 
-#: tools/gdbmshell.c:526 tools/gdbmshell.c:550 tools/gdbmshell.c:630
+#: tools/gdbmshell.c:496 tools/gdbmshell.c:520 tools/gdbmshell.c:601
 msgid "No such item found"
 msgstr "Nu s-a găsit un astfel de element"
 
-#: tools/gdbmshell.c:529
+#: tools/gdbmshell.c:499
 msgid "Can't delete"
 msgstr "Nu se poate șterge"
 
-#: tools/gdbmshell.c:553
+#: tools/gdbmshell.c:523
 msgid "Can't fetch data"
 msgstr "Nu se pot prelua datele"
 
-#: tools/gdbmshell.c:566
+#: tools/gdbmshell.c:536
 msgid "Item not inserted"
 msgstr "Elementul nu a fost introdus"
 
-#: tools/gdbmshell.c:594
-#, c-format
+#: tools/gdbmshell.c:565
 msgid "No such item found.\n"
 msgstr "Nu s-a găsit un astfel de element\n"
 
-#: tools/gdbmshell.c:597
+#: tools/gdbmshell.c:568
 msgid "Can't find first key"
 msgstr "Nu se poate găsi prima cheie"
 
-#: tools/gdbmshell.c:634
+#: tools/gdbmshell.c:605
 msgid "Can't find next key"
 msgstr "Nu se poate găsi următoarea cheie"
 
-#: tools/gdbmshell.c:645
+#: tools/gdbmshell.c:616
 msgid "Reorganization failed"
 msgstr "Reorganizarea a eșuat"
 
-#: tools/gdbmshell.c:649
+#: tools/gdbmshell.c:620
 msgid "Reorganization succeeded."
 msgstr "Reorganizarea a reușit."
 
-#: tools/gdbmshell.c:702 tools/gdbmshell.c:751 tools/gdbmshell.c:1599
-#: tools/gdbmshell.c:1635
+#: tools/gdbmshell.c:673 tools/gdbmshell.c:722 tools/gdbmshell.c:1735
+#: tools/gdbmshell.c:1771
 #, c-format
 msgid "unrecognized argument: %s"
 msgstr "argument nerecunoscut: %s"
 
-#: tools/gdbmshell.c:710
+#: tools/gdbmshell.c:681
 #, c-format
 msgid "%s: bad argument type"
 msgstr "%s: tip de argument greșit"
 
-#: tools/gdbmshell.c:715
+#: tools/gdbmshell.c:686
 msgid "unexpected compound statement"
 msgstr "declarație compusă neașteptată"
 
-#: tools/gdbmshell.c:724 tools/gdbmshell.c:734 tools/gdbmshell.c:744
-#: tools/gdbmshell.c:856 tools/gdbmshell.c:865
+#: tools/gdbmshell.c:695 tools/gdbmshell.c:705 tools/gdbmshell.c:715
+#: tools/gdbmshell.c:796 tools/gdbmshell.c:805
 #, c-format
 msgid "not a number (stopped near %s)"
 msgstr "nu este un număr (s-a oprit lângă %s)"
 
-#: tools/gdbmshell.c:757
+#: tools/gdbmshell.c:728
 msgid "unexpected datum"
 msgstr "date neașteptate"
 
-#: tools/gdbmshell.c:767
-#, c-format
-msgid "Recovery succeeded.\n"
-msgstr "Recuperarea a reușit.\n"
+#: tools/gdbmshell.c:738
+msgid "Recovery succeeded."
+msgstr "Recuperarea a reușit."
 
-#: tools/gdbmshell.c:771
+#: tools/gdbmshell.c:742
 #, c-format
 msgid "Keys recovered: %lu, failed: %lu, duplicate: %lu\n"
 msgstr "Chei recuperate: %lu, eșuate: %lu, duplicate: %lu\n"
 
-#: tools/gdbmshell.c:776
+#: tools/gdbmshell.c:747
 #, c-format
 msgid "Buckets recovered: %lu, failed: %lu\n"
 msgstr "Compartimente recuperate: %lu, eșuate: %lu\n"
 
-#: tools/gdbmshell.c:784
+#: tools/gdbmshell.c:755
 #, c-format
 msgid "Original database preserved in file %s"
 msgstr "Baza de date originală păstrată în fișierul %s"
 
-#: tools/gdbmshell.c:792
+#: tools/gdbmshell.c:763
 msgid "Recovery failed"
 msgstr "Recuperarea a eșuat"
 
-#: tools/gdbmshell.c:843 tools/gdbmshell.c:926
-#, c-format
-msgid "no current bucket\n"
-msgstr "niciun compartiment curent\n"
+#: tools/gdbmshell.c:783 tools/gdbmshell.c:1696
+msgid "no current bucket"
+msgstr "niciun compartiment curent"
 
-#: tools/gdbmshell.c:893
+#: tools/gdbmshell.c:823
 #, c-format
 msgid "bucket number out of range (0..%lu)"
 msgstr "numărul compartimentului în afara intervalului (0..%lu)"
 
-#: tools/gdbmshell.c:936 tools/gdbmshell.c:948
+#: tools/gdbmshell.c:874
+#, c-format
+msgid "no current bucket\n"
+msgstr "niciun compartiment curent\n"
+
+#: tools/gdbmshell.c:884 tools/gdbmshell.c:896
 #, c-format
 msgid "no sibling\n"
 msgstr "fără companie\n"
 
-#: tools/gdbmshell.c:996
-#, c-format
-msgid "Hash table directory.\n"
-msgstr "Directorul tabelului sumelor de control.\n"
+#: tools/gdbmshell.c:927
+msgid "Hash table directory."
+msgstr "Directorul tabelului sumelor de control."
 
-#: tools/gdbmshell.c:997
+#: tools/gdbmshell.c:929
 #, c-format
 msgid ""
 "  Size =  %d.  Capacity = %lu.  Bits = %d,  Buckets = %zu.\n"
@@ -667,20 +665,19 @@ msgstr ""
 "  Dim. =  %d.  Capacitate = %lu.  Biți = %d,  Compartimente = %zu.\n"
 "\n"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Index"
 msgstr "Index"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Hash Pfx"
 msgstr "Pfx SumCtrl"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Bucket address"
 msgstr "Adresă compartiment"
 
-#: tools/gdbmshell.c:1072
-#, c-format
+#: tools/gdbmshell.c:972
 msgid ""
 "\n"
 "File Header: \n"
@@ -690,68 +687,67 @@ msgstr ""
 "Antetul fișierului: \n"
 "\n"
 
-#: tools/gdbmshell.c:1073
+#: tools/gdbmshell.c:973
 #, c-format
 msgid "  type            = %s\n"
 msgstr "  tip             = %s\n"
 
-#: tools/gdbmshell.c:1074
+#: tools/gdbmshell.c:974
 #, c-format
 msgid "  directory start = %lu\n"
 msgstr "  începutul directorului = %lu\n"
 
-#: tools/gdbmshell.c:1076
+#: tools/gdbmshell.c:976
 #, c-format
 msgid "  directory size  = %d\n"
 msgstr "  dim. directorului = %d\n"
 
-#: tools/gdbmshell.c:1077
+#: tools/gdbmshell.c:977
 #, c-format
 msgid "  directory depth = %d\n"
 msgstr "  adâncimea directorului = %d\n"
 
-#: tools/gdbmshell.c:1078
+#: tools/gdbmshell.c:978
 #, c-format
 msgid "  block size      = %d\n"
 msgstr "  dim. blocului = %d\n"
 
-#: tools/gdbmshell.c:1079
+#: tools/gdbmshell.c:979
 #, c-format
 msgid "  bucket elems    = %d\n"
 msgstr "  elementele compartimentului = %d\n"
 
-#: tools/gdbmshell.c:1080
+#: tools/gdbmshell.c:980
 #, c-format
 msgid "  bucket size     = %d\n"
 msgstr "  dim. compartimentului = %d\n"
 
-#: tools/gdbmshell.c:1081
+#: tools/gdbmshell.c:981
 #, c-format
 msgid "  header magic    = %x\n"
 msgstr "  antet magic    = %x\n"
 
-#: tools/gdbmshell.c:1082
+#: tools/gdbmshell.c:982
 #, c-format
 msgid "  next block      = %lu\n"
 msgstr "  blocul următor = %lu\n"
 
-#: tools/gdbmshell.c:1085
+#: tools/gdbmshell.c:985
 #, c-format
 msgid "  avail size      = %d\n"
 msgstr "  dim. disponibilă = %d\n"
 
-#: tools/gdbmshell.c:1086
+#: tools/gdbmshell.c:986
 #, c-format
 msgid "  avail count     = %d\n"
 msgstr "  număr disponibil = %d\n"
 
-#: tools/gdbmshell.c:1087
+#: tools/gdbmshell.c:987
 #, c-format
 msgid "  avail next block= %lu\n"
 msgstr "  blocul următor disponibil= %lu\n"
 
-#: tools/gdbmshell.c:1092
-#, c-format
+#: tools/gdbmshell.c:992
 msgid ""
 "\n"
 "Extended Header: \n"
@@ -761,321 +757,334 @@ msgstr ""
 "Antet extins: \n"
 "\n"
 
-#: tools/gdbmshell.c:1093
+#: tools/gdbmshell.c:993
 #, c-format
 msgid "      version = %d\n"
 msgstr "      versiunea = %d\n"
 
-#: tools/gdbmshell.c:1094
+#: tools/gdbmshell.c:994
 #, c-format
 msgid "      numsync = %u\n"
 msgstr "      sincronizare num = %u\n"
 
-#: tools/gdbmshell.c:1208
+#: tools/gdbmshell.c:1108
 msgid "bad file mode"
 msgstr "mod de fișier defectuos"
 
-#: tools/gdbmshell.c:1218
+#: tools/gdbmshell.c:1118
 msgid "insufficient precision"
 msgstr "precizie insuficientă"
 
 #. TRANSLATORS: Stands for "Not Available".
-#: tools/gdbmshell.c:1231
+#: tools/gdbmshell.c:1131
 msgid "N/A"
 msgstr "Nedisponibil"
 
-#: tools/gdbmshell.c:1239 tools/gdbmshell.c:1244
+#: tools/gdbmshell.c:1140 tools/gdbmshell.c:1145
 msgid "can't open database"
 msgstr "nu se poate deschide baza de date"
 
-#: tools/gdbmshell.c:1249
+#: tools/gdbmshell.c:1150
 msgid "not a regular file"
 msgstr "nu este un fișier obișnuit"
 
-#: tools/gdbmshell.c:1254
+#: tools/gdbmshell.c:1155
 msgid "ERROR"
 msgstr "EROARE"
 
-#: tools/gdbmshell.c:1264
+#: tools/gdbmshell.c:1165
 #, c-format
 msgid "%s: ERROR: can't stat: %s"
 msgstr "%s: EROARE: nu s-a putut determina starea %s"
 
-#: tools/gdbmshell.c:1288
+#: tools/gdbmshell.c:1190
 msgid "Invalid arguments in call to gdbm_latest_snapshot"
 msgstr "Argumente nevalide în apelul către gdbm_latest_snapshot"
 
-#: tools/gdbmshell.c:1293
+#: tools/gdbmshell.c:1195
 msgid "Function is not implemented: GDBM is built without crash-tolerance support"
 msgstr "Funcția nu este implementată: GDBM este construit fără suport pentru toleranța la căderi"
 
-#: tools/gdbmshell.c:1301
+#: tools/gdbmshell.c:1203
 msgid "Selected the most recent snapshot"
 msgstr "S-a selectat cel mai recent instantaneu"
 
-#: tools/gdbmshell.c:1305
+#: tools/gdbmshell.c:1207
 msgid "Neither snapshot is readable"
 msgstr "Niciun instantaneu nu poate fi citit"
 
-#: tools/gdbmshell.c:1310
+#: tools/gdbmshell.c:1212
 msgid "Error selecting snapshot"
 msgstr "Eroare la selectarea instantaneului"
 
-#: tools/gdbmshell.c:1315
+#: tools/gdbmshell.c:1217
 msgid "Snapshot modes and dates are the same"
 msgstr "Modurile și datele instantanee sunt aceleași"
 
-#: tools/gdbmshell.c:1320
+#: tools/gdbmshell.c:1222
 msgid "Snapshot sync counters differ by more than 1"
 msgstr "Contoarele de sincronizare a instantaneelor diferă cu mai mult de 1"
 
-#: tools/gdbmshell.c:1348
+#: tools/gdbmshell.c:1250
 #, c-format
 msgid "unexpected error code: %d"
 msgstr "cod de eroare neașteptat: %d"
 
-#: tools/gdbmshell.c:1368
+#: tools/gdbmshell.c:1270
 #, c-format
 msgid "hash value = %x, bucket #%u, slot %u"
 msgstr "valoare sumă control = %x, compartiment #%u, slot %u"
 
-#: tools/gdbmshell.c:1374
+#: tools/gdbmshell.c:1276
 #, c-format
 msgid "hash value = %x"
 msgstr "valoare sumă control = %x"
 
-#: tools/gdbmshell.c:1427
+#: tools/gdbmshell.c:1313
 #, c-format
 msgid "unrecognized parameter: %s\n"
 msgstr "parametru nerecunoscut: %s\n"
 
-#: tools/gdbmshell.c:1434
+#: tools/gdbmshell.c:1320
 msgid "select bucket first\n"
 msgstr "selecționați mai întâi compartimentul\n"
 
-#: tools/gdbmshell.c:1485
+#: tools/gdbmshell.c:1345
 #, c-format
 msgid "error reading entry %d"
 msgstr "eroare la citirea intrării %d"
 
-#: tools/gdbmshell.c:1494 tools/gdbmshell.c:1532
+#: tools/gdbmshell.c:1354 tools/gdbmshell.c:1392
 msgid "the key was:"
 msgstr "cheia a fost:"
 
-#: tools/gdbmshell.c:1608
+#: tools/gdbmshell.c:1590
+#, c-format
+msgid "Bucket #%d, collisions: %d"
+msgstr "Compartimentul nr.%d, coliziuni: %d"
+
+#: tools/gdbmshell.c:1609
+msgid "error reading entry"
+msgstr "eroare la citirea intrării"
+
+#: tools/gdbmshell.c:1688
+#, c-format
+msgid "%s(%d) failed"
+msgstr "%s(%d) a eșuat"
+
+#: tools/gdbmshell.c:1744
 msgid "error dumping database"
 msgstr "eroare de descărcare a bazei de date"
 
-#: tools/gdbmshell.c:1667
+#: tools/gdbmshell.c:1803
 msgid "error restoring metadata"
 msgstr "eroare la restabilirea metadatelor"
 
-#: tools/gdbmshell.c:1700
+#: tools/gdbmshell.c:1836
 #, c-format
 msgid "Database file: %s\n"
 msgstr "Fișierul bazei de date: %s\n"
 
-#: tools/gdbmshell.c:1702
+#: tools/gdbmshell.c:1838
 msgid "Database is open"
 msgstr "Baza de date este deschisă"
 
-#: tools/gdbmshell.c:1704
+#: tools/gdbmshell.c:1840
 msgid "Database is not open"
 msgstr "Baza de date nu este deschisă"
 
-#: tools/gdbmshell.c:1759
+#: tools/gdbmshell.c:1895
 #, c-format
 msgid "unknown debug flag: %s"
 msgstr "opțiune de depanare necunoscută: %s"
 
-#: tools/gdbmshell.c:1762
+#: tools/gdbmshell.c:1898
 #, c-format
 msgid "invalid type of argument %d"
 msgstr "tip nevalid de argument %d"
 
-#: tools/gdbmshell.c:1767
-#, c-format
+#: tools/gdbmshell.c:1903
 msgid "Debug flags:"
 msgstr "Opțiuni de depanare:"
 
-#: tools/gdbmshell.c:1773
+#: tools/gdbmshell.c:1909
 msgid "none"
 msgstr "niciuna"
 
-#: tools/gdbmshell.c:1777
+#: tools/gdbmshell.c:1913
 msgid "compiled without debug support"
 msgstr "compilat fără suport de depanare"
 
-#: tools/gdbmshell.c:1828
+#: tools/gdbmshell.c:1964
 #, c-format
 msgid "command failed with status %d"
 msgstr "comanda a eșuat cu starea %d"
 
-#: tools/gdbmshell.c:1831
+#: tools/gdbmshell.c:1967
 #, c-format
 msgid "command terminated on signal %d"
 msgstr "comanda s-a încheiat la semnalul %d"
 
 #. TRANSLATORS: %s is the stream name
-#: tools/gdbmshell.c:1901
+#: tools/gdbmshell.c:2037
 #, c-format
 msgid "input history is not available for %s input stream"
 msgstr "istoricul intrărilor nu este disponibil pentru fluxul de intrare %s"
 
-#: tools/gdbmshell.c:1994
+#: tools/gdbmshell.c:2125
 msgid "count (number of entries)"
 msgstr "număr (număr de intrări)"
 
-#: tools/gdbmshell.c:2004 tools/gdbmshell.c:2032 tools/gdbmshell.c:2085
-#: tools/gdbmshell.c:2194
+#: tools/gdbmshell.c:2135 tools/gdbmshell.c:2163 tools/gdbmshell.c:2216
+#: tools/gdbmshell.c:2325
 msgid "KEY"
 msgstr "CHEIE"
 
-#: tools/gdbmshell.c:2007
+#: tools/gdbmshell.c:2138
 msgid "delete a record"
 msgstr "șterge o înregistrare"
 
-#: tools/gdbmshell.c:2017 tools/gdbmshell.c:2045 tools/gdbmtool.c:93
+#: tools/gdbmshell.c:2148 tools/gdbmshell.c:2176 tools/gdbmtool.c:93
 msgid "FILE"
 msgstr "FIŞIER"
 
-#: tools/gdbmshell.c:2022
+#: tools/gdbmshell.c:2153
 msgid "export"
 msgstr "export"
 
-#: tools/gdbmshell.c:2035
+#: tools/gdbmshell.c:2166
 msgid "fetch record"
 msgstr "se preia înregistrarea"
 
-#: tools/gdbmshell.c:2050
+#: tools/gdbmshell.c:2181
 msgid "import"
 msgstr "import"
 
-#: tools/gdbmshell.c:2062
+#: tools/gdbmshell.c:2193
 msgid "list"
 msgstr "listă"
 
-#: tools/gdbmshell.c:2072
+#: tools/gdbmshell.c:2203
 msgid "[KEY]"
 msgstr "[CHEIE]"
 
-#: tools/gdbmshell.c:2075
+#: tools/gdbmshell.c:2206
 msgid "continue iteration: get next key and datum"
 msgstr "continuă iterația: obține următoarea cheie și datele"
 
-#: tools/gdbmshell.c:2086
+#: tools/gdbmshell.c:2217
 msgid "DATA"
 msgstr "DATE"
 
-#: tools/gdbmshell.c:2089
+#: tools/gdbmshell.c:2220
 msgid "store"
 msgstr "stocare"
 
-#: tools/gdbmshell.c:2098
+#: tools/gdbmshell.c:2229
 msgid "begin iteration: get first key and datum"
 msgstr "începe iterația: obține prima cheie și primele date"
 
-#: tools/gdbmshell.c:2107
+#: tools/gdbmshell.c:2238
 msgid "reorganize"
 msgstr "reorganiza"
 
-#: tools/gdbmshell.c:2126
+#: tools/gdbmshell.c:2257
 msgid "recover the database"
 msgstr "recuperează baza de date"
 
-#: tools/gdbmshell.c:2135
+#: tools/gdbmshell.c:2266
 msgid "print avail list"
 msgstr "afișează lista cu amplasările disponibile"
 
-#: tools/gdbmshell.c:2145
+#: tools/gdbmshell.c:2276
 msgid "[NUMBER]"
 msgstr "[NUMĂR]"
 
-#: tools/gdbmshell.c:2148
+#: tools/gdbmshell.c:2279
 msgid "print a bucket"
 msgstr "afișează un compartiment"
 
-#: tools/gdbmshell.c:2157
+#: tools/gdbmshell.c:2288
 msgid "print current bucket"
 msgstr "afișează compartimentul curent"
 
-#: tools/gdbmshell.c:2166
+#: tools/gdbmshell.c:2297
 msgid "print sibling bucket"
 msgstr "afișează compartimentul frate"
 
-#: tools/gdbmshell.c:2175
+#: tools/gdbmshell.c:2306
 msgid "print hash directory"
 msgstr "afișează directorul sumelor de control"
 
-#: tools/gdbmshell.c:2184
+#: tools/gdbmshell.c:2315
 msgid "print database file header"
 msgstr "afișează antetul fișierului bazei de date"
 
-#: tools/gdbmshell.c:2197
+#: tools/gdbmshell.c:2328
 msgid "hash value of key"
 msgstr "valoarea sumei de control a cheii"
 
-#: tools/gdbmshell.c:2205
+#: tools/gdbmshell.c:2336
 msgid "print the bucket cache"
 msgstr "afișează memoria tampon a compartimentului"
 
-#: tools/gdbmshell.c:2214
+#: tools/gdbmshell.c:2345
 msgid "print current program status"
 msgstr "afișează starea curentă a programului"
 
-#: tools/gdbmshell.c:2222
+#: tools/gdbmshell.c:2353
 msgid "Synchronize the database with disk copy"
 msgstr "Sincronizează baza de date cu copia de pe disc"
 
-#: tools/gdbmshell.c:2231
+#: tools/gdbmshell.c:2362
 msgid "Upgrade the database to extended format"
 msgstr "Actualizeză baza de date la formatul extins"
 
-#: tools/gdbmshell.c:2240
+#: tools/gdbmshell.c:2371
 msgid "Downgrade the database to standard format"
 msgstr "Retrogradează baza de date la formatul standard"
 
-#: tools/gdbmshell.c:2254
+#: tools/gdbmshell.c:2385
 msgid "analyze two database snapshots"
 msgstr "analizează două instantanee ale bazei de date"
 
-#: tools/gdbmshell.c:2262
+#: tools/gdbmshell.c:2393
 msgid "print version of gdbm"
 msgstr "afișează versiunea de gdbm"
 
-#: tools/gdbmshell.c:2270
+#: tools/gdbmshell.c:2401
 msgid "print this help list"
 msgstr "afișează această listă de ajutor"
 
-#: tools/gdbmshell.c:2279
+#: tools/gdbmshell.c:2409
 msgid "quit the program"
 msgstr "ieșire din program"
 
-#: tools/gdbmshell.c:2291
+#: tools/gdbmshell.c:2421
 msgid "set or list variables"
 msgstr "definește sau listează variabile"
 
-#: tools/gdbmshell.c:2302
+#: tools/gdbmshell.c:2432
 msgid "unset variables"
 msgstr "elimină valorile variabilelor"
 
-#: tools/gdbmshell.c:2314
+#: tools/gdbmshell.c:2444
 msgid "define datum structure"
 msgstr "definește structura datelor"
 
-#: tools/gdbmshell.c:2325
+#: tools/gdbmshell.c:2455
 msgid "source command script"
 msgstr "sursa scriptului de comandă"
 
-#: tools/gdbmshell.c:2333
+#: tools/gdbmshell.c:2463
 msgid "close the database"
 msgstr "închide baza de date"
 
-#: tools/gdbmshell.c:2345
+#: tools/gdbmshell.c:2475
 msgid "open new database"
 msgstr "deschide o bază de date nouă"
 
-#: tools/gdbmshell.c:2354
+#: tools/gdbmshell.c:2484
 msgid "[FROM]"
 msgstr "[DIN]"
 
@@ -1083,59 +1092,62 @@ msgstr "[DIN]"
 # NU ȘTERGEȚI
 #      spațiul de după mesaj (în realitate un
 # tabulator); are rol de alimiere
-#: tools/gdbmshell.c:2355
+#: tools/gdbmshell.c:2485
 msgid "[COUNT]"
 msgstr "[NUMĂR]\t"
 
-#: tools/gdbmshell.c:2358
+#: tools/gdbmshell.c:2488
 msgid "show input history"
 msgstr "afișează istoricul intrărilor"
 
-#: tools/gdbmshell.c:2367
+#: tools/gdbmshell.c:2497
 msgid "query/set debug level"
 msgstr "consultă/stabilește nivelul de depanare"
 
-#: tools/gdbmshell.c:2386
+#: tools/gdbmshell.c:2516
 msgid "invoke the shell"
 msgstr "invocă shell-ul"
 
-#: tools/gdbmshell.c:2398
+#: tools/gdbmshell.c:2528
 msgid "describe GDBM error code"
 msgstr "descrie codul de eroare al GDBM"
 
-#: tools/gdbmshell.c:2547
+#: tools/gdbmshell.c:2537 tools/gdbmshell.c:2538
+msgid "[BUCKET]"
+msgstr "[COMPARTIMENT]"
+
+#: tools/gdbmshell.c:2541
+msgid "find colliding entries in buckets"
+msgstr "găsirea intrărilor în coliziune în compartimente"
+
+#: tools/gdbmshell.c:2693
 msgid "Invalid command. Try ? for help."
 msgstr "Comandă nevalidă. Încercați „?” pentru ajutor."
 
-#: tools/gdbmshell.c:2548
+#: tools/gdbmshell.c:2694
 msgid "Unknown command"
 msgstr "Comandă necunoscută"
 
-#: tools/gdbmshell.c:2863
+#: tools/gdbmshell.c:3009
 #, c-format
 msgid "cannot coerce %s to %s"
 msgstr "nu se poate constrânge %s la %s"
 
-#: tools/gdbmshell.c:3044
+#: tools/gdbmshell.c:3191
 #, c-format
 msgid "%s: not enough arguments"
 msgstr "%s: nu sunt suficiente argumente"
 
-#: tools/gdbmshell.c:3052
+#: tools/gdbmshell.c:3199
 msgid "unexpected eof"
 msgstr "sfârșit de fișier neașteptat"
 
-#: tools/gdbmshell.c:3068
+#: tools/gdbmshell.c:3215
 #, c-format
 msgid "%s: too many arguments"
 msgstr "%s: prea multe argumente"
 
-#: tools/gdbmshell.c:3129
-#, c-format
-msgid "cannot run pager `%s': %s"
-msgstr "nu se poate rula paginatorul „%s”: %s"
-
-#: tools/gdbmshell.c:3234
+#: tools/gdbmshell.c:3370
 #, c-format
 msgid ""
 "\n"
@@ -1252,51 +1264,51 @@ msgstr "opțiune necunoscută %c; încercați «%s -h» pentru mai multe informa
 msgid "--file and command cannot be used together"
 msgstr "opțiunea „--file” și comanda nu pot fi folosite împreună"
 
-#: tools/gram.y:179
+#: tools/gram.y:187
 #, c-format
 msgid "duplicate tag: %s"
 msgstr "etichetă duplicată: %s"
 
-#: tools/gram.y:261
+#: tools/gram.y:269
 #, c-format
 msgid "expected \"key\" or \"content\", but found \"%s\""
 msgstr "se aștepta „cheie” sau „conținut”, dar s-a găsit „%s”"
 
-#: tools/gram.y:333 tools/gram.y:362 tools/gram.y:394
+#: tools/gram.y:341 tools/gram.y:370 tools/gram.y:402
 #, c-format
 msgid "no such variable: %s"
 msgstr "nu există o astfel de variabilă: %s"
 
-#: tools/gram.y:337
+#: tools/gram.y:345
 #, c-format
 msgid "%s is not a boolean variable"
 msgstr "%s nu este o variabilă booleană"
 
-#: tools/gram.y:341
+#: tools/gram.y:349
 #, c-format
 msgid "%s: setting is not allowed"
 msgstr "%s: configurarea nu este permisă"
 
-#: tools/gram.y:345
+#: tools/gram.y:353
 msgid "can't set variable"
 msgstr "nu se poate definii variabila"
 
-#: tools/gram.y:349 tools/gram.y:374
+#: tools/gram.y:357 tools/gram.y:382
 #, c-format
 msgid "unexpected error setting %s: %d"
 msgstr "eroare neașteptată la definirea %s: %d"
 
-#: tools/gram.y:366
+#: tools/gram.y:374
 #, c-format
 msgid "%s: bad variable type"
 msgstr "%s: tip de variabilă greșit"
 
-#: tools/gram.y:370
+#: tools/gram.y:378
 #, c-format
 msgid "%s: value %s is not allowed"
 msgstr "%s: valoarea %s nu este permisă"
 
-#: tools/gram.y:398
+#: tools/gram.y:406
 #, c-format
 msgid "%s: variable cannot be unset"
 msgstr "%s: nu se poate elimina valoarea variabilei"
@@ -1328,6 +1340,20 @@ msgstr "sursa este deja introdusă aici %s"
 #: tools/lex.l:259 tools/lex.l:269
 msgid "invalid #line statement"
 msgstr "declarație #line nevalidă"
+
+#: tools/lex.l:350
+msgid "malformed pipeline"
+msgstr "linie de conducte (pipeline) prost formată"
+
+#: tools/pagerfile.c:44
+#, c-format
+msgid "cannot run pager `%s': %s"
+msgstr "nu se poate rula paginatorul „%s”: %s"
+
+#: tools/pagerfile.c:215
+#, c-format
+msgid "cannot run command `%s': %s"
+msgstr "nu se poate rula comanda „%s”: %s"
 
 #: tools/parseopt.c:49
 msgid "give this help list"
@@ -1414,7 +1440,7 @@ msgstr "©"
 msgid "Please, reply 'y' or 'n'"
 msgstr "Răspundeți cu „y” sau „n”"
 
-#: tools/var.c:792
+#: tools/var.c:795
 #, c-format
 msgid "unrecognized error code: %s"
 msgstr "cod de eroare nerecunoscut: %s"

@@ -5,10 +5,10 @@
 # Cristian Othón Martínez Vera <cfuga@cfuga.mx>, 2022, 2023, 2024, 2025
 msgid ""
 msgstr ""
-"Project-Id-Version: gdbm 1.23.90\n"
+"Project-Id-Version: gdbm 1.26\n"
 "Report-Msgid-Bugs-To: bug-gdbm@gnu.org\n"
-"POT-Creation-Date: 2024-06-17 17:56+0300\n"
-"PO-Revision-Date: 2025-05-14 13:59-0600\n"
+"POT-Creation-Date: 2025-07-30 13:18+0300\n"
+"PO-Revision-Date: 2025-08-25 18:08-0600\n"
 "Last-Translator: Cristian Othón Martínez Vera <cfuga@cfuga.mx>\n"
 "Language-Team: Spanish <es@tp.org.es>\n"
 "Language: es\n"
@@ -216,45 +216,44 @@ msgstr "Falló el resolver el nombre de ruta real"
 msgid "Function usage error"
 msgstr "Error de uso de función"
 
-#: src/recover.c:272
+#: src/recover.c:270
 #, c-format
 msgid "can't read bucket #%d: %s"
 msgstr "no se puede leer el cubo #%d: %s"
 
-#: src/recover.c:300
+#: src/recover.c:298
 #, c-format
 msgid "can't read key pair %d:%d (%lu:%d): %s"
 msgstr "no se puede leer el par de llave %d:%d (%lu:%d): %s"
 
-#: src/recover.c:330
+#: src/recover.c:328
 #, c-format
 msgid "ignoring duplicate key %d:%d (%lu:%d)"
 msgstr "se descarta la llave duplicada %d:%d (%lu:%d)"
 
-#: src/recover.c:340
+#: src/recover.c:338
 #, c-format
 msgid "fatal: can't store element %d:%d (%lu:%d): %s"
 msgstr "fatal: no se puede almacenar el elemento %d:%d (%lu:%d): %s"
 
 #: tools/datconv.c:291
-#, c-format
 msgid "(not enough data)"
 msgstr "(sin datos suficientes)"
 
-#: tools/datconv.c:383
+#: tools/datconv.c:391
 msgid "cannot convert"
 msgstr "no se puede convertir"
 
-#: tools/datconv.c:392
+#: tools/datconv.c:400
 #, c-format
 msgid "cannot convert value #%d: %s"
 msgstr "no se puede convertir el valor #%d: %s"
 
-#: tools/datconv.c:418 tools/datconv.c:467
+#: tools/datconv.c:426 tools/datconv.c:475
 msgid "mixing tagged and untagged values is not allowed"
 msgstr "no se permite mezclar valores etiquetados y no etiquetados"
 
-#: tools/datconv.c:472
+#: tools/datconv.c:480
 #, c-format
 msgid "%s: no such field in datum"
 msgstr "%s: no existe ese campo en el dato"
@@ -282,7 +281,7 @@ msgstr "opción desconocida"
 #: tools/gdbm_dump.c:102 tools/gdbm_load.c:241
 #, c-format
 msgid "too many arguments; try `%s -h' for more info"
-msgstr "demasiados argumentos; intente `%s -h' para más información"
+msgstr "demasiados argumentos; intente «%s -h» para más información"
 
 #: tools/gdbm_dump.c:122 tools/gdbm_load.c:267
 #, c-format
@@ -394,7 +393,7 @@ msgstr "falló gdbm_setopt: %s"
 msgid "error restoring metadata: %s (%s)"
 msgstr "error al restaurar los metadatos: %s (%s)"
 
-#: tools/gdbm_load.c:306 tools/gdbmshell.c:1674
+#: tools/gdbm_load.c:306 tools/gdbmshell.c:1810
 #, c-format
 msgid "cannot load from %s"
 msgstr "no se puede cargar desde %s"
@@ -403,29 +402,29 @@ msgstr "no se puede cargar desde %s"
 msgid "gdbm_setopt failed"
 msgstr "falló gdbm_setopt"
 
-#: tools/gdbmshell.c:64 tools/gdbmshell.c:157 tools/gdbmshell.c:361
-#: tools/gdbmshell.c:497 tools/gdbmshell.c:905 tools/gdbmshell.c:942
-#: tools/gdbmshell.c:951
+#: tools/gdbmshell.c:65 tools/gdbmshell.c:158 tools/gdbmshell.c:331
+#: tools/gdbmshell.c:467 tools/gdbmshell.c:856 tools/gdbmshell.c:890
+#: tools/gdbmshell.c:899
 #, c-format
 msgid "%s failed"
 msgstr "falló %s"
 
-#: tools/gdbmshell.c:120
+#: tools/gdbmshell.c:121
 #, c-format
 msgid "database %s already exists; overwrite"
 msgstr "la base de datos %s ya existe; se sobrescribe"
 
-#: tools/gdbmshell.c:151
+#: tools/gdbmshell.c:152
 #, c-format
 msgid "cannot open database %s"
 msgstr "no se puede abrir la base de datos %s"
 
-#: tools/gdbmshell.c:252
+#: tools/gdbmshell.c:247
 #, c-format
 msgid "Bucket #%d"
 msgstr "Cubo #%d"
 
-#: tools/gdbmshell.c:255
+#: tools/gdbmshell.c:250
 #, c-format
 msgid ""
 "address     = %lu\n"
@@ -438,7 +437,7 @@ msgstr ""
 "pref disp   = %08x\n"
 "referencias = %u"
 
-#: tools/gdbmshell.c:270
+#: tools/gdbmshell.c:265
 #, c-format
 msgid ""
 "count       = %d\n"
@@ -447,16 +446,15 @@ msgstr ""
 "cuenta      = %d\n"
 "fact carga  = %3d\n"
 
-#: tools/gdbmshell.c:275
+#: tools/gdbmshell.c:270
 msgid "Hash Table:\n"
 msgstr "Tabla de Dispersión:\n"
 
-#: tools/gdbmshell.c:277
-#, c-format
+#: tools/gdbmshell.c:272
 msgid "    #    hash value     key size    data size     data adr home  key start\n"
 msgstr "    #    valor disp     tam.llave  tam datos     datos dir ini  lla inicio\n"
 
-#: tools/gdbmshell.c:295
+#: tools/gdbmshell.c:290
 #, c-format
 msgid ""
 "\n"
@@ -465,21 +463,20 @@ msgstr ""
 "\n"
 "Cuenta disp = %d\n"
 
-#: tools/gdbmshell.c:296
-#, c-format
+#: tools/gdbmshell.c:291
 msgid "Address           size\n"
 msgstr "Dirección         tamaño\n"
 
-#: tools/gdbmshell.c:347
+#: tools/gdbmshell.c:317
 msgid "header block"
 msgstr "bloque cabecera"
 
-#: tools/gdbmshell.c:349
+#: tools/gdbmshell.c:319
 #, c-format
 msgid "block = %lu"
 msgstr "bloq  = %lu"
 
-#: tools/gdbmshell.c:350
+#: tools/gdbmshell.c:320
 #, c-format
 msgid ""
 "\n"
@@ -491,7 +488,7 @@ msgstr ""
 "cuent = %d\n"
 "\n"
 
-#: tools/gdbmshell.c:374
+#: tools/gdbmshell.c:344
 #, c-format
 msgid ""
 "Bucket Cache (size %zu/%zu):\n"
@@ -500,141 +497,141 @@ msgstr ""
 "Caché Cubo (tamaño %zu/%zu):\n"
 "  Índice:        Direcc   Modif    Disp_Datos \n"
 
-#: tools/gdbmshell.c:381
+#: tools/gdbmshell.c:351
 msgid "True"
 msgstr "Verdadero"
 
-#: tools/gdbmshell.c:381
+#: tools/gdbmshell.c:351
 msgid "False"
 msgstr "Falso"
 
-#: tools/gdbmshell.c:386
-#, c-format
-msgid "Bucket cache is empty.\n"
-msgstr "El caché de cubo está vacío.\n"
+#: tools/gdbmshell.c:356
+msgid "Bucket cache is empty."
+msgstr "El caché de cubo está vacío."
 
-#: tools/gdbmshell.c:463
+#: tools/gdbmshell.c:433
 msgid "nothing to close"
 msgstr "nada que cerrar"
 
-#: tools/gdbmshell.c:506
+#: tools/gdbmshell.c:476
 msgid "count buffer overflow"
 msgstr "desbordamiento de la cuenta de búfer"
 
-#: tools/gdbmshell.c:509
+#: tools/gdbmshell.c:479
 #, c-format
 msgid "There is %s item in the database.\n"
 msgid_plural "There are %s items in the database.\n"
 msgstr[0] "Hay %s ítem en la base de datos.\n"
 msgstr[1] "Hay %s ítemes en la base de datos.\n"
 
-#: tools/gdbmshell.c:526 tools/gdbmshell.c:550 tools/gdbmshell.c:630
+#: tools/gdbmshell.c:496 tools/gdbmshell.c:520 tools/gdbmshell.c:601
 msgid "No such item found"
 msgstr "No se encontró ese ítem."
 
-#: tools/gdbmshell.c:529
+#: tools/gdbmshell.c:499
 msgid "Can't delete"
 msgstr "No se puede borrar"
 
-#: tools/gdbmshell.c:553
+#: tools/gdbmshell.c:523
 msgid "Can't fetch data"
 msgstr "No se puede obtener datos"
 
-#: tools/gdbmshell.c:566
+#: tools/gdbmshell.c:536
 msgid "Item not inserted"
 msgstr "No se insertó ese ítem"
 
-#: tools/gdbmshell.c:594
-#, c-format
+#: tools/gdbmshell.c:565
 msgid "No such item found.\n"
 msgstr "No se encontró ese ítem.\n"
 
-#: tools/gdbmshell.c:597
+#: tools/gdbmshell.c:568
 msgid "Can't find first key"
 msgstr "No se puede encontrar la primera llave"
 
-#: tools/gdbmshell.c:634
+#: tools/gdbmshell.c:605
 msgid "Can't find next key"
 msgstr "No se puede encontrar la siguiente llave"
 
-#: tools/gdbmshell.c:645
+#: tools/gdbmshell.c:616
 msgid "Reorganization failed"
 msgstr "Falló la reorganización"
 
-#: tools/gdbmshell.c:649
+#: tools/gdbmshell.c:620
 msgid "Reorganization succeeded."
 msgstr "Reorganización correcta."
 
-#: tools/gdbmshell.c:702 tools/gdbmshell.c:751 tools/gdbmshell.c:1599
-#: tools/gdbmshell.c:1635
+#: tools/gdbmshell.c:673 tools/gdbmshell.c:722 tools/gdbmshell.c:1735
+#: tools/gdbmshell.c:1771
 #, c-format
 msgid "unrecognized argument: %s"
 msgstr "no se reconoce el argumento: %s"
 
-#: tools/gdbmshell.c:710
+#: tools/gdbmshell.c:681
 #, c-format
 msgid "%s: bad argument type"
 msgstr "%s: tipo de argumento erróneo"
 
-#: tools/gdbmshell.c:715
+#: tools/gdbmshell.c:686
 msgid "unexpected compound statement"
 msgstr "declaración compuesta inesperada"
 
-#: tools/gdbmshell.c:724 tools/gdbmshell.c:734 tools/gdbmshell.c:744
-#: tools/gdbmshell.c:856 tools/gdbmshell.c:865
+#: tools/gdbmshell.c:695 tools/gdbmshell.c:705 tools/gdbmshell.c:715
+#: tools/gdbmshell.c:796 tools/gdbmshell.c:805
 #, c-format
 msgid "not a number (stopped near %s)"
 msgstr "no es un número (se detuvo cerca de %s)"
 
-#: tools/gdbmshell.c:757
+#: tools/gdbmshell.c:728
 msgid "unexpected datum"
 msgstr "dato inesperado"
 
-#: tools/gdbmshell.c:767
-#, c-format
-msgid "Recovery succeeded.\n"
-msgstr "Recuperación correcta.\n"
+#: tools/gdbmshell.c:738
+msgid "Recovery succeeded."
+msgstr "Recuperación correcta."
 
-#: tools/gdbmshell.c:771
+#: tools/gdbmshell.c:742
 #, c-format
 msgid "Keys recovered: %lu, failed: %lu, duplicate: %lu\n"
 msgstr "Llaves recuperadas: %lu, con fallo: %lu, duplicadas: %lu\n"
 
-#: tools/gdbmshell.c:776
+#: tools/gdbmshell.c:747
 #, c-format
 msgid "Buckets recovered: %lu, failed: %lu\n"
 msgstr "Cubos recuperados: %lu, con fallo: %lu\n"
 
-#: tools/gdbmshell.c:784
+#: tools/gdbmshell.c:755
 #, c-format
 msgid "Original database preserved in file %s"
 msgstr "Se preserva la base de datos original en el fichero %s"
 
-#: tools/gdbmshell.c:792
+#: tools/gdbmshell.c:763
 msgid "Recovery failed"
 msgstr "Falló la recuperación"
 
-#: tools/gdbmshell.c:843 tools/gdbmshell.c:926
-#, c-format
-msgid "no current bucket\n"
-msgstr "sin cubo actual\n"
+#: tools/gdbmshell.c:783 tools/gdbmshell.c:1696
+msgid "no current bucket"
+msgstr "sin cubo actual"
 
-#: tools/gdbmshell.c:893
+#: tools/gdbmshell.c:823
 #, c-format
 msgid "bucket number out of range (0..%lu)"
 msgstr "el número de cubo está fuera del intervalo (0..%lu)"
 
-#: tools/gdbmshell.c:936 tools/gdbmshell.c:948
+#: tools/gdbmshell.c:874
+#, c-format
+msgid "no current bucket\n"
+msgstr "sin cubo actual\n"
+
+#: tools/gdbmshell.c:884 tools/gdbmshell.c:896
 #, c-format
 msgid "no sibling\n"
 msgstr "sin compañero\n"
 
-#: tools/gdbmshell.c:996
-#, c-format
-msgid "Hash table directory.\n"
-msgstr "Directorio de tabla de dispersión.\n"
+#: tools/gdbmshell.c:927
+msgid "Hash table directory."
+msgstr "Directorio de tabla de dispersión."
 
-#: tools/gdbmshell.c:997
+#: tools/gdbmshell.c:929
 #, c-format
 msgid ""
 "  Size =  %d.  Capacity = %lu.  Bits = %d,  Buckets = %zu.\n"
@@ -643,20 +640,19 @@ msgstr ""
 "  Tamaño = %d.  Capacidad = %lu. Bits = %d,  Cubos = %zu.\n"
 "\n"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Index"
 msgstr "Índice"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Hash Pfx"
 msgstr "Pref Disp"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Bucket address"
 msgstr "Dirección de cubo"
 
-#: tools/gdbmshell.c:1072
-#, c-format
+#: tools/gdbmshell.c:972
 msgid ""
 "\n"
 "File Header: \n"
@@ -666,68 +662,67 @@ msgstr ""
 "Cabecera de fichero: \n"
 "\n"
 
-#: tools/gdbmshell.c:1073
+#: tools/gdbmshell.c:973
 #, c-format
 msgid "  type            = %s\n"
 msgstr "  tipo            = %s\n"
 
-#: tools/gdbmshell.c:1074
+#: tools/gdbmshell.c:974
 #, c-format
 msgid "  directory start = %lu\n"
 msgstr "  directorio inicio = %lu.\n"
 
-#: tools/gdbmshell.c:1076
+#: tools/gdbmshell.c:976
 #, c-format
 msgid "  directory size  = %d\n"
 msgstr "  tam directorio  = %d\n"
 
-#: tools/gdbmshell.c:1077
+#: tools/gdbmshell.c:977
 #, c-format
 msgid "  directory depth = %d\n"
 msgstr "  prof directorio = %d\n"
 
-#: tools/gdbmshell.c:1078
+#: tools/gdbmshell.c:978
 #, c-format
 msgid "  block size      = %d\n"
 msgstr "  tamaño bloque   = %d\n"
 
-#: tools/gdbmshell.c:1079
+#: tools/gdbmshell.c:979
 #, c-format
 msgid "  bucket elems    = %d\n"
 msgstr "  elementos cubo  = %d\n"
 
-#: tools/gdbmshell.c:1080
+#: tools/gdbmshell.c:980
 #, c-format
 msgid "  bucket size     = %d\n"
 msgstr "  tamaño cubo     = %d\n"
 
-#: tools/gdbmshell.c:1081
+#: tools/gdbmshell.c:981
 #, c-format
 msgid "  header magic    = %x\n"
 msgstr "  cabecera mágica = %x\n"
 
-#: tools/gdbmshell.c:1082
+#: tools/gdbmshell.c:982
 #, c-format
 msgid "  next block      = %lu\n"
 msgstr "  sig bloque      = %lu\n"
 
-#: tools/gdbmshell.c:1085
+#: tools/gdbmshell.c:985
 #, c-format
 msgid "  avail size      = %d\n"
 msgstr "  tamaño disp     = %d\n"
 
-#: tools/gdbmshell.c:1086
+#: tools/gdbmshell.c:986
 #, c-format
 msgid "  avail count     = %d\n"
 msgstr "  cuenta disp     = %d\n"
 
-#: tools/gdbmshell.c:1087
+#: tools/gdbmshell.c:987
 #, c-format
 msgid "  avail next block= %lu\n"
 msgstr "  sig bloque dispo= %lu\n"
 
-#: tools/gdbmshell.c:1092
-#, c-format
+#: tools/gdbmshell.c:992
 msgid ""
 "\n"
 "Extended Header: \n"
@@ -737,377 +732,393 @@ msgstr ""
 "Cabecera Extendida: \n"
 "\n"
 
-#: tools/gdbmshell.c:1093
+#: tools/gdbmshell.c:993
 #, c-format
 msgid "      version = %d\n"
 msgstr "      versión = %d\n"
 
-#: tools/gdbmshell.c:1094
+#: tools/gdbmshell.c:994
 #, c-format
 msgid "      numsync = %u\n"
 msgstr "      sincnum = %u\n"
 
-#: tools/gdbmshell.c:1208
+#: tools/gdbmshell.c:1108
 msgid "bad file mode"
 msgstr "modo de fichero erróneo"
 
-#: tools/gdbmshell.c:1218
+#: tools/gdbmshell.c:1118
 msgid "insufficient precision"
 msgstr "precisión insuficiente"
 
 #. TRANSLATORS: Stands for "Not Available".
-#: tools/gdbmshell.c:1231
+#: tools/gdbmshell.c:1131
 msgid "N/A"
 msgstr "N/D"
 
-#: tools/gdbmshell.c:1239 tools/gdbmshell.c:1244
+#: tools/gdbmshell.c:1140 tools/gdbmshell.c:1145
 msgid "can't open database"
 msgstr "no se puede abrir la base de datos"
 
-#: tools/gdbmshell.c:1249
+#: tools/gdbmshell.c:1150
 msgid "not a regular file"
 msgstr "no es un fichero regular"
 
-#: tools/gdbmshell.c:1254
+#: tools/gdbmshell.c:1155
 msgid "ERROR"
 msgstr "ERROR"
 
-#: tools/gdbmshell.c:1264
+#: tools/gdbmshell.c:1165
 #, c-format
 msgid "%s: ERROR: can't stat: %s"
 msgstr "%s: ERROR: no se puede ejecutar stat: %s"
 
-#: tools/gdbmshell.c:1288
+#: tools/gdbmshell.c:1190
 msgid "Invalid arguments in call to gdbm_latest_snapshot"
 msgstr "Argumentos inválidos en la llamada a gdbm_latest_snapshot"
 
-#: tools/gdbmshell.c:1293
+#: tools/gdbmshell.c:1195
 msgid "Function is not implemented: GDBM is built without crash-tolerance support"
 msgstr "No se implementó la función: GDBM se compiló sin el soporte de tolerancia para caídas"
 
-#: tools/gdbmshell.c:1301
+#: tools/gdbmshell.c:1203
 msgid "Selected the most recent snapshot"
 msgstr "Se seleccionó la instantánea más reciente"
 
-#: tools/gdbmshell.c:1305
+#: tools/gdbmshell.c:1207
 msgid "Neither snapshot is readable"
 msgstr "Ninguna instantánea es legible"
 
-#: tools/gdbmshell.c:1310
+#: tools/gdbmshell.c:1212
 msgid "Error selecting snapshot"
 msgstr "Error al seleccionar instantánea"
 
-#: tools/gdbmshell.c:1315
+#: tools/gdbmshell.c:1217
 msgid "Snapshot modes and dates are the same"
 msgstr "Los modos y fechas de la instantánea son los mismos"
 
-#: tools/gdbmshell.c:1320
+#: tools/gdbmshell.c:1222
 msgid "Snapshot sync counters differ by more than 1"
 msgstr "Los contadores de sincronización de instantánea difieren por más de 1"
 
-#: tools/gdbmshell.c:1348
+#: tools/gdbmshell.c:1250
 #, c-format
 msgid "unexpected error code: %d"
 msgstr "código de error inesperado: %d"
 
-#: tools/gdbmshell.c:1368
+#: tools/gdbmshell.c:1270
 #, c-format
 msgid "hash value = %x, bucket #%u, slot %u"
 msgstr "valor disp = %x, cubo #%u, ranura %u"
 
-#: tools/gdbmshell.c:1374
+#: tools/gdbmshell.c:1276
 #, c-format
 msgid "hash value = %x"
 msgstr "valor disp = %x"
 
-#: tools/gdbmshell.c:1427
+#: tools/gdbmshell.c:1313
 #, c-format
 msgid "unrecognized parameter: %s\n"
 msgstr "no se reconoce el parámetro: %s\n"
 
-#: tools/gdbmshell.c:1434
+#: tools/gdbmshell.c:1320
 msgid "select bucket first\n"
 msgstr "seleccione primero el cubo\n"
 
-#: tools/gdbmshell.c:1485
+#: tools/gdbmshell.c:1345
 #, c-format
 msgid "error reading entry %d"
 msgstr "error al leer la entrada %d"
 
-#: tools/gdbmshell.c:1494 tools/gdbmshell.c:1532
+#: tools/gdbmshell.c:1354 tools/gdbmshell.c:1392
 msgid "the key was:"
 msgstr "la llave era:"
 
-#: tools/gdbmshell.c:1608
+#: tools/gdbmshell.c:1590
+#, c-format
+msgid "Bucket #%d, collisions: %d"
+msgstr "Cubo #%d, colisiones: %d"
+
+#: tools/gdbmshell.c:1609
+msgid "error reading entry"
+msgstr "error al leer la entrada"
+
+#: tools/gdbmshell.c:1688
+#, c-format
+msgid "%s(%d) failed"
+msgstr "falló %s(%d)"
+
+#: tools/gdbmshell.c:1744
 msgid "error dumping database"
 msgstr "error al volcar la base de datos"
 
-#: tools/gdbmshell.c:1667
+#: tools/gdbmshell.c:1803
 msgid "error restoring metadata"
 msgstr "error al restaurar metadatos"
 
-#: tools/gdbmshell.c:1700
+#: tools/gdbmshell.c:1836
 #, c-format
 msgid "Database file: %s\n"
 msgstr "Fichero de base de datos: %s\n"
 
-#: tools/gdbmshell.c:1702
+#: tools/gdbmshell.c:1838
 msgid "Database is open"
 msgstr "La base de datos está abierta"
 
-#: tools/gdbmshell.c:1704
+#: tools/gdbmshell.c:1840
 msgid "Database is not open"
 msgstr "La base de datos no está abierta"
 
-#: tools/gdbmshell.c:1759
+#: tools/gdbmshell.c:1895
 #, c-format
 msgid "unknown debug flag: %s"
 msgstr "opción de depuración desconocida: %s"
 
-#: tools/gdbmshell.c:1762
+#: tools/gdbmshell.c:1898
 #, c-format
 msgid "invalid type of argument %d"
 msgstr "tipo inválido de argumento %d"
 
-#: tools/gdbmshell.c:1767
-#, c-format
+#: tools/gdbmshell.c:1903
 msgid "Debug flags:"
 msgstr "Opciones de depuración:"
 
-#: tools/gdbmshell.c:1773
+#: tools/gdbmshell.c:1909
 msgid "none"
 msgstr "ninguno"
 
-#: tools/gdbmshell.c:1777
+#: tools/gdbmshell.c:1913
 msgid "compiled without debug support"
 msgstr "compilado sin soporte de depurador"
 
-#: tools/gdbmshell.c:1828
+#: tools/gdbmshell.c:1964
 #, c-format
 msgid "command failed with status %d"
 msgstr "falló la orden con estado %d"
 
-#: tools/gdbmshell.c:1831
+#: tools/gdbmshell.c:1967
 #, c-format
 msgid "command terminated on signal %d"
 msgstr "la orden terminó con la señal %d"
 
 #. TRANSLATORS: %s is the stream name
-#: tools/gdbmshell.c:1901
+#: tools/gdbmshell.c:2037
 #, c-format
 msgid "input history is not available for %s input stream"
 msgstr "la historia de entrada no está disponible para el flujo de entrada %s"
 
-#: tools/gdbmshell.c:1994
+#: tools/gdbmshell.c:2125
 msgid "count (number of entries)"
 msgstr "contador (número de entradas)"
 
-#: tools/gdbmshell.c:2004 tools/gdbmshell.c:2032 tools/gdbmshell.c:2085
-#: tools/gdbmshell.c:2194
+#: tools/gdbmshell.c:2135 tools/gdbmshell.c:2163 tools/gdbmshell.c:2216
+#: tools/gdbmshell.c:2325
 msgid "KEY"
 msgstr "LLAVE"
 
-#: tools/gdbmshell.c:2007
+#: tools/gdbmshell.c:2138
 msgid "delete a record"
 msgstr "borrar un registro"
 
-#: tools/gdbmshell.c:2017 tools/gdbmshell.c:2045 tools/gdbmtool.c:93
+#: tools/gdbmshell.c:2148 tools/gdbmshell.c:2176 tools/gdbmtool.c:93
 msgid "FILE"
 msgstr "FICHERO"
 
-#: tools/gdbmshell.c:2022
+#: tools/gdbmshell.c:2153
 msgid "export"
 msgstr "exportar"
 
-#: tools/gdbmshell.c:2035
+#: tools/gdbmshell.c:2166
 msgid "fetch record"
 msgstr "obtener registro"
 
-#: tools/gdbmshell.c:2050
+#: tools/gdbmshell.c:2181
 msgid "import"
 msgstr "importar"
 
-#: tools/gdbmshell.c:2062
+#: tools/gdbmshell.c:2193
 msgid "list"
 msgstr "listar"
 
-#: tools/gdbmshell.c:2072
+#: tools/gdbmshell.c:2203
 msgid "[KEY]"
 msgstr "[LLAVE]"
 
-#: tools/gdbmshell.c:2075
+#: tools/gdbmshell.c:2206
 msgid "continue iteration: get next key and datum"
 msgstr "continuar iteración: obtiene la siguiente llave y dato"
 
-#: tools/gdbmshell.c:2086
+#: tools/gdbmshell.c:2217
 msgid "DATA"
 msgstr "DATOS"
 
-#: tools/gdbmshell.c:2089
+#: tools/gdbmshell.c:2220
 msgid "store"
 msgstr "almacenaje"
 
-#: tools/gdbmshell.c:2098
+#: tools/gdbmshell.c:2229
 msgid "begin iteration: get first key and datum"
 msgstr "iniciar iteración: obtiene la primera llave y dato"
 
-#: tools/gdbmshell.c:2107
+#: tools/gdbmshell.c:2238
 msgid "reorganize"
 msgstr "reorganizar"
 
-#: tools/gdbmshell.c:2126
+#: tools/gdbmshell.c:2257
 msgid "recover the database"
 msgstr "recuperar la base de datos"
 
-#: tools/gdbmshell.c:2135
+#: tools/gdbmshell.c:2266
 msgid "print avail list"
 msgstr "escribir lista disponible"
 
-#: tools/gdbmshell.c:2145
+#: tools/gdbmshell.c:2276
 msgid "[NUMBER]"
 msgstr "[NÚMERO]"
 
-#: tools/gdbmshell.c:2148
+#: tools/gdbmshell.c:2279
 msgid "print a bucket"
 msgstr "muestra un cubo"
 
-#: tools/gdbmshell.c:2157
+#: tools/gdbmshell.c:2288
 msgid "print current bucket"
 msgstr "muestra el cubo actual"
 
-#: tools/gdbmshell.c:2166
+#: tools/gdbmshell.c:2297
 msgid "print sibling bucket"
 msgstr "muestra el cubo compañero"
 
-#: tools/gdbmshell.c:2175
+#: tools/gdbmshell.c:2306
 msgid "print hash directory"
 msgstr "muestra la dispersión del directorio"
 
-#: tools/gdbmshell.c:2184
+#: tools/gdbmshell.c:2315
 msgid "print database file header"
 msgstr "escribe la cabecera del fichero de base de datos"
 
-#: tools/gdbmshell.c:2197
+#: tools/gdbmshell.c:2328
 msgid "hash value of key"
 msgstr "valor de dispersión de la llave"
 
-#: tools/gdbmshell.c:2205
+#: tools/gdbmshell.c:2336
 msgid "print the bucket cache"
 msgstr "muestra el caché del cubo"
 
-#: tools/gdbmshell.c:2214
+#: tools/gdbmshell.c:2345
 msgid "print current program status"
 msgstr "muestra el estado actual del programa"
 
-#: tools/gdbmshell.c:2222
+#: tools/gdbmshell.c:2353
 msgid "Synchronize the database with disk copy"
 msgstr "Sincroniza la base de datos con la copia en disco"
 
-#: tools/gdbmshell.c:2231
+#: tools/gdbmshell.c:2362
 msgid "Upgrade the database to extended format"
 msgstr "Actualiza la base de datos al formato extendido"
 
-#: tools/gdbmshell.c:2240
+#: tools/gdbmshell.c:2371
 msgid "Downgrade the database to standard format"
 msgstr "Rebaja la base de datos al formato estándar"
 
-#: tools/gdbmshell.c:2254
+#: tools/gdbmshell.c:2385
 msgid "analyze two database snapshots"
 msgstr "analiza dos instantáneas de base de datos"
 
-#: tools/gdbmshell.c:2262
+#: tools/gdbmshell.c:2393
 msgid "print version of gdbm"
 msgstr "muestra la versión de gdbm"
 
-#: tools/gdbmshell.c:2270
+#: tools/gdbmshell.c:2401
 msgid "print this help list"
 msgstr "muestra esta lista de ayuda"
 
-#: tools/gdbmshell.c:2279
+#: tools/gdbmshell.c:2409
 msgid "quit the program"
 msgstr "salir del programa"
 
-#: tools/gdbmshell.c:2291
+#: tools/gdbmshell.c:2421
 msgid "set or list variables"
 msgstr "establece o lista variables"
 
-#: tools/gdbmshell.c:2302
+#: tools/gdbmshell.c:2432
 msgid "unset variables"
 msgstr "borra variables"
 
-#: tools/gdbmshell.c:2314
+#: tools/gdbmshell.c:2444
 msgid "define datum structure"
 msgstr "define la estructura del dato"
 
-#: tools/gdbmshell.c:2325
+#: tools/gdbmshell.c:2455
 msgid "source command script"
 msgstr "lee guión con órdenes"
 
-#: tools/gdbmshell.c:2333
+#: tools/gdbmshell.c:2463
 msgid "close the database"
 msgstr "cierra la base de datos"
 
-#: tools/gdbmshell.c:2345
+#: tools/gdbmshell.c:2475
 msgid "open new database"
 msgstr "abre base de datos nueva"
 
-#: tools/gdbmshell.c:2354
+#: tools/gdbmshell.c:2484
 msgid "[FROM]"
 msgstr "[ORIGEN]"
 
-#: tools/gdbmshell.c:2355
+#: tools/gdbmshell.c:2485
 msgid "[COUNT]"
 msgstr "[CUENTA]"
 
-#: tools/gdbmshell.c:2358
+#: tools/gdbmshell.c:2488
 msgid "show input history"
 msgstr "muestra la historia de entradas"
 
-#: tools/gdbmshell.c:2367
+#: tools/gdbmshell.c:2497
 msgid "query/set debug level"
 msgstr "consulta/establece el nivel de depuración"
 
-#: tools/gdbmshell.c:2386
+#: tools/gdbmshell.c:2516
 msgid "invoke the shell"
 msgstr "invoca el shell"
 
-#: tools/gdbmshell.c:2398
+#: tools/gdbmshell.c:2528
 msgid "describe GDBM error code"
 msgstr "describe el código de error GDBM"
 
-#: tools/gdbmshell.c:2547
+#: tools/gdbmshell.c:2537 tools/gdbmshell.c:2538
+msgid "[BUCKET]"
+msgstr "[CUBO]"
+
+#: tools/gdbmshell.c:2541
+msgid "find colliding entries in buckets"
+msgstr "busca entradas en colisión en cubos"
+
+#: tools/gdbmshell.c:2693
 msgid "Invalid command. Try ? for help."
 msgstr "Orden inválida. Pruebe ? para ayuda."
 
-#: tools/gdbmshell.c:2548
+#: tools/gdbmshell.c:2694
 msgid "Unknown command"
 msgstr "Orden desconocida"
 
-#: tools/gdbmshell.c:2863
+#: tools/gdbmshell.c:3009
 #, c-format
 msgid "cannot coerce %s to %s"
 msgstr "no se puede obligar %s a %s"
 
-#: tools/gdbmshell.c:3044
+#: tools/gdbmshell.c:3191
 #, c-format
 msgid "%s: not enough arguments"
 msgstr "%s: sin argumentos suficientes"
 
-#: tools/gdbmshell.c:3052
+#: tools/gdbmshell.c:3199
 msgid "unexpected eof"
 msgstr "fin de fichero inesperado"
 
-#: tools/gdbmshell.c:3068
+#: tools/gdbmshell.c:3215
 #, c-format
 msgid "%s: too many arguments"
 msgstr "%s: demasiados argumentos"
 
-#: tools/gdbmshell.c:3129
-#, c-format
-msgid "cannot run pager `%s': %s"
-msgstr "no se puede ejecutar el paginador `%s': %s"
-
-#: tools/gdbmshell.c:3234
+#: tools/gdbmshell.c:3370
 #, c-format
 msgid ""
 "\n"
@@ -1211,62 +1222,62 @@ msgstr "descriptor de fichero inválido: %s"
 #: tools/gdbmtool.c:226
 #, c-format
 msgid "unknown option %s; try `%s -h' for more info"
-msgstr "opción %s desconocida; intente `%s -h' para más información"
+msgstr "opción %s desconocida; intente «%s -h» para más información"
 
 #: tools/gdbmtool.c:229
 #, c-format
 msgid "unknown option %c; try `%s -h' for more info"
-msgstr "opción %c desconocida; intente `%s -h' para más información"
+msgstr "opción %c desconocida; intente «%s -h» para más información"
 
 #: tools/gdbmtool.c:253
 msgid "--file and command cannot be used together"
 msgstr "--file y command no se pueden usar al mismo tiempo"
 
-#: tools/gram.y:179
+#: tools/gram.y:187
 #, c-format
 msgid "duplicate tag: %s"
 msgstr "etiqueta duplicada: %s"
 
-#: tools/gram.y:261
+#: tools/gram.y:269
 #, c-format
 msgid "expected \"key\" or \"content\", but found \"%s\""
 msgstr "se esperaba «key» o «content», pero se encontró «%s»"
 
-#: tools/gram.y:333 tools/gram.y:362 tools/gram.y:394
+#: tools/gram.y:341 tools/gram.y:370 tools/gram.y:402
 #, c-format
 msgid "no such variable: %s"
 msgstr "no existe esa variable: %s"
 
-#: tools/gram.y:337
+#: tools/gram.y:345
 #, c-format
 msgid "%s is not a boolean variable"
 msgstr "%s no una variable booleana"
 
-#: tools/gram.y:341
+#: tools/gram.y:349
 #, c-format
 msgid "%s: setting is not allowed"
 msgstr "%s: no se permite modificar"
 
-#: tools/gram.y:345
+#: tools/gram.y:353
 msgid "can't set variable"
 msgstr "no se puede definir la variable"
 
-#: tools/gram.y:349 tools/gram.y:374
+#: tools/gram.y:357 tools/gram.y:382
 #, c-format
 msgid "unexpected error setting %s: %d"
 msgstr "error de definición inesperado %s: %d"
 
-#: tools/gram.y:366
+#: tools/gram.y:374
 #, c-format
 msgid "%s: bad variable type"
 msgstr "%s: tipo de variable errónea"
 
-#: tools/gram.y:370
+#: tools/gram.y:378
 #, c-format
 msgid "%s: value %s is not allowed"
 msgstr "%s: no se permite el valor %s"
 
-#: tools/gram.y:398
+#: tools/gram.y:406
 #, c-format
 msgid "%s: variable cannot be unset"
 msgstr "%s: la variable no se puede borrar"
@@ -1298,6 +1309,20 @@ msgstr "%s ya se leyó aquí"
 #: tools/lex.l:259 tools/lex.l:269
 msgid "invalid #line statement"
 msgstr "declaración #line inválida"
+
+#: tools/lex.l:350
+msgid "malformed pipeline"
+msgstr "tubería malformada"
+
+#: tools/pagerfile.c:44
+#, c-format
+msgid "cannot run pager `%s': %s"
+msgstr "no se puede ejecutar el paginador «%s»: %s"
+
+#: tools/pagerfile.c:215
+#, c-format
+msgid "cannot run command `%s': %s"
+msgstr "no se puede ejecutar la orden «%s»: %s"
 
 #: tools/parseopt.c:49
 msgid "give this help list"
@@ -1384,7 +1409,7 @@ msgstr "©"
 msgid "Please, reply 'y' or 'n'"
 msgstr "Por favor, responda 'y' o 'n'"
 
-#: tools/var.c:792
+#: tools/var.c:795
 #, c-format
 msgid "unrecognized error code: %s"
 msgstr "no se reconoce el código de error: %s"

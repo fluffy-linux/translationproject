@@ -2,13 +2,13 @@
 # Copyright (C) 2011 Free Software Foundation, Inc.
 # This file is distributed under the same license as the gdbm package.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2011, 2013, 2016, 2018, 2020, 2021, 2022, 2024.
+# Yuri Chornoivan <yurchor@ukr.net>, 2011, 2013, 2016, 2018, 2020, 2021, 2022, 2024, 2025.
 msgid ""
 msgstr ""
-"Project-Id-Version: gdbm 1.23.90\n"
+"Project-Id-Version: gdbm 1.26\n"
 "Report-Msgid-Bugs-To: bug-gdbm@gnu.org\n"
-"POT-Creation-Date: 2024-06-17 17:56+0300\n"
-"PO-Revision-Date: 2024-06-18 12:09+0300\n"
+"POT-Creation-Date: 2025-07-30 13:18+0300\n"
+"PO-Revision-Date: 2025-07-30 17:19+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -217,45 +217,44 @@ msgstr "Не вдалося визначити справжній шлях"
 msgid "Function usage error"
 msgstr "Помилка у використанні функції"
 
-#: src/recover.c:272
+#: src/recover.c:270
 #, c-format
 msgid "can't read bucket #%d: %s"
 msgstr "не вдалося прочитати ділянку №%d: %s"
 
-#: src/recover.c:300
+#: src/recover.c:298
 #, c-format
 msgid "can't read key pair %d:%d (%lu:%d): %s"
 msgstr "не вдалося прочитати пару ключів %d:%d (%lu:%d): %s"
 
-#: src/recover.c:330
+#: src/recover.c:328
 #, c-format
 msgid "ignoring duplicate key %d:%d (%lu:%d)"
 msgstr "ігноруємо дубльований ключ %d:%d (%lu:%d)"
 
-#: src/recover.c:340
+#: src/recover.c:338
 #, c-format
 msgid "fatal: can't store element %d:%d (%lu:%d): %s"
 msgstr "критична помилка: не вдалося зберегти елемент %d:%d (%lu:%d): %s"
 
 #: tools/datconv.c:291
-#, c-format
 msgid "(not enough data)"
 msgstr "(недостатньо даних)"
 
-#: tools/datconv.c:383
+#: tools/datconv.c:391
 msgid "cannot convert"
 msgstr "не вдалося перетворити"
 
-#: tools/datconv.c:392
+#: tools/datconv.c:400
 #, c-format
 msgid "cannot convert value #%d: %s"
 msgstr "не вдалося перетворити значення №%d: %s"
 
-#: tools/datconv.c:418 tools/datconv.c:467
+#: tools/datconv.c:426 tools/datconv.c:475
 msgid "mixing tagged and untagged values is not allowed"
 msgstr "не можна одночасно використовувати значення з теґами і без теґів"
 
-#: tools/datconv.c:472
+#: tools/datconv.c:480
 #, c-format
 msgid "%s: no such field in datum"
 msgstr "%s: у даних немає такого поля"
@@ -395,7 +394,7 @@ msgstr "помилка gdbm_setopt: %s"
 msgid "error restoring metadata: %s (%s)"
 msgstr "помилка під час спроби відновлення метаданих: %s (%s)"
 
-#: tools/gdbm_load.c:306 tools/gdbmshell.c:1674
+#: tools/gdbm_load.c:306 tools/gdbmshell.c:1810
 #, c-format
 msgid "cannot load from %s"
 msgstr "не вдалося завантажити з %s"
@@ -404,29 +403,29 @@ msgstr "не вдалося завантажити з %s"
 msgid "gdbm_setopt failed"
 msgstr "помилка gdbm_setopt"
 
-#: tools/gdbmshell.c:64 tools/gdbmshell.c:157 tools/gdbmshell.c:361
-#: tools/gdbmshell.c:497 tools/gdbmshell.c:905 tools/gdbmshell.c:942
-#: tools/gdbmshell.c:951
+#: tools/gdbmshell.c:65 tools/gdbmshell.c:158 tools/gdbmshell.c:331
+#: tools/gdbmshell.c:467 tools/gdbmshell.c:856 tools/gdbmshell.c:890
+#: tools/gdbmshell.c:899
 #, c-format
 msgid "%s failed"
 msgstr "помилка %s"
 
-#: tools/gdbmshell.c:120
+#: tools/gdbmshell.c:121
 #, c-format
 msgid "database %s already exists; overwrite"
 msgstr "база даних %s вже існує; перезапис"
 
-#: tools/gdbmshell.c:151
+#: tools/gdbmshell.c:152
 #, c-format
 msgid "cannot open database %s"
 msgstr "не вдалося відкрити базу даних %s"
 
-#: tools/gdbmshell.c:252
+#: tools/gdbmshell.c:247
 #, c-format
 msgid "Bucket #%d"
 msgstr "Ділянка %d"
 
-#: tools/gdbmshell.c:255
+#: tools/gdbmshell.c:250
 #, c-format
 msgid ""
 "address     = %lu\n"
@@ -439,7 +438,7 @@ msgstr ""
 "префікс хешу= %08x\n"
 "посилання   = %u"
 
-#: tools/gdbmshell.c:270
+#: tools/gdbmshell.c:265
 #, c-format
 msgid ""
 "count       = %d\n"
@@ -448,16 +447,15 @@ msgstr ""
 "кількість   = %d\n"
 "коефіцієнт завантаження = %3d\n"
 
-#: tools/gdbmshell.c:275
+#: tools/gdbmshell.c:270
 msgid "Hash Table:\n"
 msgstr "Таблиця хешів:\n"
 
-#: tools/gdbmshell.c:277
-#, c-format
+#: tools/gdbmshell.c:272
 msgid "    #    hash value     key size    data size     data adr home  key start\n"
 msgstr "     #    значення хешу  розм. ключа розм. даних   адр. дан. домівка поч. ключа\n"
 
-#: tools/gdbmshell.c:295
+#: tools/gdbmshell.c:290
 #, c-format
 msgid ""
 "\n"
@@ -466,21 +464,20 @@ msgstr ""
 "\n"
 "Кіль. дост. = %d\n"
 
-#: tools/gdbmshell.c:296
-#, c-format
+#: tools/gdbmshell.c:291
 msgid "Address           size\n"
 msgstr "Адреса            розмір\n"
 
-#: tools/gdbmshell.c:347
+#: tools/gdbmshell.c:317
 msgid "header block"
 msgstr "блок заголовка"
 
-#: tools/gdbmshell.c:349
+#: tools/gdbmshell.c:319
 #, c-format
 msgid "block = %lu"
 msgstr "блок  = %lu"
 
-#: tools/gdbmshell.c:350
+#: tools/gdbmshell.c:320
 #, c-format
 msgid ""
 "\n"
@@ -491,7 +488,7 @@ msgstr ""
 "розмір= %d\n"
 "кільк.= %d\n"
 
-#: tools/gdbmshell.c:374
+#: tools/gdbmshell.c:344
 #, c-format
 msgid ""
 "Bucket Cache (size %zu/%zu):\n"
@@ -500,28 +497,27 @@ msgstr ""
 "Кеш ділянок (розмір %zu/%zu):\n"
 "  Номер:          Адреса   Змінено  Хеш_даних \n"
 
-#: tools/gdbmshell.c:381
+#: tools/gdbmshell.c:351
 msgid "True"
 msgstr "Так"
 
-#: tools/gdbmshell.c:381
+#: tools/gdbmshell.c:351
 msgid "False"
 msgstr "Ні"
 
-#: tools/gdbmshell.c:386
-#, c-format
-msgid "Bucket cache is empty.\n"
-msgstr "Кеш ділянок не порожній.\n"
+#: tools/gdbmshell.c:356
+msgid "Bucket cache is empty."
+msgstr "Кеш ділянок не порожній."
 
-#: tools/gdbmshell.c:463
+#: tools/gdbmshell.c:433
 msgid "nothing to close"
 msgstr "нічого закривати"
 
-#: tools/gdbmshell.c:506
+#: tools/gdbmshell.c:476
 msgid "count buffer overflow"
 msgstr "переповнення буфера лічильника"
 
-#: tools/gdbmshell.c:509
+#: tools/gdbmshell.c:479
 #, c-format
 msgid "There is %s item in the database.\n"
 msgid_plural "There are %s items in the database.\n"
@@ -530,113 +526,114 @@ msgstr[1] "У базі даних %s пункти.\n"
 msgstr[2] "У базі даних %s пунктів.\n"
 msgstr[3] "У базі даних %s пункт.\n"
 
-#: tools/gdbmshell.c:526 tools/gdbmshell.c:550 tools/gdbmshell.c:630
+#: tools/gdbmshell.c:496 tools/gdbmshell.c:520 tools/gdbmshell.c:601
 msgid "No such item found"
 msgstr "Такого пункту не знайдено"
 
-#: tools/gdbmshell.c:529
+#: tools/gdbmshell.c:499
 msgid "Can't delete"
 msgstr "Не вдалося вилучити"
 
-#: tools/gdbmshell.c:553
+#: tools/gdbmshell.c:523
 msgid "Can't fetch data"
 msgstr "Не вдалося отримати дані"
 
-#: tools/gdbmshell.c:566
+#: tools/gdbmshell.c:536
 msgid "Item not inserted"
 msgstr "Пункт не вставлено"
 
-#: tools/gdbmshell.c:594
-#, c-format
+#: tools/gdbmshell.c:565
 msgid "No such item found.\n"
 msgstr "Такого пункту не знайдено.\n"
 
-#: tools/gdbmshell.c:597
+#: tools/gdbmshell.c:568
 msgid "Can't find first key"
 msgstr "Не вдалося знайти перший ключ"
 
-#: tools/gdbmshell.c:634
+#: tools/gdbmshell.c:605
 msgid "Can't find next key"
 msgstr "Не вдалося знайти наступний ключ"
 
-#: tools/gdbmshell.c:645
+#: tools/gdbmshell.c:616
 msgid "Reorganization failed"
 msgstr "Спроба перевпорядкування завершилася невдало"
 
-#: tools/gdbmshell.c:649
+#: tools/gdbmshell.c:620
 msgid "Reorganization succeeded."
 msgstr "Успішне перевпорядкування."
 
-#: tools/gdbmshell.c:702 tools/gdbmshell.c:751 tools/gdbmshell.c:1599
-#: tools/gdbmshell.c:1635
+#: tools/gdbmshell.c:673 tools/gdbmshell.c:722 tools/gdbmshell.c:1735
+#: tools/gdbmshell.c:1771
 #, c-format
 msgid "unrecognized argument: %s"
 msgstr "невідомий аргумент: %s"
 
-#: tools/gdbmshell.c:710
+#: tools/gdbmshell.c:681
 #, c-format
 msgid "%s: bad argument type"
 msgstr "%s: помилковий тип аргументу"
 
-#: tools/gdbmshell.c:715
+#: tools/gdbmshell.c:686
 msgid "unexpected compound statement"
 msgstr "неочікувана поєднана інструкція"
 
-#: tools/gdbmshell.c:724 tools/gdbmshell.c:734 tools/gdbmshell.c:744
-#: tools/gdbmshell.c:856 tools/gdbmshell.c:865
+#: tools/gdbmshell.c:695 tools/gdbmshell.c:705 tools/gdbmshell.c:715
+#: tools/gdbmshell.c:796 tools/gdbmshell.c:805
 #, c-format
 msgid "not a number (stopped near %s)"
 msgstr "не є числом (зупинка поблизу %s)"
 
-#: tools/gdbmshell.c:757
+#: tools/gdbmshell.c:728
 msgid "unexpected datum"
 msgstr "неочікувані дані"
 
-#: tools/gdbmshell.c:767
-#, c-format
-msgid "Recovery succeeded.\n"
-msgstr "Успішне відновлення.\n"
+#: tools/gdbmshell.c:738
+msgid "Recovery succeeded."
+msgstr "Успішне відновлення."
 
-#: tools/gdbmshell.c:771
+#: tools/gdbmshell.c:742
 #, c-format
 msgid "Keys recovered: %lu, failed: %lu, duplicate: %lu\n"
 msgstr "Ключів відновлено: %lu, помилок: %lu, дублікатів: %lu\n"
 
-#: tools/gdbmshell.c:776
+#: tools/gdbmshell.c:747
 #, c-format
 msgid "Buckets recovered: %lu, failed: %lu\n"
 msgstr "Ділянок відновлено: %lu, помилок: %lu\n"
 
-#: tools/gdbmshell.c:784
+#: tools/gdbmshell.c:755
 #, c-format
 msgid "Original database preserved in file %s"
 msgstr "Початкову базу даних збережено у файлі %s"
 
-#: tools/gdbmshell.c:792
+#: tools/gdbmshell.c:763
 msgid "Recovery failed"
 msgstr "Помилка під час спроби відновлення"
 
-#: tools/gdbmshell.c:843 tools/gdbmshell.c:926
-#, c-format
-msgid "no current bucket\n"
-msgstr "немає поточної ділянки\n"
+#: tools/gdbmshell.c:783 tools/gdbmshell.c:1696
+msgid "no current bucket"
+msgstr "немає поточної ділянки"
 
-#: tools/gdbmshell.c:893
+#: tools/gdbmshell.c:823
 #, c-format
 msgid "bucket number out of range (0..%lu)"
 msgstr "номер ділянки поза припустимим діапазоном (0..%lu)"
 
-#: tools/gdbmshell.c:936 tools/gdbmshell.c:948
+#: tools/gdbmshell.c:874
+#, c-format
+msgid "no current bucket\n"
+msgstr "немає поточної ділянки\n"
+
+#: tools/gdbmshell.c:884 tools/gdbmshell.c:896
 #, c-format
 msgid "no sibling\n"
 msgstr "немає споріднених\n"
 
-#: tools/gdbmshell.c:996
-#, c-format
-msgid "Hash table directory.\n"
-msgstr "Каталог таблиці хешів.\n"
+#: tools/gdbmshell.c:927
+msgid "Hash table directory."
+msgstr "Каталог таблиці хешів."
 
-#: tools/gdbmshell.c:997
+#: tools/gdbmshell.c:929
 #, c-format
 msgid ""
 "  Size =  %d.  Capacity = %lu.  Bits = %d,  Buckets = %zu.\n"
@@ -645,20 +642,19 @@ msgstr ""
 "  Розмір =  %d.  Місткість = %lu.  Біти = %d, Ділянки = %zu.\n"
 "\n"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Index"
 msgstr "Покажчик"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Hash Pfx"
 msgstr "Pfx хешу"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Bucket address"
 msgstr "Адреса ділянки"
 
-#: tools/gdbmshell.c:1072
-#, c-format
+#: tools/gdbmshell.c:972
 msgid ""
 "\n"
 "File Header: \n"
@@ -668,68 +664,67 @@ msgstr ""
 "Заголовок файла: \n"
 "\n"
 
-#: tools/gdbmshell.c:1073
+#: tools/gdbmshell.c:973
 #, c-format
 msgid "  type            = %s\n"
 msgstr "  тип             = %s\n"
 
-#: tools/gdbmshell.c:1074
+#: tools/gdbmshell.c:974
 #, c-format
 msgid "  directory start = %lu\n"
 msgstr "  початок каталогу = %lu\n"
 
-#: tools/gdbmshell.c:1076
+#: tools/gdbmshell.c:976
 #, c-format
 msgid "  directory size  = %d\n"
 msgstr "  розмір каталогу = %d\n"
 
-#: tools/gdbmshell.c:1077
+#: tools/gdbmshell.c:977
 #, c-format
 msgid "  directory depth = %d\n"
 msgstr "  глибина каталогу = %d\n"
 
-#: tools/gdbmshell.c:1078
+#: tools/gdbmshell.c:978
 #, c-format
 msgid "  block size      = %d\n"
 msgstr "  розмір блоку    = %d\n"
 
-#: tools/gdbmshell.c:1079
+#: tools/gdbmshell.c:979
 #, c-format
 msgid "  bucket elems    = %d\n"
 msgstr "  елем. ділянки   = %d\n"
 
-#: tools/gdbmshell.c:1080
+#: tools/gdbmshell.c:980
 #, c-format
 msgid "  bucket size     = %d\n"
 msgstr "  розмір ділянки  = %d\n"
 
-#: tools/gdbmshell.c:1081
+#: tools/gdbmshell.c:981
 #, c-format
 msgid "  header magic    = %x\n"
 msgstr "  контр. сума загол. = %x\n"
 
-#: tools/gdbmshell.c:1082
+#: tools/gdbmshell.c:982
 #, c-format
 msgid "  next block      = %lu\n"
 msgstr "  наст. блок      = %lu\n"
 
-#: tools/gdbmshell.c:1085
+#: tools/gdbmshell.c:985
 #, c-format
 msgid "  avail size      = %d\n"
 msgstr "  дост. розмір    = %d\n"
 
-#: tools/gdbmshell.c:1086
+#: tools/gdbmshell.c:986
 #, c-format
 msgid "  avail count     = %d\n"
 msgstr "  дост. к-ть      = %d\n"
 
-#: tools/gdbmshell.c:1087
+#: tools/gdbmshell.c:987
 #, c-format
 msgid "  avail next block= %lu\n"
 msgstr "  дост. н. блок. = %lu\n"
 
-#: tools/gdbmshell.c:1092
-#, c-format
+#: tools/gdbmshell.c:992
 msgid ""
 "\n"
 "Extended Header: \n"
@@ -739,377 +734,393 @@ msgstr ""
 "Розширений заголовок: \n"
 "\n"
 
-#: tools/gdbmshell.c:1093
+#: tools/gdbmshell.c:993
 #, c-format
 msgid "      version = %d\n"
 msgstr "      версія  = %d\n"
 
-#: tools/gdbmshell.c:1094
+#: tools/gdbmshell.c:994
 #, c-format
 msgid "      numsync = %u\n"
 msgstr "      numsync = %u\n"
 
-#: tools/gdbmshell.c:1208
+#: tools/gdbmshell.c:1108
 msgid "bad file mode"
 msgstr "помилковий режим доступу до файла"
 
-#: tools/gdbmshell.c:1218
+#: tools/gdbmshell.c:1118
 msgid "insufficient precision"
 msgstr "недостатня точність"
 
 #. TRANSLATORS: Stands for "Not Available".
-#: tools/gdbmshell.c:1231
+#: tools/gdbmshell.c:1131
 msgid "N/A"
 msgstr "н/д"
 
-#: tools/gdbmshell.c:1239 tools/gdbmshell.c:1244
+#: tools/gdbmshell.c:1140 tools/gdbmshell.c:1145
 msgid "can't open database"
 msgstr "не вдалося відкрити базу даних"
 
-#: tools/gdbmshell.c:1249
+#: tools/gdbmshell.c:1150
 msgid "not a regular file"
 msgstr "не є звичайним файлом"
 
-#: tools/gdbmshell.c:1254
+#: tools/gdbmshell.c:1155
 msgid "ERROR"
 msgstr "ПОМИЛКА"
 
-#: tools/gdbmshell.c:1264
+#: tools/gdbmshell.c:1165
 #, c-format
 msgid "%s: ERROR: can't stat: %s"
 msgstr "%s: ПОМИЛКА: не вдалося статистично обробити: %s"
 
-#: tools/gdbmshell.c:1288
+#: tools/gdbmshell.c:1190
 msgid "Invalid arguments in call to gdbm_latest_snapshot"
 msgstr "Некоректні аргументи у виклику gdbm_latest_snapshot"
 
-#: tools/gdbmshell.c:1293
+#: tools/gdbmshell.c:1195
 msgid "Function is not implemented: GDBM is built without crash-tolerance support"
 msgstr "Функцію не реалізовано: GDBM зібрано без підтримки crash-tolerance"
 
-#: tools/gdbmshell.c:1301
+#: tools/gdbmshell.c:1203
 msgid "Selected the most recent snapshot"
 msgstr "Вибрано найсвіжіший знімок"
 
-#: tools/gdbmshell.c:1305
+#: tools/gdbmshell.c:1207
 msgid "Neither snapshot is readable"
 msgstr "Жоден зі знімків не є придатним до читання"
 
-#: tools/gdbmshell.c:1310
+#: tools/gdbmshell.c:1212
 msgid "Error selecting snapshot"
 msgstr "Помилка під час вибору знімка"
 
-#: tools/gdbmshell.c:1315
+#: tools/gdbmshell.c:1217
 msgid "Snapshot modes and dates are the same"
 msgstr "Режими доступу і дати знімків є тотожними"
 
-#: tools/gdbmshell.c:1320
+#: tools/gdbmshell.c:1222
 msgid "Snapshot sync counters differ by more than 1"
 msgstr "Лічильники синхронізації знімків відрізняються на значення, яке перевищує 1"
 
-#: tools/gdbmshell.c:1348
+#: tools/gdbmshell.c:1250
 #, c-format
 msgid "unexpected error code: %d"
 msgstr "неочікуваний код помилки: %d"
 
-#: tools/gdbmshell.c:1368
+#: tools/gdbmshell.c:1270
 #, c-format
 msgid "hash value = %x, bucket #%u, slot %u"
 msgstr "значення хешу = %x, ділянка %u, слот %u"
 
-#: tools/gdbmshell.c:1374
+#: tools/gdbmshell.c:1276
 #, c-format
 msgid "hash value = %x"
 msgstr "значення хешу = %x"
 
-#: tools/gdbmshell.c:1427
+#: tools/gdbmshell.c:1313
 #, c-format
 msgid "unrecognized parameter: %s\n"
 msgstr "невідомий параметр: %s\n"
 
-#: tools/gdbmshell.c:1434
+#: tools/gdbmshell.c:1320
 msgid "select bucket first\n"
 msgstr "спочатку виберіть ділянку\n"
 
-#: tools/gdbmshell.c:1485
+#: tools/gdbmshell.c:1345
 #, c-format
 msgid "error reading entry %d"
 msgstr "помилка під час читання запису %d"
 
-#: tools/gdbmshell.c:1494 tools/gdbmshell.c:1532
+#: tools/gdbmshell.c:1354 tools/gdbmshell.c:1392
 msgid "the key was:"
 msgstr "ключем було:"
 
-#: tools/gdbmshell.c:1608
+#: tools/gdbmshell.c:1590
+#, c-format
+msgid "Bucket #%d, collisions: %d"
+msgstr "Кошик %d, конфлікти: %d"
+
+#: tools/gdbmshell.c:1609
+msgid "error reading entry"
+msgstr "помилка під час читання запису"
+
+#: tools/gdbmshell.c:1688
+#, c-format
+msgid "%s(%d) failed"
+msgstr "помилка %s(%d)"
+
+#: tools/gdbmshell.c:1744
 msgid "error dumping database"
 msgstr "помилка під час спроби створення дампу бази даних"
 
-#: tools/gdbmshell.c:1667
+#: tools/gdbmshell.c:1803
 msgid "error restoring metadata"
 msgstr "помилка під час спроби відновлення метаданих"
 
-#: tools/gdbmshell.c:1700
+#: tools/gdbmshell.c:1836
 #, c-format
 msgid "Database file: %s\n"
 msgstr "Файл бази даних: %s\n"
 
-#: tools/gdbmshell.c:1702
+#: tools/gdbmshell.c:1838
 msgid "Database is open"
 msgstr "Базу даних відкрито"
 
-#: tools/gdbmshell.c:1704
+#: tools/gdbmshell.c:1840
 msgid "Database is not open"
 msgstr "Базу даних не відкрито"
 
-#: tools/gdbmshell.c:1759
+#: tools/gdbmshell.c:1895
 #, c-format
 msgid "unknown debug flag: %s"
 msgstr "невідомий прапорець діагностики: %s"
 
-#: tools/gdbmshell.c:1762
+#: tools/gdbmshell.c:1898
 #, c-format
 msgid "invalid type of argument %d"
 msgstr "некоректний тип аргументу %d"
 
-#: tools/gdbmshell.c:1767
-#, c-format
+#: tools/gdbmshell.c:1903
 msgid "Debug flags:"
 msgstr "Прапорці діагностики:"
 
-#: tools/gdbmshell.c:1773
+#: tools/gdbmshell.c:1909
 msgid "none"
 msgstr "немає"
 
-#: tools/gdbmshell.c:1777
+#: tools/gdbmshell.c:1913
 msgid "compiled without debug support"
 msgstr "зібрано без підтримки діагностики"
 
-#: tools/gdbmshell.c:1828
+#: tools/gdbmshell.c:1964
 #, c-format
 msgid "command failed with status %d"
 msgstr "помилка команди зі станом %d"
 
-#: tools/gdbmshell.c:1831
+#: tools/gdbmshell.c:1967
 #, c-format
 msgid "command terminated on signal %d"
 msgstr "виконання команди перервано за сигналом %d"
 
 #. TRANSLATORS: %s is the stream name
-#: tools/gdbmshell.c:1901
+#: tools/gdbmshell.c:2037
 #, c-format
 msgid "input history is not available for %s input stream"
 msgstr "журнал введення недоступний для потоку введення %s"
 
-#: tools/gdbmshell.c:1994
+#: tools/gdbmshell.c:2125
 msgid "count (number of entries)"
 msgstr "порахувати (кількість записів)"
 
-#: tools/gdbmshell.c:2004 tools/gdbmshell.c:2032 tools/gdbmshell.c:2085
-#: tools/gdbmshell.c:2194
+#: tools/gdbmshell.c:2135 tools/gdbmshell.c:2163 tools/gdbmshell.c:2216
+#: tools/gdbmshell.c:2325
 msgid "KEY"
 msgstr "КЛЮЧ"
 
-#: tools/gdbmshell.c:2007
+#: tools/gdbmshell.c:2138
 msgid "delete a record"
 msgstr "вилучити запис"
 
-#: tools/gdbmshell.c:2017 tools/gdbmshell.c:2045 tools/gdbmtool.c:93
+#: tools/gdbmshell.c:2148 tools/gdbmshell.c:2176 tools/gdbmtool.c:93
 msgid "FILE"
 msgstr "ФАЙЛ"
 
-#: tools/gdbmshell.c:2022
+#: tools/gdbmshell.c:2153
 msgid "export"
 msgstr "експортувати"
 
-#: tools/gdbmshell.c:2035
+#: tools/gdbmshell.c:2166
 msgid "fetch record"
 msgstr "отримати запис"
 
-#: tools/gdbmshell.c:2050
+#: tools/gdbmshell.c:2181
 msgid "import"
 msgstr "імпортувати"
 
-#: tools/gdbmshell.c:2062
+#: tools/gdbmshell.c:2193
 msgid "list"
 msgstr "список"
 
-#: tools/gdbmshell.c:2072
+#: tools/gdbmshell.c:2203
 msgid "[KEY]"
 msgstr "[КЛЮЧ]"
 
-#: tools/gdbmshell.c:2075
+#: tools/gdbmshell.c:2206
 msgid "continue iteration: get next key and datum"
 msgstr "продовжити ітерацію: отримати наступний ключ і дані"
 
-#: tools/gdbmshell.c:2086
+#: tools/gdbmshell.c:2217
 msgid "DATA"
 msgstr "ДАНІ"
 
-#: tools/gdbmshell.c:2089
+#: tools/gdbmshell.c:2220
 msgid "store"
 msgstr "зберегти"
 
-#: tools/gdbmshell.c:2098
+#: tools/gdbmshell.c:2229
 msgid "begin iteration: get first key and datum"
 msgstr "почати ітерацію: отримати перший ключ і дані"
 
-#: tools/gdbmshell.c:2107
+#: tools/gdbmshell.c:2238
 msgid "reorganize"
 msgstr "перевпорядкувати"
 
-#: tools/gdbmshell.c:2126
+#: tools/gdbmshell.c:2257
 msgid "recover the database"
 msgstr "відновити базу даних"
 
-#: tools/gdbmshell.c:2135
+#: tools/gdbmshell.c:2266
 msgid "print avail list"
 msgstr "показати список доступних"
 
-#: tools/gdbmshell.c:2145
+#: tools/gdbmshell.c:2276
 msgid "[NUMBER]"
 msgstr "[НОМЕР]"
 
-#: tools/gdbmshell.c:2148
+#: tools/gdbmshell.c:2279
 msgid "print a bucket"
 msgstr "вивести ділянку"
 
-#: tools/gdbmshell.c:2157
+#: tools/gdbmshell.c:2288
 msgid "print current bucket"
 msgstr "вивести поточну ділянку"
 
-#: tools/gdbmshell.c:2166
+#: tools/gdbmshell.c:2297
 msgid "print sibling bucket"
 msgstr "вивести споріднену ділянку"
 
-#: tools/gdbmshell.c:2175
+#: tools/gdbmshell.c:2306
 msgid "print hash directory"
 msgstr "вивести каталог хешів"
 
-#: tools/gdbmshell.c:2184
+#: tools/gdbmshell.c:2315
 msgid "print database file header"
 msgstr "вивести заголовок файла бази даних"
 
-#: tools/gdbmshell.c:2197
+#: tools/gdbmshell.c:2328
 msgid "hash value of key"
 msgstr "хешувати значення ключа"
 
-#: tools/gdbmshell.c:2205
+#: tools/gdbmshell.c:2336
 msgid "print the bucket cache"
 msgstr "вивести ділянку кешу"
 
-#: tools/gdbmshell.c:2214
+#: tools/gdbmshell.c:2345
 msgid "print current program status"
 msgstr "вивести дані щодо поточного стану програми"
 
-#: tools/gdbmshell.c:2222
+#: tools/gdbmshell.c:2353
 msgid "Synchronize the database with disk copy"
 msgstr "Синхронізувати базу даних із копією на диску"
 
-#: tools/gdbmshell.c:2231
+#: tools/gdbmshell.c:2362
 msgid "Upgrade the database to extended format"
 msgstr "Розширити базу даних до розширеного формату"
 
-#: tools/gdbmshell.c:2240
+#: tools/gdbmshell.c:2371
 msgid "Downgrade the database to standard format"
 msgstr "Відновити стандартний формат бази даних"
 
-#: tools/gdbmshell.c:2254
+#: tools/gdbmshell.c:2385
 msgid "analyze two database snapshots"
 msgstr "проаналізувати два знімки бази даних"
 
-#: tools/gdbmshell.c:2262
+#: tools/gdbmshell.c:2393
 msgid "print version of gdbm"
 msgstr "вивести дані щодо версії gdbm"
 
-#: tools/gdbmshell.c:2270
+#: tools/gdbmshell.c:2401
 msgid "print this help list"
 msgstr "вивести цей довідковий список"
 
-#: tools/gdbmshell.c:2279
+#: tools/gdbmshell.c:2409
 msgid "quit the program"
 msgstr "завершити роботу програми"
 
-#: tools/gdbmshell.c:2291
+#: tools/gdbmshell.c:2421
 msgid "set or list variables"
 msgstr "встановити або показати список встановлених змінних"
 
-#: tools/gdbmshell.c:2302
+#: tools/gdbmshell.c:2432
 msgid "unset variables"
 msgstr "скасувати встановлення значень змінних"
 
-#: tools/gdbmshell.c:2314
+#: tools/gdbmshell.c:2444
 msgid "define datum structure"
 msgstr "визначити структуру даних"
 
-#: tools/gdbmshell.c:2325
+#: tools/gdbmshell.c:2455
 msgid "source command script"
 msgstr "початковий скрипт команди"
 
-#: tools/gdbmshell.c:2333
+#: tools/gdbmshell.c:2463
 msgid "close the database"
 msgstr "закрити базу даних"
 
-#: tools/gdbmshell.c:2345
+#: tools/gdbmshell.c:2475
 msgid "open new database"
 msgstr "відкрити нову базу даних"
 
-#: tools/gdbmshell.c:2354
+#: tools/gdbmshell.c:2484
 msgid "[FROM]"
 msgstr "[ЗВІДКИ]"
 
-#: tools/gdbmshell.c:2355
+#: tools/gdbmshell.c:2485
 msgid "[COUNT]"
 msgstr "[К-ТЬ]"
 
-#: tools/gdbmshell.c:2358
+#: tools/gdbmshell.c:2488
 msgid "show input history"
 msgstr "показати журнал введення"
 
-#: tools/gdbmshell.c:2367
+#: tools/gdbmshell.c:2497
 msgid "query/set debug level"
 msgstr "визначити або встановити рівень діагностики"
 
-#: tools/gdbmshell.c:2386
+#: tools/gdbmshell.c:2516
 msgid "invoke the shell"
 msgstr "викликати команду оболонку"
 
-#: tools/gdbmshell.c:2398
+#: tools/gdbmshell.c:2528
 msgid "describe GDBM error code"
 msgstr "описати код помилки GDBM"
 
-#: tools/gdbmshell.c:2547
+#: tools/gdbmshell.c:2537 tools/gdbmshell.c:2538
+msgid "[BUCKET]"
+msgstr "[КОШИК]"
+
+#: tools/gdbmshell.c:2541
+msgid "find colliding entries in buckets"
+msgstr "виявлено конфліктні записи у кошиках"
+
+#: tools/gdbmshell.c:2693
 msgid "Invalid command. Try ? for help."
 msgstr "Некоректна команда. Віддайте команду «?», щоб ознайомитися зі списком команд."
 
-#: tools/gdbmshell.c:2548
+#: tools/gdbmshell.c:2694
 msgid "Unknown command"
 msgstr "Невідома команда"
 
-#: tools/gdbmshell.c:2863
+#: tools/gdbmshell.c:3009
 #, c-format
 msgid "cannot coerce %s to %s"
 msgstr "не вдалося примусово виконати %s над %s"
 
-#: tools/gdbmshell.c:3044
+#: tools/gdbmshell.c:3191
 #, c-format
 msgid "%s: not enough arguments"
 msgstr "%s: недостатньо аргументів"
 
-#: tools/gdbmshell.c:3052
+#: tools/gdbmshell.c:3199
 msgid "unexpected eof"
 msgstr "неочікуваний символ кінця файла"
 
-#: tools/gdbmshell.c:3068
+#: tools/gdbmshell.c:3215
 #, c-format
 msgid "%s: too many arguments"
 msgstr "%s: забагато аргументів"
 
-#: tools/gdbmshell.c:3129
-#, c-format
-msgid "cannot run pager `%s': %s"
-msgstr "не вдалося запустити засіб поділу на сторінки «%s»: %s"
-
-#: tools/gdbmshell.c:3234
+#: tools/gdbmshell.c:3370
 #, c-format
 msgid ""
 "\n"
@@ -1224,51 +1235,51 @@ msgstr "невідомий параметр %c, віддайте команду 
 msgid "--file and command cannot be used together"
 msgstr "--file і команду не можна поєднувати"
 
-#: tools/gram.y:179
+#: tools/gram.y:187
 #, c-format
 msgid "duplicate tag: %s"
 msgstr "дублювання теґу: %s"
 
-#: tools/gram.y:261
+#: tools/gram.y:269
 #, c-format
 msgid "expected \"key\" or \"content\", but found \"%s\""
 msgstr "мало бути вказано «key» або «content», втім, вказано «%s»"
 
-#: tools/gram.y:333 tools/gram.y:362 tools/gram.y:394
+#: tools/gram.y:341 tools/gram.y:370 tools/gram.y:402
 #, c-format
 msgid "no such variable: %s"
 msgstr "немає такої змінної: %s"
 
-#: tools/gram.y:337
+#: tools/gram.y:345
 #, c-format
 msgid "%s is not a boolean variable"
 msgstr "%s не є булевою змінною"
 
-#: tools/gram.y:341
+#: tools/gram.y:349
 #, c-format
 msgid "%s: setting is not allowed"
 msgstr "%s: встановлення заборонено"
 
-#: tools/gram.y:345
+#: tools/gram.y:353
 msgid "can't set variable"
 msgstr "не вдалося встановити змінну"
 
-#: tools/gram.y:349 tools/gram.y:374
+#: tools/gram.y:357 tools/gram.y:382
 #, c-format
 msgid "unexpected error setting %s: %d"
 msgstr "неочікувана помилка під час встановлення %s: %d"
 
-#: tools/gram.y:366
+#: tools/gram.y:374
 #, c-format
 msgid "%s: bad variable type"
 msgstr "%s: помилковий тип змінної"
 
-#: tools/gram.y:370
+#: tools/gram.y:378
 #, c-format
 msgid "%s: value %s is not allowed"
 msgstr "%s: значенням %s користуватися не можна"
 
-#: tools/gram.y:398
+#: tools/gram.y:406
 #, c-format
 msgid "%s: variable cannot be unset"
 msgstr "%s: скасувати визначення змінної не можна"
@@ -1300,6 +1311,20 @@ msgstr "%s вже є джерелом"
 #: tools/lex.l:259 tools/lex.l:269
 msgid "invalid #line statement"
 msgstr "некоректна інструкція #line"
+
+#: tools/lex.l:350
+msgid "malformed pipeline"
+msgstr "помилкове форматування конвеєра"
+
+#: tools/pagerfile.c:44
+#, c-format
+msgid "cannot run pager `%s': %s"
+msgstr "не вдалося запустити засіб поділу на сторінки «%s»: %s"
+
+#: tools/pagerfile.c:215
+#, c-format
+msgid "cannot run command `%s': %s"
+msgstr "не вдалося запустити програму «%s»: %s"
 
 #: tools/parseopt.c:49
 msgid "give this help list"
@@ -1386,7 +1411,7 @@ msgstr "©"
 msgid "Please, reply 'y' or 'n'"
 msgstr "Будь ласка, дайте відповідь «y» («так») або «n» («ні»)"
 
-#: tools/var.c:792
+#: tools/var.c:795
 #, c-format
 msgid "unrecognized error code: %s"
 msgstr "нерозпізнаний код помилки: %s"
