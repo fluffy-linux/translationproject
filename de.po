@@ -39,13 +39,13 @@
 # Michael Piefel <piefel@informatik.hu-berlin.de>, 2001-2011.
 # Philipp Thomas <pth@suse.de>, 2010-2017.
 # Roland Illig <roland.illig@gmx.de>, 2019-2020.
-# Mario Blättermann <mario.blaettermann@gmail.com>, 2021-2023, 2025.
+#  Mario Blättermann <mario.blaettermann@gmail.com>, 2021-2023, 2025.
 msgid ""
 msgstr ""
-"Project-Id-Version: GNU coreutils-9.7-pre1\n"
+"Project-Id-Version: GNU coreutils-9.8-pre1\n"
 "Report-Msgid-Bugs-To: bug-coreutils@gnu.org\n"
-"POT-Creation-Date: 2025-04-06 00:13+0100\n"
-"PO-Revision-Date: 2025-04-06 13:52+0200\n"
+"POT-Creation-Date: 2025-09-17 21:53+0100\n"
+"PO-Revision-Date: 2025-09-18 22:34+0200\n"
 "Last-Translator: Mario Blättermann <mario.blaettermann@gmail.com>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
 "Language: de\n"
@@ -54,7 +54,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Lokalize 24.12.3\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #: lib/argmatch.c:145
 #, c-format
@@ -170,12 +170,12 @@ msgstr "merkwürdige Datei"
 msgid "error closing file"
 msgstr "Fehler beim Schließen der Datei"
 
-#: lib/closeout.c:121 src/mktemp.c:342 src/od.c:1022 src/system.h:756
+#: lib/closeout.c:121 src/mktemp.c:342 src/od.c:1046 src/system.h:755
 #, c-format
 msgid "write error"
 msgstr "Schreibfehler"
 
-#: lib/copy-acl.c:54 src/copy.c:1699 src/copy.c:3315
+#: lib/copy-acl.c:55 src/copy.c:1127 src/copy.c:2742
 #, c-format
 msgid "preserving permissions for %s"
 msgstr "Erhalten der Zugriffsrechte für %s"
@@ -295,28 +295,31 @@ msgstr "%s: die Option -- „%c“ ist ungültig\n"
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: die Option erfordert ein Argument -- „%c“\n"
 
-#: lib/mkdir-p.c:162 src/copy.c:2251 src/copy.c:2343 src/copy.c:2929
-#: src/copy.c:3301 src/find-mount-point.c:82 src/install.c:661
-#: src/realpath.c:144 src/stat.c:1480 src/truncate.c:322
+#: lib/mkdir-p.c:164 src/copy.c:1678 src/copy.c:1770 src/copy.c:2356
+#: src/copy.c:2728 src/find-mount-point.c:82 src/install.c:661
+#: src/realpath.c:145 src/stat.c:1480 src/truncate.c:322
 #, c-format
 msgid "cannot stat %s"
 msgstr "der Aufruf von stat für %s ist nicht möglich"
 
-#: lib/mkdir-p.c:190 src/install.c:455
+#: lib/mkdir-p.c:191 src/install.c:455
 #, c-format
 msgid "cannot change permissions of %s"
 msgstr "die Zugriffsrechte von %s können nicht geändert werden"
 
-#: lib/mkdir-p.c:200 src/copy.c:2918 src/install.c:699 src/install.c:712
+#: lib/mkdir-p.c:208 src/copy.c:2345 src/install.c:699 src/install.c:712
 #, c-format
 msgid "cannot create directory %s"
 msgstr "das Verzeichnis %s kann nicht angelegt werden"
 
-#: lib/obstack.c:320 lib/obstack.c:322 lib/xalloc-die.c:34 src/csplit.c:227
+#: lib/obstack.c:357 lib/obstack.c:359 lib/xalloc-die.c:34 lib/xsetenv.c:37
+#: src/csplit.c:227
+#, c-format
 msgid "memory exhausted"
 msgstr "der Speicher ist ausgeschöpft"
 
 #: lib/openat-die.c:38
+#, c-format
 msgid "unable to record current working directory"
 msgstr "das aktuelle Verzeichnis kann nicht aufgezeichnet werden"
 
@@ -346,11 +349,11 @@ msgstr "die Rückkehr in das ursprüngliche Arbeitsverzeichnis war nicht möglic
 #. If you don't know what to put here, please see
 #. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:354
+#: lib/quotearg.c:358
 msgid "`"
 msgstr "„"
 
-#: lib/quotearg.c:355
+#: lib/quotearg.c:359
 msgid "'"
 msgstr "“"
 
@@ -359,9 +362,9 @@ msgstr "“"
 msgid "%s: end of file"
 msgstr "%s: Dateiende"
 
-#: lib/randread.c:109 src/date.c:369 src/dircolors.c:303 src/du.c:1057
-#: src/digest.c:1295 src/tac.c:238 src/tac.c:342 src/tac.c:393 src/tac.c:474
-#: src/tsort.c:454 src/wc.c:919
+#: lib/randread.c:109 src/date.c:434 src/dircolors.c:303 src/du.c:1059
+#: src/digest.c:1377 src/tac.c:237 src/tac.c:341 src/tac.c:392 src/tac.c:473
+#: src/tsort.c:454 src/wc.c:917
 #, c-format
 msgid "%s: read error"
 msgstr "%s: Lesefehler"
@@ -473,7 +476,7 @@ msgstr "^[jJyY]"
 msgid "^[nN]"
 msgstr "^[nN]"
 
-#: lib/set-acl.c:46 src/copy.c:2941 src/cp.c:562
+#: lib/set-acl.c:46 src/copy.c:2368 src/cp.c:562
 #, c-format
 msgid "setting permissions for %s"
 msgstr "Setzen der Zugriffsrechte für %s"
@@ -636,12 +639,12 @@ msgstr "die Funktion iconv ist nicht verfügbar"
 msgid "character out of range"
 msgstr "das Zeichen ist außerhalb der erlaubten Grenzen"
 
-#: lib/unicodeio.c:191
+#: lib/unicodeio.c:186
 #, c-format
 msgid "cannot convert U+%04X to local character set"
 msgstr "U+%04X kann nicht in den lokalen Zeichensatz konvertiert werden"
 
-#: lib/unicodeio.c:193
+#: lib/unicodeio.c:188
 #, c-format
 msgid "cannot convert U+%04X to local character set: %s"
 msgstr "U+%04X kann nicht in den lokalen Zeichensatz konvertiert werden: %s"
@@ -838,6 +841,7 @@ msgid "string comparison failed"
 msgstr "Zeichenkettenvergleich fehlgeschlagen"
 
 #: lib/xmemcoll.c:40
+#, c-format
 msgid "Set LC_ALL='C' to work around the problem."
 msgstr "Setzen Sie LC_ALL=C, um das Problem zu umgehen."
 
@@ -847,6 +851,7 @@ msgid "The strings compared were %s and %s."
 msgstr "Die verglichenen Zeichenketten waren %s und %s."
 
 #: lib/xprintf.c:48 lib/xprintf.c:70
+#, c-format
 msgid "cannot perform formatted output"
 msgstr "die formatierte Ausgabe kann nicht durchgeführt werden"
 
@@ -867,15 +872,16 @@ msgstr "Argument „%3$s“ für %1$s%2$s ist zu groß"
 
 #. This is a proper name. See the gettext manual, section Names.
 #: src/basename.c:28 src/chmod.c:38 src/chown.c:36 src/comm.c:37 src/cp.c:44
-#: src/csplit.c:44 src/cut.c:43 src/date.c:38 src/dd.c:42 src/df.c:46
-#: src/dirname.c:31 src/du.c:51 src/env.c:36 src/expand.c:47 src/fold.c:35
-#: src/groups.c:35 src/head.c:46 src/id.c:40 src/install.c:50 src/ln.c:44
-#: src/ls.c:136 src/digest.c:140 src/mkdir.c:37 src/mkfifo.c:34 src/mknod.c:35
-#: src/mv.c:43 src/nice.c:39 src/nl.c:40 src/paste.c:51 src/pathchk.c:31
-#: src/pinky.c:37 src/printenv.c:44 src/printf.c:33 src/rm.c:39 src/rmdir.c:36
-#: src/stty.c:66 src/tac.c:57 src/tail.c:74 src/tee.c:38 src/touch.c:43
-#: src/tty.c:43 src/uname.c:54 src/unexpand.c:48 src/uniq.c:41 src/uptime.c:36
-#: src/users.c:34 src/wc.c:45 src/who.c:48 src/yes.c:31
+#: src/csplit.c:44 src/cut.c:43 src/date.c:39 src/dd.c:42 src/df.c:45
+#: src/dirname.c:31 src/du.c:51 src/env.c:36 src/expand.c:47 src/fold.c:37
+#: src/groups.c:35 src/head.c:45 src/id.c:40 src/install.c:50 src/ln.c:44
+#: src/logname.c:28 src/ls.c:135 src/digest.c:143 src/mkdir.c:37
+#: src/mkfifo.c:34 src/mknod.c:35 src/mv.c:43 src/nice.c:39 src/nl.c:40
+#: src/paste.c:51 src/pathchk.c:31 src/pinky.c:37 src/printenv.c:44
+#: src/printf.c:33 src/rm.c:39 src/rmdir.c:37 src/stty.c:67 src/tac.c:56
+#: src/tail.c:73 src/tee.c:38 src/touch.c:43 src/tty.c:44 src/uname.c:54
+#: src/unexpand.c:48 src/uniq.c:41 src/uptime.c:36 src/users.c:34 src/wc.c:45
+#: src/who.c:48 src/yes.c:31
 msgid "David MacKenzie"
 msgstr "David MacKenzie"
 
@@ -926,95 +932,99 @@ msgstr ""
 "  %s -a any/str1 any/str2   -> \"str1\" gefolgt von \"str2\"\n"
 
 #: src/basename.c:169 src/chcon.c:536 src/chmod.c:611 src/chown.c:288
-#: src/chroot.c:279 src/comm.c:495 src/csplit.c:1353 src/dirname.c:115
+#: src/chroot.c:277 src/comm.c:491 src/csplit.c:1353 src/dirname.c:115
 #: src/expr.c:333 src/join.c:1171 src/link.c:74 src/mkdir.c:259
 #: src/mkfifo.c:133 src/mknod.c:174 src/nohup.c:113 src/pathchk.c:146
-#: src/printf.c:732 src/readlink.c:144 src/realpath.c:235 src/rm.c:339
-#: src/rmdir.c:234 src/seq.c:611 src/sleep.c:113 src/stat.c:1956
-#: src/stdbuf.c:368 src/tr.c:1740 src/unlink.c:72
+#: src/printf.c:732 src/readlink.c:146 src/realpath.c:240 src/rm.c:339
+#: src/rmdir.c:235 src/seq.c:611 src/sleep.c:113 src/stat.c:1956
+#: src/stdbuf.c:371 src/tr.c:1739 src/unlink.c:72
 #, c-format
 msgid "missing operand"
 msgstr "fehlender Operand"
 
-#: src/basename.c:175 src/basenc.c:1367 src/comm.c:503 src/cp.c:641
-#: src/date.c:534 src/dircolors.c:482 src/du.c:1002 src/hostid.c:71
+#: src/basename.c:175 src/basenc.c:1784 src/comm.c:499 src/cp.c:641
+#: src/date.c:594 src/dircolors.c:482 src/du.c:1004 src/hostid.c:71
 #: src/hostname.c:91 src/install.c:961 src/join.c:971 src/link.c:82
 #: src/ln.c:593 src/logname.c:68 src/mknod.c:185 src/mv.c:439 src/nproc.c:115
-#: src/od.c:1930 src/ptx.c:1954 src/seq.c:617 src/shuf.c:489 src/sort.c:4732
-#: src/split.c:1593 src/tr.c:1755 src/tsort.c:547 src/tty.c:112 src/uname.c:265
+#: src/od.c:1909 src/ptx.c:1953 src/seq.c:617 src/shuf.c:489 src/sort.c:4738
+#: src/split.c:1594 src/tr.c:1754 src/tsort.c:570 src/tty.c:113 src/uname.c:265
 #: src/uniq.c:503 src/uniq.c:520 src/unlink.c:78 src/uptime.c:202
-#: src/users.c:143 src/wc.c:814 src/who.c:822 src/whoami.c:76
+#: src/users.c:143 src/wc.c:812 src/who.c:822 src/whoami.c:76
 #, c-format
 msgid "extra operand %s"
 msgstr "zusätzlicher Operand %s"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/basenc.c:36 src/basenc.c:39
+#: src/basenc.c:37 src/basenc.c:40
 msgid "Simon Josefsson"
 msgstr "Simon Josefsson"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/basenc.c:37 src/env.c:37 src/numfmt.c:42
+#: src/basenc.c:38 src/env.c:37 src/numfmt.c:42
 msgid "Assaf Gordon"
 msgstr "Assaf Gordon"
 
-#: src/basenc.c:100 src/dircolors.c:102 src/uptime.c:149 src/users.c:103
+#: src/basenc.c:103 src/dircolors.c:102 src/uptime.c:149 src/users.c:103
 #, c-format
 msgid "Usage: %s [OPTION]... [FILE]\n"
 msgstr "Aufruf: %s [OPTION]... [DATEI]\n"
 
-#: src/basenc.c:105
+#: src/basenc.c:108
 msgid "basenc encode or decode FILE, or standard input, to standard output.\n"
 msgstr ""
 "DATEI oder die Standardeingabe kodieren oder dekodieren und in die\n"
 "Standardausgabe schreiben.\n"
 
-#: src/basenc.c:109
+#: src/basenc.c:112
 #, c-format
 msgid "Base%d encode or decode FILE, or standard input, to standard output.\n"
 msgstr ""
 "DATEI oder die Standardeingabe mittels Base%d kodieren oder dekodieren und\n"
 "in die Standardausgabe schreiben.\n"
 
-#: src/basenc.c:117
+#: src/basenc.c:120
 msgid "      --base64          same as 'base64' program (RFC4648 section 4)\n"
 msgstr ""
 "      --base64          exakt wie das Programm „base64“\n"
 "                        (RFC 4648, Abschnitt 4)\n"
 
-#: src/basenc.c:120
+#: src/basenc.c:123
 msgid "      --base64url       file- and url-safe base64 (RFC4648 section 5)\n"
 msgstr ""
 "      --base64          Datei- und URL-sicheres Base64\n"
 "                        (RFC 4648, Abschnitt 5)\n"
 
-#: src/basenc.c:123
+#: src/basenc.c:126
+msgid "      --base58          visually unambiguous base58 encoding\n"
+msgstr "      --base58          visuell eindeutige base58-Kodierung\n"
+
+#: src/basenc.c:129
 msgid "      --base32          same as 'base32' program (RFC4648 section 6)\n"
 msgstr ""
 "      --base32          exakt wie das Programm „base32“\n"
 "                        (RFC 4648, Abschnitt 6)\n"
 
-#: src/basenc.c:126
+#: src/basenc.c:132
 msgid "      --base32hex       extended hex alphabet base32 (RFC4648 section 7)\n"
 msgstr ""
 "      --base32hex       erweitertes Hex-Alphabet Base32\n"
 "                        (RFC 4648, Abschnitt 7)\n"
 
-#: src/basenc.c:129
+#: src/basenc.c:135
 msgid "      --base16          hex encoding (RFC4648 section 8)\n"
 msgstr "      --base16          Hex-Kodierung (RFC 4648, Abschnitt 8)\n"
 
-#: src/basenc.c:132
+#: src/basenc.c:138
 msgid "      --base2msbf       bit string with most significant bit (msb) first\n"
 msgstr "      --base2msbf       Bitzeichenkette mit dem höchstwertigen Bit (MSB) zuerst\n"
 
-#: src/basenc.c:135
+#: src/basenc.c:141
 msgid "      --base2lsbf       bit string with least significant bit (lsb) first\n"
 msgstr ""
 "      --base2lsbf       Bitzeichenkette mit dem niedrigstwertigen Bit (LSB)\n"
 "                        zuerst\n"
 
-#: src/basenc.c:139
+#: src/basenc.c:145
 msgid ""
 "  -d, --decode          decode data\n"
 "  -i, --ignore-garbage  when decoding, ignore non-alphabet characters\n"
@@ -1029,7 +1039,7 @@ msgstr ""
 "                        Verwenden Sie 0, um jeglichen Zeilenumbruch zu\n"
 "                        verhindern\n"
 
-#: src/basenc.c:146
+#: src/basenc.c:152
 msgid ""
 "      --z85             ascii85-like encoding (ZeroMQ spec:32/Z85);\n"
 "                        when encoding, input length must be a multiple of 4;\n"
@@ -1039,7 +1049,7 @@ msgstr ""
 "                        beim Kodieren muss die Länge der Eingabe ein Vielfaches\n"
 "                        von 4; beim Dekodieren ein Vielfaches von 5\n"
 
-#: src/basenc.c:155
+#: src/basenc.c:161
 msgid ""
 "\n"
 "When decoding, the input may contain newlines in addition to the bytes of\n"
@@ -1052,7 +1062,7 @@ msgstr ""
 "--ignore-garbage, um zu versuchen, auch weitere nicht zum Alphabet gehörende\n"
 "Zeichen in der kodierten Eingabe zu verkraften.\n"
 
-#: src/basenc.c:162
+#: src/basenc.c:168
 #, c-format
 msgid ""
 "\n"
@@ -1068,61 +1078,61 @@ msgstr ""
 "--ignore-garbage, um zu versuchen, auch weitere nicht zum Alphabet\n"
 "gehörende Zeichen in der kodierten Eingabe zu verkraften.\n"
 
-#: src/basenc.c:738
+#: src/basenc.c:862
 #, c-format
 msgid "invalid input (length must be multiple of 4 characters)"
 msgstr "ungültige Eingabe (Länge muss ein Vielfaches von 4 Zeichen sein)"
 
-#: src/basenc.c:1080 src/cat.c:819 src/fmt.c:449
+#: src/basenc.c:1456 src/cat.c:821 src/fmt.c:449
 #, c-format
 msgid "closing standard input"
 msgstr "Standardeingabe wird geschlossen"
 
-#: src/basenc.c:1127 src/basenc.c:1172 src/csplit.c:269 src/csplit.c:1420
+#: src/basenc.c:1533 src/basenc.c:1578 src/csplit.c:269 src/csplit.c:1420
 #: src/fmt.c:501 src/join.c:473 src/shuf.c:224 src/shuf.c:270 src/shuf.c:558
-#: src/tac-pipe.c:73 src/tee.c:328 src/tr.c:1598
+#: src/tac-pipe.c:73 src/tee.c:328 src/tr.c:1597
 #, c-format
 msgid "read error"
 msgstr "Lesefehler"
 
-#: src/basenc.c:1206
+#: src/basenc.c:1594
 #, c-format
 msgid "invalid input"
 msgstr "ungültige Eingabe"
 
-#: src/basenc.c:1253
+#: src/basenc.c:1645
 msgid "invalid wrap size"
 msgstr "ungültige Umbruchgröße"
 
-#: src/basenc.c:1360
+#: src/basenc.c:1777
 #, c-format
 msgid "missing encoding type"
 msgstr "fehlende Kodierungsart"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/cat.c:47 src/cp.c:43 src/df.c:45 src/du.c:50 src/factor.c:123
+#: src/cat.c:46 src/cp.c:43 src/df.c:44 src/du.c:50 src/factor.c:98
 #: src/split.c:51
 msgid "Torbjorn Granlund"
 msgstr "Torbjörn Granlund"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/cat.c:48 src/comm.c:36 src/ls.c:135 src/rm.c:40 src/split.c:52
+#: src/cat.c:47 src/comm.c:36 src/ls.c:134 src/rm.c:40 src/split.c:52
 #: src/tee.c:37 src/uniq.c:40
 msgid "Richard M. Stallman"
 msgstr "Richard M. Stallman"
 
-#: src/cat.c:90 src/df.c:1512 src/expand.c:67 src/fold.c:65 src/head.c:109
-#: src/ls.c:5402 src/digest.c:423 src/nl.c:177 src/paste.c:423 src/pr.c:2758
-#: src/rm.c:131 src/tac.c:119 src/tail.c:268 src/tee.c:87 src/unexpand.c:76
+#: src/cat.c:89 src/df.c:1504 src/expand.c:67 src/fold.c:76 src/head.c:108
+#: src/ls.c:5394 src/digest.c:479 src/nl.c:177 src/paste.c:423 src/pr.c:2758
+#: src/rm.c:131 src/tac.c:118 src/tail.c:278 src/tee.c:87 src/unexpand.c:76
 #, c-format
 msgid "Usage: %s [OPTION]... [FILE]...\n"
 msgstr "Aufruf: %s [OPTION]... [DATEI]...\n"
 
-#: src/cat.c:94
+#: src/cat.c:93
 msgid "Concatenate FILE(s) to standard output.\n"
 msgstr "DATEI(en) hintereinander auf die Standardausgabe schreiben.\n"
 
-#: src/cat.c:100
+#: src/cat.c:99
 msgid ""
 "\n"
 "  -A, --show-all           equivalent to -vET\n"
@@ -1140,7 +1150,7 @@ msgstr ""
 "  -n, --number             alle Ausgabezeilen nummerieren\n"
 "  -s, --squeeze-blank      aufeinander folgende Leerzeilen unterdrücken\n"
 
-#: src/cat.c:109
+#: src/cat.c:108
 msgid ""
 "  -t                       equivalent to -vT\n"
 "  -T, --show-tabs          display TAB characters as ^I\n"
@@ -1153,7 +1163,7 @@ msgstr ""
 "  -v, --show-nonprinting   ^‐ und M‐Notation benutzen, außer für Zeilenumbruch\n"
 "                           und Tab.\n"
 
-#: src/cat.c:117
+#: src/cat.c:116
 #, c-format
 msgid ""
 "\n"
@@ -1167,18 +1177,18 @@ msgstr ""
 "            schließlich den Inhalt von g.\n"
 "  %s        Kopiert die Standardeingabe in die Standardausgabe.\n"
 
-#: src/cat.c:298
+#: src/cat.c:297
 #, c-format
 msgid "cannot do ioctl on %s"
 msgstr "Aufruf von ioctl auf „%s“ ist nicht möglich"
 
-#: src/cat.c:643 src/dd.c:2465 src/sort.c:407 src/tail.c:2470 src/tee.c:255
+#: src/cat.c:642 src/dd.c:2464 src/sort.c:407 src/tail.c:2425 src/tee.c:255
 #: src/yes.c:132
 #, c-format
 msgid "standard output"
 msgstr "Standardausgabe"
 
-#: src/cat.c:729
+#: src/cat.c:731
 #, c-format
 msgid "%s: input file is output file"
 msgstr "%s: Eingabedatei ist Ausgabedatei"
@@ -1190,10 +1200,10 @@ msgstr "Russell Coker"
 
 #. This is a proper name. See the gettext manual, section Names.
 #: src/chcon.c:36 src/chmod.c:39 src/chown.c:37 src/cp.c:45 src/cut.c:44
-#: src/dirname.c:32 src/du.c:53 src/head.c:47 src/hostid.c:31 src/hostname.c:31
-#: src/mktemp.c:34 src/mv.c:44 src/nohup.c:33 src/od.c:41 src/pathchk.c:32
-#: src/pwd.c:30 src/rm.c:41 src/sleep.c:32 src/sync.c:30 src/tail.c:76
-#: src/tr.c:38 src/true.c:33
+#: src/dirname.c:32 src/du.c:53 src/head.c:46 src/hostid.c:31 src/hostname.c:31
+#: src/mktemp.c:34 src/mv.c:44 src/nohup.c:33 src/od.c:42 src/pathchk.c:32
+#: src/pwd.c:30 src/rm.c:41 src/sleep.c:32 src/sync.c:30 src/tail.c:75
+#: src/tr.c:37 src/true.c:33
 msgid "Jim Meyering"
 msgstr "Jim Meyering"
 
@@ -1207,7 +1217,7 @@ msgstr "der Sicherheitskontext konnte nicht erstellt werden: %s"
 msgid "failed to set %s security context component to %s"
 msgstr "die „%s“-Sicherheitskontextkomponente konnte nicht auf „%s“ gesetzt werden"
 
-#: src/chcon.c:155 src/chcon.c:547 src/copy.c:1053 src/runcon.c:215
+#: src/chcon.c:155 src/chcon.c:547 src/copy.c:612 src/runcon.c:215
 #: src/stat.c:844
 #, c-format
 msgid "failed to get security context of %s"
@@ -1223,8 +1233,8 @@ msgstr "der unvollständige Kontext kann nicht auf Datei %s ohne Label angewende
 msgid "failed to change context of %s to %s"
 msgstr "der Kontext von %s konnte nicht in %s geändert werden"
 
-#: src/chcon.c:254 src/chmod.c:239 src/chown-core.c:337 src/copy.c:840
-#: src/du.c:513 src/ls.c:3508
+#: src/chcon.c:254 src/chmod.c:239 src/chown-core.c:337 src/copy.c:399
+#: src/du.c:513 src/ls.c:3494
 #, c-format
 msgid "cannot access %s"
 msgstr "Zugriff auf %s nicht möglich"
@@ -1354,9 +1364,9 @@ msgstr "-R --dereference erfordert entweder -H oder -L"
 msgid "-R -h requires -P"
 msgstr "-R -h erfordert -P"
 
-#: src/chcon.c:538 src/chmod.c:613 src/chown.c:290 src/comm.c:497
+#: src/chcon.c:538 src/chmod.c:613 src/chown.c:290 src/comm.c:493
 #: src/csplit.c:1355 src/join.c:1173 src/link.c:76 src/mknod.c:176
-#: src/tr.c:1743
+#: src/tr.c:1742
 #, c-format
 msgid "missing operand after %s"
 msgstr "fehlender Operand nach %s"
@@ -1703,14 +1713,10 @@ msgstr "ungültige Gruppenliste %s"
 
 #: src/chroot.c:186
 #, c-format
-msgid ""
-"Usage: %s [OPTION] NEWROOT [COMMAND [ARG]...]\n"
-"  or:  %s OPTION\n"
-msgstr ""
-"Aufruf: %s [OPTION] NEUES_WURZELVERZEICHNIS [BEFEHL [ARGUMENT]...]\n"
-"  oder: %s OPTION\n"
+msgid "Usage: %s [OPTION]... NEWROOT [COMMAND [ARG]...]\n"
+msgstr "Aufruf: %s [OPTION] … NEUES_WURZELVERZEICHNIS [BEFEHL [ARGUMENT] …]\n"
 
-#: src/chroot.c:191
+#: src/chroot.c:189
 msgid ""
 "Run COMMAND with root directory set to NEWROOT.\n"
 "\n"
@@ -1719,23 +1725,23 @@ msgstr ""
 "gesetzt wird.\n"
 "\n"
 
-#: src/chroot.c:196
+#: src/chroot.c:194
 msgid "      --groups=G_LIST        specify supplementary groups as g1,g2,..,gN\n"
 msgstr "      --groups=G_LISTE       zusätzliche Gruppen in der Form g1,g2,..,gN\n"
 
-#: src/chroot.c:199
+#: src/chroot.c:197
 msgid "      --userspec=USER:GROUP  specify user and group (ID or name) to use\n"
 msgstr ""
 "      --userspec=BENUTZER:GRUPPE\n"
 "                             Angabe des zu verwenden Benutzers und Gruppe\n"
 "                              (ID oder Name)\n"
 
-#: src/chroot.c:202
+#: src/chroot.c:200
 #, c-format
 msgid "      --skip-chdir           do not change working directory to %s\n"
 msgstr "      --skip-chdir           das Arbeitsverzeichnis nicht in %s ändern\n"
 
-#: src/chroot.c:208
+#: src/chroot.c:206
 msgid ""
 "\n"
 "If no command is given, run '\"$SHELL\" -i' (default: '/bin/sh -i').\n"
@@ -1743,47 +1749,47 @@ msgstr ""
 "\n"
 "Wenn kein Befehl angegeben ist, „${SHELL} -i“ (Vorgabe: „/bin/sh -i“) ausführen.\n"
 
-#: src/chroot.c:288
+#: src/chroot.c:286
 #, c-format
 msgid "option --skip-chdir only permitted if NEWROOT is old %s"
 msgstr "Die Option --skip-chdir ist nur zulässig, wenn NEUES_WURZELVERZEICHNIS das alte %s ist"
 
-#: src/chroot.c:331
+#: src/chroot.c:329
 #, c-format
 msgid "cannot change root directory to %s"
 msgstr "Es ist nicht möglich, das Wurzelverzeichnis in %s zu ändern"
 
-#: src/chroot.c:335
+#: src/chroot.c:333
 #, c-format
 msgid "cannot chdir to root directory"
 msgstr "Es ist nicht möglich, in das Wurzelverzeichnis zu wechseln"
 
-#: src/chroot.c:378
+#: src/chroot.c:376
 #, c-format
 msgid "no group specified for unknown uid: %ju"
 msgstr "es wurde keine Gruppe für die unbekannte UID %ju angegeben"
 
-#: src/chroot.c:404
+#: src/chroot.c:402
 #, c-format
 msgid "failed to get supplemental groups"
 msgstr "die zusätzlichen Gruppen konnten nicht ermittelt werden"
 
-#: src/chroot.c:416
+#: src/chroot.c:414
 #, c-format
 msgid "failed to set supplemental groups"
 msgstr "die zusätzlichen Gruppen konnten nicht gesetzt werden"
 
-#: src/chroot.c:422
+#: src/chroot.c:420
 #, c-format
 msgid "failed to set group-ID"
 msgstr "die Gruppen-ID konnte nicht gesetzt werden"
 
-#: src/chroot.c:425
+#: src/chroot.c:423
 #, c-format
 msgid "failed to set user-ID"
 msgstr "die Benutzer-ID konnte nicht gesetzt werden"
 
-#: src/chroot.c:431 src/nohup.c:228 src/stdbuf.c:389 src/timeout.c:589
+#: src/chroot.c:429 src/nohup.c:229 src/stdbuf.c:392 src/timeout.c:573
 #, c-format
 msgid "failed to run command %s"
 msgstr "der Befehl %s konnte nicht ausgeführt werden"
@@ -1806,19 +1812,19 @@ msgstr "Avx2-Hardwareunterstützung wird verwendet"
 msgid "avx2 support not detected"
 msgstr "Avx2-Unterstützung wurde nicht erkannt"
 
-#: src/cksum.c:196
+#: src/cksum.c:197
 msgid "using avx512 hardware support"
 msgstr "Avx512-Hardwareunterstützung wird verwendet"
 
-#: src/cksum.c:197
+#: src/cksum.c:198
 msgid "avx512 support not detected"
 msgstr "Avx512-Unterstützung wurde nicht erkannt"
 
-#: src/cksum.c:214
+#: src/cksum.c:216
 msgid "using vmull hardware support"
 msgstr "Vmull-Hardwareunterstützung wird verwendet"
 
-#: src/cksum.c:215
+#: src/cksum.c:217
 msgid "vmull support not detected"
 msgstr "Vmull-Unterstützung wurde nicht erkannt"
 
@@ -1915,353 +1921,352 @@ msgstr ""
 msgid "file %d is not in sorted order"
 msgstr "die Datei %d ist nicht sortiert"
 
-#: src/comm.c:401 src/comm.c:409 src/du.c:1120 src/ls.c:3176 src/wc.c:969
+#: src/comm.c:397 src/comm.c:405 src/du.c:1122 src/ls.c:3155 src/wc.c:967
 msgid "total"
 msgstr "insgesamt"
 
-#: src/comm.c:414 src/join.c:1207
+#: src/comm.c:410 src/join.c:1207
 #, c-format
 msgid "input is not in sorted order"
 msgstr "die Eingabe ist nicht sortiert"
 
-#: src/comm.c:472
+#: src/comm.c:468
 #, c-format
 msgid "multiple output delimiters specified"
 msgstr "es wurden mehrere Ausgabetrenner angegeben"
 
-#: src/copy.c:265 src/copy.c:677 src/copy.c:1561
-#, c-format
-msgid "cannot lseek %s"
-msgstr "der Aufruf von lseek für %s ist nicht möglich"
-
-#: src/copy.c:275 src/copy.c:670
-#, c-format
-msgid "error deallocating %s"
-msgstr "Fehler beim Freigeben von %s"
-
-#: src/copy.c:377
-#, c-format
-msgid "error copying %s to %s"
-msgstr "Fehler beim Kopieren von %s nach %s"
-
-#: src/copy.c:403 src/dd.c:1889 src/dd.c:2213 src/du.c:1117 src/head.c:156
-#: src/head.c:301 src/head.c:376 src/head.c:572 src/head.c:654 src/head.c:723
-#: src/head.c:772 src/head.c:795 src/tail.c:452 src/tail.c:558 src/tail.c:607
-#: src/tail.c:703 src/tail.c:831 src/tail.c:879 src/tail.c:916 src/tail.c:2063
-#: src/tail.c:2096 src/uniq.c:451
-#, c-format
-msgid "error reading %s"
-msgstr "Fehler beim Lesen von %s"
-
-#: src/copy.c:436 src/dd.c:2276 src/dd.c:2339 src/head.c:185 src/tail.c:426
-#, c-format
-msgid "error writing %s"
-msgstr "Fehler beim Schreiben von %s"
-
-#: src/copy.c:465
-#, c-format
-msgid "overflow reading %s"
-msgstr "Überlauf beim Lesen von %s"
-
-#: src/copy.c:613
-#, c-format
-msgid "%s: write failed"
-msgstr "%s: das Schreiben schlug fehl"
-
-#: src/copy.c:663 src/copy.c:1623
-#, c-format
-msgid "failed to extend %s"
-msgstr "%s konnte nicht erweitert werden"
-
-#: src/copy.c:953
+#: src/copy.c:512
 #, c-format
 msgid "clearing permissions for %s"
 msgstr "die Zugriffsrechte für %s werden gelöscht"
 
-#: src/copy.c:970 src/copy.c:3157 src/cp.c:354
+#: src/copy.c:529 src/copy.c:2584 src/cp.c:354
 #, c-format
 msgid "failed to preserve ownership for %s"
 msgstr "der Eigentümer für %s konnte nicht beibehalten werden"
 
-#: src/copy.c:996
+#: src/copy.c:555
 #, c-format
 msgid "failed to lookup file %s"
 msgstr "die Datei %s konnte nicht gefunden werden"
 
-#: src/copy.c:1001
+#: src/copy.c:560
 #, c-format
 msgid "failed to preserve authorship for %s"
 msgstr "der Urheber für %s konnte nicht beibehalten werden"
 
-#: src/copy.c:1038 src/cp.c:1266 src/install.c:935 src/mkdir.c:276
+#: src/copy.c:597 src/cp.c:1266 src/install.c:935 src/mkdir.c:276
 #: src/mkfifo.c:147 src/mknod.c:203
 #, c-format
 msgid "failed to set default file creation context to %s"
 msgstr "der Standard-Kontext zur Dateierstellung konnte nicht auf %s gesetzt werden"
 
-#: src/copy.c:1068
+#: src/copy.c:627
 #, c-format
 msgid "failed to set default file creation context for %s"
 msgstr "der Standard-Kontext zur Dateierstellung von %s konnte nicht gesetzt werden"
 
-#: src/copy.c:1094
+#: src/copy.c:653
 #, c-format
 msgid "failed to set the security context of %s"
 msgstr "der Sicherheitskontext von %s konnte nicht gesetzt werden"
 
-#: src/copy.c:1196
+#: src/copy.c:697
 #, c-format
 msgid "failed to clone %s from %s"
 msgstr "%s konnte nicht von %s geklont werden"
 
-#: src/copy.c:1205 src/copy.c:1327 src/copy.c:2556 src/remove.c:268
+#: src/copy.c:706 src/copy.c:825 src/copy.c:1983 src/remove.c:268
 #: src/remove.c:285 src/remove.c:305 src/remove.c:430 src/remove.c:458
 #, c-format
 msgid "cannot remove %s"
 msgstr "das Entfernen von %s ist nicht möglich"
 
-#: src/copy.c:1261 src/csplit.c:612 src/du.c:1009 src/fmt.c:440 src/head.c:878
-#: src/split.c:1609 src/tail.c:2037 src/wc.c:826
+#: src/copy.c:759 src/csplit.c:612 src/du.c:1011 src/fmt.c:440 src/head.c:877
+#: src/split.c:1610 src/tail.c:1992 src/wc.c:824
 #, c-format
 msgid "cannot open %s for reading"
 msgstr "%s kann nicht zum Lesen geöffnet werden"
 
-#: src/copy.c:1267 src/copy.c:1536 src/dd.c:1812 src/dd.c:2351 src/dd.c:2510
-#: src/head.c:837 src/tail.c:1854 src/tail.c:1930 src/truncate.c:113
+#: src/copy.c:765 src/copy.c:1033 src/dd.c:1811 src/dd.c:2350 src/dd.c:2509
+#: src/head.c:836 src/tail.c:2007 src/truncate.c:113
 #, c-format
 msgid "cannot fstat %s"
 msgstr "der Aufruf von fstat für %s ist nicht möglich"
 
-#: src/copy.c:1277
+#: src/copy.c:775
 #, c-format
 msgid "skipping file %s, as it was replaced while being copied"
 msgstr "die Datei %s wird übersprungen, da sie während des Kopierens ersetzt wurde"
 
-#: src/copy.c:1323 src/copy.c:2146 src/copy.c:2561 src/remove.c:400
+#: src/copy.c:821 src/copy.c:1573 src/copy.c:1988 src/remove.c:400
 #, c-format
 msgid "removed %s\n"
 msgstr "%s wurde entfernt\n"
 
-#: src/copy.c:1410
+#: src/copy.c:908
 #, c-format
 msgid "updating times for %s"
 msgstr "die Zeiten für %s werden aktualisiert"
 
-#: src/copy.c:1486
+#: src/copy.c:983
 #, c-format
 msgid "not writing through dangling symlink %s"
 msgstr "Schreiben durch die defekte symbolische Verknüpfung %s ist nicht möglich"
 
-#: src/copy.c:1507
+#: src/copy.c:1004
 #, c-format
 msgid "cannot create regular file %s"
 msgstr "reguläre Datei %s kann nicht angelegt werden"
 
-#: src/copy.c:1637 src/copy.c:3229
+#: src/copy.c:1065 src/copy.c:2656
 #, c-format
 msgid "preserving times for %s"
 msgstr "die Zeiten für %s werden beibehalten"
 
-#: src/copy.c:1712 src/copy.c:1718 src/head.c:886 src/sync.c:160
+#: src/copy.c:1140 src/copy.c:1146 src/head.c:885 src/sync.c:160
 #: src/touch.c:166 src/truncate.c:375
 #, c-format
 msgid "failed to close %s"
 msgstr "%s konnte nicht geschlossen werden"
 
-#: src/copy.c:2003
+#: src/copy.c:1430
 #, c-format
 msgid "%s: replace %s, overriding mode %04lo (%s)? "
 msgstr "%s: Überschreiben von %s, über Modus %04lo (%s) hinwegsetzen? "
 
-#: src/copy.c:2004
+#: src/copy.c:1431
 #, c-format
 msgid "%s: unwritable %s (mode %04lo, %s); try anyway? "
 msgstr "%s: %s kann nicht überschrieben werden (Rechte %04lo, %s); trotzdem versuchen? "
 
-#: src/copy.c:2011
+#: src/copy.c:1438
 #, c-format
 msgid "%s: overwrite %s? "
 msgstr "%s: %s überschreiben? "
 
-#: src/copy.c:2090
+#: src/copy.c:1517
 #, c-format
 msgid " (backup: %s)"
 msgstr " (Sicherung: %s)"
 
-#: src/copy.c:2100
+#: src/copy.c:1527
 #, c-format
 msgid "failed to restore the default file creation context"
 msgstr "der Standard-Kontext zur Dateierstellung konnte nicht wiederhergestellt werden"
 
-#: src/copy.c:2140
+#: src/copy.c:1567
 #, c-format
 msgid "cannot create hard link %s to %s"
 msgstr "das Erzeugen von harter Verknüpfung %s zu %s ist nicht möglich"
 
-#: src/copy.c:2260
+#: src/copy.c:1687
 #, c-format
 msgid "-r not specified; omitting directory %s"
 msgstr "-r wurde nicht angegeben, daher wird das Verzeichnis %s ausgelassen"
 
-#: src/copy.c:2261
+#: src/copy.c:1688
 #, c-format
 msgid "omitting directory %s"
 msgstr "Verzeichnis %s wird ausgelassen"
 
-#: src/copy.c:2284
+#: src/copy.c:1711
 #, c-format
 msgid "warning: source file %s specified more than once"
 msgstr "Warnung: Quelldatei %s mehr als einmal angegeben"
 
-#: src/copy.c:2358 src/ln.c:267
+#: src/copy.c:1785 src/ln.c:267
 #, c-format
 msgid "%s and %s are the same file"
 msgstr "%s und %s sind dieselbe Datei"
 
-#: src/copy.c:2448
+#: src/copy.c:1875
 #, c-format
 msgid "not replacing %s"
 msgstr "%s wird nicht ersetzt"
 
-#: src/copy.c:2450
+#: src/copy.c:1877
 #, c-format
 msgid "skipped %s\n"
 msgstr "%s wurde übersprungen\n"
 
-#: src/copy.c:2485 src/ln.c:238
+#: src/copy.c:1912 src/ln.c:238
 #, c-format
 msgid "will not overwrite just-created %s with %s"
 msgstr "Neu erstelltes %s wird nicht mit %s überschrieben."
 
-#: src/copy.c:2512
+#: src/copy.c:1939
 #, c-format
 msgid "backing up %s might destroy source;  %s not moved"
 msgstr "die Sicherung von %s könnte die Quelle zerstören; %s wurde nicht verschoben"
 
-#: src/copy.c:2513
+#: src/copy.c:1940
 #, c-format
 msgid "backing up %s might destroy source;  %s not copied"
 msgstr "die Sicherung von %s könnte die Quelle zerstören; %s wurde nicht kopiert"
 
-#: src/copy.c:2539 src/ln.c:300
+#: src/copy.c:1966 src/ln.c:300
 #, c-format
 msgid "cannot backup %s"
 msgstr "die Sicherung von %s ist nicht möglich"
 
-#: src/copy.c:2587
+#: src/copy.c:2014
 #, c-format
 msgid "will not copy %s through just-created symlink %s"
 msgstr "%s wird nicht mittels der neu erstellten symbolischen Verknüpfung %s kopiert"
 
-#: src/copy.c:2669
+#: src/copy.c:2096
 #, c-format
 msgid "cannot copy a directory, %s, into itself, %s"
 msgstr "Kopieren des Verzeichnisses %s in sich selbst (%s) ist nicht möglich"
 
-#: src/copy.c:2678
+#: src/copy.c:2105
 #, c-format
 msgid "warning: source directory %s specified more than once"
 msgstr "Warnung: Quellverzeichnis %s ist mehr als einmal angegeben"
 
-#: src/copy.c:2706
+#: src/copy.c:2133
 #, c-format
 msgid "will not create hard link %s to directory %s"
 msgstr "Harte Verknüpfung %s zu Verzeichnis %s wird nicht erzeugt"
 
-#: src/copy.c:2735
+#: src/copy.c:2162
 #, c-format
 msgid "exchanged %s <-> %s"
 msgstr "Getauscht: %s <-> %s"
 
-#: src/copy.c:2736
+#: src/copy.c:2163
 #, c-format
 msgid "renamed %s -> %s"
 msgstr "%s -> %s umbenannt"
 
-#: src/copy.c:2773
+#: src/copy.c:2200
 #, c-format
 msgid "cannot move %s to a subdirectory of itself, %s"
 msgstr "das Verschieben von %s in ein Unterverzeichnis seiner selbst (%s) ist nicht möglich"
 
-#: src/copy.c:2817
+#: src/copy.c:2244
 #, c-format
 msgid "cannot exchange %s and %s"
 msgstr "%s und %s können nicht ausgetauscht werden"
 
-#: src/copy.c:2830
+#: src/copy.c:2257
 #, c-format
 msgid "cannot overwrite %s"
 msgstr "%s kann nicht überschrieben werden"
 
-#: src/copy.c:2835
+#: src/copy.c:2262
 #, c-format
 msgid "cannot move %s to %s"
 msgstr "das Verschieben von %s nach %s ist nicht möglich"
 
-#: src/copy.c:2855
+#: src/copy.c:2282
 #, c-format
 msgid "inter-device move failed: %s to %s; unable to remove target"
 msgstr "das Verschieben zwischen Geräten ist fehlgeschlagen: %s zu %s; das Ziel kann nicht entfernt werden"
 
-#: src/copy.c:2862
+#: src/copy.c:2289
 #, c-format
 msgid "copied %s -> %s"
 msgstr "%s -> %s kopiert"
 
-#: src/copy.c:2897
+#: src/copy.c:2324
 #, c-format
 msgid "cannot copy cyclic symbolic link %s"
 msgstr "das Kopieren der zyklischen symbolischen Verknüpfung %s ist nicht möglich"
 
-#: src/copy.c:2960
+#: src/copy.c:2387
 #, c-format
 msgid "created directory %s\n"
 msgstr "Verzeichnis %s angelegt\n"
 
-#: src/copy.c:3024
+#: src/copy.c:2451
 #, c-format
 msgid "%s: can make relative symbolic links only in current directory"
 msgstr "%s: eine relative symbolische Verknüpfung kann nur im aktuellen Verzeichnis angelegt werden"
 
-#: src/copy.c:3034
+#: src/copy.c:2461
 #, c-format
 msgid "cannot create symbolic link %s to %s"
 msgstr "die symbolische Verknüpfung %s zu %s kann nicht angelegt werden"
 
-#: src/copy.c:3092 src/mkfifo.c:173
+#: src/copy.c:2519 src/mkfifo.c:173
 #, c-format
 msgid "cannot create fifo %s"
 msgstr "der FIFO %s kann nicht erzeugt werden"
 
-#: src/copy.c:3101
+#: src/copy.c:2528
 #, c-format
 msgid "cannot create special file %s"
 msgstr "die Spezialdatei %s kann nicht erzeugt werden"
 
-#: src/copy.c:3112 src/ls.c:3718 src/stat.c:1525
+#: src/copy.c:2539 src/ls.c:3704 src/stat.c:1525
 #, c-format
 msgid "cannot read symbolic link %s"
 msgstr "Lesen der symbolischen Verknüpfung %s nicht möglich"
 
-#: src/copy.c:3139
+#: src/copy.c:2566
 #, c-format
 msgid "cannot create symbolic link %s"
 msgstr "die symbolische Verknüpfung %s kann nicht angelegt werden"
 
-#: src/copy.c:3173
+#: src/copy.c:2600
 #, c-format
 msgid "%s has unknown file type"
 msgstr "%s hat einen unbekannten Dateityp"
 
-#: src/copy.c:3343 src/ln.c:388
+#: src/copy.c:2770 src/ln.c:388
 #, c-format
 msgid "cannot un-backup %s"
 msgstr "das Löschen der Sicherung von %s ist nicht möglich"
 
-#: src/copy.c:3347
+#: src/copy.c:2774
 #, c-format
 msgid "%s -> %s (unbackup)\n"
 msgstr "%s → %s (Löschen der Sicherung)\n"
+
+#: src/copy-file-data.c:71 src/copy-file-data.c:434 src/copy-file-data.c:529
+#, c-format
+msgid "cannot lseek %s"
+msgstr "der Aufruf von lseek für %s ist nicht möglich"
+
+#: src/copy-file-data.c:81 src/copy-file-data.c:607
+#, c-format
+msgid "error deallocating %s"
+msgstr "Fehler beim Freigeben von %s"
+
+#: src/copy-file-data.c:171
+#, c-format
+msgid "error copying %s to %s"
+msgstr "Fehler beim Kopieren von %s nach %s"
+
+#: src/copy-file-data.c:197 src/dd.c:1888 src/dd.c:2212 src/du.c:1119
+#: src/head.c:152 src/tail.c:483 src/tail.c:557 src/tail.c:604 src/tail.c:696
+#: src/tail.c:828 src/tail.c:878 src/tail.c:912 src/tail.c:2046 src/uniq.c:451
+#, c-format
+msgid "error reading %s"
+msgstr "Fehler beim Lesen von %s"
+
+#: src/copy-file-data.c:241 src/dd.c:2275 src/dd.c:2338 src/head.c:190
+#: src/tail.c:455
+#, c-format
+msgid "error writing %s"
+msgstr "Fehler beim Schreiben von %s"
+
+#: src/copy-file-data.c:252
+#, c-format
+msgid "overflow reading %s"
+msgstr "Überlauf beim Lesen von %s"
+
+#: src/copy-file-data.c:394
+#, c-format
+msgid "%s: write failed"
+msgstr "%s: das Schreiben schlug fehl"
+
+#: src/copy-file-data.c:601
+#, c-format
+msgid "failed to extend %s"
+msgstr "%s konnte nicht erweitert werden"
 
 #. This is a proper name. See the gettext manual, section Names.
 #: src/coreutils.c:46
@@ -2502,16 +2507,17 @@ msgstr ""
 #: src/cp.c:268
 msgid ""
 "\n"
-"When --reflink[=always] is specified, perform a lightweight copy, where the\n"
-"data blocks are copied only when modified.  If this is not possible the copy\n"
-"fails, or if --reflink=auto is specified, fall back to a standard copy.\n"
-"Use --reflink=never to ensure a standard copy is performed.\n"
+"By default or with --reflink=auto, cp will try a lightweight copy, where the\n"
+"data blocks are copied only when modified, falling back to a standard copy\n"
+"if this is not possible.  With --reflink[=always] cp will fail if CoW is not\n"
+"supported, while --reflink=never ensures a standard copy is performed.\n"
 msgstr ""
 "\n"
-"Wird --reflink[=always] angegeben, wird eine leichtgewichtige Kopie gemacht,\n"
-"bei der die Datenblöcke nur dann kopiert werden, wenn sie sich geändert haben.\n"
-"Wenn dies nicht möglich ist, scheitert das Kopieren. Wurde --reflink=auto\n"
-"angegeben, wird stattdessen eine normale Kopie angelegt.\n"
+"Standardmäßig oder mit --reflink=auto versucht cp eine einfache Kopie, bei\n"
+"der die Datenblöcke nur kopiert werden, wenn sie geändert werden. Falls dies\n"
+"nicht möglich ist, wird auf eine Standardkopie zurückgegriffen.\n"
+"Mit --reflink[=always] schlägt cp fehl, wenn CoW nicht unterstützt wird.\n"
+"Mit --reflink=never wird eine Standardkopie durchgeführt.\n"
 
 #: src/cp.c:276
 msgid ""
@@ -2566,7 +2572,7 @@ msgstr "Die Optionen --target-directory (-t) und --no-target-directory (-T) kön
 msgid "target directory %s"
 msgstr "Zielverzeichnis %s"
 
-#: src/cp.c:681 src/install.c:984 src/ln.c:632 src/mv.c:483
+#: src/cp.c:681 src/install.c:984 src/ln.c:620 src/mv.c:483
 #, c-format
 msgid "target %s"
 msgstr "Ziel %s"
@@ -2606,7 +2612,7 @@ msgstr "„--backup“ und „-n“ bzw. „--update=non-fail“ schließen eina
 msgid "--reflink can be used only with --sparse=auto"
 msgstr "--reflink kann nur zusammen mit --sparse=auto verwendet werden"
 
-#: src/cp.c:1227 src/install.c:924 src/ln.c:637 src/mv.c:512
+#: src/cp.c:1227 src/install.c:924 src/ln.c:625 src/mv.c:512
 msgid "backup type"
 msgstr "Art der Sicherung"
 
@@ -2650,7 +2656,7 @@ msgstr " bei Wiederholung %jd\n"
 msgid "%s: %s: match not found"
 msgstr "%s: %s: keine Entsprechung gefunden"
 
-#: src/csplit.c:788 src/csplit.c:828 src/nl.c:370 src/tac.c:272
+#: src/csplit.c:788 src/csplit.c:828 src/nl.c:370 src/tac.c:271
 #, c-format
 msgid "error in regular expression search"
 msgstr "Fehler bei Suche mit regulären Ausdrücken"
@@ -2735,7 +2741,7 @@ msgstr "Zu viele Angaben zur %%-Wandlung in der Endung"
 msgid "missing %% conversion specification in suffix"
 msgstr "Fehlende %%-Angabe zur Wandlung in der Endung"
 
-#: src/csplit.c:1326 src/dd.c:1587 src/nproc.c:105 src/tail.c:2189
+#: src/csplit.c:1326 src/dd.c:1586 src/nproc.c:105
 msgid "invalid number"
 msgstr "ungültige Zahl"
 
@@ -2840,8 +2846,8 @@ msgid ""
 "  -n                      (ignored)\n"
 msgstr ""
 "  -f, --fields=LISTE       nur diese Felder ausgeben; außerdem jede Zeile\n"
-"                           ausgeben, die kein Trennzeichen enthält, außer die\n"
-"                           Option -s ist angegeben\n"
+"                             ausgeben, die kein Trennzeichen enthält, außer\n"
+"                             die Option -s ist angegeben\n"
 "  -n                       (wird ignoriert)\n"
 
 #: src/cut.c:153
@@ -2849,8 +2855,8 @@ msgid ""
 "      --complement        complement the set of selected bytes, characters\n"
 "                            or fields\n"
 msgstr ""
-"      --complement         das Komplement der Menge der gewählten Bytes,\n"
-"                           Zeichen oder Felder bilden\n"
+"      --complement        das Komplement der Menge der gewählten Bytes,\n"
+"                            Zeichen oder Felder bilden\n"
 
 #: src/cut.c:157
 msgid ""
@@ -2859,8 +2865,9 @@ msgid ""
 "                            the default is to use the input delimiter\n"
 msgstr ""
 "  -s, --only-delimited     nur Zeilen ausgeben, die einen Trenner enthalten\n"
-"      --output-delimiter=ZKETTE  ZKETTE als Ausgabetrennzeichen benutzen;\n"
-"                           Voreinstellung ist das Eingabetrennzeichen\n"
+"      --output-delimiter=ZEICHENKETTE\n"
+"                           ZEICHENKETTE als Ausgabetrennzeichen benutzen;\n"
+"                             Voreinstellung ist das Eingabetrennzeichen\n"
 
 #: src/cut.c:167
 msgid ""
@@ -2918,7 +2925,7 @@ msgstr ""
 "Nicht‐getrennte Zeilen zu unterdrücken ist nur sinnvoll,\n"
 "\twenn auf Feldern operiert wird."
 
-#: src/date.c:130
+#: src/date.c:129
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [+FORMAT]\n"
@@ -2927,7 +2934,7 @@ msgstr ""
 "Aufruf: %s [OPTION]... [+FORMAT]\n"
 "  oder: %s [-u|--utc|--universal] [MMDDhhmm[[CC]YY][.ss]]\n"
 
-#: src/date.c:135
+#: src/date.c:134
 msgid ""
 "Display date and time in the given FORMAT.\n"
 "With -s, or with [MMDDhhmm[[CC]YY][.ss]], set the date and time.\n"
@@ -2936,26 +2943,26 @@ msgstr ""
 "Mit -s oder mit [MMDDhhmm[[CC]YY][.ss]] wird das Datum oder\n"
 "die Zeit geändert.\n"
 
-#: src/date.c:142
+#: src/date.c:141
 msgid "  -d, --date=STRING          display time described by STRING, not 'now'\n"
 msgstr ""
 "  -d, --date=ZEICHENKETTE    durch ZEICHENKETTE angegebene Zeit anzeigen,\n"
-"                             nicht „jetzt“\n"
+"                               nicht „jetzt“\n"
 
-#: src/date.c:145
+#: src/date.c:144
 msgid ""
-"      --debug                annotate the parsed date,\n"
-"                              and warn about questionable usage to stderr\n"
+"      --debug                annotate the parsed date, and\n"
+"                              warn about questionable usage to standard error\n"
 msgstr ""
 "      --debug                Das eingelesene Datum kommentieren und auf der\n"
-"                             Standardfehlerausgabe vor fragwürdiger\n"
-"                             Verwendung warnen\n"
+"                              Standardfehlerausgabe vor fragwürdiger\n"
+"                              Verwendung warnen\n"
 
-#: src/date.c:149
+#: src/date.c:148
 msgid "  -f, --file=DATEFILE        like --date; once for each line of DATEFILE\n"
 msgstr "  -f, --file=DATEI           wie --date für jede Zeile in DATEI\n"
 
-#: src/date.c:152
+#: src/date.c:151
 msgid ""
 "  -I[FMT], --iso-8601[=FMT]  output date/time in ISO 8601 format.\n"
 "                               FMT='date' for date only (the default),\n"
@@ -2965,11 +2972,11 @@ msgid ""
 msgstr ""
 "  -I[ZEITSPEZ], --iso-8601[=ZEITSPEZ]  Datum/Zeit im ISO-8601-Format ausgeben.\n"
 "                             ZEITSPEZ='date' nur für Datum (Vorgabe),\n"
-"                             'hours', 'minutes', 'seconds', oder 'ns' für Datum\n"
-"                             und Zeit mit der angegebenen Präzision.\n"
-"                             Beispiel: 2006-08-14T02:34:56-06:00\n"
+"                               'hours', 'minutes', 'seconds', oder 'ns' für\n"
+"                               Datum und Zeit mit der angegebenen Präzision.\n"
+"                               Beispiel: 2006-08-14T02:34:56-06:00\n"
 
-#: src/date.c:159
+#: src/date.c:158
 msgid ""
 "  --resolution               output the available resolution of timestamps\n"
 "                               Example: 0.000000001\n"
@@ -2977,15 +2984,15 @@ msgstr ""
 "  --resolution               verfügbare Auflösung für Zeitstempel anzeigen\n"
 "                               Beispiel: 0.000000001\n"
 
-#: src/date.c:163
+#: src/date.c:162
 msgid ""
 "  -R, --rfc-email            output date and time in RFC 5322 format.\n"
 "                               Example: Mon, 14 Aug 2006 02:34:56 -0600\n"
 msgstr ""
 "  -R, --rfc-2822             Datumsausgabe gemäß RFC 5322 anzeigen\n"
-"                             Beispiel: Mon, 14 Aug 2008 02:34:56 -0600\n"
+"                               Beispiel: Mon, 14 Aug 2008 02:34:56 -0600\n"
 
-#: src/date.c:167
+#: src/date.c:166
 msgid ""
 "      --rfc-3339=FMT         output date/time in RFC 3339 format.\n"
 "                               FMT='date', 'seconds', or 'ns'\n"
@@ -2993,15 +3000,15 @@ msgid ""
 "                               Example: 2006-08-14 02:34:56-06:00\n"
 msgstr ""
 "      --rfc-3339=ZEITSPEZ    Datumsausgabe gemäß RFC 3339 anzeigen;\n"
-"                             ZEITSPEZ=„date“, „seconds“ oder „ns“ für\n"
-"                             Datum und Zeit mit angegebener Genauigkeit.\n"
-"                             Beispiel: 2006-08-14 02:34:56-06:00\n"
+"                               ZEITSPEZ=„date“, „seconds“ oder „ns“ für\n"
+"                               Datum und Zeit mit angegebener Genauigkeit.\n"
+"                               Beispiel: 2006-08-14 02:34:56-06:00\n"
 
-#: src/date.c:173
+#: src/date.c:172
 msgid "  -r, --reference=FILE       display the last modification time of FILE\n"
-msgstr "  -r, --reference=DATEI      Zeit der letzten Änderung von DATEI anzeigen\n"
+msgstr "  -r, --reference=DATEI      Zeit der letzten Änderung der DATEI anzeigen\n"
 
-#: src/date.c:176
+#: src/date.c:175
 msgid ""
 "  -s, --set=STRING           set time described by STRING\n"
 "  -u, --utc, --universal     print or set Coordinated Universal Time (UTC)\n"
@@ -3009,7 +3016,7 @@ msgstr ""
 "  -s, --set=ZEICHENKETTE     Zeit gemäß ZEICHENKETTE setzen\n"
 "  -u, --utc, --universal     Coordinated Universal Time anzeigen oder setzen\n"
 
-#: src/date.c:182
+#: src/date.c:181
 msgid ""
 "\n"
 "All options that specify the date to display are mutually exclusive.\n"
@@ -3019,7 +3026,7 @@ msgstr ""
 "Alle Optionen, die das anzuzeigende Datum angeben, schließen sich\n"
 "gegenseitig aus, z.B. --date, --file, --reference, --resolution.\n"
 
-#: src/date.c:187
+#: src/date.c:186
 msgid ""
 "\n"
 "FORMAT controls the output.  Interpreted sequences are:\n"
@@ -3033,7 +3040,7 @@ msgstr ""
 "  %%   wörtliches %\n"
 "  %a   abgekürzter Name des Wochentags der Locale (z.B. Son)\n"
 
-#: src/date.c:194
+#: src/date.c:193
 msgid ""
 "  %A   locale's full weekday name (e.g., Sunday)\n"
 "  %b   locale's abbreviated month name (e.g., Jan)\n"
@@ -3045,7 +3052,7 @@ msgstr ""
 "  %B   voller Monatsname der Locale, variable Länge (z. B. November)\n"
 "  %c   Datum und Zeit der Locale (z. B. Fr, 18. Nov 2005 15:05:42)\n"
 
-#: src/date.c:200
+#: src/date.c:199
 msgid ""
 "  %C   century; like %Y, except omit last two digits (e.g., 20)\n"
 "  %d   day of month (e.g., 01)\n"
@@ -3057,7 +3064,7 @@ msgstr ""
 "  %D   amerikanisches Datumsformat (mehrdeutig); dasselbe wie %m/%d/%y\n"
 "  %e   Tag des Monats, mit Leerzeichen aufgefüllt; wie %_d\n"
 
-#: src/date.c:206
+#: src/date.c:205
 msgid ""
 "  %F   full date; like %+4Y-%m-%d\n"
 "  %g   last two digits of year of ISO week number (ambiguous; 00-99); see %G\n"
@@ -3067,7 +3074,7 @@ msgstr ""
 "  %g   2-stelliges Jahr der ISO‐Wochennummer (mehrdeutig; 00-99); siehe %G\n"
 "  %G   Jahr der ISO‐Wochennummer; normalerweise nur mit %V benutzt\n"
 
-#: src/date.c:211
+#: src/date.c:210
 msgid ""
 "  %h   same as %b\n"
 "  %H   hour (00..23)\n"
@@ -3079,7 +3086,7 @@ msgstr ""
 "  %I   Stunde (01..12)\n"
 "  %j   Tag des Jahres (001..366)\n"
 
-#: src/date.c:217
+#: src/date.c:216
 msgid ""
 "  %k   hour, space padded ( 0..23); same as %_H\n"
 "  %l   hour, space padded ( 1..12); same as %_I\n"
@@ -3091,7 +3098,7 @@ msgstr ""
 "  %m   Monat (01..12)\n"
 "  %M   Minute (00..59)\n"
 
-#: src/date.c:223
+#: src/date.c:222
 msgid ""
 "  %n   a newline\n"
 "  %N   nanoseconds (000000000..999999999)\n"
@@ -3111,7 +3118,7 @@ msgstr ""
 "  %R   Zeit im 24‐Stunden‐Format; dasselbe wie %H:%M\n"
 "  %s   Sekunden seit der „Epoche“ (1970-01-01 00:00 UTC)\n"
 
-#: src/date.c:233
+#: src/date.c:232
 msgid ""
 "  %S   second (00..60)\n"
 "  %t   a tab\n"
@@ -3123,7 +3130,7 @@ msgstr ""
 "  %T   Zeit; dasselbe wie %H:%M:%S\n"
 "  %u   Tag der Woche (1..7); 1 steht für Montag\n"
 
-#: src/date.c:239
+#: src/date.c:238
 msgid ""
 "  %U   week number of year, with Sunday as first day of week (00..53)\n"
 "  %V   ISO week number, with Monday as first day of week (01..53)\n"
@@ -3135,7 +3142,7 @@ msgstr ""
 "  %w   Tag der Woche (0..6); 0 steht für Sonntag\n"
 "  %W   Wochennummer des Jahres mit Montag als erstem Tag der Woche (00..53)\n"
 
-#: src/date.c:245
+#: src/date.c:244
 msgid ""
 "  %x   locale's date (can be ambiguous; e.g., 12/31/99)\n"
 "  %X   locale's time representation (e.g., 23:13:48)\n"
@@ -3147,7 +3154,7 @@ msgstr ""
 "  %y   die letzten zwei Ziffern des Jahres (mehrdeutig; 00..99)\n"
 "  %Y   Jahr\n"
 
-#: src/date.c:251
+#: src/date.c:250
 msgid ""
 "  %z   +hhmm numeric time zone (e.g., -0400)\n"
 "  %:z  +hh:mm numeric time zone (e.g., -04:00)\n"
@@ -3165,7 +3172,7 @@ msgstr ""
 "\n"
 "Die Vorgabe ist, numerische Felder mit Nullen aufzufüllen.\n"
 
-#: src/date.c:260
+#: src/date.c:259
 msgid ""
 "The following optional flags may follow '%':\n"
 "\n"
@@ -3185,7 +3192,7 @@ msgstr ""
 "  ^  wenn möglich Großbuchstaben benutzen\n"
 "  #  wenn möglich Groß- und Kleinbuchstaben vertauschen\n"
 
-#: src/date.c:270
+#: src/date.c:269
 msgid ""
 "\n"
 "After any flags comes an optional field width, as a decimal number;\n"
@@ -3199,7 +3206,7 @@ msgstr ""
 "E: die alternativen Repräsentationen der Locale verwenden (wenn vorhanden)\n"
 "O: die alternativen numerischen Symbole der Locale verwenden (wenn vorhanden)\n"
 
-#: src/date.c:277
+#: src/date.c:276
 msgid ""
 "\n"
 "Examples:\n"
@@ -3225,45 +3232,50 @@ msgstr ""
 "Die lokale Zeit für 09:00 Uhr nächsten Freitag in Los Angeles anzeigen:\n"
 "  $ date --date='TZ=\"America/Los_Angeles\" 09:00 next Fri'\n"
 
-#: src/date.c:350 src/dd.c:2448 src/head.c:870 src/digest.c:1161
-#: src/digest.c:1636 src/od.c:968 src/od.c:2042 src/pr.c:1151 src/pr.c:1365
-#: src/pr.c:1488 src/stty.c:1389 src/tac.c:452 src/tail.c:375 src/tee.c:179
-#: src/tr.c:1898 src/tsort.c:525 src/wc.c:308
+#: src/date.c:379
+#, c-format
+msgid "output format: %s"
+msgstr "Ausgabeformat: %s"
+
+#: src/date.c:415 src/dd.c:2447 src/head.c:869 src/digest.c:1243
+#: src/digest.c:1748 src/od.c:992 src/od.c:2021 src/pr.c:1151 src/pr.c:1365
+#: src/pr.c:1488 src/stty.c:1390 src/tac.c:451 src/tail.c:2407 src/tee.c:179
+#: src/tr.c:1897 src/tsort.c:525 src/wc.c:306
 #, c-format
 msgid "standard input"
 msgstr "Standardeingabe"
 
-#: src/date.c:379 src/date.c:633
+#: src/date.c:444 src/date.c:694
 #, c-format
 msgid "invalid date %s"
 msgstr "ungültiges Datum %s"
 
-#: src/date.c:502 src/date.c:541
-#, c-format
-msgid "multiple output formats specified"
-msgstr "mehrere Ausgabeformate angegeben"
-
-#: src/date.c:513
+#: src/date.c:573
 #, c-format
 msgid "the options to specify dates for printing are mutually exclusive"
 msgstr "Die angegebenen Optionen zur Datumsanzeige schließen sich gegenseitig aus"
 
-#: src/date.c:520
+#: src/date.c:580
 #, c-format
 msgid "the options to print and set the time may not be used together"
 msgstr "Die Optionen zum Anzeigen und Setzen der Zeit können nicht zugleich verwendet werden."
 
-#: src/date.c:525
+#: src/date.c:585
 #, c-format
 msgid "only using last of multiple -d options"
 msgstr "von mehreren durch -d angegebenen Optionen wird nur die letzte verwendet"
 
-#: src/date.c:528
+#: src/date.c:588
 #, c-format
 msgid "only using last of multiple -s options"
 msgstr "von mehreren durch -s angegebenen Optionen wird nur die letzte verwendet"
 
-#: src/date.c:547
+#: src/date.c:601
+#, c-format
+msgid "multiple output formats specified"
+msgstr "mehrere Ausgabeformate angegeben"
+
+#: src/date.c:607
 #, c-format
 msgid ""
 "the argument %s lacks a leading '+';\n"
@@ -3275,18 +3287,13 @@ msgstr ""
 "Argument, das keine Option ist, eine Formatzeichenkette sein, die mit „+“\n"
 "beginnt."
 
-#: src/date.c:641
+#: src/date.c:702
 #, c-format
 msgid "cannot set date"
 msgstr "das Datum kann nicht gesetzt werden"
 
-#: src/date.c:656
-#, c-format
-msgid "output format: %s"
-msgstr "Ausgabeformat: %s"
-
 #. This is a proper name. See the gettext manual, section Names.
-#: src/dd.c:41 src/factor.c:122 src/rm.c:38 src/tail.c:73 src/touch.c:40
+#: src/dd.c:41 src/factor.c:97 src/rm.c:38 src/tail.c:72 src/touch.c:40
 #: src/wc.c:44
 msgid "Paul Rubin"
 msgstr "Paul Rubin"
@@ -3321,14 +3328,14 @@ msgstr ""
 
 #: src/dd.c:552
 msgid ""
-"  if=FILE         read from FILE instead of stdin\n"
+"  if=FILE         read from FILE instead of standard input\n"
 "  iflag=FLAGS     read as per the comma separated symbol list\n"
 "  obs=BYTES       write BYTES bytes at a time (default: 512)\n"
-"  of=FILE         write to FILE instead of stdout\n"
+"  of=FILE         write to FILE instead of standard output\n"
 "  oflag=FLAGS     write as per the comma separated symbol list\n"
 "  seek=N          (or oseek=N) skip N obs-sized output blocks\n"
 "  skip=N          (or iseek=N) skip N ibs-sized input blocks\n"
-"  status=LEVEL    The LEVEL of information to print to stderr;\n"
+"  status=LEVEL    The LEVEL of information to print to standard error;\n"
 "                  'none' suppresses everything but error messages,\n"
 "                  'noxfer' suppresses the final transfer statistics,\n"
 "                  'progress' shows periodic transfer statistics\n"
@@ -3430,55 +3437,55 @@ msgstr "  cio       nebenläufige Ein‐/Ausgabe für Daten benutzen\n"
 msgid "  direct    use direct I/O for data\n"
 msgstr "  direct    direkte Ein‐/Ausgabe für Daten benutzen\n"
 
-#: src/dd.c:608
+#: src/dd.c:607
 msgid "  directory  fail unless a directory\n"
 msgstr "  directory  abbrechen, wenn kein Verzeichnis\n"
 
-#: src/dd.c:610
+#: src/dd.c:609
 msgid "  dsync     use synchronized I/O for data\n"
 msgstr "  dsync     synchronisierte Ein‐/Ausgabe für Daten benutzen\n"
 
-#: src/dd.c:612
+#: src/dd.c:611
 msgid "  sync      likewise, but also for metadata\n"
 msgstr "  sync      genauso, aber auch für Metadaten\n"
 
-#: src/dd.c:613
+#: src/dd.c:612
 msgid "  fullblock  accumulate full blocks of input (iflag only)\n"
 msgstr "  fullblock  volle Eingabeblöcke ansammeln (nur iflag)\n"
 
-#: src/dd.c:616
+#: src/dd.c:615
 msgid "  nonblock  use non-blocking I/O\n"
 msgstr "  nonblock  nicht‐blockierende Ein‐/Ausgabe benutzen\n"
 
-#: src/dd.c:618
+#: src/dd.c:617
 msgid "  noatime   do not update access time\n"
 msgstr "  noatime   die Zugriffszeit nicht aktualisieren\n"
 
-#: src/dd.c:621
+#: src/dd.c:620
 msgid "  nocache   Request to drop cache.  See also oflag=sync\n"
 msgstr "  nocache   Nicht cachen, siehe auch oflag=sync\n"
 
-#: src/dd.c:625
+#: src/dd.c:624
 msgid "  noctty    do not assign controlling terminal from file\n"
 msgstr "  noctty    das kontrollierende Terminal nicht von Datei zuweisen\n"
 
-#: src/dd.c:628
+#: src/dd.c:627
 msgid "  nofollow  do not follow symlinks\n"
 msgstr "  nofollow  symbolischen Verknüpfungen nicht folgen\n"
 
-#: src/dd.c:630
+#: src/dd.c:629
 msgid "  nolinks   fail if multiply-linked\n"
 msgstr "  nolinks   abbrechen, wenn mehrfach verlinkt\n"
 
-#: src/dd.c:632
+#: src/dd.c:631
 msgid "  binary    use binary I/O for data\n"
 msgstr "  binary    binäre Ein‐/Ausgabe benutzen\n"
 
-#: src/dd.c:634
+#: src/dd.c:633
 msgid "  text      use text I/O for data\n"
 msgstr "  text      textuelle Ein‐/Ausgabe benutzen\n"
 
-#: src/dd.c:637
+#: src/dd.c:636
 #, c-format
 msgid ""
 "\n"
@@ -3496,38 +3503,38 @@ msgstr ""
 "Optionen sind:\n"
 "\n"
 
-#: src/dd.c:673
+#: src/dd.c:672
 #, c-format
 msgid "memory exhausted by input buffer of size %td bytes (%s)"
 msgstr "Hauptspeicher erschöpft durch Eingabepuffer von %td Bytes (%s)"
 
-#: src/dd.c:695
+#: src/dd.c:694
 #, c-format
 msgid "memory exhausted by output buffer of size %td bytes (%s)"
 msgstr "Hauptspeicher erschöpft durch Ausgabepuffer von %td Bytes (%s)"
 
-#: src/dd.c:761 src/du.c:376
+#: src/dd.c:760 src/du.c:376
 msgid "Infinity"
 msgstr "Unendlich"
 
-#: src/dd.c:780
+#: src/dd.c:779
 #, c-format
 msgid "%jd byte copied, %s, %s"
 msgid_plural "%jd bytes copied, %s, %s"
 msgstr[0] "%jd Byte kopiert, %s, %s"
 msgstr[1] "%jd Bytes kopiert, %s, %s"
 
-#: src/dd.c:786
+#: src/dd.c:785
 #, c-format
 msgid "%jd bytes (%s) copied, %s, %s"
 msgstr "%jd Byte (%s) kopiert, %s, %s"
 
-#: src/dd.c:789
+#: src/dd.c:788
 #, c-format
 msgid "%jd bytes (%s, %s) copied, %s, %s"
 msgstr "%jd Byte (%s, %s) kopiert, %s, %s"
 
-#: src/dd.c:823
+#: src/dd.c:822
 #, c-format
 msgid ""
 "%jd+%jd records in\n"
@@ -3536,236 +3543,241 @@ msgstr ""
 "%jd+%jd Datensätze ein\n"
 "%jd+%jd Datensätze aus\n"
 
-#: src/dd.c:829
+#: src/dd.c:828
 #, c-format
 msgid "%jd truncated record\n"
 msgid_plural "%jd truncated records\n"
 msgstr[0] "%jd abgeschnittener Datensatz\n"
 msgstr[1] "%jd abgeschnittene Datensätze\n"
 
-#: src/dd.c:940
+#: src/dd.c:939
 #, c-format
 msgid "closing input file %s"
 msgstr "Schließen der Eingabedatei %s"
 
-#: src/dd.c:948
+#: src/dd.c:947
 #, c-format
 msgid "closing output file %s"
 msgstr "Schließen der Ausgabedatei %s"
 
-#: src/dd.c:1186
+#: src/dd.c:1185
 #, c-format
 msgid "failed to turn off O_DIRECT: %s"
 msgstr "O_DIRECT konnte nicht abgeschaltet werden: %s"
 
-#: src/dd.c:1261 src/dd.c:2150
+#: src/dd.c:1260 src/dd.c:2149
 #, c-format
 msgid "writing to %s"
 msgstr "Schreiben in %s"
 
-#: src/dd.c:1455
+#: src/dd.c:1454
 #, c-format
 msgid "warning: %s is a zero multiplier; use %s if that is intended"
 msgstr "Warnung: %s ist ein Null-Multiplikator; verwenden Sie %s, wenn das so gewollt ist"
 
-#: src/dd.c:1498 src/dd.c:1576
+#: src/dd.c:1497 src/dd.c:1575
 #, c-format
 msgid "unrecognized operand %s"
 msgstr "nicht erkannter Operand %s"
 
-#: src/dd.c:1509
+#: src/dd.c:1508
 msgid "invalid conversion"
 msgstr "ungültige Konvertierung"
 
-#: src/dd.c:1512
+#: src/dd.c:1511
 msgid "invalid input flag"
 msgstr "ungültiges Eingabeflag"
 
-#: src/dd.c:1515 src/dd.c:1614
+#: src/dd.c:1514 src/dd.c:1613
 msgid "invalid output flag"
 msgstr "ungültiges Ausgabeflag"
 
-#: src/dd.c:1518
+#: src/dd.c:1517
 msgid "invalid status level"
 msgstr "ungültige Statusstufe"
 
-#: src/dd.c:1664
+#: src/dd.c:1663
 #, c-format
 msgid "cannot combine any two of {ascii,ebcdic,ibm}"
 msgstr "{ascii,ebcdic,ibm} sind nicht kombinierbar"
 
-#: src/dd.c:1666
+#: src/dd.c:1665
 #, c-format
 msgid "cannot combine block and unblock"
 msgstr "block und unblock sind nicht kombinierbar"
 
-#: src/dd.c:1668
+#: src/dd.c:1667
 #, c-format
 msgid "cannot combine lcase and ucase"
 msgstr "lcase und ucase sind nicht kombinierbar"
 
-#: src/dd.c:1670
+#: src/dd.c:1669
 #, c-format
 msgid "cannot combine excl and nocreat"
 msgstr "excl und nocreat sind nicht kombinierbar"
 
-#: src/dd.c:1673
+#: src/dd.c:1672
 #, c-format
 msgid "cannot combine direct and nocache"
 msgstr "direct und nocache sind nicht kombinierbar"
 
-#: src/dd.c:1861
+#: src/dd.c:1860
 #, c-format
 msgid "%s: cannot skip"
 msgstr "%s: überspringen nicht möglich"
 
-#: src/dd.c:1862 src/dd.c:1894 src/dd.c:1954
+#: src/dd.c:1861 src/dd.c:1893 src/dd.c:1953
 #, c-format
 msgid "%s: cannot seek"
 msgstr "%s: das Springen zu Position ist nicht möglich"
 
-#: src/dd.c:1934
+#: src/dd.c:1933
 #, c-format
 msgid "offset overflow while reading file %s"
 msgstr "Offset‐Überlauf beim Lesen der Datei %s"
 
-#: src/dd.c:1946
+#: src/dd.c:1945
 msgid "warning: invalid file offset after failed read"
 msgstr "Warnung: ungültiger Datei‐Offset nach fehlgeschlagenem Lesen"
 
-#: src/dd.c:1950
+#: src/dd.c:1949
 msgid "cannot work around kernel bug after all"
 msgstr "ein Kernelfehler kann nun mal nicht umgangen werden"
 
-#: src/dd.c:2089
+#: src/dd.c:2088
 #, c-format
 msgid "setting flags for %s"
 msgstr "die Flags für %s werden gesetzt"
 
-#: src/dd.c:2130
+#: src/dd.c:2129
 #, c-format
 msgid "%s: cannot skip to specified offset"
 msgstr "%s: es ist nicht möglich, zum angegebenen Offset zu springen"
 
-#: src/dd.c:2361 src/dd.c:2519
+#: src/dd.c:2360 src/dd.c:2518
 #, c-format
 msgid "failed to truncate to %jd bytes in output file %s"
 msgstr "das Abschneiden auf %jd Byte in Ausgabedatei %s ist fehlgeschlagen"
 
-#: src/dd.c:2397
+#: src/dd.c:2396
 #, c-format
 msgid "fdatasync failed for %s"
 msgstr "fdatasync für %s ist fehlgeschlagen"
 
-#: src/dd.c:2405
+#: src/dd.c:2404
 #, c-format
 msgid "fsync failed for %s"
 msgstr "fsync für %s ist fehlgeschlagen"
 
-#: src/dd.c:2454 src/dd.c:2494 src/nohup.c:163 src/nohup.c:165
+#: src/dd.c:2453 src/dd.c:2493 src/nohup.c:163 src/nohup.c:165
 #, c-format
 msgid "failed to open %s"
 msgstr "%s konnte nicht geöffnet werden"
 
-#: src/dd.c:2482
+#: src/dd.c:2481
 #, c-format
 msgid "offset too large: cannot truncate to a length of seek=%jd (%td-byte) blocks"
 msgstr "Offset zu groß: kann nicht auf eine Länge von seek=%jd Blöcken aus jeweils %td Bytes abgeschnitten werden"
 
-#: src/dd.c:2542 src/dd.c:2548
+#: src/dd.c:2541 src/dd.c:2547
 #, c-format
 msgid "failed to discard cache for: %s"
 msgstr "der Zwischenspeicher für %s konnte nicht verworfen werden"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/df.c:47 src/du.c:52 src/expr.c:54 src/kill.c:34 src/pathchk.c:30
+#: src/df.c:46 src/du.c:52 src/expr.c:54 src/kill.c:34 src/pathchk.c:30
 #: src/shuf.c:38 src/sleep.c:33 src/sort.c:67
 msgid "Paul Eggert"
 msgstr "Paul Eggert"
 
-#: src/df.c:179
+#: src/df.c:178
 msgid "Filesystem"
 msgstr "Dateisystem"
 
-#: src/df.c:182
+#: src/df.c:181
 msgid "Type"
 msgstr "Typ"
 
-#: src/df.c:185 src/df.c:614
+#: src/df.c:184 src/df.c:613
 msgid "blocks"
 msgstr "Blöcke"
 
-#: src/df.c:188
+#: src/df.c:187
 msgid "Used"
 msgstr "Benutzt"
 
-#: src/df.c:191
+#: src/df.c:190
 msgid "Available"
 msgstr "Verfügbar"
 
-#: src/df.c:194
+#: src/df.c:193
 msgid "Use%"
 msgstr "Verw%"
 
-#: src/df.c:197
+#: src/df.c:196
 msgid "Inodes"
 msgstr "Inodes"
 
-#: src/df.c:200
+#: src/df.c:199
 msgid "IUsed"
 msgstr "IBenutzt"
 
-#: src/df.c:203
+#: src/df.c:202
 msgid "IFree"
 msgstr "IFrei"
 
-#: src/df.c:206
+#: src/df.c:205
 msgid "IUse%"
 msgstr "IUse%"
 
-#: src/df.c:209
+#: src/df.c:208
 msgid "Mounted on"
 msgstr "Eingehängt auf"
 
-#: src/df.c:212
+#: src/df.c:211
 msgid "File"
 msgstr "Datei"
 
-#: src/df.c:455
+#: src/df.c:454
 #, c-format
 msgid "option --output: field %s unknown"
 msgstr "Option --output: Feld %s ist unbekannt"
 
-#: src/df.c:462
+#: src/df.c:461
 #, c-format
 msgid "option --output: field %s used more than once"
 msgstr "Option --output: Feld %s wird mehr als einmal verwendet"
 
-#: src/df.c:483 src/df.c:523
+#: src/df.c:482 src/df.c:522
 msgid "Size"
 msgstr "Größe"
 
-#: src/df.c:487 src/df.c:525
+#: src/df.c:486 src/df.c:524
 msgid "Avail"
 msgstr "Verf."
 
-#: src/df.c:548
+#: src/df.c:547
 msgid "Capacity"
 msgstr "Kapazität"
 
 #. TRANSLATORS: this is the "1K-blocks" header in "df" output.
-#. TRANSLATORS: this is the "1024-blocks" header in "df -P".
-#: src/df.c:617 src/df.c:625
+#: src/df.c:616
 #, c-format
 msgid "%s-%s"
 msgstr "%s-%s"
 
-#: src/df.c:1343
+#. TRANSLATORS: this is the "1024-blocks" header in "df -P".
+#: src/df.c:621
+#, c-format
+msgid "%ju-%s"
+msgstr "%ju-%s"
+
+#: src/df.c:1335
 #, c-format
 msgid "cannot access %s: over-mounted by another device"
 msgstr "auf %s kann nicht zugegriffen werden: dort wurde ein anderes Gerät eingehängt"
 
-#: src/df.c:1513
+#: src/df.c:1505
 msgid ""
 "Show information about the file system on which each FILE resides,\n"
 "or all file systems by default.\n"
@@ -3776,7 +3788,7 @@ msgstr ""
 
 #. TRANSLATORS: The thousands and decimal separators are best
 #. adjusted to an appropriate default for your locale.
-#: src/df.c:1522
+#: src/df.c:1514
 msgid ""
 "  -a, --all             include pseudo, duplicate, inaccessible file systems\n"
 "  -B, --block-size=SIZE  scale sizes by SIZE before printing them; e.g.,\n"
@@ -3793,7 +3805,7 @@ msgstr ""
 "  -h, --human-readable  Größen in menschenlesbarem Format (z.B. 1K 234M 2G)\n"
 "  -H, --si              genauso, aber mit 1000 statt 1024 als Teiler (z.B 1.1G)\n"
 
-#: src/df.c:1530
+#: src/df.c:1522
 msgid ""
 "  -i, --inodes          list inode information instead of block usage\n"
 "  -k                    like --block-size=1K\n"
@@ -3807,7 +3819,7 @@ msgstr ""
 "      --no-sync         nicht „sync“ vor Erlangen der Benutzungsinformation\n"
 "                        aufrufen (Voreinstellung)\n"
 
-#: src/df.c:1537
+#: src/df.c:1529
 msgid ""
 "      --output[=FIELD_LIST]  use the output format defined by FIELD_LIST,\n"
 "                               or print all fields if FIELD_LIST is omitted\n"
@@ -3816,17 +3828,17 @@ msgstr ""
 "                        verwenden, oder alle Felder ausgeben, wenn\n"
 "                        FELDLISTE nicht angegeben wird.\n"
 
-#: src/df.c:1541
+#: src/df.c:1533
 msgid "  -P, --portability     use the POSIX output format\n"
 msgstr " -P, --portability      POSIX‐Ausgabeformat verwenden\n"
 
-#: src/df.c:1544
+#: src/df.c:1536
 msgid "      --sync            invoke sync before getting usage info\n"
 msgstr ""
 "      --sync            „sync“ vor Erlangen der Benutzungsinformation\n"
 "                        aufrufen\n"
 
-#: src/df.c:1547
+#: src/df.c:1539
 msgid ""
 "      --total           elide all entries insignificant to available space,\n"
 "                          and produce a grand total\n"
@@ -3835,7 +3847,7 @@ msgstr ""
 "                        Speicherplatz sind, weglassen und den insgesamt\n"
 "                        freien Speicherplatz ausgeben\n"
 
-#: src/df.c:1551
+#: src/df.c:1543
 msgid ""
 "  -t, --type=TYPE       limit listing to file systems of type TYPE\n"
 "  -T, --print-type      print file system type\n"
@@ -3847,7 +3859,7 @@ msgstr ""
 "  -x, --exclude-type=TYP  Liste auf Dateisysteme nicht vom Typ TYP begrenzen.\n"
 "  -v                    (ignoriert)\n"
 
-#: src/df.c:1561
+#: src/df.c:1553
 msgid ""
 "\n"
 "FIELD_LIST is a comma-separated list of columns to be included.  Valid\n"
@@ -3860,25 +3872,25 @@ msgstr ""
 "„ipcent“, „size“, „used“, „avail“, „pcent“, „file“ und „target“ (siehe\n"
 "Infoseite).\n"
 
-#: src/df.c:1598
+#: src/df.c:1590
 #, c-format
 msgid "options %s and %s are mutually exclusive"
 msgstr "die Optionen „%s“ und „%s“ schließen sich gegenseitig aus"
 
-#: src/df.c:1748
+#: src/df.c:1740
 #, c-format
 msgid "file system type %s both selected and excluded"
 msgstr "Dateisystemtyp %s ist sowohl ausgewählt als auch ausgeschlossen"
 
-#: src/df.c:1799
+#: src/df.c:1791
 msgid "Warning: "
 msgstr "Warnung: "
 
-#: src/df.c:1801 src/stat.c:958
+#: src/df.c:1793 src/stat.c:958
 msgid "cannot read table of mounted file systems"
 msgstr "Lesen der Tabelle eingehängter Dateisysteme nicht möglich"
 
-#: src/df.c:1836
+#: src/df.c:1828
 #, c-format
 msgid "no file systems processed"
 msgstr "keine Dateisysteme bearbeitet"
@@ -4161,16 +4173,16 @@ msgstr "Warnung: Zusammenfassen widerspricht --max-depth=%td"
 msgid "warning: options --apparent-size and -b are ineffective with --inodes"
 msgstr "Warnung: Die Optionen --apparent-size und -b haben bei --inodes keine Wirkung"
 
-#: src/du.c:1004 src/sort.c:4734 src/wc.c:816
+#: src/du.c:1006 src/sort.c:4740 src/wc.c:814
 msgid "file operands cannot be combined with --files0-from"
 msgstr "Dateioperanden können nicht mit --files0-from kombiniert werden."
 
-#: src/du.c:1071 src/sort.c:4755 src/wc.c:880
+#: src/du.c:1073 src/sort.c:4761 src/wc.c:878
 #, c-format
-msgid "when reading file names from stdin, no file name of %s allowed"
+msgid "when reading file names from standard input, no file name of %s allowed"
 msgstr "beim Lesen von Dateinamen von der Standardeingabe ist der Dateiname %s nicht erlaubt"
 
-#: src/du.c:1088 src/du.c:1096 src/wc.c:893 src/wc.c:900
+#: src/du.c:1090 src/du.c:1098 src/wc.c:891 src/wc.c:898
 msgid "invalid zero-length file name"
 msgstr "ungültiger Dateiname der Länge 0"
 
@@ -4332,19 +4344,19 @@ msgid "      --ignore-signal[=SIG]   set handling of SIG signal(s) to do nothing
 msgstr "      --ignore-signal[=SIG]  Signal(e) SIG ignorieren\n"
 
 #: src/env.c:146
-msgid "      --list-signal-handling  list non default signal handling to stderr\n"
+msgid "      --list-signal-handling  list non default signal handling to standard error\n"
 msgstr ""
 "      --list-signal-handling  Von der Voreinstellung abweichende Signal-\n"
-"                       verarbeitung auf der Fehlerausgabe ausgeben\n"
+"                                verarbeitung auf der Fehlerausgabe ausgeben\n"
 
-#: src/env.c:149
+#: src/env.c:150
 msgid "  -v, --debug          print verbose information for each processing step\n"
 msgstr ""
 "  -v, --debug          ausführliche Informationen zu jedem Verarbeitungsschritt\n"
 "                       ausgeben\n"
 "\n"
 
-#: src/env.c:154
+#: src/env.c:155
 msgid ""
 "\n"
 "A mere - implies -i.  If no COMMAND, print the resulting environment.\n"
@@ -4353,7 +4365,7 @@ msgstr ""
 "Ein einzelnes „-“ steht für -i. Wenn kein BEFEHL angegeben ist, wird die\n"
 "resultierende Umgebung ausgegeben.\n"
 
-#: src/env.c:158
+#: src/env.c:159
 msgid ""
 "\n"
 "SIG may be a signal name like 'PIPE', or a signal number like '13'.\n"
@@ -4366,97 +4378,97 @@ msgstr ""
 "Mehrere Signale können durch Komma getrennt angegeben werden.\n"
 "Ein leeres SIG-Argument ist unzulässig.\n"
 
-#: src/env.c:186
+#: src/env.c:187
 #, c-format
 msgid "cannot unset %s"
 msgstr "%s kann nicht entfernt werden"
 
-#: src/env.c:429
+#: src/env.c:430
 #, c-format
 msgid "'\\c' must not appear in double-quoted -S string"
 msgstr "'\\c' darf nicht in einer -S-Zeichenkette innerhalb doppelter Anführungszeichen vorkommen"
 
-#: src/env.c:440
+#: src/env.c:441
 #, c-format
 msgid "invalid backslash at end of string in -S"
 msgstr "unerlaubter Rückschrägstrich (\\) am Ende der Zeichenkette in -S"
 
-#: src/env.c:444
+#: src/env.c:445
 #, c-format
 msgid "invalid sequence '\\%c' in -S"
 msgstr "unerlaubte Folge „\\%c“ in -S"
 
-#: src/env.c:458
+#: src/env.c:459
 #, c-format
 msgid "only ${VARNAME} expansion is supported, error at: %s"
 msgstr "nur die Expansion von ${VARNAME} wird unterstützt, Fehler bei: %s"
 
-#: src/env.c:483
+#: src/env.c:484
 #, c-format
 msgid "no terminating quote in -S string"
 msgstr "fehlendes schließendes Anführungszeichen in Argument der Option -S"
 
-#: src/env.c:566 src/env.c:655 src/operand2sig.c:88
+#: src/env.c:567 src/env.c:656 src/operand2sig.c:88
 #, c-format
 msgid "%s: invalid signal"
 msgstr "%s: ungültiges Signal"
 
-#: src/env.c:598
+#: src/env.c:599
 #, c-format
 msgid "failed to get signal action for signal %d"
 msgstr "Signalaktion für Signal %d konnte nicht ermittelt werden"
 
-#: src/env.c:606
+#: src/env.c:607
 #, c-format
 msgid "failed to set signal action for signal %d"
 msgstr "Signalaktion für Signal %d konnte nicht festgelegt werden"
 
-#: src/env.c:663
+#: src/env.c:664
 #, c-format
 msgid "failed to block signal %d"
 msgstr "das Signal %d konnte nicht blockiert werden"
 
-#: src/env.c:685 src/env.c:726
+#: src/env.c:686 src/env.c:727
 #, c-format
 msgid "failed to get signal process mask"
 msgstr "Maske für Signalverarbeitung konnte nicht ermittelt werden"
 
-#: src/env.c:715
+#: src/env.c:716
 #, c-format
 msgid "failed to set signal process mask"
 msgstr "Maske für Signalverarbeitung konnte nicht festgelegt werden"
 
-#: src/env.c:822
+#: src/env.c:823
 #, c-format
 msgid "invalid option -- '%c'"
 msgstr "ungültige Option -- „%c“"
 
-#: src/env.c:823 src/env.c:927
+#: src/env.c:824 src/env.c:928
 #, c-format
 msgid "use -[v]S to pass options in shebang lines"
 msgstr "Verwenden Sie -[v]S, um Optionen in #!-Zeichen zu übergeben"
 
-#: src/env.c:856
+#: src/env.c:857
 #, c-format
 msgid "cannot set %s"
 msgstr "%s kann nicht gesetzt werden"
 
-#: src/env.c:866
+#: src/env.c:867
 #, c-format
 msgid "cannot specify --null (-0) with command"
 msgstr "--null (-0) kann nicht zusammen mit einem Befehl angegeben werden"
 
-#: src/env.c:872
+#: src/env.c:873
 #, c-format
 msgid "must specify command with --chdir (-C)"
 msgstr "Wenn --chdir (-C) angegeben ist, muss auch ein Befehl angegeben sein"
 
-#: src/env.c:878
+#: src/env.c:879
 #, c-format
 msgid "must specify command with --argv0 (-a)"
 msgstr "ein Befehl muss mit --argv0 (-a) angegeben werden"
 
-#: src/env.c:903
+#: src/env.c:904
 #, c-format
 msgid "cannot change directory to %s"
 msgstr "Es ist nicht möglich, das Vrzeichnis in %s zu ändern"
@@ -4516,13 +4528,13 @@ msgstr "Die Angaben „/“ und „+“ schließen sich gegenseitig aus"
 msgid "input line is too long"
 msgstr "Eingabezeile zu lang"
 
-#: src/expand-common.c:396
+#: src/expand-common.c:397
 msgid "  -t, --tabs=LIST  use comma separated list of tab positions.\n"
 msgstr ""
 "  -t, --tabs=LISTE  durch Komma getrennte LISTE von Tabulatorpositionen\n"
 "                    verwenden.\n"
 
-#: src/expand-common.c:399
+#: src/expand-common.c:400
 msgid ""
 "                     The last specified position can be prefixed with '/'\n"
 "                     to specify a tab size to use after the last\n"
@@ -4728,7 +4740,7 @@ msgstr "Argument, das keine Zahl ist"
 msgid "division by zero"
 msgstr "Teilung durch Null"
 
-#: src/expr.c:913 src/sort.c:2176
+#: src/expr.c:913 src/sort.c:2184
 #, c-format
 msgid "set LC_ALL='C' to work around the problem"
 msgstr "setzen Sie LC_ALL=C, um das Problem zu umgehen"
@@ -4739,26 +4751,21 @@ msgid "the strings compared were %s and %s"
 msgstr "die verglichenen Zeichenketten waren %s und %s"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/factor.c:124
+#: src/factor.c:99
 msgid "Niels Moller"
 msgstr "Niels Möller"
 
-#: src/factor.c:2072
-#, c-format
-msgid "squfof queue overflow"
-msgstr "Überlauf der Warteschlange in squfof"
-
-#: src/factor.c:2546
+#: src/factor.c:1906
 #, c-format
 msgid "%s is not a valid positive integer"
 msgstr "%s ist keine gültige positive ganze Zahl"
 
-#: src/factor.c:2586
+#: src/factor.c:1947
 #, c-format
 msgid "Usage: %s [OPTION] [NUMBER]...\n"
 msgstr "Aufruf: %s [OPTION] [ZAHL]...\n"
 
-#: src/factor.c:2590
+#: src/factor.c:1951
 msgid ""
 "Print the prime factors of each specified integer NUMBER.  If none\n"
 "are specified on the command line, read them from standard input.\n"
@@ -4769,7 +4776,7 @@ msgstr ""
 "gelesen.\n"
 "\n"
 
-#: src/factor.c:2620 src/numfmt.c:1626
+#: src/factor.c:1982 src/numfmt.c:1626
 #, c-format
 msgid "error reading input"
 msgstr "Fehler beim Lesen der Eingabe"
@@ -4846,43 +4853,45 @@ msgstr ""
 msgid "invalid width"
 msgstr "ungültige Zeilenbreite"
 
-#: src/fold.c:69
+#: src/fold.c:80
 msgid "Wrap input lines in each FILE, writing to standard output.\n"
 msgstr ""
 "Eingabezeilen jeder DATEI umbrechen (Vorgabe: Standardeingabe),\n"
 "das Ergebnis auf Standardausgabe ausgeben.\n"
 
-#: src/fold.c:76
+#: src/fold.c:87
 msgid ""
 "  -b, --bytes         count bytes rather than columns\n"
+"  -c, --characters    count characters rather than columns\n"
 "  -s, --spaces        break at spaces\n"
 "  -w, --width=WIDTH   use WIDTH columns instead of 80\n"
 msgstr ""
 "  -b, --bytes         Bytes anstatt Spalten zählen\n"
+"  -c, --characters    Zeichen anstatt Spalten zählen\n"
 "  -s, --spaces        Umbruch bei Leerzeichen\n"
 "  -w, --width=BREITE  BREITE Spalten statt 80 benutzen\n"
 
-#: src/fold.c:281 src/pr.c:841
+#: src/fold.c:357 src/pr.c:841
 msgid "invalid number of columns"
 msgstr "Ungültige Anzahl der Spalten"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/getlimits.c:30 src/digest.c:143 src/digest.c:147 src/realpath.c:31
+#: src/getlimits.c:31 src/digest.c:146 src/digest.c:150 src/realpath.c:31
 #: src/stdbuf.c:36 src/timeout.c:77 src/truncate.c:37
 msgid "Padraig Brady"
 msgstr "Pádraig Brady"
 
-#: src/getlimits.c:66
+#: src/getlimits.c:67
 #, c-format
 msgid "Usage: %s\n"
 msgstr "Aufruf: %s\n"
 
-#: src/getlimits.c:70
+#: src/getlimits.c:71
 msgid ""
 "Output platform dependent limits in a format useful for shell scripts.\n"
 "\n"
 msgstr ""
-"Plattformabhängige Grenzen ausgeben in für Shell-Scripte nützlichem Format.\n"
+"Plattformabhängige Grenzen ausgeben in für Shell-Skripte nützlichem Format.\n"
 "\n"
 
 #: src/group-list.c:67 src/id.c:376
@@ -4915,9 +4924,9 @@ msgid ""
 "Print group memberships for each USERNAME or, if no USERNAME is specified, for\n"
 "the current process (which may differ if the groups database has changed).\n"
 msgstr ""
-"Gruppenmitgliedschaften für BENUTZERNAME oder, wenn dieser nicht angegeben ist,\n"
-"des aktuellen Prozesses anzeigen (kann abweichen, wenn die Datenbank mit\n"
-"Gruppeninformationen sich geändert hat).\n"
+"Gruppenmitgliedschaften für BENUTZERNAME oder, wenn dieser nicht angegeben\n"
+"ist, des aktuellen Prozesses anzeigen (kann abweichen, wenn die Datenbank\n"
+"mit Gruppeninformationen sich geändert hat).\n"
 
 #: src/groups.c:105 src/id.c:285
 #, c-format
@@ -4939,16 +4948,16 @@ msgstr "die echte GID kann nicht ermittelt werden"
 msgid "%s: no such user"
 msgstr "%s: Einen solchen Benutzer gibt es nicht"
 
-#: src/head.c:113
+#: src/head.c:112
 #, c-format
 msgid ""
 "Print the first %d lines of each FILE to standard output.\n"
 "With more than one FILE, precede each with a header giving the file name.\n"
 msgstr ""
 "Die ersten %d Zeilen jeder DATEI auf Standardausgabe ausgeben.\n"
-"Bei mehr als einer DATEI wird jeweils vorab der Dateiname ausgeben.\n"
+"Bei mehr als einer DATEI wird jeweils vorab der Dateiname ausgegeben.\n"
 
-#: src/head.c:121
+#: src/head.c:120
 #, c-format
 msgid ""
 "  -c, --bytes=[-]NUM       print the first NUM bytes of each file;\n"
@@ -4959,13 +4968,13 @@ msgid ""
 "                             NUM lines of each file\n"
 msgstr ""
 "  -c, --bytes=[-]ZAHL      die ersten ZAHL Bytes jeder Datei ausgeben;\n"
-"                           mit führendem „-“ alle außer den letzten\n"
-"                           ZAHL Bytes jeder Datei\n"
-"  -n, --lines=[-]ZAHL      die ersten ZAHL Zeilen ausgeben statt der ersten %d;\n"
-"                           mit führendem „-“ alle außer den letzten\n"
-"                           ZAHL Zeilen jeder Datei\n"
+"                             mit führendem „-“ alle außer den letzten\n"
+"                             ZAHL Bytes jeder Datei\n"
+"  -n, --lines=[-]ZAHL      die ersten ZAHL Zeilen ausgeben statt der ersten\n"
+"                             %d; mit führendem „-“ alle außer den letzten\n"
+"                             ZAHL Zeilen jeder Datei\n"
 
-#: src/head.c:129
+#: src/head.c:128
 msgid ""
 "  -q, --quiet, --silent    never print headers giving file names\n"
 "  -v, --verbose            always print headers giving file names\n"
@@ -4973,11 +4982,11 @@ msgstr ""
 "  -q, --quiet, --silent    nie Dateinamen vorab ausgeben\n"
 "  -v, --verbose            immer Dateinamen vorab ausgeben\n"
 
-#: src/head.c:133 src/numfmt.c:935 src/paste.c:439 src/tail.c:319
+#: src/head.c:132 src/numfmt.c:935 src/paste.c:439 src/tail.c:329
 msgid "  -z, --zero-terminated    line delimiter is NUL, not newline\n"
 msgstr "  -z, --zero-terminated  Zeilen mit Nullbyte beenden statt mit Zeilenvorschub\n"
 
-#: src/head.c:138
+#: src/head.c:137
 msgid ""
 "\n"
 "NUM may have a multiplier suffix:\n"
@@ -4992,30 +5001,30 @@ msgstr ""
 "Y, R, Q.\n"
 "Binäre Präfixe können auch verwendet werden: KiB=K, MiB=M usw.\n"
 
-#: src/head.c:159
+#: src/head.c:164
 #, c-format
 msgid "%s: file has shrunk too much"
 msgstr "%s: Datei zu stark geschrumpft"
 
-#: src/head.c:230 src/tail.c:492
+#: src/head.c:229 src/tail.c:396
 #, c-format
 msgid "%s: cannot seek to offset %jd"
 msgstr "%s: es ist nicht möglich, zum Offset %jd zu springen"
 
-#: src/head.c:231 src/tail.c:496
+#: src/head.c:230 src/tail.c:397
 #, c-format
 msgid "%s: cannot seek to relative offset %jd"
 msgstr "%s: es ist nicht möglich, zum relativen Offset %jd zu springen"
 
-#: src/head.c:904 src/split.c:1412 src/split.c:1420 src/tail.c:2229
+#: src/head.c:903 src/split.c:1412 src/split.c:1420 src/tail.c:2171
 msgid "invalid number of lines"
 msgstr "ungültige Anzahl von Zeilen"
 
-#: src/head.c:905 src/split.c:1405 src/tail.c:2230
+#: src/head.c:904 src/split.c:1405 src/tail.c:2172
 msgid "invalid number of bytes"
 msgstr "ungültige Anzahl von Bytes"
 
-#: src/head.c:997 src/head.c:1060
+#: src/head.c:996 src/head.c:1059
 #, c-format
 msgid "invalid trailing option -- %c"
 msgstr "ungültige folgende Option -- %c"
@@ -5218,7 +5227,7 @@ msgstr "der Eigentümer von %s konnte nicht geändert werden"
 msgid "cannot set timestamps for %s"
 msgstr "Setzen der Zeitstempel für %s ist nicht möglich"
 
-#: src/install.c:500 src/split.c:543 src/timeout.c:569
+#: src/install.c:500 src/split.c:543 src/timeout.c:553
 #, c-format
 msgid "fork system call failed"
 msgstr "Systemruf fork fehlgeschlagen"
@@ -5399,7 +5408,7 @@ msgstr "Zielverzeichnis darf nicht bei Installation von Verzeichnissen benutzt w
 msgid "failed to access %s"
 msgstr "auf %s konnte nicht zugegriffen werden"
 
-#: src/install.c:991 src/mkdir.c:290 src/stdbuf.c:349
+#: src/install.c:991 src/mkdir.c:290 src/stdbuf.c:352
 #, c-format
 msgid "invalid mode %s"
 msgstr "Ungültiger Modus %s"
@@ -5567,12 +5576,12 @@ msgstr "Ungültige Dateinummer: %s"
 msgid "conflicting empty-field replacement strings"
 msgstr "einander widersprechende Leerfeld‐Ersetzungszeichenketten"
 
-#: src/join.c:1119 src/sort.c:4671
+#: src/join.c:1119 src/sort.c:4677
 #, c-format
 msgid "multi-character tab %s"
 msgstr "Multi-Zeichen-Tabulator %s"
 
-#: src/join.c:1124 src/sort.c:4676
+#: src/join.c:1124 src/sort.c:4682
 #, c-format
 msgid "incompatible tabs"
 msgstr "inkompatible Tabulatoren"
@@ -5655,19 +5664,19 @@ msgstr "es ist nicht möglich, Signale mit -l oder -t zu kombinieren"
 msgid "no process ID specified"
 msgstr "keine Prozess‐ID angegeben"
 
-#: src/libstdbuf.c:109
+#: src/libstdbuf.c:92
 #, c-format
 msgid "invalid buffering mode %s for %s\n"
 msgstr "ungültiger Pufferungsmodus %s für %s\n"
 
-#: src/libstdbuf.c:121
+#: src/libstdbuf.c:109
 #, c-format
-msgid "failed to allocate a %ju byte stdio buffer\n"
+msgid "failed to allocate a %lu byte stdio buffer\n"
 msgstr ""
-"ein %ju Bytes großer Puffer für die Standardeingabe konnte nicht\n"
-"angelegt werden\n"
+"ein %lu Bytes großer Puffer für die Standardeingabe\n"
+"konnte nicht angelegt werden\n"
 
-#: src/libstdbuf.c:130
+#: src/libstdbuf.c:118
 #, c-format
 msgid "could not set buffering of %s to mode %s\n"
 msgstr "die Pufferung von %s konnte nicht auf Modus %s gesetzt werden\n"
@@ -5852,11 +5861,6 @@ msgstr "--relative ist ohne --symbolic nicht zulässig"
 msgid "cannot combine --target-directory and --no-target-directory"
 msgstr "--target-directory und --no-target-directory sind nicht kombinierbar"
 
-#. This is a proper name. See the gettext manual, section Names.
-#: src/logname.c:28
-msgid "FIXME: unknown"
-msgstr "FIXME: unbekannt"
-
 #: src/logname.c:37
 #, c-format
 msgid "Usage: %s [OPTION]\n"
@@ -5880,7 +5884,7 @@ msgstr "kein Loginname"
 #. Note %b is handled specially by ls and aligned correctly.
 #. Note also that specifying a width as in %5b is erroneous as strftime
 #. will count bytes rather than characters in multibyte locales.
-#: src/ls.c:813
+#: src/ls.c:812
 msgid "%b %e  %Y"
 msgstr "%e. %b %Y "
 
@@ -5889,97 +5893,89 @@ msgstr "%e. %b %Y "
 #. Note %b is handled specially by ls and aligned correctly.
 #. Note also that specifying a width as in %5b is erroneous as strftime
 #. will count bytes rather than characters in multibyte locales.
-#: src/ls.c:826
+#: src/ls.c:825
 msgid "%b %e %H:%M"
 msgstr "%e. %b %H:%M"
 
-#: src/ls.c:2075
+#: src/ls.c:2074
 msgid "invalid line width"
 msgstr "ungültige Zeilenbreite"
 
-#: src/ls.c:2155
+#: src/ls.c:2154
 msgid "invalid tab size"
 msgstr "ungültige Tabulatorgröße"
 
-#: src/ls.c:2344
+#: src/ls.c:2343
 #, c-format
 msgid "ignoring invalid width in environment variable COLUMNS: %s"
 msgstr "Ungültige Breite in Umgebungsvariable COLUMNS wird ignoriert: %s"
 
-#: src/ls.c:2375
+#: src/ls.c:2374
 #, c-format
 msgid "ignoring invalid tab size in environment variable TABSIZE: %s"
 msgstr "Ungültige Tabulator‐Größe in Umgebungsvariable TABSIZE wird ignoriert: %s"
 
-#: src/ls.c:2420
+#: src/ls.c:2419
 #, c-format
 msgid "--dired and --zero are incompatible"
 msgstr "--dired und --zero sind inkompatibel"
 
-#: src/ls.c:2457
+#: src/ls.c:2456
 #, c-format
 msgid "invalid time style format %s"
 msgstr "Ungültiges Zeitformat %s"
 
-#: src/ls.c:2482
-msgid "Valid arguments are:\n"
-msgstr "Gültige Argumente sind:\n"
-
-#: src/ls.c:2486
-msgid "  - +FORMAT (e.g., +%H:%M) for a 'date'-style format\n"
-msgstr "  - +FORMAT (z. B. +H:%M) für ein Format im Stil von „date“\n"
-
-#: src/ls.c:2860
+#: src/ls.c:2839
 #, c-format
 msgid "unrecognized prefix: %s"
 msgstr "Präfix nicht erkannt: %s"
 
-#: src/ls.c:2891
+#: src/ls.c:2870
 #, c-format
 msgid "unparsable value for LS_COLORS environment variable"
 msgstr "Wert für Umgebungsvariable LS_COLORS ist syntaktisch fehlerhaft"
 
-#: src/ls.c:2963 src/stat.c:1061
+#: src/ls.c:2942 src/stat.c:1061
 #, c-format
 msgid "ignoring invalid value of environment variable QUOTING_STYLE: %s"
 msgstr "Ungültiger Wert der Umgebungsvariable QUOTING_STYLE wird ignoriert: %s"
 
-#: src/ls.c:3032 src/pwd.c:162
+#: src/ls.c:3011 src/pwd.c:162
 #, c-format
 msgid "cannot open directory %s"
 msgstr "Öffnen von Verzeichnis %s nicht möglich"
 
-#: src/ls.c:3047
+#: src/ls.c:3026
 #, c-format
 msgid "cannot determine device and inode of %s"
 msgstr "Gerät und Inode von %s können nicht bestimmt werden"
 
-#: src/ls.c:3056
+#: src/ls.c:3035
 #, c-format
 msgid "%s: not listing already-listed directory"
 msgstr "%s: schon angezeigtes Verzeichnis wird nicht erneut aufgeführt"
 
-#: src/ls.c:3081 src/ls.c:3458
+#: src/ls.c:3060 src/ls.c:3444
 #, c-format
 msgid "error canonicalizing %s"
 msgstr "%s konnte nicht in kanonische Form gebracht werden"
 
-#: src/ls.c:3141 src/pwd.c:230
+#: src/ls.c:3120 src/pwd.c:230
 #, c-format
 msgid "reading directory %s"
 msgstr "das Verzeichnis %s wird gelesen"
 
-#: src/ls.c:3154
+#: src/ls.c:3133
 #, c-format
 msgid "closing directory %s"
 msgstr "das Verzeichnis %s wird geschlossen"
 
-#: src/ls.c:3803
+#: src/ls.c:3789
 #, c-format
 msgid "cannot compare file names %s and %s"
 msgstr "Die Dateinamen %s und %s können nicht verglichen werden"
 
-#: src/ls.c:5403
+#: src/ls.c:5395
 msgid ""
 "List information about the FILEs (the current directory by default).\n"
 "Sort entries alphabetically if none of -cftuvSUX nor --sort is specified.\n"
@@ -5988,7 +5984,7 @@ msgstr ""
 "Verzeichnis). Alphabetisches Sortieren der Einträge, falls weder -cftuvSUX noch\n"
 "--sort angegeben wurden.\n"
 
-#: src/ls.c:5410
+#: src/ls.c:5402
 msgid ""
 "  -a, --all                  do not ignore entries starting with .\n"
 "  -A, --almost-all           do not list implied . and ..\n"
@@ -6000,7 +5996,7 @@ msgstr ""
 "      --author               mit -l, den Urheber jeder Datei ausgeben\n"
 "  -b, --escape               nicht‐darstellbare Zeichen im C-Stil ausgeben\n"
 
-#: src/ls.c:5416
+#: src/ls.c:5408
 msgid ""
 "      --block-size=SIZE      with -l, scale sizes by SIZE when printing them;\n"
 "                             e.g., '--block-size=M'; see SIZE format below\n"
@@ -6011,13 +6007,13 @@ msgstr ""
 "                             siehe GRÖẞE-Format weiter unten\n"
 "\n"
 
-#: src/ls.c:5421
+#: src/ls.c:5413
 msgid "  -B, --ignore-backups       do not list implied entries ending with ~\n"
 msgstr ""
 "  -B, --ignore-backups       implizite Einträge, die mit ~ beginnen,\n"
 "                               nicht auflisten\n"
 
-#: src/ls.c:5424
+#: src/ls.c:5416
 msgid ""
 "  -c                         with -lt: sort by, and show, ctime (time of last\n"
 "                             change of file status information);\n"
@@ -6031,7 +6027,7 @@ msgstr ""
 "                               zuerst\n"
 "\n"
 
-#: src/ls.c:5431
+#: src/ls.c:5423
 msgid ""
 "  -C                         list entries by columns\n"
 "      --color[=WHEN]         color the output WHEN; more info below\n"
@@ -6045,7 +6041,7 @@ msgstr ""
 "  -d, --directory            Verzeichnis‐Einträge statt der Inhalte anzeigen\n"
 "  -D, --dired                Ausgabe für den „dired“‐Modus im Emacs formatieren\n"
 
-#: src/ls.c:5437
+#: src/ls.c:5429
 msgid ""
 "  -f                         same as -a -U\n"
 "  -F, --classify[=WHEN]      append indicator (one of */=>@|) to entries WHEN\n"
@@ -6056,7 +6052,7 @@ msgstr ""
 "                               anhängen\n"
 "      --file-type            genauso, nur ohne angehängtes „*“\n"
 
-#: src/ls.c:5442
+#: src/ls.c:5434
 msgid ""
 "      --format=WORD          across,horizontal (-x), commas (-m), long (-l),\n"
 "                             single-column (-1), verbose (-l), vertical (-C)\n"
@@ -6066,15 +6062,15 @@ msgstr ""
 "                             single-column (-1), verbose (-l), vertical (-C)\n"
 "\n"
 
-#: src/ls.c:5447
+#: src/ls.c:5439
 msgid "      --full-time            like -l --time-style=full-iso\n"
 msgstr "      --full-time            wie -l --time-style=full-iso\n"
 
-#: src/ls.c:5450
+#: src/ls.c:5442
 msgid "  -g                         like -l, but do not list owner\n"
 msgstr "  -g                         wie -l, aber Eigentümer nicht auflisten\n"
 
-#: src/ls.c:5453
+#: src/ls.c:5445
 msgid ""
 "      --group-directories-first\n"
 "                             group directories before files\n"
@@ -6082,13 +6078,13 @@ msgstr ""
 "      --group-directories-first\n"
 "                             Verzeichnisse vor Dateien anordnen\n"
 
-#: src/ls.c:5457
+#: src/ls.c:5449
 msgid "  -G, --no-group             in a long listing, don't print group names\n"
 msgstr ""
 "  -G, --no-group             in detaillierter Ausgabe (-l) keine Gruppennamen\n"
 "                             anzeigen\n"
 
-#: src/ls.c:5460
+#: src/ls.c:5452
 msgid ""
 "  -h, --human-readable       with -l and -s, print sizes like 1K 234M 2G etc.\n"
 "      --si                   likewise, but use powers of 1000 not 1024\n"
@@ -6098,7 +6094,7 @@ msgstr ""
 "                             234M, 2G)\n"
 "      --si                   genauso, aber mit 1000 statt 1024 als Teiler\n"
 
-#: src/ls.c:5464
+#: src/ls.c:5456
 msgid ""
 "  -H, --dereference-command-line\n"
 "                             follow symbolic links listed on the command line\n"
@@ -6107,7 +6103,7 @@ msgstr ""
 "                             den in der Befehlszeile angegebenen\n"
 "                               symbolischen Links folgen\n"
 
-#: src/ls.c:5468
+#: src/ls.c:5460
 msgid ""
 "      --dereference-command-line-symlink-to-dir\n"
 "                             follow each command line symbolic link\n"
@@ -6119,7 +6115,7 @@ msgstr ""
 "                               Link folgen, der auf ein Verzeichnis zeigt\n"
 "\n"
 
-#: src/ls.c:5474
+#: src/ls.c:5466
 msgid ""
 "      --hide=PATTERN         do not list implied entries matching shell PATTERN\n"
 "                             (overridden by -a or -A)\n"
@@ -6130,11 +6126,11 @@ msgstr ""
 "                               außer Kraft gesetzt)\n"
 "\n"
 
-#: src/ls.c:5480
+#: src/ls.c:5472
 msgid "      --hyperlink[=WHEN]     hyperlink file names WHEN\n"
 msgstr "      --hyperlink[=WANN]     Dateinamen als Hyperlinks WANN\n"
 
-#: src/ls.c:5483
+#: src/ls.c:5475
 msgid ""
 "      --indicator-style=WORD\n"
 "                             append indicator with style WORD to entry names:\n"
@@ -6148,7 +6144,7 @@ msgstr ""
 "                             „file-type“ (--file-type), „classify“ (-F)\n"
 "\n"
 
-#: src/ls.c:5490
+#: src/ls.c:5482
 msgid ""
 "  -i, --inode                print the index number of each file\n"
 "  -I, --ignore=PATTERN       do not list implied entries matching shell PATTERN\n"
@@ -6157,7 +6153,7 @@ msgstr ""
 "  -I, --ignore=MUSTER        implizierte Einträge, auf die Shell‐MUSTER\n"
 "                             passt, nicht auflisten\n"
 
-#: src/ls.c:5495
+#: src/ls.c:5487
 msgid ""
 "  -k, --kibibytes            default to 1024-byte blocks for file system usage;\n"
 "                             used only with -s and per directory totals\n"
@@ -6168,11 +6164,11 @@ msgstr ""
 "                               -s und Gesamtangaben für Verzeichnisse\n"
 "\n"
 
-#: src/ls.c:5501
+#: src/ls.c:5493
 msgid "  -l                         use a long listing format\n"
 msgstr "  -l                         langes Listenformat (detaillierte Ausgabe)\n"
 
-#: src/ls.c:5504
+#: src/ls.c:5496
 msgid ""
 "  -L, --dereference          when showing file information for a symbolic\n"
 "                             link, show information for the file the link\n"
@@ -6183,13 +6179,13 @@ msgstr ""
 "                             der jeweiligen Zieldatei anzeigen\n"
 "\n"
 
-#: src/ls.c:5510
+#: src/ls.c:5502
 msgid "  -m                         fill width with a comma separated list of entries\n"
 msgstr ""
 "  -m                         mit einer durch Kommata getrennten Eintragsliste\n"
 "                               füllen\n"
 
-#: src/ls.c:5514
+#: src/ls.c:5506
 msgid ""
 "  -n, --numeric-uid-gid      like -l, but list numeric user and group IDs\n"
 "  -N, --literal              print entry names without quoting\n"
@@ -6204,11 +6200,11 @@ msgstr ""
 "  -p, --indicator-style=slash\n"
 "                             an Verzeichnisse ein „/“ anhängen\n"
 
-#: src/ls.c:5521
+#: src/ls.c:5513
 msgid "  -q, --hide-control-chars   print ? instead of nongraphic characters\n"
 msgstr "  -q, --hide-control-chars   „?“ statt nicht darstellbarer Zeichen ausgeben\n"
 
-#: src/ls.c:5524
+#: src/ls.c:5516
 msgid ""
 "      --show-control-chars   show nongraphic characters as-is (the default,\n"
 "                             unless program is 'ls' and output is a terminal)\n"
@@ -6220,13 +6216,13 @@ msgstr ""
 "                               Terminal geht)\n"
 "\n"
 
-#: src/ls.c:5530
+#: src/ls.c:5522
 msgid "  -Q, --quote-name           enclose entry names in double quotes\n"
 msgstr ""
 "  -Q, --quote-name           Eintragsnamen in doppelte Anführungs-\n"
 "                               zeichen einschließen\n"
 
-#: src/ls.c:5533
+#: src/ls.c:5525
 msgid ""
 "      --quoting-style=WORD   use quoting style WORD for entry names:\n"
 "                             literal, locale, shell, shell-always,\n"
@@ -6240,7 +6236,7 @@ msgstr ""
 "                               (setzt die Umgebungsvariable QUOTING_STYLE\n"
 "                               außer Kraft)\n"
 
-#: src/ls.c:5540
+#: src/ls.c:5532
 msgid ""
 "  -r, --reverse              reverse order while sorting\n"
 "  -R, --recursive            list subdirectories recursively\n"
@@ -6250,11 +6246,11 @@ msgstr ""
 "  -R, --recursive            Unterverzeichnisse rekursiv ausgeben\n"
 "  -s, --size                 Speicherverbrauch jeder Datei in Blöcken ausgeben\n"
 
-#: src/ls.c:5545
+#: src/ls.c:5537
 msgid "  -S                         sort by file size, largest first\n"
 msgstr "  -S                         nach Dateigröße sortieren, größte zuerst\n"
 
-#: src/ls.c:5548
+#: src/ls.c:5540
 msgid ""
 "      --sort=WORD            change default 'name' sort to WORD:\n"
 "                               none (-U), size (-S), time (-t),\n"
@@ -6266,7 +6262,7 @@ msgstr ""
 "                               version (-v), extension (-X), width\n"
 "\n"
 
-#: src/ls.c:5554
+#: src/ls.c:5546
 msgid ""
 "      --time=WORD            select which timestamp used to display or sort;\n"
 "                               access time (-u): atime, access, use;\n"
@@ -6287,7 +6283,7 @@ msgstr ""
 "                               mit -sort=time: nach dieser Zeit sortieren\n"
 "\n"
 
-#: src/ls.c:5564
+#: src/ls.c:5556
 msgid ""
 "      --time-style=TIME_STYLE\n"
 "                             time/date format with -l; see TIME_STYLE below\n"
@@ -6296,7 +6292,7 @@ msgstr ""
 "                             Format für Zeit/Datum mit -l; siehe ZEITFORMAT\n"
 "                             weiter unten\n"
 
-#: src/ls.c:5568
+#: src/ls.c:5560
 msgid ""
 "  -t                         sort by time, newest first; see --time\n"
 "  -T, --tabsize=COLS         assume tab stops at each COLS instead of 8\n"
@@ -6306,7 +6302,7 @@ msgstr ""
 "  -T, --tabsize=SPALTEN      Tabstopps statt alle 8 alle SPALTEN Zeichen\n"
 "                             annehmen\n"
 
-#: src/ls.c:5572
+#: src/ls.c:5564
 msgid ""
 "  -u                         with -lt: sort by, and show, access time;\n"
 "                             with -l: show access time and sort by name;\n"
@@ -6318,17 +6314,17 @@ msgstr ""
 "                               nach Namen sortieren; sonst: nach Zugriffszeit\n"
 "\n"
 
-#: src/ls.c:5578
+#: src/ls.c:5570
 msgid "  -U                         do not sort directory entries\n"
 msgstr "  -U                         Verzeichniseinträge nicht sortieren\n"
 
-#: src/ls.c:5581
+#: src/ls.c:5573
 msgid "  -v                         natural sort of (version) numbers within text\n"
 msgstr ""
 "  -v                         Zahlen und Versionsnummern nach natürlicher\n"
 "                               Reihenfolge sortieren\n"
 
-#: src/ls.c:5584
+#: src/ls.c:5576
 msgid ""
 "  -w, --width=COLS           set output width to COLS.  0 means no limit\n"
 "  -x                         list entries by lines instead of by columns\n"
@@ -6346,7 +6342,7 @@ msgstr ""
 "                               beenden\n"
 "  -1                         eine Datei pro Zeile auflisten.\n"
 
-#: src/ls.c:5595
+#: src/ls.c:5587
 msgid ""
 "\n"
 "The TIME_STYLE argument can be full-iso, long-iso, iso, locale, or +FORMAT.\n"
@@ -6365,7 +6361,7 @@ msgstr ""
 "Die Voreinstellung für den Stil wird durch die Umgebungsvariable TIME_STYLE\n"
 "bestimmt.\n"
 
-#: src/ls.c:5603
+#: src/ls.c:5595
 msgid ""
 "\n"
 "The WHEN argument defaults to 'always' and can also be 'auto' or 'never'.\n"
@@ -6374,7 +6370,7 @@ msgstr ""
 "Die Vorgabe für das Argument WANN ist „always“, es kann aber auch auf\n"
 "„auto“ oder „never“ gesetzt werden.\n"
 
-#: src/ls.c:5607
+#: src/ls.c:5599
 msgid ""
 "\n"
 "Using color to distinguish file types is disabled both by default and\n"
@@ -6389,7 +6385,7 @@ msgstr ""
 "ist. Die Umgebungsvariable LS_COLORS kann die Einstellungen verändern.\n"
 "Verwenden Sie den Befehl dircolors(1), um sie zu setzen.\n"
 
-#: src/ls.c:5614
+#: src/ls.c:5606
 msgid ""
 "\n"
 "Exit status:\n"
@@ -6404,36 +6400,36 @@ msgstr ""
 " 2  bei großem Ärger (z. B. kein Zugriff auf Befehlszeilenargument).\n"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:139
+#: src/digest.c:142
 msgid "Kayvan Aghaiepour"
 msgstr "Kayvan Aghaiepour"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:144
+#: src/digest.c:147
 msgid "Q. Frank Xia"
 msgstr "Q. Frank Xia"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:148
+#: src/digest.c:151
 msgid "Samuel Neves"
 msgstr "Samuel Neves"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:151 src/seq.c:49
+#: src/digest.c:154 src/seq.c:49
 msgid "Ulrich Drepper"
 msgstr "Ulrich Drepper"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:152
+#: src/digest.c:155
 msgid "Scott Miller"
 msgstr "Scott Miller"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:153
+#: src/digest.c:156
 msgid "David Madore"
 msgstr "David Madore"
 
-#: src/digest.c:427
+#: src/digest.c:483
 msgid ""
 "Print or verify checksums.\n"
 "By default use the 32 bit CRC algorithm.\n"
@@ -6441,12 +6437,12 @@ msgstr ""
 "Prüfsummen ausgeben oder überprüfen.\n"
 "Standardmäßig wird der 32-Bit-CRC-Algorithmus verwendet.\n"
 
-#: src/digest.c:432
+#: src/digest.c:488
 #, c-format
 msgid "Print or check %s (%d-bit) checksums.\n"
 msgstr "%s‐Prüfsummen (%d Bits) ausgeben oder überprüfen.\n"
 
-#: src/digest.c:441
+#: src/digest.c:497
 msgid ""
 "\n"
 "  -r              use BSD sum algorithm (the default), use 1K blocks\n"
@@ -6458,70 +6454,72 @@ msgstr ""
 "  -s, --sysv      System‐V‐Summenalgorithmus benutzen, 512 Byte große Blöcke\n"
 "                    verwenden\n"
 
-#: src/digest.c:451
+#: src/digest.c:507
 msgid "  -a, --algorithm=TYPE  select the digest type to use.  See DIGEST below\n"
 msgstr ""
 "  -a, --algorithm=TYP   wählt den zu verwendenden Hash-Typ aus.\n"
 "                          Siehe HASHES weiter unten.\n"
 
-#: src/digest.c:455
+#: src/digest.c:511
 msgid "      --base64          emit base64-encoded digests, not hexadecimal\n"
 msgstr ""
 "      --base64          Prüfsummen als base64-kodierten Hash erzeugen,\n"
 "                        nicht hexadezimal)\n"
 
-#: src/digest.c:463
+#: src/digest.c:519
 msgid "  -b, --binary          read in binary mode (default unless reading tty stdin)\n"
 msgstr ""
 "  -b, --binary         im Binärmodus lesen (Voreinstellung, außer wenn die\n"
 "                         Standardeingabe an ein Terminal gebunden ist)\n"
 
-#: src/digest.c:468
+#: src/digest.c:524
 msgid "  -b, --binary          read in binary mode\n"
 msgstr "  -b, --binary         im Binärmodus lesen\n"
 
-#: src/digest.c:472
+#: src/digest.c:528
 msgid "  -c, --check           read checksums from the FILEs and check them\n"
 msgstr "  -c, --check           Prüfsummen aus DATEIen lesen und überprüfen\n"
 
-#: src/digest.c:476
+#: src/digest.c:532
 msgid ""
-"  -l, --length=BITS     digest length in bits; must not exceed the max for\n"
-"                          the blake2 algorithm and must be a multiple of 8\n"
+"  -l, --length=BITS     digest length in bits; must not exceed the max size\n"
+"                          and must be a multiple of 8 for blake2b;\n"
+"                          must be 224, 256, 384, or 512 for sha2 or sha3\n"
 msgstr ""
-"  -l, --length=BITS     Hash-Länge in Bits; darf das Maximum für den\n"
-"                          Blake2-Algorithmus nicht überschreiten und muss\n"
-"                          ein Vielfaches von 8 sein\n"
+"  -l, --length=BITS     Hash-Länge in Bits; darf das Maximum nicht überschreiten\n"
+"                          und muss für den Blake2b-Algorithmus ein Vielfaches von\n"
+"                          8 sein; muss 224, 256, 384 oder 512 für sha2 oder\n"
+"                          sha3 sein\n"
 
-#: src/digest.c:482
+#: src/digest.c:539
 msgid "      --raw             emit a raw binary digest, not hexadecimal\n"
 msgstr ""
 "      --tag             Prüfsummen als rohen Binär-Hash erzeugen,\n"
 "                        nicht hexadezimal)\n"
 
-#: src/digest.c:486
+#: src/digest.c:543
 msgid "      --tag             create a BSD-style checksum (the default)\n"
 msgstr "      --tag             Prüfsummen im BSD-Stil erzeugen (die Vorgabe)\n"
 
-#: src/digest.c:489
+#: src/digest.c:546
 msgid "      --untagged        create a reversed style checksum, without digest type\n"
 msgstr "      --untagged        erstellt eine inversartige Prüfsumme, ohne Hash-Typ.\n"
 
-#: src/digest.c:493
+#: src/digest.c:550
 msgid "      --tag             create a BSD-style checksum\n"
 msgstr "      --tag             Prüfsummen im BSD-Stil erzeugen\n"
 
-#: src/digest.c:499
+#: src/digest.c:556
 msgid "  -t, --text            read in text mode (default if reading tty stdin)\n"
 msgstr ""
 "  -t, --text            im Textmodus lesen (Voreinstellung, wenn die\n"
 "                          Standardeingabe an ein Terminal gebunden ist)\n"
 
-#: src/digest.c:503
+#: src/digest.c:560
 msgid "  -t, --text            read in text mode (default)\n"
 msgstr "  -t, --text            im Textmodus lesen (Voreinstellung)\n"
 
-#: src/digest.c:507
+#: src/digest.c:564
 msgid ""
 "  -z, --zero            end each output line with NUL, not newline,\n"
 "                          and disable file name escaping\n"
@@ -6530,7 +6528,7 @@ msgstr ""
 "                          beenden, Sonderzeichen in Dateinamen 1:1\n"
 "                          beibehalten\n"
 
-#: src/digest.c:511
+#: src/digest.c:568
 msgid ""
 "\n"
 "The following five options are useful only when verifying checksums:\n"
@@ -6553,11 +6551,11 @@ msgstr ""
 "  -w, --warn            bei inkorrekt formatierten Prüfsummenzeilen warnen\n"
 "\n"
 
-#: src/digest.c:523
+#: src/digest.c:580
 msgid "      --debug           indicate which implementation used\n"
 msgstr "      --debug           gibt die verwendete Implementierung an.\n"
 
-#: src/digest.c:530
+#: src/digest.c:587
 msgid ""
 "\n"
 "DIGEST determines the digest algorithm and default output format:\n"
@@ -6567,10 +6565,8 @@ msgid ""
 "  crc32b    (only available through cksum)\n"
 "  md5       (equivalent to md5sum)\n"
 "  sha1      (equivalent to sha1sum)\n"
-"  sha224    (equivalent to sha224sum)\n"
-"  sha256    (equivalent to sha256sum)\n"
-"  sha384    (equivalent to sha384sum)\n"
-"  sha512    (equivalent to sha512sum)\n"
+"  sha2      (equivalent to sha{224,256,384,512}sum)\n"
+"  sha3      (only available through cksum)\n"
 "  blake2b   (equivalent to b2sum)\n"
 "  sm3       (only available through cksum)\n"
 "\n"
@@ -6583,15 +6579,13 @@ msgstr ""
 "  crc32b    (nur über cksum verfügbar)\n"
 "  md5       (gleichbedeutend mit md5sum)\n"
 "  sha1      (gleichbedeutend mit sha1sum)\n"
-"  sha224    (gleichbedeutend mit sha224sum)\n"
-"  sha256    (gleichbedeutend mit sha256sum)\n"
-"  sha384    (gleichbedeutend mit sha384sum)\n"
-"  sha512    (gleichbedeutend mit sha512sum)\n"
+"  sha2      (gleichbedeutend mit sha{224,256,384,512}sum)\n"
+"  sha3      (nur über cksum verfügbar)\n"
 "  blake2b   (gleichbedeutend mit b2sum)\n"
 "  sm3       (nur über cksum verfügbar)\n"
 "\n"
 
-#: src/digest.c:548
+#: src/digest.c:603
 #, c-format
 msgid ""
 "\n"
@@ -6600,7 +6594,7 @@ msgstr ""
 "\n"
 "Die Summen werden wie in %s beschrieben berechnet.\n"
 
-#: src/digest.c:551
+#: src/digest.c:606
 msgid ""
 "When checking, the input should be a former output of this program.\n"
 "The default mode is to print a line with: checksum, a space,\n"
@@ -6617,7 +6611,7 @@ msgstr ""
 "Auf GNU-Systemen wird nicht zwischen Binär- und Textdateien\n"
 "unterschieden.\n"
 
-#: src/digest.c:561
+#: src/digest.c:616
 msgid ""
 "When checking, the input should be a former output of this program,\n"
 "or equivalent standalone program.\n"
@@ -6625,149 +6619,159 @@ msgstr ""
 "Beim Prüfen sollte die Eingabe eine frühere Ausgabe dieses Programms\n"
 "oder eines äquivalenten, unabhängigen Programms sein.\n"
 
-#: src/digest.c:1186
+#: src/digest.c:1268
 #, c-format
 msgid "%s: too many checksum lines"
 msgstr "%s: zu viele Prüfsummenzeilen"
 
-#: src/digest.c:1217
+#: src/digest.c:1299
 #, c-format
 msgid "%s: %ju: improperly formatted %s checksum line"
 msgstr "%s: %ju: nicht korrekt formatierte %s‐Prüfsummenzeile"
 
-#: src/digest.c:1242
+#: src/digest.c:1324
 msgid "FAILED open or read"
 msgstr "FEHLSCHLAG öffnen oder lesen"
 
-#: src/digest.c:1276
+#: src/digest.c:1358
 msgid "FAILED"
 msgstr "FEHLSCHLAG"
 
-#: src/digest.c:1278
+#: src/digest.c:1360
 msgid "OK"
 msgstr "OK"
 
-#: src/digest.c:1303
+#: src/digest.c:1385
 #, c-format
 msgid "%s: no properly formatted checksum lines found"
 msgstr "%s: keine korrekt formatierte Prüfsummenzeile gefunden"
 
-#: src/digest.c:1313
+#: src/digest.c:1395
 #, c-format
 msgid "WARNING: %ju line is improperly formatted"
 msgid_plural "WARNING: %ju lines are improperly formatted"
 msgstr[0] "WARNUNG: %ju Zeile ist nicht korrekt formatiert"
 msgstr[1] "WARNUNG: %ju Zeilen sind nicht korrekt formatiert"
 
-#: src/digest.c:1321
+#: src/digest.c:1403
 #, c-format
 msgid "WARNING: %ju listed file could not be read"
 msgid_plural "WARNING: %ju listed files could not be read"
 msgstr[0] "WARNUNG: %ju aufgeführte Datei konnte nicht gelesen werden"
 msgstr[1] "WARNUNG: %ju aufgeführte Dateien konnten nicht gelesen werden"
 
-#: src/digest.c:1329
+#: src/digest.c:1411
 #, c-format
 msgid "WARNING: %ju computed checksum did NOT match"
 msgid_plural "WARNING: %ju computed checksums did NOT match"
 msgstr[0] "WARNUNG: %ju berechnete Prüfsumme passte NICHT"
 msgstr[1] "WARNUNG: %ju berechnete Prüfsummen passten NICHT"
 
-#: src/digest.c:1335
+#: src/digest.c:1417
 #, c-format
 msgid "%s: no file was verified"
 msgstr "%s: keine Datei wurde überprüft"
 
-#: src/digest.c:1402
+#: src/digest.c:1484
 msgid "invalid length"
 msgstr "ungültige Länge"
 
-#: src/digest.c:1479
+#: src/digest.c:1563
 #, c-format
-msgid "--length is only supported with --algorithm=blake2b"
-msgstr "--length wird nur mit --algorithm=blake2b unterstützt"
+msgid "--length is only supported with --algorithm blake2b, sha2, or sha3"
+msgstr "--length wird nur mit --algorithm blake2b, sha2 oder sha3 unterstützt"
 
-#: src/digest.c:1483 src/digest.c:1491
+#: src/digest.c:1569
+#, c-format
+msgid "--algorithm=%s requires specifying --length 224, 256, 384, or 512"
+msgstr "--algorithm=%s erfordert --length 224, 256, 384 oder 512"
+
+#: src/digest.c:1579 src/digest.c:1594 src/digest.c:1602
 #, c-format
 msgid "invalid length: %s"
 msgstr "ungültige Länge: %s"
 
-#: src/digest.c:1485
+#: src/digest.c:1580
+#, c-format
+msgid "digest length for %s must be 224, 256, 384, or 512"
+msgstr "Hash-Länge für %s muss 224, 256, 384 oder 512 sein"
+
+#: src/digest.c:1596
 #, c-format
 msgid "maximum digest length for %s is %d bits"
 msgstr "die maximale Hash-Länge für %s sind %d Bits"
 
-#: src/digest.c:1492
+#: src/digest.c:1603
 #, c-format
 msgid "length is not a multiple of 8"
 msgstr "die Länge ist kein Vielfaches von 8"
 
-#: src/digest.c:1516
+#: src/digest.c:1628
 #, c-format
 msgid "--check is not supported with --algorithm={bsd,sysv,crc,crc32b}"
 msgstr "--check wird mit --algorithm={bsd,sysv,crc,crc32b} nicht unterstützt"
 
-#: src/digest.c:1523
+#: src/digest.c:1635
 #, c-format
 msgid "--base64 and --raw are mutually exclusive"
 msgstr "Die Optionen --base64 und --raw schließen sich gegenseitig aus"
 
-#: src/digest.c:1539
+#: src/digest.c:1651
 #, c-format
 msgid "--tag does not support --text mode"
 msgstr "--tag unterstützt den Modus --text nicht"
 
-#: src/digest.c:1541
+#: src/digest.c:1653
 #, c-format
 msgid "--text mode is only supported with --untagged"
 msgstr "Modus --text wird nur mit --untagged unterstützt"
 
-#: src/digest.c:1548
+#: src/digest.c:1660
 #, c-format
 msgid "the --zero option is not supported when verifying checksums"
 msgstr "Die Option --zero wird bei der Kontrolle von Prüfsummen nicht unterstützt"
 
-#: src/digest.c:1555
+#: src/digest.c:1667
 #, c-format
 msgid "the --tag option is meaningless when verifying checksums"
 msgstr "Die Option --tag ist für die Kontrolle von Prüfsummen sinnlos"
 
-#: src/digest.c:1563
+#: src/digest.c:1675
 #, c-format
 msgid "the --binary and --text options are meaningless when verifying checksums"
 msgstr "Die Optionen --binary und --text sind bei der Kontrolle von Prüfsummen nutzlos"
 
-#: src/digest.c:1571
+#: src/digest.c:1683
 #, c-format
 msgid "the --ignore-missing option is meaningful only when verifying checksums"
 msgstr "Die Option --ignore-missing ist nur bei der Kontrolle von Prüfsummen sinnvoll"
 
-#: src/digest.c:1579
+#: src/digest.c:1691
 #, c-format
 msgid "the --status option is meaningful only when verifying checksums"
 msgstr "Die Option --status ist nur bei der Kontrolle von Prüfsummen sinnvoll"
 
-#: src/digest.c:1586
+#: src/digest.c:1698
 #, c-format
 msgid "the --warn option is meaningful only when verifying checksums"
 msgstr "Die Option --warn ist nur bei der Kontrolle von Prüfsummen sinnvoll"
 
-#: src/digest.c:1593
+#: src/digest.c:1705
 #, c-format
 msgid "the --quiet option is meaningful only when verifying checksums"
 msgstr "Die Option --quiet ist nur bei der Kontrolle von Prüfsummen sinnvoll"
 
-#: src/digest.c:1600
+#: src/digest.c:1712
 #, c-format
 msgid "the --strict option is meaningful only when verifying checksums"
 msgstr "Die Option --strict hat nur bei der Kontrolle von Prüfsummen eine Bedeutung"
 
-#: src/digest.c:1612
+#: src/digest.c:1724
 #, c-format
 msgid "the --raw option is not supported with multiple files"
 msgstr "Die Option --raw wird mit mehreren Dateien nicht unterstützt"
 
-#: src/mkdir.c:57 src/rmdir.c:172
+#: src/mkdir.c:57 src/rmdir.c:173
 #, c-format
 msgid "Usage: %s [OPTION]... DIRECTORY...\n"
 msgstr "Aufruf: %s [OPTION]... VERZEICHNIS...\n"
@@ -7344,15 +7348,15 @@ msgstr "Ausgabe wird an %s angehängt"
 
 #: src/nohup.c:194
 #, c-format
-msgid "ignoring input and redirecting stderr to stdout"
+msgid "ignoring input and redirecting standard error to standard output"
 msgstr "Eingabe wird ignoriert und Standardfehlerausgabe auf Standardausgabe umgeleitet"
 
-#: src/nohup.c:195
+#: src/nohup.c:196
 #, c-format
-msgid "redirecting stderr to stdout"
+msgid "redirecting standard error to standard output"
 msgstr "Standardfehlerausgabe wird auf Standardausgabe umgeleitet"
 
-#: src/nohup.c:199
+#: src/nohup.c:200
 #, c-format
 msgid "failed to redirect standard error"
 msgstr "Standardfehlerausgabe konnte nicht umgeleitet werden"
@@ -7362,7 +7366,7 @@ msgstr "Standardfehlerausgabe konnte nicht umgeleitet werden"
 msgid "Giuseppe Scrivano"
 msgstr "Giuseppe Scrivano"
 
-#: src/nproc.c:56 src/pwd.c:55 src/tty.c:64 src/uname.c:114 src/whoami.c:42
+#: src/nproc.c:56 src/pwd.c:55 src/tty.c:65 src/uname.c:114 src/whoami.c:42
 #, c-format
 msgid "Usage: %s [OPTION]...\n"
 msgstr "Aufruf: %s [OPTION]...\n"
@@ -7771,7 +7775,7 @@ msgstr "ungültiger Kopf-Wert %s"
 msgid "--grouping cannot be combined with --format"
 msgstr "--grouping kann nicht mit --format kombiniert werden"
 
-#: src/numfmt.c:1575 src/sort.c:4822
+#: src/numfmt.c:1575 src/sort.c:4829
 #, c-format
 msgid "failed to set locale"
 msgstr "die Locale konnte nicht gesetzt werden"
@@ -7801,7 +7805,7 @@ msgstr "--header wird bei Eingabe über Befehlszeile ignoriert"
 msgid "failed to convert some of the input numbers"
 msgstr "einige der eingegebenen Zahlen konnten nicht umgewandelt werden"
 
-#: src/od.c:354
+#: src/od.c:358
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [FILE]...\n"
@@ -7812,7 +7816,7 @@ msgstr ""
 "  oder: %s [-abcdfilosx]... [DATEI] [[+]OFFSET[.][b]]\n"
 "  oder: %s --traditional [OPTION]... [DATEI] [[+]OFFSET[.][b] [+][LABEL][.][b]]\n"
 
-#: src/od.c:360
+#: src/od.c:364
 msgid ""
 "\n"
 "Write an unambiguous representation, octal bytes by default,\n"
@@ -7824,7 +7828,7 @@ msgstr ""
 "Oktalzahlen). Bei mehr als einem Argument DATEI, die Dateien in der\n"
 "angegebenen Reihenfolge einlesen.\n"
 
-#: src/od.c:368
+#: src/od.c:372
 msgid ""
 "\n"
 "If first and second call formats both apply, the second format is assumed\n"
@@ -7843,7 +7847,7 @@ msgstr ""
 "„0X“‐Präfix hexadezimal; Endungen können „.“ für oktal und „b“ für Vielfaches\n"
 "von 512 sein.\n"
 
-#: src/od.c:380
+#: src/od.c:384
 msgid ""
 "  -A, --address-radix=RADIX   output format for file offsets; RADIX is one\n"
 "                                of [doxn], for Decimal, Octal, Hex or None\n"
@@ -7858,7 +7862,7 @@ msgstr ""
 "  -j, --skip-bytes=BYTES      BYTES Eingabebytes am Anfang jeder Datei\n"
 "                                übergehen\n"
 
-#: src/od.c:386
+#: src/od.c:390
 msgid ""
 "  -N, --read-bytes=BYTES      limit dump to BYTES input bytes\n"
 "  -S BYTES, --strings[=BYTES]  show only NUL terminated strings\n"
@@ -7881,7 +7885,7 @@ msgstr ""
 "      --traditional           Argumente in dritter, oben angegebener Form\n"
 "                                akzeptieren\n"
 
-#: src/od.c:398
+#: src/od.c:402
 msgid ""
 "\n"
 "\n"
@@ -7900,7 +7904,7 @@ msgstr ""
 "  -c   dasselbe wie -t c,  ASCII‐Zeichen oder Rückschrägstrich‐Escapes wählen\n"
 "  -d   dasselbe wie -t u2, dezimale vorzeichenlose 2‐Byte‐Zahlen wählen\n"
 
-#: src/od.c:407
+#: src/od.c:411
 msgid ""
 "  -f   same as -t fF, select floats\n"
 "  -i   same as -t dI, select decimal ints\n"
@@ -7916,7 +7920,7 @@ msgstr ""
 "  -s   dasselbe wie -t d2, dezimale 2‐Byte‐Zahlen wählen\n"
 "  -x   dasselbe wie -t x2, hexadezimale 2‐Byte‐Zahlen wählen\n"
 
-#: src/od.c:415
+#: src/od.c:419
 msgid ""
 "\n"
 "\n"
@@ -7931,7 +7935,7 @@ msgstr ""
 "  a           ein benanntes Zeichen, oberstes Bit ignorieren\n"
 "  c           ASCII‐Zeichen oder Rückschrägstrich‐Escape\n"
 
-#: src/od.c:422
+#: src/od.c:426
 msgid ""
 "  d[SIZE]    signed decimal, SIZE bytes per integer\n"
 "  f[SIZE]    floating point, SIZE bytes per float\n"
@@ -7945,7 +7949,7 @@ msgstr ""
 "  u[ANZAHL]   dezimal ohne Vorzeichen, ANZAHL Bytes pro Zahl\n"
 "  x[ANZAHL]   hexadezimal, ANZAHL Bytes pro Zahl\n"
 
-#: src/od.c:429
+#: src/od.c:433
 msgid ""
 "\n"
 "SIZE is a number.  For TYPE in [doux], SIZE may also be C for\n"
@@ -7961,7 +7965,7 @@ msgstr ""
 "Brain-16-bit, „H“ für Half-Precision, Gleitkommazahl, „F“ für sizeof(float),\n"
 "„D“ für sizeof(double) oder „L“ für sizeof(long double) sein.\n"
 
-#: src/od.c:437
+#: src/od.c:441
 msgid ""
 "\n"
 "Adding a z suffix to any type displays printable characters at the end of\n"
@@ -7971,7 +7975,7 @@ msgstr ""
 "Durch Anhängen von „z“ an einen beliebigen Typ werden am Ende jeder\n"
 "ausgegebenen Zeile darstellbare Zeichen angezeigt.\n"
 
-#: src/od.c:442
+#: src/od.c:446
 msgid ""
 "\n"
 "\n"
@@ -7997,12 +8001,12 @@ msgstr ""
 "Binäre Präfixe können ebenfalls genutzt werden: KiB=K, MiB=M, und so\n"
 "weiter.\n"
 
-#: src/od.c:712 src/od.c:842
+#: src/od.c:757 src/od.c:869
 #, c-format
 msgid "invalid type string %s"
 msgstr "Ungültige Typbezeichnung %s"
 
-#: src/od.c:722
+#: src/od.c:767
 #, c-format
 msgid ""
 "invalid type string %s;\n"
@@ -8011,7 +8015,7 @@ msgstr ""
 "Ungültige Typbezeichnung %s;\n"
 "dieses System hat keinen Typ für %d-Byte große Ganzzahlen"
 
-#: src/od.c:856
+#: src/od.c:882
 #, c-format
 msgid ""
 "invalid type string %s;\n"
@@ -8020,49 +8024,54 @@ msgstr ""
 "Ungültige Typbezeichnung %s;\n"
 "dieses System hat keinen Typ für %d-Byte große Gleitkommazahlen"
 
-#: src/od.c:872
+#: src/od.c:898
 #, c-format
 msgid "this system doesn't provide a %s floating point type"
 msgstr "dieses System hat keinen Typ für %s-Gleitkommazahlen"
 
-#: src/od.c:929
+#: src/od.c:953
 #, c-format
 msgid "invalid character '%c' in type string %s"
 msgstr "Ungültiges Zeichen „%c“ in Typenbezeichnung %s"
 
-#: src/od.c:1161
+#: src/od.c:1187
 #, c-format
 msgid "cannot skip past end of combined input"
 msgstr "Es ist nicht möglich, hinter das Ende der kombinierten Eingabe vorzurücken"
 
-#: src/od.c:1718
+#: src/od.c:1254
+#, c-format
+msgid "pseudo address too large for input"
+msgstr "Pseudo-Adresse ist für die Eingabe zu lang"
+
+#: src/od.c:1699
 #, c-format
 msgid "invalid output address radix '%c'; it must be one character from [doxn]"
 msgstr "Ungültiger Ausgabeadressradix „%c“; es muss ein Zeichen aus [doxn] sein"
 
-#: src/od.c:1757 src/od.c:1838
-#, c-format
-msgid "%s is too large"
-msgstr "%s ist zu groß"
-
-#: src/od.c:1857
+#: src/od.c:1836
 #, c-format
 msgid "no type may be specified when dumping strings"
 msgstr "Bei der Ausgabe von Zeichenketten darf kein Typ angegeben werden"
 
-#: src/od.c:1932
+#: src/od.c:1911
 msgid "compatibility mode supports at most one file"
 msgstr "Der Kompatibilitätsmodus unterstützt höchstens eine Datei."
 
-#: src/od.c:1953
+#: src/od.c:1930
 #, c-format
 msgid "skip-bytes + read-bytes is too large"
 msgstr "skip-bytes + read-bytes ist zu groß"
 
-#: src/od.c:1996
+#: src/od.c:1972
 #, c-format
 msgid "warning: invalid width %td; using %d instead"
 msgstr "Warnung: ungültige Breite %td; %d wird benutzt"
+
+#: src/od.c:1991
+#, c-format
+msgid "%td is too large"
+msgstr "%td ist zu groß"
 
 #: src/paste.c:211
 #, c-format
@@ -8559,14 +8568,14 @@ msgstr ""
 #: src/printenv.c:62
 #, c-format
 msgid ""
-"Usage: %s [OPTION]... [VARIABLE]...\n"
+"Usage: %s [OPTION] [VARIABLE]...\n"
 "Print the values of the specified environment VARIABLE(s).\n"
 "If no VARIABLE is specified, print name and value pairs for them all.\n"
 "\n"
 msgstr ""
-"Aufruf: %s [OPTION]... [VARIABLE]...\n"
+"Aufruf: %s [OPTION] [VARIABLE] …\n"
 "Die Werte der angegebenen Umgebungs-VARIABLEn ausgeben.\n"
-"Wenn keine Umgebungs‐VARIABLE angegeben ist werden alle Variablen ausgeben.\n"
+"Wenn keine Umgebungs‐VARIABLE angegeben ist, werden alle Variablen ausgegeben.\n"
 "\n"
 
 #: src/printenv.c:69
@@ -8695,12 +8704,12 @@ msgstr "F. Pinard"
 msgid "%s (for regexp %s)"
 msgstr "%s (für regulären Ausdruck %s)"
 
-#: src/ptx.c:803
+#: src/ptx.c:802
 #, c-format
 msgid "error: regular expression has a match of length zero: %s"
 msgstr "Fehler: Regulärer Ausdruck hat einen Treffer der Länge 0: %s"
 
-#: src/ptx.c:1683
+#: src/ptx.c:1682
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [INPUT]...   (without -G)\n"
@@ -8709,14 +8718,14 @@ msgstr ""
 "Aufruf: %s [OPTION]... [EINGABE]...   (ohne -G)\n"
 " oder:  %s -G [OPTION]... [EINGABE [AUSGABE]]\n"
 
-#: src/ptx.c:1687
+#: src/ptx.c:1686
 msgid "Output a permuted index, including context, of the words in the input files.\n"
 msgstr ""
 "Einen permutierten Index der Wörter der Eingabedateien einschließlich\n"
 "Kontext ausgeben.\n"
 "\n"
 
-#: src/ptx.c:1694
+#: src/ptx.c:1693
 msgid ""
 "  -A, --auto-reference           output automatically generated references\n"
 "  -G, --traditional              behave more like System V 'ptx'\n"
@@ -8724,7 +8733,7 @@ msgstr ""
 "  -A, --auto-reference           automatisch generierte Referenzen ausgeben\n"
 "  -G, --traditional              mehr wie „ptx“ von System V funktionieren\n"
 
-#: src/ptx.c:1698
+#: src/ptx.c:1697
 msgid ""
 "  -F, --flag-truncation=STRING   use STRING for flagging line truncations.\n"
 "                                 The default is '/'\n"
@@ -8732,7 +8741,7 @@ msgstr ""
 "  -F, --flag-truncation=ZKETTE   ZKETTE benutzen, um Abschneidungen\n"
 "                                 anzuzeigen\n"
 
-#: src/ptx.c:1702
+#: src/ptx.c:1701
 msgid ""
 "  -M, --macro-name=STRING        macro name to use instead of 'xx'\n"
 "  -O, --format=roff              generate output as roff directives\n"
@@ -8747,7 +8756,7 @@ msgstr ""
 "  -S, --sentence-regexp=REGEXP   für Zeilen‐ oder Satzende\n"
 "  -T, --format=tex               Ausgabe als TeX‐Anweisungen erzeugen\n"
 
-#: src/ptx.c:1709
+#: src/ptx.c:1708
 msgid ""
 "  -W, --word-regexp=REGEXP       use REGEXP to match each keyword\n"
 "  -b, --break-file=FILE          word break characters in this FILE\n"
@@ -8766,7 +8775,7 @@ msgstr ""
 "                                 lesen\n"
 "  -o, --only-file=DATEI          Wortliste nur aus dieser DATEI lesen\n"
 
-#: src/ptx.c:1717
+#: src/ptx.c:1716
 msgid ""
 "  -r, --references               first field of each line is a reference\n"
 "  -t, --typeset-mode               - not implemented -\n"
@@ -8777,12 +8786,12 @@ msgstr ""
 "  -w, --width=ANZAHL             Ausgabebreite innerhalb der Spalten, ohne\n"
 "                                   die Referenzen\n"
 
-#: src/ptx.c:1814
+#: src/ptx.c:1813
 #, c-format
 msgid "invalid gap width: %s"
 msgstr "ungültige Lückenbreite: %s"
 
-#: src/ptx.c:1841
+#: src/ptx.c:1840
 #, c-format
 msgid "invalid line width: %s"
 msgstr "ungültige Zeilenbreite: %s"
@@ -8838,7 +8847,7 @@ msgstr "Argumente, die keine Optionen sind, werden ignoriert"
 msgid "Dmitry V. Levin"
 msgstr "Dmitry V. Levin"
 
-#: src/readlink.c:61 src/realpath.c:69 src/shred.c:169 src/stat.c:1756
+#: src/readlink.c:61 src/realpath.c:70 src/shred.c:169 src/stat.c:1756
 #: src/touch.c:215
 #, c-format
 msgid "Usage: %s [OPTION]... FILE...\n"
@@ -8878,8 +8887,10 @@ msgid ""
 "                                without requirements on components existence\n"
 "  -n, --no-newline              do not output the trailing delimiter\n"
 "  -q, --quiet\n"
-"  -s, --silent                  suppress most error messages (on by default)\n"
-"  -v, --verbose                 report error messages\n"
+"  -s, --silent                  suppress most error messages (on by default\n"
+"                                if POSIXLY_CORRECT is not set)\n"
+"  -v, --verbose                 report error messages (on by default if\n"
+"                                POSIXLY_CORRECT is set)\n"
 "  -z, --zero                    end each output line with NUL, not newline\n"
 msgstr ""
 "  -m, --canonicalize-missing\n"
@@ -8889,28 +8900,26 @@ msgstr ""
 "                                  Existenz der Komponenten\n"
 "  -n, --no-newline              keinen abschließenden Zeilenvorschub ausgeben\n"
 "  -q, --quiet,\n"
-"  -s, --silent                  Fehlermeldungen größtenteils unterdrücken\n"
-"  -v, --verbose                 Fehlermeldungen ausgeben\n"
+"  -s, --silent                  Fehlermeldungen größtenteils unterdrücken (per\n"
+"                                  Vorgabe an, falls POSIXLY_CORRECT nicht gesetzt\n"
+"                                  ist\n"
+"  -v, --verbose                 Fehlermeldungen ausgeben (per Vorgabe an, falls\n"
+"                                  POSIXLY_CORRECT gesetzt ist\n"
 "  -z, --zero                    die Ausgaben mit Nullbyte statt Zeilenvorschub\n"
 "                                  trennen\n"
 
-#: src/readlink.c:151
+#: src/readlink.c:153
 #, c-format
 msgid "ignoring --no-newline with multiple arguments"
 msgstr "bei mehreren Argumenten wird --no-newline ignoriert"
 
-#: src/realpath.c:70
-msgid ""
-"Print the resolved absolute file name;\n"
-"all but the last component must exist\n"
-"\n"
-msgstr ""
-"Gibt den aufgelösten absoluten Dateinamen aus;\n"
-"alle außer der letzten Komponente müssen existieren\n"
-"\n"
+#: src/realpath.c:71
+msgid "Print the resolved absolute file name.\n"
+msgstr "Gibt den aufgelösten absoluten Dateinamen aus.\n"
 
-#: src/realpath.c:75
+#: src/realpath.c:74
 msgid ""
+"  -E, --canonicalize           all but the last component must exist (default)\n"
 "  -e, --canonicalize-existing  all components of the path must exist\n"
 "  -m, --canonicalize-missing   no path components need exist or be a directory\n"
 "  -L, --logical                resolve '..' components before symlinks\n"
@@ -8921,6 +8930,8 @@ msgid ""
 "  -s, --strip, --no-symlinks   don't expand symlinks\n"
 "  -z, --zero                   end each output line with NUL, not newline\n"
 msgstr ""
+"  -E, --canonicalize           alle außer der letzten Komponente müssen\n"
+"                                 existieren (Vorgabe)\n"
 "  -e, --canonicalize-existing  alle Komponenten des Pfades müssen existieren\n"
 "  -m, --canonicalize-missing   keine Komponente des Pfades muss existieren\n"
 "  -L, --logical                löst „..“-Komponenten vor symbolischen\n"
@@ -9151,22 +9162,22 @@ msgstr[0] "%s: %ju Argument entfernen? "
 msgstr[1] "%s: %ju Argumente entfernen? "
 
 # XLATE_REMARK: Check this out! is the %s replaced by the name of the directory?
-#: src/rmdir.c:131 src/rmdir.c:244
+#: src/rmdir.c:132 src/rmdir.c:245
 #, c-format
 msgid "removing directory, %s"
 msgstr "Verzeichnis wird entfernt, %s"
 
-#: src/rmdir.c:150
+#: src/rmdir.c:151
 #, c-format
 msgid "failed to remove directory %s"
 msgstr "Verzeichnis %s konnte nicht entfernt werden"
 
-#: src/rmdir.c:155 src/rmdir.c:287
+#: src/rmdir.c:156 src/rmdir.c:287
 #, c-format
 msgid "failed to remove %s"
 msgstr "%s konnte nicht entfernt werden"
 
-#: src/rmdir.c:173
+#: src/rmdir.c:174
 msgid ""
 "Remove the DIRECTORY(ies), if they are empty.\n"
 "\n"
@@ -9174,7 +9185,7 @@ msgstr ""
 "Die VERZEICHNIS(se) entfernen, wenn sie leer sind.\n"
 "\n"
 
-#: src/rmdir.c:177
+#: src/rmdir.c:178
 msgid ""
 "      --ignore-fail-on-non-empty\n"
 "                    ignore each failure to remove a non-empty directory\n"
@@ -9184,7 +9195,7 @@ msgstr ""
 "                  ein Verzeichnis nicht leer ist\n"
 "\n"
 
-#: src/rmdir.c:181
+#: src/rmdir.c:182
 msgid ""
 "  -p, --parents     remove DIRECTORY and its ancestors;\n"
 "                    e.g., 'rmdir -p a/b' is similar to 'rmdir a/b a'\n"
@@ -9194,7 +9205,7 @@ msgstr ""
 "                    „rmdir -p a/b“ ähnlich zu „rmdir a/b a“\n"
 "\n"
 
-#: src/rmdir.c:186
+#: src/rmdir.c:187
 msgid "  -v, --verbose     output a diagnostic for every directory processed\n"
 msgstr "  -v, --verbose     Diagnose für jedes bearbeitete Verzeichnis ausgeben\n"
 
@@ -9386,7 +9397,7 @@ msgstr ""
 "Formatzeichenkette darf nicht angegeben werden, wenn Zeichenketten\n"
 "gleicher Breite ausgegeben werden"
 
-#: src/seq.c:668
+#: src/seq.c:670
 #, c-format
 msgid "invalid Zero increment value: %s"
 msgstr "Ungültiger Wert fuer Null-Hochzaehlen: %s"
@@ -9651,7 +9662,7 @@ msgstr "%s: konnte nicht zum Schreiben geöffnet werden"
 msgid "invalid number of passes"
 msgstr "ungültige Anzahl von Durchgängen"
 
-#: src/shred.c:1199 src/shuf.c:460 src/sort.c:4644
+#: src/shred.c:1199 src/shuf.c:460 src/sort.c:4650
 #, c-format
 msgid "multiple random sources specified"
 msgstr "mehrere Zufallsquellen angegeben"
@@ -9719,7 +9730,7 @@ msgstr "ungültiger Zahlenbereich"
 msgid "invalid line count: %s"
 msgstr "ungültige Zeilenanzahl: %s"
 
-#: src/shuf.c:454 src/sort.c:4638
+#: src/shuf.c:454 src/sort.c:4644
 #, c-format
 msgid "multiple output files specified"
 msgstr "mehrere Ausgabedateien angegeben"
@@ -9753,12 +9764,12 @@ msgstr ""
 "der Werte entspricht.\n"
 "\n"
 
-#: src/sleep.c:129 src/timeout.c:380
+#: src/sleep.c:131 src/timeout.c:371
 #, c-format
 msgid "invalid time interval %s"
 msgstr "ungültiges Zeitintervall %s"
 
-#: src/sleep.c:140 src/tail.c:1329
+#: src/sleep.c:142 src/tail.c:1314
 #, c-format
 msgid "cannot read realtime clock"
 msgstr "die Echtzeit‐Uhr kann nicht gelesen werden"
@@ -9868,8 +9879,8 @@ msgstr ""
 
 #: src/sort.c:479
 msgid ""
-"      --debug               annotate the part of the line used to sort,\n"
-"                              and warn about questionable usage to stderr\n"
+"      --debug               annotate the part of the line used to sort, and\n"
+"                              warn about questionable usage to standard error\n"
 "      --files0-from=F       read input from the files specified by\n"
 "                            NUL-terminated names in file F;\n"
 "                            If F is - then read names from standard input\n"
@@ -9980,8 +9991,8 @@ msgstr "%s [-d] wurde unnormal beendet"
 msgid "cannot create temporary file in %s"
 msgstr "temporäre Datei in %s konnte nicht angelegt werden"
 
-#: src/sort.c:995 src/sort.c:2156 src/sort.c:3281 src/sort.c:3924
-#: src/sort.c:4015 src/sort.c:4018
+#: src/sort.c:995 src/sort.c:2164 src/sort.c:3287 src/sort.c:3930
+#: src/sort.c:4021 src/sort.c:4024
 msgid "open failed"
 msgstr "Öffnen fehlgeschlagen"
 
@@ -9989,7 +10000,7 @@ msgstr "Öffnen fehlgeschlagen"
 msgid "fflush failed"
 msgstr "fflush fehlgeschlagen"
 
-#: src/sort.c:1019 src/sort.c:2159 src/sort.c:4906
+#: src/sort.c:1019 src/sort.c:2167 src/sort.c:4913
 msgid "close failed"
 msgstr "Schließen fehlgeschlagen"
 
@@ -10036,184 +10047,184 @@ msgstr "parallele Anzahl darf nicht Null sein"
 msgid "stat failed"
 msgstr "stat fehlgeschlagen"
 
-#: src/sort.c:1803
+#: src/sort.c:1811
 msgid "read failed"
 msgstr "Lesen fehlgeschlagen"
 
-#: src/sort.c:2175
+#: src/sort.c:2183
 #, c-format
 msgid "string transformation failed"
 msgstr "Zeichenkettentransformation fehlgeschlagen"
 
-#: src/sort.c:2178
+#: src/sort.c:2186
 #, c-format
 msgid "the original string was %s"
 msgstr "die ursprüngliche Zeichenkette war %s"
 
-#: src/sort.c:2341
+#: src/sort.c:2349
 #, c-format
 msgid "^ no match for key\n"
 msgstr "^ passt nicht zu Schlüssel\n"
 
-#: src/sort.c:2529
+#: src/sort.c:2537
 #, c-format
 msgid "obsolescent key %s used; consider %s instead"
 msgstr "überflüssiger Schlüssel %s wird verwendet; verwenden Sie stattdessen besser %s"
 
-#: src/sort.c:2536
+#: src/sort.c:2544
 #, c-format
 msgid "key %lu has zero width and will be ignored"
 msgstr "Schlüssel %lu hat eine Breite von Null und wird daher ignoriert"
 
-#: src/sort.c:2545
+#: src/sort.c:2553
 #, c-format
 msgid "leading blanks are significant in key %lu; consider also specifying 'b'"
 msgstr ""
 "führende Leerzeichen sind signifikant in Schlüssel %lu: Sie sollten daher\n"
 "wahrscheinlich auch „b“ angeben"
 
-#: src/sort.c:2559
+#: src/sort.c:2567
 #, c-format
 msgid "key %lu is numeric and spans multiple fields"
 msgstr "Schlüssel %lu ist numerisch und überspannt mehrere Felder"
 
-#: src/sort.c:2594
+#: src/sort.c:2602
 #, c-format
 msgid "field separator %s is treated as a group separator in numbers"
 msgstr "Der Feldtrenner %s wird in Zahlen als Gruppentrenner betrachtet"
 
-#: src/sort.c:2607
+#: src/sort.c:2615
 #, c-format
 msgid "field separator %s is treated as a decimal point in numbers"
 msgstr "Der Feldtrenner %s wird in Zahlen als Dezimalpunkt betrachtet"
 
-#: src/sort.c:2615
+#: src/sort.c:2623
 #, c-format
 msgid "field separator %s is treated as a minus sign in numbers"
 msgstr "Der Feldtrenner %s wird in Zahlen als Minuszeichen betrachtet"
 
-#: src/sort.c:2622
+#: src/sort.c:2630
 #, c-format
 msgid "field separator %s is treated as a plus sign in numbers"
 msgstr "Der Feldtrenner %s wird in Zahlen als Pluszeichen betrachtet"
 
-#: src/sort.c:2634
+#: src/sort.c:2642
 #, c-format
 msgid "numbers use %s as a decimal point in this locale"
 msgstr "Zahlen verwenden %s als Dezimalpunkt in dieser Locale"
 
-#: src/sort.c:2642
+#: src/sort.c:2650
 #, c-format
 msgid "the multi-byte number group separator in this locale is not supported"
 msgstr "der Multibyte-Zahlengruppentrenner wird in dieser Locale nicht unterstützt"
 
-#: src/sort.c:2658
+#: src/sort.c:2666
 #, c-format
 msgid "option '-%s' is ignored"
 msgid_plural "options '-%s' are ignored"
 msgstr[0] "Option „-%s“ wird ignoriert"
 msgstr[1] "Optionen „-%s“ werden ignoriert"
 
-#: src/sort.c:2664
+#: src/sort.c:2672
 #, c-format
 msgid "option '-r' only applies to last-resort comparison"
 msgstr "Option „-r“ gilt nur für Notlösungsvergleiche"
 
-#: src/sort.c:2941 src/sort.c:2950
+#: src/sort.c:2949 src/sort.c:2958
 msgid "write failed"
 msgstr "Schreiben fehlgeschlagen"
 
-#: src/sort.c:2993
+#: src/sort.c:3000
 #, c-format
-msgid "%s: %s:%s: disorder: "
-msgstr "%s: %s:%s: ungeordnet: "
+msgid "%s: %s:%ju: disorder: "
+msgstr "%s: %s:%ju: ungeordnet: "
 
-#: src/sort.c:2996
+#: src/sort.c:3002
 msgid "standard error"
 msgstr "Standardfehler"
 
-#: src/sort.c:3908
+#: src/sort.c:3914
 msgid "cannot read"
 msgstr "Lesen unmöglich"
 
-#: src/sort.c:4182
+#: src/sort.c:4188
 #, c-format
 msgid "%s: invalid field specification %s"
 msgstr "%s: ungültige Feldangabe %s"
 
-#: src/sort.c:4191
+#: src/sort.c:4197
 #, c-format
 msgid "options '-%s' are incompatible"
 msgstr "Optionen „-%s“ sind inkompatibel"
 
-#: src/sort.c:4241
+#: src/sort.c:4247
 #, c-format
 msgid "%s: invalid count at start of %s"
 msgstr "%s: ungültige Anzahl am Anfang von %s"
 
-#: src/sort.c:4502
+#: src/sort.c:4508
 msgid "invalid number after '-'"
 msgstr "ungültige Zahl hinter „-“"
 
-#: src/sort.c:4505 src/sort.c:4591 src/sort.c:4619
+#: src/sort.c:4511 src/sort.c:4597 src/sort.c:4625
 msgid "invalid number after '.'"
 msgstr "ungültige Zahl hinter „.“"
 
-#: src/sort.c:4518 src/sort.c:4624
+#: src/sort.c:4524 src/sort.c:4630
 msgid "stray character in field spec"
 msgstr "verirrte Buchstaben in Feldspezifikation"
 
-#: src/sort.c:4565
+#: src/sort.c:4571
 #, c-format
 msgid "multiple compress programs specified"
 msgstr "mehrere Komprimierungsprogramme angegeben"
 
-#: src/sort.c:4582
+#: src/sort.c:4588
 msgid "invalid number at field start"
 msgstr "ungültige Zahl am Feldanfang"
 
-#: src/sort.c:4586 src/sort.c:4614
+#: src/sort.c:4592 src/sort.c:4620
 msgid "field number is zero"
 msgstr "Feldnummer ist Null"
 
-#: src/sort.c:4595
+#: src/sort.c:4601
 msgid "character offset is zero"
 msgstr "Zeichenversatz ist Null"
 
-#: src/sort.c:4610
+#: src/sort.c:4616
 msgid "invalid number after ','"
 msgstr "ungültige Zahl hinter „,“"
 
-#: src/sort.c:4660
+#: src/sort.c:4666
 #, c-format
 msgid "empty tab"
 msgstr "leerer Tabulator"
 
-#: src/sort.c:4743 src/wc.c:840
+#: src/sort.c:4749 src/wc.c:838
 #, c-format
 msgid "cannot read file names from %s"
 msgstr "Kann Dateinamen nicht aus %s lesen."
 
-#: src/sort.c:4765
+#: src/sort.c:4772
 #, c-format
 msgid "%s:%lu: invalid zero-length file name"
 msgstr "%s:%lu: ungültiger Dateiname der Länge 0"
 
-#: src/sort.c:4771
+#: src/sort.c:4778
 #, c-format
 msgid "no input from %s"
 msgstr "keine Eingabe aus %s"
 
-#: src/sort.c:4824
+#: src/sort.c:4831
 #, c-format
 msgid "text ordering performed using %s sorting rules"
 msgstr "es werden die Sortierregeln für %s verwendet"
 
-#: src/sort.c:4828
+#: src/sort.c:4835
 msgid "text ordering performed using simple byte comparison"
 msgstr "es wird ein einfacher Bytevergleich verwendet"
 
-#: src/sort.c:4860
+#: src/sort.c:4867
 #, c-format
 msgid "extra operand %s not allowed with -%c"
 msgstr "zusätzlicher Operand %s nicht erlaubt mit -%c"
@@ -10287,20 +10298,22 @@ msgid ""
 "\n"
 "CHUNKS may be:\n"
 "  N       split into N files based on size of input\n"
-"  K/N     output Kth of N to stdout\n"
+"  K/N     output Kth of N to standard output\n"
 "  l/N     split into N files without splitting lines/records\n"
-"  l/K/N   output Kth of N to stdout without splitting lines/records\n"
+"  l/K/N   output Kth of N to standard output without splitting lines/records\n"
 "  r/N     like 'l' but use round robin distribution\n"
-"  r/K/N   likewise but only output Kth of N to stdout\n"
+"  r/K/N   likewise but only output Kth of N to standard output\n"
 msgstr ""
 "\n"
 "ABSCHNITTE können sein:\n"
 "  N       in N Dateien aufspalten, basierend auf Größe der Eingabe\n"
-"  K/N     Kten Teil von N auf Standardausgabe ausgeben\n"
+"  K/N     Kten Teil von N in die Standardausgabe schreiben\n"
 "  l/N     in N Dateien aufteilen ohne Teilung von Zeilen/Datensätzen\n"
-"  l/K/N   Kten Teil von N auf Standardausgabe ohne Zeilentrennung ausgeben\n"
+"  l/K/N   Kten Teil von N in die Standardausgabe ohne Zeilentrennung\n"
+"            schreiben\n"
 "  r/N     wie „l“, aber eine Rundlauf-Verteilung verwenden\n"
-"  r/K/N   ebenso, aber nur den Kten Teil von N ausgeben\n"
+"  r/K/N   ebenso, aber nur den Kten Teil von N in die\n"
+"            Standardausgabe schreiben\n"
 
 #: src/split.c:465
 #, c-format
@@ -10430,20 +10443,20 @@ msgstr "ungültige E/A-Blockgröße"
 
 #: src/split.c:1561
 #, c-format
-msgid "--filter does not process a chunk extracted to stdout"
+msgid "--filter does not process a chunk extracted to standard output"
 msgstr "--filter verarbeitet keine Abschnitte, die auf der Standardausgabe ausgegeben werden"
 
-#: src/split.c:1574
+#: src/split.c:1575
 #, c-format
 msgid "invalid number of lines: %s"
 msgstr "ungültige Anzahl von Zeilen: %s"
 
-#: src/split.c:1601
+#: src/split.c:1602
 #, c-format
 msgid "numerical suffix start value is too large for the suffix length"
 msgstr "der Startwert für die numerische Endung ist für die Endungslänge zu groß"
 
-#: src/split.c:1638
+#: src/split.c:1639
 #, c-format
 msgid "%s: cannot determine file size"
 msgstr "%s: die Dateigröße kann nicht ermittelt werden"
@@ -10833,27 +10846,27 @@ msgstr ""
 "Außerdem verwenden einige Filter (wie z.B. „dd“ und „cat“) keine Ströme für E/A\n"
 "und werden daher durch „stdbuf“ nicht beeinflusst.\n"
 
-#: src/stdbuf.c:244
+#: src/stdbuf.c:247
 #, c-format
 msgid "failed to find %s"
 msgstr "%s konnte nicht gefunden werden"
 
-#: src/stdbuf.c:267 src/stdbuf.c:298
+#: src/stdbuf.c:270 src/stdbuf.c:301
 #, c-format
 msgid "failed to update the environment with %s"
 msgstr "die Umgebung konnte nicht mit %s aktualisiert werden"
 
-#: src/stdbuf.c:343
+#: src/stdbuf.c:346
 #, c-format
-msgid "line buffering stdin is meaningless"
+msgid "line buffering standard input is meaningless"
 msgstr "die zeilenweise Pufferung der Standardeingabe hat keinen Sinn"
 
-#: src/stdbuf.c:374
+#: src/stdbuf.c:377
 #, c-format
 msgid "you must specify a buffering mode option"
 msgstr "Sie müssen einen Pufferungsmodus angeben"
 
-#: src/stty.c:544
+#: src/stty.c:545
 #, c-format
 msgid ""
 "Usage: %s [-F DEVICE | --file=DEVICE] [SETTING]...\n"
@@ -10864,22 +10877,22 @@ msgstr ""
 "  oder: %s [-F GERÄT | --file=GERÄT] [-a|--all]\n"
 "  oder: %s [-F GERÄT | --file=GERÄT] [-g|--save]\n"
 
-#: src/stty.c:550
+#: src/stty.c:551
 msgid "Print or change terminal characteristics.\n"
 msgstr "Eigenschaften eines Terminals ausgeben oder ändern.\n"
 
-#: src/stty.c:556
+#: src/stty.c:557
 msgid ""
 "  -a, --all          print all current settings in human-readable form\n"
 "  -g, --save         print all current settings in a stty-readable form\n"
-"  -F, --file=DEVICE  open and use the specified DEVICE instead of stdin\n"
+"  -F, --file=DEVICE  open and use DEVICE instead of standard input\n"
 msgstr ""
 "  -a, --all          alle Einstellungen in menschenlesbarer Form ausgeben\n"
 "  -g, --save         alle Einstellungen lesbar für stty ausgeben\n"
 "  -F, --file=GERÄT   das angegebene GERÄT anstelle der Standardeingabe öffnen\n"
 "                     und benutzen\n"
 
-#: src/stty.c:563
+#: src/stty.c:564
 msgid ""
 "\n"
 "Optional - before SETTING indicates negation.  An * marks non-POSIX\n"
@@ -10890,7 +10903,7 @@ msgstr ""
 "nicht POSIX‐konforme Einstellungen. Das Betriebssystem bestimmt, welche\n"
 "Einstellungen zur Verfügung stehen.\n"
 
-#: src/stty.c:568
+#: src/stty.c:569
 msgid ""
 "\n"
 "Special characters:\n"
@@ -10898,17 +10911,17 @@ msgstr ""
 "\n"
 "Zeichen mit besonderer Bedeutung:\n"
 
-#: src/stty.c:572
+#: src/stty.c:573
 msgid " * discard CHAR  CHAR will toggle discarding of output\n"
 msgstr " * discard ZEICHEN  Zeichen aktiviert das Verwerfen der Ausgabe\n"
 
-#: src/stty.c:577
+#: src/stty.c:578
 msgid " * dsusp CHAR    CHAR will send a terminal stop signal once input flushed\n"
 msgstr ""
 " * dsusp ZEICHEN    ZEICHEN löst ein Terminalstoppsignal aus, wenn die\n"
 "                    Eingabe geleert ist\n"
 
-#: src/stty.c:581
+#: src/stty.c:582
 msgid ""
 "   eof CHAR      CHAR will send an end of file (terminate the input)\n"
 "   eol CHAR      CHAR will end the line\n"
@@ -10916,11 +10929,11 @@ msgstr ""
 "   eof ZEICHEN      ZEICHEN sendet Ende‐der‐Datei (Eingabe beenden)\n"
 "   eol ZEICHEN      ZEICHEN beendet Zeile\n"
 
-#: src/stty.c:586
+#: src/stty.c:587
 msgid " * eol2 CHAR     alternate CHAR for ending the line\n"
 msgstr " * eol2 ZEICHEN     alternatives ZEICHEN für Zeilenende\n"
 
-#: src/stty.c:590
+#: src/stty.c:591
 msgid ""
 "   erase CHAR    CHAR will erase the last character typed\n"
 "   intr CHAR     CHAR will send an interrupt signal\n"
@@ -10930,23 +10943,23 @@ msgstr ""
 "   intr ZEICHEN     ZEICHEN sendet Unterbrechungssignal (Interrupt)\n"
 "   kill ZEICHEN     ZEICHEN löscht aktuelle Zeile\n"
 
-#: src/stty.c:596
+#: src/stty.c:597
 msgid " * lnext CHAR    CHAR will enter the next character quoted\n"
 msgstr " * lnext ZEICHEN    ZEICHEN gibt das nächste Zeichen buchstäblich ein\n"
 
-#: src/stty.c:601
+#: src/stty.c:602
 msgid " * status CHAR   CHAR will send an info signal\n"
 msgstr " * status ZEICHEN   ZEICHEN sendet ein Infosignal\n"
 
-#: src/stty.c:605
+#: src/stty.c:606
 msgid "   quit CHAR     CHAR will send a quit signal\n"
 msgstr "   quit ZEICHEN     ZEICHEN sendet ein Quit‐Signal\n"
 
-#: src/stty.c:609
+#: src/stty.c:610
 msgid " * rprnt CHAR    CHAR will redraw the current line\n"
 msgstr " * rprnt ZEICHEN    ZEICHEN gibt die aktuelle Zeile neu aus\n"
 
-#: src/stty.c:613
+#: src/stty.c:614
 msgid ""
 "   start CHAR    CHAR will restart the output after stopping it\n"
 "   stop CHAR     CHAR will stop the output\n"
@@ -10956,15 +10969,15 @@ msgstr ""
 "   stop ZEICHEN     ZEICHEN stoppt die Ausgabe\n"
 "   susp ZEICHEN     ZEICHEN sendet ein Terminalstoppsignal\n"
 
-#: src/stty.c:619
+#: src/stty.c:620
 msgid " * swtch CHAR    CHAR will switch to a different shell layer\n"
 msgstr " * swtch ZEICHEN    ZEICHEN wechselt zu einer anderen Shell‐Ebene\n"
 
-#: src/stty.c:624
+#: src/stty.c:625
 msgid " * werase CHAR   CHAR will erase the last word typed\n"
 msgstr " * werase ZEICHEN   ZEICHEN löscht das zuletzt eingegebene Wort\n"
 
-#: src/stty.c:628
+#: src/stty.c:629
 msgid ""
 "\n"
 "Special settings:\n"
@@ -10974,7 +10987,7 @@ msgstr ""
 "Spezielle Einstellungen:\n"
 "   N             Eingabe‐ und Ausgabegeschwindigkeit auf N Baud setzen\n"
 
-#: src/stty.c:634
+#: src/stty.c:635
 msgid ""
 "   cols N        tell the kernel that the terminal has N columns\n"
 " * columns N     same as cols N\n"
@@ -10982,30 +10995,30 @@ msgstr ""
 "   cols N        an den Kernel melden, dass dieses Terminal N Spalten hat\n"
 " * columns N     dasselbe wie cols N\n"
 
-#: src/stty.c:639
+#: src/stty.c:640
 #, c-format
 msgid " * [-]drain      wait for transmission before applying settings (%s by default)\n"
 msgstr ""
 " * [-]drain      Übertragung abwarten, bevor die Einstellungen angewwendet\n"
 "                   werden (Vorgabe ist %s)\n"
 
-#: src/stty.c:641
+#: src/stty.c:642
 msgid "on"
 msgstr "eingeschaltet"
 
-#: src/stty.c:641
+#: src/stty.c:642
 msgid "off"
 msgstr "ausgeschaltet"
 
-#: src/stty.c:642
+#: src/stty.c:643
 msgid "   ispeed N      set the input speed to N\n"
 msgstr "   ispeed N      Eingabegeschwindigkeit auf N setzen\n"
 
-#: src/stty.c:646
+#: src/stty.c:647
 msgid " * line N        use line discipline N\n"
 msgstr " * line N      \"line discipline\" N benutzen\n"
 
-#: src/stty.c:650
+#: src/stty.c:651
 msgid ""
 "   min N         with -icanon, set N characters minimum for a completed read\n"
 "   ospeed N      set the output speed to N\n"
@@ -11014,7 +11027,7 @@ msgstr ""
 "                   Lesen setzen\n"
 "   ospeed N      Ausgabegeschwindigkeit auf N setzen\n"
 
-#: src/stty.c:655
+#: src/stty.c:656
 msgid ""
 "   rows N        tell the kernel that the terminal has N rows\n"
 "   size          print the number of rows and columns according to the kernel\n"
@@ -11022,7 +11035,7 @@ msgstr ""
 "   rows N        an den Kernel melden, dass dieses Terminal N Zeilen hat\n"
 " * size          die Anzahl Zeilen und Spalten ausgeben\n"
 
-#: src/stty.c:660
+#: src/stty.c:661
 msgid ""
 "   speed         print the terminal speed\n"
 "   time N        with -icanon, set read timeout of N tenths of a second\n"
@@ -11030,7 +11043,7 @@ msgstr ""
 "   speed         die Terminal‐Geschwindigkeit ausgeben\n"
 "   time N        mit -icanon, die Lesewartezeit auf N Zehntelsekunden setzen\n"
 
-#: src/stty.c:664
+#: src/stty.c:665
 msgid ""
 "\n"
 "Control settings:\n"
@@ -11042,19 +11055,19 @@ msgstr ""
 "   [-]clocal     Modemsteuersignale ignorieren\n"
 "   [-]cread      Empfang von Eingaben erlauben\n"
 
-#: src/stty.c:671
+#: src/stty.c:672
 msgid " * [-]crtscts    enable RTS/CTS handshaking\n"
 msgstr " * [-]crtscts    RTS/CTS‐Handshaking erlauben\n"
 
-#: src/stty.c:676
+#: src/stty.c:677
 msgid " * [-]cdtrdsr    enable DTR/DSR handshaking\n"
 msgstr " * [-]cdtrdsr    DTR/DSR-Handshaking erlauben\n"
 
-#: src/stty.c:680
+#: src/stty.c:681
 msgid "   csN           set character size to N bits, N in [5..8]\n"
 msgstr "   csN           Zeichengröße auf N Bits setzen, N aus [5..8]\n"
 
-#: src/stty.c:683
+#: src/stty.c:684
 msgid ""
 "   [-]cstopb     use two stop bits per character (one with '-')\n"
 "   [-]hup        send a hangup signal when the last process closes the tty\n"
@@ -11070,11 +11083,11 @@ msgstr ""
 "                 Eingabe erwarten\n"
 "   [-]parodd     ungerade Parität setzen (oder gerade Parität „-“)\n"
 
-#: src/stty.c:691
+#: src/stty.c:692
 msgid " * [-]cmspar     use \"stick\" (mark/space) parity\n"
 msgstr " * [-]cmspar     \"haftende\" (mark/space)-Parität verwenden\n"
 
-#: src/stty.c:695
+#: src/stty.c:696
 msgid ""
 "\n"
 "Input settings:\n"
@@ -11092,13 +11105,13 @@ msgstr ""
 "   [-]igncr      Wagenrücklauf ignorieren\n"
 "   [-]ignpar     Paritätsfehler ignorieren\n"
 
-#: src/stty.c:705
+#: src/stty.c:706
 msgid " * [-]imaxbel    beep and do not flush a full input buffer on a character\n"
 msgstr ""
 " * [-]imaxbel    piepen und vollen Eingabepuffer nicht leeren, bei Eingabe\n"
 "                 eines Zeichens\n"
 
-#: src/stty.c:709
+#: src/stty.c:710
 msgid ""
 "   [-]inlcr      translate newline to carriage return\n"
 "   [-]inpck      enable input parity checking\n"
@@ -11108,19 +11121,19 @@ msgstr ""
 "   [-]inpck      Eingabeprüfung der Parität erlauben\n"
 "   [-]istrip     höchstes Bit (das 8.) der Eingabezeichen löschen\n"
 
-#: src/stty.c:715
+#: src/stty.c:716
 msgid " * [-]iutf8      assume input characters are UTF-8 encoded\n"
 msgstr " * [-]iutf8      annehmen, dass die eingegebenen Zeichen in UTF-8 kodiert sind\n"
 
-#: src/stty.c:720
+#: src/stty.c:721
 msgid " * [-]iuclc      translate uppercase characters to lowercase\n"
 msgstr " * [-]iuclc      Groß- in Kleinbuchstaben wandeln\n"
 
-#: src/stty.c:725
+#: src/stty.c:726
 msgid " * [-]ixany      let any character restart output, not only start character\n"
 msgstr " * [-]ixany      jedes Zeichen startet Ausgabe neu, nicht nur das Startzeichen\n"
 
-#: src/stty.c:729
+#: src/stty.c:730
 msgid ""
 "   [-]ixoff      enable sending of start/stop characters\n"
 "   [-]ixon       enable XON/XOFF flow control\n"
@@ -11132,7 +11145,7 @@ msgstr ""
 "   [-]parmrk     Paritätsfehler markieren (mit einer 255‐0‐Zeichenfolge)\n"
 "   [-]tandem     dasselbe wie [-]ixoff\n"
 
-#: src/stty.c:735
+#: src/stty.c:736
 msgid ""
 "\n"
 "Output settings:\n"
@@ -11140,55 +11153,55 @@ msgstr ""
 "\n"
 "Einstellungen für die Ausgabe:\n"
 
-#: src/stty.c:740
+#: src/stty.c:741
 msgid " * bsN           backspace delay style, N in [0..1]\n"
 msgstr " * bsN           Verzögerungsstil für Backspace, N aus [0..1]\n"
 
-#: src/stty.c:745
+#: src/stty.c:746
 msgid " * crN           carriage return delay style, N in [0..3]\n"
 msgstr " * crN           Verzögerungsstil für Wagenrücklauf (CR), N aus [0..3]\n"
 
-#: src/stty.c:750
+#: src/stty.c:751
 msgid " * ffN           form feed delay style, N in [0..1]\n"
 msgstr " * ffN           Verzögerungsstil für Seitenvorschub (LF), N aus [0..1]\n"
 
-#: src/stty.c:755
+#: src/stty.c:756
 msgid " * nlN           newline delay style, N in [0..1]\n"
 msgstr " * nlN           Verzögerungsstil für Zeilenvorschub, N aus [0..1]\n"
 
-#: src/stty.c:760
+#: src/stty.c:761
 msgid " * [-]ocrnl      translate carriage return to newline\n"
 msgstr " * [-]ocrnl      Wagenrücklauf (CR) in Zeilenvorschub (NL) wandeln\n"
 
-#: src/stty.c:765
+#: src/stty.c:766
 msgid " * [-]ofdel      use delete characters for fill instead of NUL characters\n"
 msgstr " * [-]ofdel      Löschzeichen zum Auffüllen anstelle von Nullzeichen benutzen\n"
 
-#: src/stty.c:770
+#: src/stty.c:771
 msgid " * [-]ofill      use fill (padding) characters instead of timing for delays\n"
 msgstr " * [-]ofill      Füllzeichen anstelle von Zeitverzögerungen benutzen\n"
 
-#: src/stty.c:775
+#: src/stty.c:776
 msgid " * [-]olcuc      translate lowercase characters to uppercase\n"
 msgstr " * [-]olcuc      Klein‐ in Großbuchstaben wandeln\n"
 
-#: src/stty.c:780
+#: src/stty.c:781
 msgid " * [-]onlcr      translate newline to carriage return-newline\n"
 msgstr " * [-]onlcr      Zeilenvorschub (LF) in Wagenrücklauf (CR) wandeln\n"
 
-#: src/stty.c:785
+#: src/stty.c:786
 msgid " * [-]onlret     newline performs a carriage return\n"
 msgstr " * [-]onlret     Zeilenvorschub (LF) bedingt Wagenrücklauf (CR)\n"
 
-#: src/stty.c:790
+#: src/stty.c:791
 msgid " * [-]onocr      do not print carriage returns in the first column\n"
 msgstr " * [-]onocr      kein Wagenrücklauf (CR) in der ersten Spalte\n"
 
-#: src/stty.c:794
+#: src/stty.c:795
 msgid "   [-]opost      postprocess output\n"
 msgstr "   [-]opost      Ausgabe nachbehandeln\n"
 
-#: src/stty.c:798
+#: src/stty.c:799
 msgid ""
 " * tabN          horizontal tab delay style, N in [0..3]\n"
 " * tabs          same as tab0\n"
@@ -11198,11 +11211,11 @@ msgstr ""
 " * tabs          dasselbe wie tab0\n"
 " * -tabs         dasselbe wie tab3\n"
 
-#: src/stty.c:805
+#: src/stty.c:806
 msgid " * vtN           vertical tab delay style, N in [0..1]\n"
 msgstr " * vtN           vertikale Tabulatorverzögerung, N aus [0..1]\n"
 
-#: src/stty.c:809
+#: src/stty.c:810
 msgid ""
 "\n"
 "Local settings:\n"
@@ -11212,7 +11225,7 @@ msgstr ""
 "Lokale Einstellungen:\n"
 "   [-]crterase   Löschzeichen als Backspace‐Leerzeichen‐Backspace ausgeben\n"
 
-#: src/stty.c:815
+#: src/stty.c:816
 msgid ""
 " * crtkill       kill all line by obeying the echoprt and echoe settings\n"
 " * -crtkill      kill all line by obeying the echoctl and echok settings\n"
@@ -11220,19 +11233,19 @@ msgstr ""
 " * crtkill       Zeile mit echoprt‐ und echoe‐Einstellungen löschen\n"
 " * -crtkill      Zeile mit echoctl‐ und echok‐Einstellungen löschen\n"
 
-#: src/stty.c:821
+#: src/stty.c:822
 msgid " * [-]ctlecho    echo control characters in hat notation ('^c')\n"
 msgstr " * [-]ctlecho    Steuerzeichen in Hutnotation ausgeben („^c“)\n"
 
-#: src/stty.c:825
+#: src/stty.c:826
 msgid "   [-]echo       echo input characters\n"
 msgstr "   [-]echo       eingegebene Zeichen ausgeben\n"
 
-#: src/stty.c:829
+#: src/stty.c:830
 msgid " * [-]echoctl    same as [-]ctlecho\n"
 msgstr " * [-]echoctl    dasselbe wie [-]ctlecho\n"
 
-#: src/stty.c:833
+#: src/stty.c:834
 msgid ""
 "   [-]echoe      same as [-]crterase\n"
 "   [-]echok      echo a newline after a kill character\n"
@@ -11240,31 +11253,31 @@ msgstr ""
 "   [-]echoe      dasselbe wie [-]crterase\n"
 "   [-]echok      Zeilenvorschub nach Killzeichen ausgeben\n"
 
-#: src/stty.c:838
+#: src/stty.c:839
 msgid " * [-]echoke     same as [-]crtkill\n"
 msgstr " * [-]echoke     dasselbe wie [-]crtkill\n"
 
-#: src/stty.c:842
+#: src/stty.c:843
 msgid "   [-]echonl     echo newline even if not echoing other characters\n"
 msgstr ""
 "   [-]echonl     Zeilenvorschub ausgeben, auch wenn keine anderen Zeichen\n"
 "                 ausgegeben werden\n"
 
-#: src/stty.c:846
+#: src/stty.c:847
 msgid " * [-]echoprt    echo erased characters backward, between '\\' and '/'\n"
 msgstr " * [-]echoprt    gelöschte Zeichen rückwärts ausgeben, zwischen „\\“ und „/“\n"
 
-#: src/stty.c:851
+#: src/stty.c:852
 msgid " * [-]extproc    enable \"LINEMODE\"; useful with high latency links\n"
 msgstr ""
 " * [-]extproc    „LEITUNGSMODUS“ aktivieren; nützlich bei Verbindungen mit hoher\n"
 "                   Latenz\n"
 
-#: src/stty.c:856
+#: src/stty.c:857
 msgid " * [-]flusho     discard output\n"
 msgstr "   [-]flusho     Ausgabe verwerfen\n"
 
-#: src/stty.c:860
+#: src/stty.c:861
 #, c-format
 msgid ""
 "   [-]icanon     enable special characters: %s\n"
@@ -11273,7 +11286,7 @@ msgstr ""
 "   [-]icanon     folgende Sonderzeichen erlauben: %s\n"
 "   [-]iexten     Sonderzeichen erlauben, die nicht POSIX‐konform sind\n"
 
-#: src/stty.c:871
+#: src/stty.c:872
 msgid ""
 "   [-]isig       enable interrupt, quit, and suspend special characters\n"
 "   [-]noflsh     disable flushing after interrupt and quit special characters\n"
@@ -11282,19 +11295,19 @@ msgstr ""
 "   [-]noflsh     Ausgabeentleerung nach Interrupt‐ und Quit‐Sonderzeichen\n"
 "                 verhindern\n"
 
-#: src/stty.c:876
+#: src/stty.c:877
 msgid " * [-]prterase   same as [-]echoprt\n"
 msgstr " * [-]prterase   dasselbe wie [-]echoprt\n"
 
-#: src/stty.c:881
+#: src/stty.c:882
 msgid " * [-]tostop     stop background jobs that try to write to the terminal\n"
 msgstr " * [-]tostop     Hintergrundjobs stoppen, die auf das Terminal schreiben\n"
 
-#: src/stty.c:886
+#: src/stty.c:887
 msgid " * [-]xcase      with icanon, escape with '\\' for uppercase characters\n"
 msgstr " * [-]xcase      mit icanon, Großbuchstaben mit „\\“ maskieren\n"
 
-#: src/stty.c:890
+#: src/stty.c:891
 msgid ""
 "\n"
 "Combination settings:\n"
@@ -11302,11 +11315,11 @@ msgstr ""
 "\n"
 "Kombinierte Einstellungen:\n"
 
-#: src/stty.c:895
+#: src/stty.c:896
 msgid " * [-]LCASE      same as [-]lcase\n"
 msgstr " * [-]LCASE      dasselbe wie [-]lcase\n"
 
-#: src/stty.c:899
+#: src/stty.c:900
 msgid ""
 "   cbreak        same as -icanon\n"
 "   -cbreak       same as icanon\n"
@@ -11314,7 +11327,7 @@ msgstr ""
 "   cbreak        dasselbe wie -icanon\n"
 "   -cbreak       dasselbe wie icanon\n"
 
-#: src/stty.c:903
+#: src/stty.c:904
 msgid ""
 "   cooked        same as brkint ignpar istrip icrnl ixon opost isig\n"
 "                 icanon, eof and eol characters to their default values\n"
@@ -11324,23 +11337,23 @@ msgstr ""
 "                 icanon, und eof‐ und eol‐Zeichen mit den Vorgabewerten\n"
 "   -cooked       dasselbe wie raw\n"
 
-#: src/stty.c:908
+#: src/stty.c:909
 #, c-format
 msgid "   crt           same as %s\n"
 msgstr "   crt           dasselbe wie %s\n"
 
-#: src/stty.c:918
+#: src/stty.c:919
 #, c-format
 msgid ""
 "   dec           same as %s intr ^c erase 0177\n"
 "                 kill ^u\n"
 msgstr "   dec           dasselbe wie %s intr ^c erase 0177\n"
 
-#: src/stty.c:933
+#: src/stty.c:934
 msgid " * [-]decctlq    same as [-]ixany\n"
 msgstr " * [-]decctlq    dasselbe wie [-]ixany\n"
 
-#: src/stty.c:937
+#: src/stty.c:938
 msgid ""
 "   ek            erase and kill characters to their default values\n"
 "   evenp         same as parenb -parodd cs7\n"
@@ -11350,11 +11363,11 @@ msgstr ""
 "   evenp         dasselbe wie parenb -parodd cs7\n"
 "   -evenp        dasselbe wie -parenb cs8\n"
 
-#: src/stty.c:943
+#: src/stty.c:944
 msgid " * [-]lcase      same as xcase iuclc olcuc\n"
 msgstr " * [-]lcase      dasselbe wie xcase iuclc olcuc\n"
 
-#: src/stty.c:947
+#: src/stty.c:948
 msgid ""
 "   litout        same as -parenb -istrip -opost cs8\n"
 "   -litout       same as parenb istrip opost cs7\n"
@@ -11362,7 +11375,7 @@ msgstr ""
 "   litout        dasselbe wie -parenb -istrip -opost cs8\n"
 "   -litout       dasselbe wie parenb istrip opost cs7\n"
 
-#: src/stty.c:951
+#: src/stty.c:952
 #, c-format
 msgid ""
 "   nl            same as %s\n"
@@ -11371,7 +11384,7 @@ msgstr ""
 "   nl            dasselbe wie %s\n"
 "   -nl           dasselbe wie %s\n"
 
-#: src/stty.c:969
+#: src/stty.c:970
 msgid ""
 "   oddp          same as parenb parodd cs7\n"
 "   -oddp         same as -parenb cs8\n"
@@ -11385,7 +11398,7 @@ msgstr ""
 "   pass8         dasselbe wie -parenb -istrip cs8\n"
 "   -pass8        dasselbe wie parenb istrip cs7\n"
 
-#: src/stty.c:976
+#: src/stty.c:977
 #, c-format
 msgid ""
 "   raw           same as -ignbrk -brkint -ignpar -parmrk -inpck -istrip\n"
@@ -11398,7 +11411,7 @@ msgstr ""
 "                 -isig%s min 1 time 0\n"
 "   -raw          dasselbe wie cooked\n"
 
-#: src/stty.c:995
+#: src/stty.c:996
 #, c-format
 msgid ""
 "   sane          same as cread -ignbrk brkint -inlcr -igncr icrnl\n"
@@ -11415,7 +11428,7 @@ msgstr ""
 "                 %s,\n"
 "                 alle Sonderzeichen auf ihren Vorgabewert\n"
 
-#: src/stty.c:1081
+#: src/stty.c:1082
 msgid ""
 "\n"
 "Handle the tty line connected to standard input.  Without arguments,\n"
@@ -11424,48 +11437,48 @@ msgid ""
 "127; special values ^- or undef used to disable special characters.\n"
 msgstr ""
 "\n"
-"Die TTY‐Leitung manipulieren, die mit der Standardeingabe verbunden ist. Ohne\n"
-"Argumente, die Baud‐Rate, Line‐Disziplin und Abweichungen von „stty sane“\n"
-"ausgeben. In den Einstellungen wird CHAR wörtlich genommen oder kodiert wie in\n"
-"^c, 0x37, 0177 oder 127; spezielle Werte ^- oder undef werden benutzt, um\n"
-"Sonderzeichen zu unterbinden.\n"
+"Die TTY‐Leitung manipulieren, die mit der Standardeingabe verbunden ist.\n"
+"Ohne Argumente, die Baud‐Rate, Verbindungsmodus und Abweichungen von\n"
+"„stty sane“ ausgeben. In den Einstellungen wird CHAR wörtlich genommen oder\n"
+"kodiert wie in ^c, 0x37, 0177 oder 127; spezielle Werte ^- oder undef werden\n"
+"benutzt, um Sonderzeichen zu unterbinden.\n"
 
-#: src/stty.c:1108
+#: src/stty.c:1109
 #, c-format
 msgid "missing argument to %s"
 msgstr "fehlendes Argument für %s"
 
-#: src/stty.c:1151 src/stty.c:1273
+#: src/stty.c:1152 src/stty.c:1274
 #, c-format
 msgid "invalid argument %s"
 msgstr "ungültiges Argument %s"
 
-#: src/stty.c:1177
+#: src/stty.c:1178
 #, c-format
 msgid "invalid ispeed %s"
 msgstr "Ungültige ispeed %s"
 
-#: src/stty.c:1191
+#: src/stty.c:1192
 #, c-format
 msgid "invalid ospeed %s"
 msgstr "Ungültige ospeed %s"
 
-#: src/stty.c:1210
+#: src/stty.c:1211
 #, c-format
 msgid "%s: error setting %s"
 msgstr "%s: Fehler beim Setzen von %s"
 
-#: src/stty.c:1250
+#: src/stty.c:1251
 #, c-format
 msgid "invalid line discipline %s"
-msgstr "ungültige Line‐Disziplin %s"
+msgstr "ungültiger Verbindungsmodus %s"
 
-#: src/stty.c:1343
+#: src/stty.c:1344
 #, c-format
 msgid "only one device may be specified"
 msgstr "nur ein Gerät darf angegeben werden"
 
-#: src/stty.c:1381
+#: src/stty.c:1382
 #, c-format
 msgid ""
 "the options for verbose and stty-readable output styles are\n"
@@ -11474,47 +11487,47 @@ msgstr ""
 "Die Optionen für ausführliche und stty‐lesbare Ausgabe\n"
 "können nicht gleichzeitig benutzt werden"
 
-#: src/stty.c:1387
+#: src/stty.c:1388
 #, c-format
 msgid "when specifying an output style, modes may not be set"
 msgstr "Wenn ein Ausgabestil angegeben ist, kann kein Modus gesetzt werden"
 
-#: src/stty.c:1405
+#: src/stty.c:1406
 #, c-format
 msgid "%s: couldn't reset non-blocking mode"
 msgstr "%s: Zurücksetzen auf nicht-blockierenden Modus ist nicht möglich"
 
-#: src/stty.c:1447
+#: src/stty.c:1448
 #, c-format
 msgid "indx: mode: actual mode"
 msgstr "indx: mode: tatsächlicher Modus"
 
-#: src/stty.c:1458
+#: src/stty.c:1459
 #, c-format
 msgid "%s: unable to perform all requested operations"
 msgstr "%s: es ist nicht möglich, alle angeforderten Operationen durchzuführen"
 
-#: src/stty.c:1730
+#: src/stty.c:1731
 #, c-format
 msgid "unsupported ispeed %s"
 msgstr "Nicht unterstützte ispeed %s"
 
-#: src/stty.c:1736
+#: src/stty.c:1737
 #, c-format
 msgid "unsupported ospeed %s"
 msgstr "Nicht unterstützte ospeed %s"
 
-#: src/stty.c:1822
+#: src/stty.c:1823
 #, c-format
 msgid "%s: no size information for this device"
 msgstr "%s: Keine Information zur Größe dieses Gerätes"
 
-#: src/stty.c:2084
+#: src/stty.c:2085
 #, c-format
 msgid "asymmetric input (%lu), output (%lu) speeds not supported"
 msgstr "Eingabegeschwindigkeit (%lu) und Ausgabegeschwindigkeit (%lu) ist asymmetrisch, wird nicht unterstützt"
 
-#: src/stty.c:2364
+#: src/stty.c:2330
 msgid "invalid integer argument"
 msgstr "ungültiges Ganzzahlargument"
 
@@ -11548,7 +11561,7 @@ msgstr ""
 msgid "  -f, --file-system      sync the file systems that contain the files\n"
 msgstr ""
 "  -f, --filesystem       nur die Dateisysteme synchronisieren, auf denen\n"
-"                         die Dateien gespeichert wurden\n"
+"                           die Dateien gespeichert wurden\n"
 
 #: src/sync.c:112
 #, c-format
@@ -11575,7 +11588,7 @@ msgstr "--data und --file-system können nicht beide angegeben werden"
 msgid "--data needs at least one argument"
 msgstr "--data benötigt mindestens ein Argument"
 
-#: src/system.h:323
+#: src/system.h:331
 #, c-format
 msgid ""
 "\n"
@@ -11585,19 +11598,19 @@ msgid ""
 msgstr ""
 "\n"
 "Ihre Shell hat möglicherweise eine eigene Version von %s,\n"
-"welche normalerweise die hier beschriebene Version ersetzt. Bitte greifen Sie\n"
-"auf die Dokumentation der Shell zurück, um die dort unterstützten Optionen\n"
-"in Erfahrung zu bringen.\n"
+"welche normalerweise die hier beschriebene Version ersetzt. Bitte greifen\n"
+"Sie auf die Dokumentation der Shell zurück, um die dort unterstützten\n"
+"Optionen in Erfahrung zu bringen.\n"
 
-#: src/system.h:329
+#: src/system.h:337
 msgid "      --help        display this help and exit\n"
 msgstr "      --help        diese Hilfe anzeigen und beenden\n"
 
-#: src/system.h:331
+#: src/system.h:339
 msgid "      --version     output version information and exit\n"
 msgstr "      --version     Versionsinformation anzeigen und beenden\n"
 
-#: src/system.h:535
+#: src/system.h:541
 msgid ""
 "\n"
 "With no FILE, or when FILE is -, read standard input.\n"
@@ -11605,7 +11618,7 @@ msgstr ""
 "\n"
 "Ohne DATEI oder wenn DATEI „-“ ist, Standardeingabe lesen.\n"
 
-#: src/system.h:542
+#: src/system.h:548
 msgid ""
 "\n"
 "Mandatory arguments to long options are mandatory for short options too.\n"
@@ -11613,7 +11626,7 @@ msgstr ""
 "\n"
 "Erforderliche Argumente für lange Optionen sind auch für kurze erforderlich.\n"
 
-#: src/system.h:550
+#: src/system.h:556
 msgid ""
 "\n"
 "The SIZE argument is an integer and optional unit (example: 10K is 10*1024).\n"
@@ -11626,7 +11639,7 @@ msgstr ""
 "von 1024) oder KB, MB, … (Potenzen von 1000).\n"
 "Binäre Präfixe können auch verwendet werden: KiB=K, MiB=M usw.\n"
 
-#: src/system.h:560
+#: src/system.h:566
 #, c-format
 msgid ""
 "\n"
@@ -11640,7 +11653,7 @@ msgstr ""
 "Andernfalls ist die Vorgabe Einheiten von 1024 Bytes (oder 512, wenn\n"
 "POSIXLY_CORRECT gesetzt ist).\n"
 
-#: src/system.h:570
+#: src/system.h:576
 msgid ""
 "\n"
 "UPDATE controls which existing files in the destination are replaced.\n"
@@ -11661,11 +11674,11 @@ msgstr ""
 "Dateien im Ziel ersetzt werden, aber übersprungene Dateien auch keinen\n"
 "Fehler verursachen. „none-fail“ stellt auch sicher, dass am Zielort keine\n"
 "Dateien ersetzt werden, aber jegliche übersprungenen Dateien diagnostiziert\n"
-"und als Fehler gemeldet werden. „older“ ist die Standardaktion, wenn --update\n"
-"angegeben ist, und führt dazu, dass Dateien ersetzt werden, sofern diese älter\n"
-"als die entsprechende Quelldatei sind.\n"
+"und als Fehler gemeldet werden. „older“ ist die Standardaktion, wenn\n"
+"--update angegeben ist, und führt dazu, dass Dateien ersetzt werden, sofern\n"
+"diese älter als die entsprechende Quelldatei sind.\n"
 
-#: src/system.h:587
+#: src/system.h:593
 msgid ""
 "\n"
 "The backup suffix is '~', unless set with --suffix or SIMPLE_BACKUP_SUFFIX.\n"
@@ -11680,7 +11693,7 @@ msgstr ""
 "festgelegt werden. Mögliche Werte sind:\n"
 "\n"
 
-#: src/system.h:594
+#: src/system.h:600
 msgid ""
 "  none, off       never make backups (even if --backup is given)\n"
 "  numbered, t     make numbered backups\n"
@@ -11694,7 +11707,7 @@ msgstr ""
 "                    einfach.\n"
 "  simple, never   Immer einfache Sicherheitskopien erzeugen\n"
 
-#: src/system.h:605
+#: src/system.h:611
 #, c-format
 msgid ""
 "\n"
@@ -11721,7 +11734,7 @@ msgstr ""
 "  -P                     überhaupt keinen symbolischen Verknüpfungen folgen\n"
 "\n"
 
-#: src/system.h:623
+#: src/system.h:629
 #, c-format
 msgid ""
 "\n"
@@ -11739,46 +11752,30 @@ msgstr ""
 "  127  falls der BEFEHL nicht gefunden wurde\n"
 "  -    der sonstige Rückgabewert des Befehls\n"
 
-#: src/system.h:654
-#, c-format
-msgid ""
-"\n"
-"%s online help: <%s>\n"
-msgstr ""
-"\n"
-"Onlinehilfe für %s: <%s>\n"
-
-#: src/system.h:658
-#, c-format
-msgid "Report %s bugs to: <%s>\n"
-msgstr ""
-"Melden Sie Übersetzungsfehler an <translation-team-de@lists.sourceforge.net>,\n"
-"Programmfehler für %s dagegen (auf Englisch, mit LC_ALL=C) an <%s>.\n"
-
 #. TRANSLATORS: Replace LANG_CODE in this URL with your language code
 #. <https://translationproject.org/team/LANG_CODE.html> to form one of
 #. the URLs at https://translationproject.org/team/.  Otherwise, replace
 #. the entire URL with your translation team's email address.
-#: src/system.h:672
+#: src/system.h:671
 msgid "Report any translation bugs to <https://translationproject.org/team/>\n"
 msgstr "Melden Sie Übersetzungsfehler für %s an <translation-team-de@lists.sourceforge.net>\n"
 
-#: src/system.h:679
+#: src/system.h:678
 #, c-format
 msgid "Full documentation <%s%s>\n"
 msgstr "Die vollständige Dokumentation ist hier: <%s%s>\n"
 
-#: src/system.h:681
+#: src/system.h:680
 #, c-format
 msgid "or available locally via: info '(coreutils) %s%s'\n"
 msgstr "oder auch lokal mittels „info '(coreutils) %s%s'“\n"
 
-#: src/system.h:692
+#: src/system.h:691
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "„%s --help“ liefert weitere Informationen.\n"
 
-#: src/system.h:738
+#: src/system.h:737
 #, c-format
 msgid ""
 "WARNING: Circular directory structure.\n"
@@ -11793,16 +11790,24 @@ msgstr ""
 "Das folgende Verzeichnis ist Teil des Zyklus:\n"
 "  %s\n"
 
+#: src/system.h:830
+msgid "Valid arguments are:\n"
+msgstr "Gültige Argumente sind:\n"
+
+#: src/system.h:835
+msgid "  - +FORMAT (e.g., +%H:%M) for a 'date'-style format\n"
+msgstr "  - +FORMAT (z. B. +H:%M) für ein Format im Stil von „date“\n"
+
 #. This is a proper name. See the gettext manual, section Names.
-#: src/tac.c:56
+#: src/tac.c:55
 msgid "Jay Lepreau"
 msgstr "Jay Lepreau"
 
-#: src/tac.c:123
+#: src/tac.c:122
 msgid "Write each FILE to standard output, last line first.\n"
 msgstr "Jede DATEI nach Standardausgabe schreiben, die letzte Zeile zuerst.\n"
 
-#: src/tac.c:130
+#: src/tac.c:129
 msgid ""
 "  -b, --before             attach the separator before instead of after\n"
 "  -r, --regex              interpret the separator as a regular expression\n"
@@ -11811,39 +11816,40 @@ msgstr ""
 "  -b, --before             Trennzeichen vorher statt hinterher einfügen\n"
 "  -r, --regex              das Trennzeichen als regulären Ausdruck\n"
 "                             interpretieren\n"
-"  -s, --separator=TRENN    TRENN statt Zeilenumbruch als Trennzeichen benutzen\n"
+"  -s, --separator=TRENNER  TRENNER statt Zeilenumbruch als Trennzeichen\n"
+"                             benutzen\n"
 
-#: src/tac.c:210 src/tac.c:220 src/tac.c:328
+#: src/tac.c:209 src/tac.c:219 src/tac.c:327
 #, c-format
 msgid "%s: seek failed"
 msgstr "%s: Seek fehlgeschlagen"
 
-#: src/tac.c:263
+#: src/tac.c:262
 #, c-format
 msgid "record too large"
 msgstr "Datensatz zu groß"
 
-#: src/tac.c:399 src/tac.c:411
+#: src/tac.c:398 src/tac.c:410
 #, c-format
 msgid "%s: write error"
 msgstr "%s: Schreibfehler"
 
-#: src/tac.c:460
+#: src/tac.c:459
 #, c-format
 msgid "failed to open %s for reading"
 msgstr "%s konnte nicht zum Lesen geöffnet werden"
 
-#: src/tac.c:528
+#: src/tac.c:527
 #, c-format
 msgid "separator cannot be empty"
 msgstr "Trennzeichen darf nicht leer sein"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/tail.c:75
+#: src/tail.c:74
 msgid "Ian Lance Taylor"
 msgstr "Ian Lance Taylor"
 
-#: src/tail.c:272
+#: src/tail.c:282
 #, c-format
 msgid ""
 "Print the last %d lines of each FILE to standard output.\n"
@@ -11852,16 +11858,15 @@ msgstr ""
 "Die letzten %d Zeilen jeder DATEI auf Standardausgabe ausgeben. Wurden\n"
 "mehrere DATEIen angegeben, wird für jede zunächst der Dateiname ausgeben.\n"
 
-#: src/tail.c:280
+#: src/tail.c:290
 msgid ""
 "  -c, --bytes=[+]NUM       output the last NUM bytes; or use -c +NUM to\n"
 "                             output starting with byte NUM of each file\n"
 msgstr ""
-"  -c, --bytes=[+]ZAHL      die letzten ZAHL Bytes ausgeben; oder verwenden Sie\n"
-"                           -c +ZAHL, um die Ausgabe beim ZAHLten Byte jeder\n"
-"                           Datei zu beginnen\n"
+"  -c, --bytes=[+]ZAHL      die letzten ZAHL Bytes ausgeben; oder verwenden                              Sie -c +ZAHL, um die Ausgabe beim ZAHLten Byte\n"
+"                             jeder Datei zu beginnen\n"
 
-#: src/tail.c:284
+#: src/tail.c:294
 msgid ""
 "  -f, --follow[={name|descriptor}]\n"
 "                           output appended data as the file grows;\n"
@@ -11874,7 +11879,7 @@ msgstr ""
 "                           äquivalent\n"
 "  -F                       gleichbedeutend mit „--follow=name --retry“\n"
 
-#: src/tail.c:290
+#: src/tail.c:300
 #, c-format
 msgid ""
 "  -n, --lines=[+]NUM       output the last NUM lines, instead of the last %d;\n"
@@ -11885,7 +11890,7 @@ msgstr ""
 "                             Ausgabe bei der ZAHLten Zeile minus 1 jeder\n"
 "                             am Anfang zu beginnen\n"
 
-#: src/tail.c:296
+#: src/tail.c:306
 #, c-format
 msgid ""
 "      --max-unchanged-stats=N\n"
@@ -11903,22 +11908,22 @@ msgstr ""
 "                           Logdateien); mit Inotify ist diese Option nur\n"
 "                           selten nützlich\n"
 
-#: src/tail.c:306
+#: src/tail.c:316
 msgid ""
-"      --pid=PID            with -f, terminate after process ID, PID dies;\n"
+"      --pid=PID            with -f, exit after PID no longer exists;\n"
 "                             can be repeated to watch multiple processes\n"
 "  -q, --quiet, --silent    never output headers giving file names\n"
 "      --retry              keep trying to open a file if it is inaccessible\n"
 msgstr ""
-"      --pid=PID            mit -f: Programm beenden, wenn PID beendet wird;\n"
-"                             kann mehrfach angegeben werden, um mehrere\n"
-"                             Prozesse zu überwachen\n"
+"      --pid=PID            mit -f: Programm beenden, wenn PID nicht mehr\n"
+"                             existiert; kann mehrfach angegeben werden, um\n"
+"                             mehrere Prozesse zu überwachen\n"
 "  -q, --quiet, --silent    nie Kopfzeilen mit Dateinamen ausgeben\n"
 "      --retry              weiterhin versuchen, eine Datei zu öffnen, auch wenn\n"
 "                             darauf nicht zugegriffen werden kann\n"
 
 #
-#: src/tail.c:312
+#: src/tail.c:322
 msgid ""
 "  -s, --sleep-interval=N   with -f, sleep for approximately N seconds\n"
 "                             (default 1.0) between iterations;\n"
@@ -11932,7 +11937,7 @@ msgstr ""
 "                             mindestens alle N Sekunden geprüft.\n"
 "  -v, --verbose            immer Kopfzeilen mit Dateinamen ausgeben\n"
 
-#: src/tail.c:324
+#: src/tail.c:334
 msgid ""
 "\n"
 "NUM may have a multiplier suffix:\n"
@@ -11947,7 +11952,7 @@ msgstr ""
 "GB 1000×1000×1000, G 1024×1024×1024, und so weiter für T, P, E, Z, Y, R, Q.\n"
 "Binäre Endungen können auch verwendet werden: KiB=K, MiB=M, und so weiter.\n"
 
-#: src/tail.c:332
+#: src/tail.c:342
 msgid ""
 "With --follow (-f), tail defaults to following the file descriptor, which\n"
 "means that even if a tail'ed file is renamed, tail will continue to track\n"
@@ -11964,164 +11969,159 @@ msgstr ""
 "bewirkt, dass tail die Datei immer wieder schließt und öffnet, um zu sehen, ob\n"
 "die Datei gelöscht und von einem anderen Programm neu angelegt wurde.\n"
 
-#: src/tail.c:404
-#, c-format
-msgid "closing %s (fd=%d)"
-msgstr "%s wird geschlossen (fd=%d)"
-
-#: src/tail.c:501
+#: src/tail.c:398
 #, c-format
 msgid "%s: cannot seek to end-relative offset %jd"
 msgstr "%s: es ist nicht möglich, vom Ende her zum relativen Offset %jd zu springen"
 
-#: src/tail.c:955
+#: src/tail.c:434
+#, c-format
+msgid "closing %s (fd=%d)"
+msgstr "%s wird geschlossen (fd=%d)"
+
+#: src/tail.c:949
 #, c-format
 msgid "cannot determine location of %s. reverting to polling"
 msgstr "der Ort von %s kann nicht bestimmt werden. Es wird auf Pollen zurückgefallen"
 
-#: src/tail.c:1000
+#: src/tail.c:988
 #, c-format
 msgid "%s has been replaced with an untailable symbolic link"
 msgstr "%s wurde durch eine nicht verfolgbare symbolische Verknüpfung ersetzt"
 
-#: src/tail.c:1015
+#: src/tail.c:1002
 #, c-format
 msgid "%s has become inaccessible"
 msgstr "auf %s kann nicht mehr zugegriffen werden"
 
-#: src/tail.c:1033
+#: src/tail.c:1018
 #, c-format
 msgid "%s has been replaced with an untailable file%s"
 msgstr "%s wurde ersetzt durch eine nicht verfolgbare Datei%s"
 
-#: src/tail.c:1035 src/tail.c:2074
+#: src/tail.c:1020 src/tail.c:2024
 msgid "; giving up on this name"
 msgstr "; keine weiteren Versuche für diesen Namen"
 
-#: src/tail.c:1041
+#: src/tail.c:1025
 #, c-format
 msgid "%s has been replaced with an untailable remote file"
 msgstr "%s wurde durch eine nicht verfolgbare Datei ersetzt, die auf einem anderen Rechner liegt"
 
-#: src/tail.c:1062
+#: src/tail.c:1048
 #, c-format
 msgid "%s has become accessible"
 msgstr "auf %s kann jetzt zugegriffen werden"
 
-#: src/tail.c:1074
+#: src/tail.c:1060
 #, c-format
 msgid "%s has appeared;  following new file"
 msgstr "%s ist aufgetaucht; die neue Datei wird beobachtet"
 
-#: src/tail.c:1084
+#: src/tail.c:1070
 #, c-format
 msgid "%s has been replaced;  following new file"
 msgstr "%s wurde ersetzt; die neue Datei wird beobachtet"
 
-#: src/tail.c:1219
+#: src/tail.c:1198
 #, c-format
 msgid "%s: cannot change nonblocking mode"
 msgstr "%s: Ändern des nicht‐blockierenden Modus ist nicht möglich"
 
-#: src/tail.c:1272 src/tail.c:1445
+#: src/tail.c:1252 src/tail.c:1426
 #, c-format
 msgid "%s: file truncated"
 msgstr "%s: Datei abgeschnitten"
 
-#: src/tail.c:1309 src/tail.c:1639
+#: src/tail.c:1291 src/tail.c:1616
 #, c-format
 msgid "no files remaining"
 msgstr "Keine Dateien mehr übrig"
 
-#: src/tail.c:1541
+#: src/tail.c:1518
 #, c-format
 msgid "cannot watch parent directory of %s"
 msgstr "das Elternverzeichnis von %s kann nicht beobachtet werden"
 
-#: src/tail.c:1544 src/tail.c:1561 src/tail.c:1756
+#: src/tail.c:1521 src/tail.c:1538 src/tail.c:1731
 #, c-format
 msgid "inotify resources exhausted"
 msgstr "die Inotify-Ressourcen sind erschöpft"
 
-#: src/tail.c:1565 src/tail.c:1762
+#: src/tail.c:1542 src/tail.c:1737
 #, c-format
 msgid "cannot watch %s"
 msgstr "%s kann nicht beobachtet werden"
 
-#: src/tail.c:1609
+#: src/tail.c:1586
 #, c-format
 msgid "%s was replaced"
 msgstr "%s wurde ersetzt"
 
-#: src/tail.c:1682
+#: src/tail.c:1657
 #, c-format
 msgid "error waiting for inotify and output events"
 msgstr "Fehler beim Lesen des Inotify- und Ausgabeereignisses"
 
-#: src/tail.c:1701
+#: src/tail.c:1676
 #, c-format
 msgid "error reading inotify event"
 msgstr "Fehler beim Lesen des Inotify-Ereignisses"
 
-#: src/tail.c:1719
+#: src/tail.c:1694
 #, c-format
 msgid "directory containing watched file was removed"
 msgstr "Das Verzeichnis, das die beobachteten Dateien enthält, wurde gelöscht"
 
-#: src/tail.c:2072
+#: src/tail.c:2021
 #, c-format
 msgid "%s: cannot follow end of this type of file%s"
 msgstr "%s: es ist nicht möglich, dem Ende dieser Dateiart zu folgen%s"
 
-#: src/tail.c:2252
+#: src/tail.c:2194
 msgid "invalid maximum number of unchanged stats between opens"
 msgstr "ungültige maximale Anzahl von ungeänderten Stat-Aufrufen zwischen Öffnungen"
 
-#: src/tail.c:2266
+#: src/tail.c:2208
 msgid "invalid PID"
 msgstr "ungültige PID"
 
-#: src/tail.c:2282
+#: src/tail.c:2226
 #, c-format
 msgid "invalid number of seconds: %s"
 msgstr "Ungültige Anzahl Sekunden: %s"
 
-#: src/tail.c:2301
+#: src/tail.c:2245
 #, c-format
 msgid "option used in invalid context -- %c"
 msgstr "Option in ungültigem Kontext benutzt – %c"
 
-#: src/tail.c:2313
+#: src/tail.c:2257
 #, c-format
 msgid "warning: --retry ignored; --retry is useful only when following"
 msgstr "Warnung: --retry wurde ignoriert; --retry ist nur bei Verfolgung sinnvoll"
 
-#: src/tail.c:2317
+#: src/tail.c:2261
 #, c-format
 msgid "warning: --retry only effective for the initial open"
 msgstr "Warnung: --retry hat nur beim ersten Öffnen eine Wirkung"
 
-#: src/tail.c:2322
-#, c-format
-msgid "warning: PID ignored; --pid=PID is useful only when following"
-msgstr "Warnung: PID ignoriert; --pid=PID ist nur bei Verfolgung sinnvoll"
-
-#: src/tail.c:2325
+#: src/tail.c:2268
 #, c-format
 msgid "warning: --pid=PID is not supported on this system"
 msgstr "Warnung: --pid=PID wird auf diesem System nicht unterstützt"
 
-#: src/tail.c:2427
+#: src/tail.c:2377
 #, c-format
 msgid "cannot follow %s by name"
 msgstr "%s kann nicht anhand des Namens verfolgt werden"
 
-#: src/tail.c:2442
+#: src/tail.c:2392
 #, c-format
 msgid "warning: following standard input indefinitely is ineffective"
 msgstr "Warnung: die Standardausgabe stetig zu verfolgen, ist nicht wirksam"
 
-#: src/tail.c:2537
+#: src/tail.c:2492
 #, c-format
 msgid "inotify cannot be used, reverting to polling"
 msgstr "Inotify kann nicht verwendet werden, es wird auf Pollen zurückgegriffen"
@@ -12204,54 +12204,46 @@ msgstr "%s konnte nicht zum Schreiben geöffnet werden"
 msgid "failed to rewind stream for %s"
 msgstr "Der Strom für %s konnte nicht zurückgesetzt werden"
 
-#: src/test.c:121
+#: src/test.c:133
 #, c-format
 msgid "missing argument after %s"
 msgstr "fehlendes Argument hinter %s"
 
-#: src/test.c:157
+#: src/test.c:169
 #, c-format
 msgid "invalid integer %s"
 msgstr "ungültige Zahl %s"
 
-#: src/test.c:235
+#: src/test.c:259
 #, c-format
 msgid "%s expected"
 msgstr "%s wurde erwartet"
 
-#: src/test.c:238
+#: src/test.c:262
 #, c-format
 msgid "%s expected, found %s"
 msgstr "%s wurde erwartet, aber %s gefunden"
 
-#: src/test.c:319
-msgid "-nt does not accept -l"
-msgstr "-nt erlaubt kein -l"
-
 #: src/test.c:332
+#, c-format
+msgid "%s does not accept -l"
+msgstr "%s erlaubt kein -l"
+
+#: src/test.c:341
 msgid "-ef does not accept -l"
 msgstr "-ef erlaubt kein -l"
 
-#: src/test.c:348
-msgid "-ot does not accept -l"
-msgstr "-ot erlaubt kein -l"
-
-#: src/test.c:357
-#, c-format
-msgid "%s: unknown binary operator"
-msgstr "%s: unbekannter binärer Operator"
-
-#: src/test.c:401
+#: src/test.c:374
 #, c-format
 msgid "%s: unary operator expected"
 msgstr "%s: Operator mit einem Argument erwartet"
 
-#: src/test.c:637
+#: src/test.c:610
 #, c-format
 msgid "%s: binary operator expected"
 msgstr "%s: Operator mit 2 Argumenten erwartet"
 
-#: src/test.c:695
+#: src/test.c:668
 msgid ""
 "Usage: test EXPRESSION\n"
 "  or:  test\n"
@@ -12265,7 +12257,7 @@ msgstr ""
 "  oder: [ ]\n"
 "  oder: [ OPTION\n"
 
-#: src/test.c:702
+#: src/test.c:675
 msgid ""
 "Exit with the status determined by EXPRESSION.\n"
 "\n"
@@ -12273,7 +12265,7 @@ msgstr ""
 "Programm mit Status gemäß AUSDRUCK beenden.\n"
 "\n"
 
-#: src/test.c:708
+#: src/test.c:681
 msgid ""
 "\n"
 "An omitted EXPRESSION defaults to false.  Otherwise,\n"
@@ -12283,7 +12275,7 @@ msgstr ""
 "Ein weggelassener AUSDRUCK ergibt falsch. Ansonsten ist\n"
 "AUSDRUCK wahr oder falsch und setzt den Exit‐Status. Er kann sein:\n"
 
-#: src/test.c:713
+#: src/test.c:686
 msgid ""
 "\n"
 "  ( EXPRESSION )               EXPRESSION is true\n"
@@ -12297,7 +12289,7 @@ msgstr ""
 "  AUSDRUCK1 -a AUSDRUCK2     sowohl AUSDRUCK1 als auch AUSDRUCK2 ist wahr\n"
 "  AUSDRUCK1 -o AUSDRUCK2     AUSDRUCK1 oder AUSDRUCK2 ist wahr\n"
 
-#: src/test.c:720
+#: src/test.c:693
 msgid ""
 "\n"
 "  -n STRING            the length of STRING is nonzero\n"
@@ -12319,7 +12311,7 @@ msgstr ""
 "  ZKETTE1 < ZKETTE2    ZKETTE1 ist in der gewählten Locale\n"
 "                         kürzer als ZKETTE2\n"
 
-#: src/test.c:730
+#: src/test.c:703
 msgid ""
 "\n"
 "  INTEGER1 -eq INTEGER2   INTEGER1 is equal to INTEGER2\n"
@@ -12337,7 +12329,7 @@ msgstr ""
 "  GANZZAHL1 -lt GANZZAHL2   GANZZAHL1 ist kleiner als GANZZAHL2\n"
 "  GANZZAHL1 -ne GANZZAHL2   GANZZAHL1 ist nicht gleich GANZZAHL2\n"
 
-#: src/test.c:739
+#: src/test.c:712
 msgid ""
 "\n"
 "  FILE1 -ef FILE2   FILE1 and FILE2 have the same device and inode numbers\n"
@@ -12349,7 +12341,7 @@ msgstr ""
 "  DATEI1 -nt DATEI2   DATEI1 ist neuer (Änderungsdatum) als DATEI2\n"
 "  DATEI1 -ot DATEI2   DATEI1 ist älter als DATEI2\n"
 
-#: src/test.c:745
+#: src/test.c:718
 msgid ""
 "\n"
 "  -b FILE     FILE exists and is block special\n"
@@ -12363,7 +12355,7 @@ msgstr ""
 "  -d DATEI    DATEI existiert und ist ein Verzeichnis\n"
 "  -e DATEI    DATEI existiert\n"
 
-#: src/test.c:752
+#: src/test.c:725
 msgid ""
 "  -f FILE     FILE exists and is a regular file\n"
 "  -g FILE     FILE exists and is set-group-ID\n"
@@ -12377,7 +12369,7 @@ msgstr ""
 "  -h DATEI    DATEI existiert und ist ein symbolischer Link (dasselbe wie -L)\n"
 "  -k DATEI    DATEI existiert und hat das Sticky‐Bit gesetzt\n"
 
-#: src/test.c:759
+#: src/test.c:732
 msgid ""
 "  -L FILE     FILE exists and is a symbolic link (same as -h)\n"
 "  -N FILE     FILE exists and has been modified since it was last read\n"
@@ -12393,7 +12385,7 @@ msgstr ""
 "  -r DATEI    DATEI existiert und der Benutzer hat Schreibzugriff\n"
 "  -s DATEI    DATEI existiert und ist größer als Null\n"
 
-#: src/test.c:767
+#: src/test.c:740
 msgid ""
 "  -S FILE     FILE exists and is a socket\n"
 "  -t FD       file descriptor FD is opened on a terminal\n"
@@ -12408,7 +12400,7 @@ msgstr ""
 "  -x DATEI    DATEI existiert und ist durch Benutzer ausführbar\n"
 "                (oder durchsuchbar)\n"
 
-#: src/test.c:774
+#: src/test.c:747
 msgid ""
 "\n"
 "Except for -h and -L, all FILE-related tests dereference symbolic links.\n"
@@ -12421,7 +12413,7 @@ msgstr ""
 "einem Rückschrägstrich).\n"
 "GANZZAHL kann auch -l ZKETTE sein, was die Länge der ZKETTE ist.\n"
 
-#: src/test.c:780
+#: src/test.c:753
 msgid ""
 "\n"
 "Binary -a and -o are ambiguous.  Use 'test EXPR1 && test EXPR2'\n"
@@ -12431,7 +12423,7 @@ msgstr ""
 "Binäres -a und -o sind mehrdeutig. Verwenden Sie stattdessen\n"
 "„test AUSDR1 && test AUSDR2“ oder „test AUSDR1 || test AUSDR2“.\n"
 
-#: src/test.c:785
+#: src/test.c:758
 msgid ""
 "\n"
 "'[' honors --help and --version, but 'test' treats them as STRINGs.\n"
@@ -12440,26 +12432,26 @@ msgstr ""
 "„[“ beachtet die Optionen --help und --version, aber „test“ behandelt\n"
 "diese beiden wie Zeichenketten.\n"
 
-#: src/test.c:789
+#: src/test.c:762
 msgid "test and/or ["
 msgstr "test und/oder ["
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/test.c:801
+#: src/test.c:774
 msgid "Kevin Braunsdorf"
 msgstr "Kevin Braunsdorf"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/test.c:802
+#: src/test.c:775
 msgid "Matthew Bradburn"
 msgstr "Matthew Bradburn"
 
-#: src/test.c:856
+#: src/test.c:829
 #, c-format
 msgid "missing %s"
 msgstr "%s fehlt"
 
-#: src/test.c:870
+#: src/test.c:843
 #, c-format
 msgid "extra argument %s"
 msgstr "zusätzliches Argument %s"
@@ -12486,18 +12478,14 @@ msgstr "Signal %s wird an Befehl %s geschickt"
 
 #: src/timeout.c:256
 #, c-format
-msgid ""
-"Usage: %s [OPTION] DURATION COMMAND [ARG]...\n"
-"  or:  %s [OPTION]\n"
-msgstr ""
-"Aufruf: %s [OPTION] ZEITSPANNE BEFEHL [ARGUMENT]…\n"
-"  oder: %s [OPTION]\n"
+msgid "Usage: %s [OPTION]... DURATION COMMAND [ARG]...\n"
+msgstr "Aufruf: %s [OPTION] … ZEITSPANNE BEFEHL [ARGUMENT] …]\n"
 
-#: src/timeout.c:260
+#: src/timeout.c:259
 msgid "Start COMMAND, and kill it if still running after DURATION.\n"
 msgstr "BEFEHL starten und ihn zwangsweise beenden, wenn er nach ZEITSPANNE noch läuft.\n"
 
-#: src/timeout.c:266
+#: src/timeout.c:265
 msgid ""
 "  -f, --foreground\n"
 "                 when not running timeout directly from a shell prompt,\n"
@@ -12511,7 +12499,7 @@ msgstr ""
 "                   wird. In diesem Modus werden die Kindprozesse des\n"
 "                   Befehls nicht beeinflusst.\n"
 
-#: src/timeout.c:272
+#: src/timeout.c:271
 msgid ""
 "  -k, --kill-after=DURATION\n"
 "                 also send a KILL signal if COMMAND is still running\n"
@@ -12522,7 +12510,7 @@ msgstr ""
 "                   noch diese ZEITSPANNE läuft, nachdem das\n"
 "                   initiale Signal gesendet wurde\n"
 
-#: src/timeout.c:277
+#: src/timeout.c:276
 msgid ""
 "  -p, --preserve-status\n"
 "                 exit with the same status as COMMAND,\n"
@@ -12532,7 +12520,7 @@ msgstr ""
 "                 mit dem gleichen Status wie der BEFEHL beenden, selbst wenn\n"
 "                   die Zeit überschritten wird\n"
 
-#: src/timeout.c:282
+#: src/timeout.c:281
 msgid ""
 "  -s, --signal=SIGNAL\n"
 "                 specify the signal to be sent on timeout;\n"
@@ -12545,13 +12533,13 @@ msgstr ""
 "                   „HUP“ oder eine Nummer sein; mit „kill -l“ erhalten\n"
 "                   Sie eine Liste der verfügbaren Signale\n"
 
-#: src/timeout.c:288
-msgid "  -v, --verbose  diagnose to stderr any signal sent upon timeout\n"
+#: src/timeout.c:287
+msgid "  -v, --verbose  diagnose to standard error any signal sent upon timeout\n"
 msgstr ""
 "  -v, --verbose  jegliche Signale, die bei Zeitüberschreitung gesendet werden,\n"
 "                 auf der Standardfehlerausgabe protokollieren\n"
 
-#: src/timeout.c:295
+#: src/timeout.c:294
 msgid ""
 "\n"
 "DURATION is a floating point number with an optional suffix:\n"
@@ -12564,7 +12552,7 @@ msgstr ""
 "Stunden oder „d“ für Tage.\n"
 "Eine Dauer von 0 deaktiviert die damit verbundene Zeitüberschreitung.\n"
 
-#: src/timeout.c:300
+#: src/timeout.c:299
 msgid ""
 "\n"
 "Upon timeout, send the TERM signal to COMMAND, if no other SIGNAL specified.\n"
@@ -12578,7 +12566,7 @@ msgstr ""
 "das Signal KILL benutzt werden, da dieses Signal nicht abgefangen werden\n"
 "kann.\n"
 
-#: src/timeout.c:306
+#: src/timeout.c:305
 msgid ""
 "\n"
 "Exit status:\n"
@@ -12601,32 +12589,32 @@ msgstr ""
 "         empfangen hat (128+9)\n"
 "  -    der sonstige Rückgabewert des Befehls\n"
 
-#: src/timeout.c:401 src/timeout.c:458
+#: src/timeout.c:385 src/timeout.c:442
 #, c-format
 msgid "warning: sigprocmask"
 msgstr "Warnung: sigprocmask"
 
-#: src/timeout.c:480
+#: src/timeout.c:464
 #, c-format
 msgid "warning: disabling core dumps failed"
 msgstr "Warnung: das Verhindern von Coredumps scheiterte"
 
-#: src/timeout.c:577
+#: src/timeout.c:561
 #, c-format
 msgid "child failed to reset signal mask"
 msgstr "Kindprozess konnte die Maske für Signalverarbeitung nicht zurücksetzen"
 
-#: src/timeout.c:609
+#: src/timeout.c:593
 #, c-format
 msgid "error waiting for command"
 msgstr "Fehler beim Warten auf den Befehl"
 
-#: src/timeout.c:620
+#: src/timeout.c:604
 #, c-format
 msgid "the monitored command dumped core"
 msgstr "der beobachtete Befehl erzeugte einen Speicherauszug"
 
-#: src/timeout.c:638
+#: src/timeout.c:622
 #, c-format
 msgid "unknown status from command (%d)"
 msgstr "unbekannter Status des Befehls (%d)"
@@ -12649,7 +12637,7 @@ msgstr "Ungültiges Datumsformat %s"
 #: src/touch.c:194
 #, c-format
 msgid "cannot touch %s"
-msgstr "%s kann nicht berührt werden"
+msgstr "%s kann nicht angelegt werden"
 
 #: src/touch.c:200
 #, c-format
@@ -12695,8 +12683,8 @@ msgid ""
 "  -m                     change only the modification time\n"
 msgstr ""
 "  -h, --no-dereference   symbolische Verknüpfung statt einer referenzierten\n"
-"                         Datei ändern. (Nur nützlich auf Systemen, die für\n"
-"                         symb. Verknüpfungen die Zeitstempel ändern können.)\n"
+"                           Datei ändern. (Nur nützlich auf Systemen, die für\n"
+"                           symb. Verknüpfungen die Zeitstempel ändern können.)\n"
 "  -m                     nur Modifikationszeit ändern\n"
 
 #: src/touch.c:240
@@ -12733,12 +12721,12 @@ msgstr "Angabe von mehr als einer Zeitquelle nicht möglich"
 msgid "warning: 'touch %s' is obsolete; use 'touch -t %04ld%02d%02d%02d%02d.%02d'"
 msgstr "Warnung: „touch %s“ ist überholt; benutzen Sie „touch -t %04ld%02d%02d%02d%02d.%02d“"
 
-#: src/tr.c:287
+#: src/tr.c:286
 #, c-format
 msgid "Usage: %s [OPTION]... STRING1 [STRING2]\n"
 msgstr "Aufruf: %s [OPTION]… ZEICHENKETTE1 [ZEICHENKETTE2]\n"
 
-#: src/tr.c:291
+#: src/tr.c:290
 msgid ""
 "Translate, squeeze, and/or delete characters from standard input,\n"
 "writing to standard output.  STRING1 and STRING2 specify arrays of\n"
@@ -12762,7 +12750,7 @@ msgstr ""
 "                          Vorkommens dieses Zeichens ersetzen\n"
 "  -t, --truncate-set1     zuerst MENGE1 auf die Länge von MENGE2 abschneiden\n"
 
-#: src/tr.c:305
+#: src/tr.c:304
 msgid ""
 "\n"
 "ARRAYs are specified as strings of characters.  Most represent themselves.\n"
@@ -12790,7 +12778,7 @@ msgstr ""
 "  \\r              Wagenrücklauf\n"
 "  \\t              horizontaler Tabulator\n"
 
-#: src/tr.c:319
+#: src/tr.c:318
 msgid ""
 "  \\v              vertical tab\n"
 "  CHAR1-CHAR2     all characters from CHAR1 to CHAR2 in ascending order\n"
@@ -12812,7 +12800,7 @@ msgstr ""
 "  [:cntrl:]       alle Steuerzeichen\n"
 "  [:digit:]       alle Ziffern\n"
 
-#: src/tr.c:330
+#: src/tr.c:329
 msgid ""
 "  [:graph:]       all printable characters, not including space\n"
 "  [:lower:]       all lower case letters\n"
@@ -12832,7 +12820,7 @@ msgstr ""
 "  [:xdigit:]      alle hexadezimalen Ziffern\n"
 "  [=ZEICHEN=]     alle Zeichen äquivalent zu ZEICHEN\n"
 
-#: src/tr.c:340
+#: src/tr.c:339
 msgid ""
 "\n"
 "Translation occurs if -d is not given and both STRING1 and STRING2 appear.\n"
@@ -12852,7 +12840,7 @@ msgstr ""
 "um eine Groß-/Kleinschreibung anzuzeigen. Verdichten erscheint nach Wandlung und\n"
 "Löschung.\n"
 
-#: src/tr.c:508
+#: src/tr.c:507
 #, c-format
 msgid ""
 "warning: the ambiguous octal escape \\%c%c%c is being\n"
@@ -12861,52 +12849,52 @@ msgstr ""
 "Warnung: die mehrdeutige Oktal‐Escape \\%c%c%c wird als\n"
 "\t2‐Byte‐Folge \\0%c%c, %c interpretiert"
 
-#: src/tr.c:517
+#: src/tr.c:516
 #, c-format
 msgid "warning: an unescaped backslash at end of string is not portable"
 msgstr "Warnung: Rückschrägstrich (\\) ohne Fluchtzeichen am Ende der Zeichenkette ist nicht portabel"
 
-#: src/tr.c:667
+#: src/tr.c:666
 #, c-format
 msgid "range-endpoints of '%s-%s' are in reverse collating sequence order"
 msgstr "Die Endpunkte des Bereiches „%s-%s“ sind in umgekehrter Sortierreihenfolge"
 
-#: src/tr.c:809
+#: src/tr.c:808
 #, c-format
 msgid "invalid repeat count %s in [c*n] construct"
 msgstr "Ungültige Wiederholungsangabe %s in [c*n]-Konstrukt"
 
-#: src/tr.c:886
+#: src/tr.c:885
 #, c-format
 msgid "missing character class name '[::]'"
 msgstr "Fehlender Zeichenklassename „[::]“"
 
-#: src/tr.c:889
+#: src/tr.c:888
 #, c-format
 msgid "missing equivalence class character '[==]'"
 msgstr "Fehlendes Äquivalenzklassenzeichen „[==]“"
 
-#: src/tr.c:904
+#: src/tr.c:903
 #, c-format
 msgid "invalid character class %s"
 msgstr "Ungültige Zeichenklasse %s"
 
-#: src/tr.c:923
+#: src/tr.c:922
 #, c-format
 msgid "%s: equivalence class operand must be a single character"
 msgstr "%s: Äquivalenzklassenoperand muss ein einzelnes Zeichen sein"
 
-#: src/tr.c:1200
+#: src/tr.c:1199
 #, c-format
 msgid "misaligned [:upper:] and/or [:lower:] construct"
 msgstr "fehlerhaft positioniertes [:upper:]- und/oder [:lower:]-Konstrukt"
 
-#: src/tr.c:1304
+#: src/tr.c:1303
 #, c-format
 msgid "too many characters in set"
 msgstr "zu viele Zeichen in der Menge"
 
-#: src/tr.c:1388
+#: src/tr.c:1387
 #, c-format
 msgid ""
 "when translating with string1 longer than string2,\n"
@@ -12915,22 +12903,22 @@ msgstr ""
 "wenn bei der Wandlung Zeichenkette1 länger als Zeichenkette2 ist,\n"
 "darf letztere nicht in einer Zeichenklasse enden"
 
-#: src/tr.c:1443
+#: src/tr.c:1442
 #, c-format
 msgid "the [c*] repeat construct may not appear in string1"
 msgstr "Die [c*]-Wiederholungsangabe darf nicht in Kette1 erscheinen"
 
-#: src/tr.c:1451
+#: src/tr.c:1450
 #, c-format
 msgid "only one [c*] repeat construct may appear in string2"
 msgstr "Nur eine [c*] Wiederholungsangabe darf in Kette2 auftreten"
 
-#: src/tr.c:1457
+#: src/tr.c:1456
 #, c-format
 msgid "[=c=] expressions may not appear in string2 when translating"
 msgstr "Ausdrücke der Form [=c=] dürfen beim Wandeln nicht in Kette2 auftauchen"
 
-#: src/tr.c:1462
+#: src/tr.c:1461
 #, c-format
 msgid ""
 "when translating, the only character classes that may appear in\n"
@@ -12939,12 +12927,12 @@ msgstr ""
 "Beim Wandeln dürfen in Kette2 nur die Zeichenklassen „upper“ und „lower“\n"
 "verwendet werden"
 
-#: src/tr.c:1477
+#: src/tr.c:1476
 #, c-format
 msgid "when not truncating set1, string2 must be non-empty"
 msgstr "Wenn Menge1 nicht abgeschnitten wird, darf Kette2 nicht leer sein"
 
-#: src/tr.c:1486
+#: src/tr.c:1485
 #, c-format
 msgid ""
 "when translating with complemented character classes,\n"
@@ -12953,20 +12941,20 @@ msgstr ""
 "Beim Wandeln mit \"complemented character classes\" muss\n"
 "Kette2 alle Zeichen im Bereich auf eines abbilden"
 
-#: src/tr.c:1494
+#: src/tr.c:1493
 #, c-format
 msgid "the [c*] construct may appear in string2 only when translating"
 msgstr "Das [c*] Konstrukt darf in Kette2 nur bei Wandlungen auftauchen"
 
-#: src/tr.c:1746
+#: src/tr.c:1745
 msgid "Two strings must be given when both deleting and squeezing repeats."
 msgstr "Wenn sowohl gelöscht als auch verdichtet wird, müssen zwei Zeichenketten angegeben werden."
 
-#: src/tr.c:1748
+#: src/tr.c:1747
 msgid "Two strings must be given when translating."
 msgstr "Beim Wandeln müssen zwei Zeichenketten angegeben werden."
 
-#: src/tr.c:1758
+#: src/tr.c:1757
 msgid "Only one string may be given when deleting without squeezing repeats."
 msgstr "Beim Löschen ohne Verdichten darf nur eine Zeichenkette angegeben werden."
 
@@ -13128,7 +13116,7 @@ msgstr "%s: Eingabe enthält eine ungerade Anzahl Token"
 msgid "%s: input contains a loop:"
 msgstr "%s: Eingabe enthält eine Schleife:"
 
-#: src/tty.c:65
+#: src/tty.c:66
 msgid ""
 "Print the file name of the terminal connected to standard input.\n"
 "\n"
@@ -13139,7 +13127,12 @@ msgstr ""
 "\n"
 "  -s, --silent, --quiet   nichts ausgeben, nur Exit‐Status setzen\n"
 
-#: src/tty.c:126
+#: src/tty.c:129
+#, c-format
+msgid "ttyname error"
+msgstr "TTY-Namensfehler"
+
+#: src/tty.c:130
 msgid "not a tty"
 msgstr "kein Terminal"
 
@@ -13486,22 +13479,22 @@ msgstr ""
 "                           ausgegeben werden soll; WANN kann sein: auto,\n"
 "                           always, only, never\n"
 
-#: src/wc.c:945
+#: src/wc.c:943
 #, c-format
 msgid "total lines"
 msgstr "Zeilen insgesamt"
 
-#: src/wc.c:951
+#: src/wc.c:949
 #, c-format
 msgid "total words"
 msgstr "Wörter insgesamt"
 
-#: src/wc.c:957
+#: src/wc.c:955
 #, c-format
 msgid "total characters"
 msgstr "Zeichen insgesamt"
 
-#: src/wc.c:963
+#: src/wc.c:961
 #, c-format
 msgid "total bytes"
 msgstr "Bytes insgesamt"
@@ -13611,7 +13604,7 @@ msgstr "  -l, --login       Login‐Prozesse des Systems ausgeben\n"
 #: src/who.c:649
 msgid ""
 "      --lookup      attempt to canonicalize hostnames via DNS\n"
-"  -m                only hostname and user associated with stdin\n"
+"  -m                only hostname and user associated with standard input\n"
 "  -p, --process     print active processes spawned by init\n"
 msgstr ""
 "      --lookup      versuchen, den Rechnernamen mittels DNS zu kanonisieren\n"
@@ -13681,6 +13674,54 @@ msgid ""
 msgstr ""
 "Eine Zeile mit allen angegebenen ZEICHENKETTEn oder „y“ wiederholt ausgeben.\n"
 "\n"
+
+#, c-format
+#~ msgid ""
+#~ "Usage: %s [OPTION] NEWROOT [COMMAND [ARG]...]\n"
+#~ "  or:  %s OPTION\n"
+#~ msgstr ""
+#~ "Aufruf: %s [OPTION] NEUES_WURZELVERZEICHNIS [BEFEHL [ARGUMENT]...]\n"
+#~ "  oder: %s OPTION\n"
+
+#, c-format
+#~ msgid "squfof queue overflow"
+#~ msgstr "Überlauf der Warteschlange in squfof"
+
+#~ msgid "FIXME: unknown"
+#~ msgstr "FIXME: unbekannt"
+
+#, c-format
+#~ msgid ""
+#~ "\n"
+#~ "%s online help: <%s>\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Onlinehilfe für %s: <%s>\n"
+
+#, c-format
+#~ msgid "Report %s bugs to: <%s>\n"
+#~ msgstr ""
+#~ "Melden Sie Übersetzungsfehler an <translation-team-de@lists.sourceforge.net>,\n"
+#~ "Programmfehler für %s dagegen (auf Englisch, mit LC_ALL=C) an <%s>.\n"
+
+#, c-format
+#~ msgid "warning: PID ignored; --pid=PID is useful only when following"
+#~ msgstr "Warnung: PID ignoriert; --pid=PID ist nur bei Verfolgung sinnvoll"
+
+#~ msgid "-ot does not accept -l"
+#~ msgstr "-ot erlaubt kein -l"
+
+#, c-format
+#~ msgid "%s: unknown binary operator"
+#~ msgstr "%s: unbekannter binärer Operator"
+
+#, c-format
+#~ msgid ""
+#~ "Usage: %s [OPTION] DURATION COMMAND [ARG]...\n"
+#~ "  or:  %s [OPTION]\n"
+#~ msgstr ""
+#~ "Aufruf: %s [OPTION] ZEITSPANNE BEFEHL [ARGUMENT]…\n"
+#~ "  oder: %s [OPTION]\n"
 
 #~ msgid "note "
 #~ msgstr "Hinweis "
