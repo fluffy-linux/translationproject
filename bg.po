@@ -6,10 +6,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: coreutils 9.7-pre1\n"
+"Project-Id-Version: coreutils 9.8-pre1\n"
 "Report-Msgid-Bugs-To: bug-coreutils@gnu.org\n"
-"POT-Creation-Date: 2025-04-06 00:13+0100\n"
-"PO-Revision-Date: 2025-04-08 19:54+0200\n"
+"POT-Creation-Date: 2025-09-17 21:53+0100\n"
+"PO-Revision-Date: 2025-10-20 12:10+0200\n"
 "Last-Translator: Alexander Shopov <ash@kambanaria.org>\n"
 "Language-Team: Bulgarian <dict@ludost.net>\n"
 "Language: bg\n"
@@ -133,12 +133,12 @@ msgstr "странен файл"
 msgid "error closing file"
 msgstr "грешка при затваряне на файл"
 
-#: lib/closeout.c:121 src/mktemp.c:342 src/od.c:1022 src/system.h:756
+#: lib/closeout.c:121 src/mktemp.c:342 src/od.c:1046 src/system.h:755
 #, c-format
 msgid "write error"
 msgstr "грешка при запис"
 
-#: lib/copy-acl.c:54 src/copy.c:1699 src/copy.c:3315
+#: lib/copy-acl.c:55 src/copy.c:1127 src/copy.c:2742
 #, c-format
 msgid "preserving permissions for %s"
 msgstr "запазване на правата за „%s“"
@@ -258,28 +258,31 @@ msgstr "%s: неправилна опция — „%c“\n"
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: опцията изисква аргумент — „%c“\n"
 
-#: lib/mkdir-p.c:162 src/copy.c:2251 src/copy.c:2343 src/copy.c:2929
-#: src/copy.c:3301 src/find-mount-point.c:82 src/install.c:661
-#: src/realpath.c:144 src/stat.c:1480 src/truncate.c:322
+#: lib/mkdir-p.c:164 src/copy.c:1678 src/copy.c:1770 src/copy.c:2356
+#: src/copy.c:2728 src/find-mount-point.c:82 src/install.c:661
+#: src/realpath.c:145 src/stat.c:1480 src/truncate.c:322
 #, c-format
 msgid "cannot stat %s"
 msgstr "не може да се получи информация със „stat“ за „%s“"
 
-#: lib/mkdir-p.c:190 src/install.c:455
+#: lib/mkdir-p.c:191 src/install.c:455
 #, c-format
 msgid "cannot change permissions of %s"
 msgstr "правата за достъп до „%s“ не може да се сменят"
 
-#: lib/mkdir-p.c:200 src/copy.c:2918 src/install.c:699 src/install.c:712
+#: lib/mkdir-p.c:208 src/copy.c:2345 src/install.c:699 src/install.c:712
 #, c-format
 msgid "cannot create directory %s"
 msgstr "директорията „%s“ не може да се създаде"
 
-#: lib/obstack.c:320 lib/obstack.c:322 lib/xalloc-die.c:34 src/csplit.c:227
+#: lib/obstack.c:357 lib/obstack.c:359 lib/xalloc-die.c:34 lib/xsetenv.c:37
+#: src/csplit.c:227
+#, c-format
 msgid "memory exhausted"
 msgstr "паметта е изчерпана"
 
 #: lib/openat-die.c:38
+#, c-format
 msgid "unable to record current working directory"
 msgstr "не може да се запише коя е текущата работна директория"
 
@@ -309,11 +312,11 @@ msgstr "не може да се върне към първоначалната �
 #. If you don't know what to put here, please see
 #. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:354
+#: lib/quotearg.c:358
 msgid "`"
 msgstr "„"
 
-#: lib/quotearg.c:355
+#: lib/quotearg.c:359
 msgid "'"
 msgstr "“"
 
@@ -322,9 +325,9 @@ msgstr "“"
 msgid "%s: end of file"
 msgstr "%s: край на файла"
 
-#: lib/randread.c:109 src/date.c:369 src/dircolors.c:303 src/du.c:1057
-#: src/digest.c:1295 src/tac.c:238 src/tac.c:342 src/tac.c:393 src/tac.c:474
-#: src/tsort.c:454 src/wc.c:919
+#: lib/randread.c:109 src/date.c:434 src/dircolors.c:303 src/du.c:1059
+#: src/digest.c:1377 src/tac.c:237 src/tac.c:341 src/tac.c:392 src/tac.c:473
+#: src/tsort.c:454 src/wc.c:917
 #, c-format
 msgid "%s: read error"
 msgstr "%s: грешка при четене"
@@ -436,7 +439,7 @@ msgstr "^[yYдДщЩ]"
 msgid "^[nN]"
 msgstr "^[nNнНхХ]"
 
-#: lib/set-acl.c:46 src/copy.c:2941 src/cp.c:562
+#: lib/set-acl.c:46 src/copy.c:2368 src/cp.c:562
 #, c-format
 msgid "setting permissions for %s"
 msgstr "задаване на права на „%s“"
@@ -599,12 +602,12 @@ msgstr "функцията „iconv“ е недостъпна"
 msgid "character out of range"
 msgstr "знак извън диапазона"
 
-#: lib/unicodeio.c:191
+#: lib/unicodeio.c:186
 #, c-format
 msgid "cannot convert U+%04X to local character set"
 msgstr "„U+%04X“ не може да се конвертира в локалното кодиране"
 
-#: lib/unicodeio.c:193
+#: lib/unicodeio.c:188
 #, c-format
 msgid "cannot convert U+%04X to local character set: %s"
 msgstr "„U+%04X“ не може да се конвертира в локалното кодиране: %s"
@@ -799,6 +802,7 @@ msgid "string comparison failed"
 msgstr "неуспешно сравнение на низове"
 
 #: lib/xmemcoll.c:40
+#, c-format
 msgid "Set LC_ALL='C' to work around the problem."
 msgstr "Използвайте „LC_ALL='C'“, за да заобиколите този проблем."
 
@@ -808,6 +812,7 @@ msgid "The strings compared were %s and %s."
 msgstr "Сравняваните низове бяха %s и %s."
 
 #: lib/xprintf.c:48 lib/xprintf.c:70
+#, c-format
 msgid "cannot perform formatted output"
 msgstr "невъзможно форматиране на изхода"
 
@@ -828,15 +833,16 @@ msgstr "прекалено дълъг аргумент „%3$s“ за опци�
 
 #. This is a proper name. See the gettext manual, section Names.
 #: src/basename.c:28 src/chmod.c:38 src/chown.c:36 src/comm.c:37 src/cp.c:44
-#: src/csplit.c:44 src/cut.c:43 src/date.c:38 src/dd.c:42 src/df.c:46
-#: src/dirname.c:31 src/du.c:51 src/env.c:36 src/expand.c:47 src/fold.c:35
-#: src/groups.c:35 src/head.c:46 src/id.c:40 src/install.c:50 src/ln.c:44
-#: src/ls.c:136 src/digest.c:140 src/mkdir.c:37 src/mkfifo.c:34 src/mknod.c:35
-#: src/mv.c:43 src/nice.c:39 src/nl.c:40 src/paste.c:51 src/pathchk.c:31
-#: src/pinky.c:37 src/printenv.c:44 src/printf.c:33 src/rm.c:39 src/rmdir.c:36
-#: src/stty.c:66 src/tac.c:57 src/tail.c:74 src/tee.c:38 src/touch.c:43
-#: src/tty.c:43 src/uname.c:54 src/unexpand.c:48 src/uniq.c:41 src/uptime.c:36
-#: src/users.c:34 src/wc.c:45 src/who.c:48 src/yes.c:31
+#: src/csplit.c:44 src/cut.c:43 src/date.c:39 src/dd.c:42 src/df.c:45
+#: src/dirname.c:31 src/du.c:51 src/env.c:36 src/expand.c:47 src/fold.c:37
+#: src/groups.c:35 src/head.c:45 src/id.c:40 src/install.c:50 src/ln.c:44
+#: src/logname.c:28 src/ls.c:135 src/digest.c:143 src/mkdir.c:37
+#: src/mkfifo.c:34 src/mknod.c:35 src/mv.c:43 src/nice.c:39 src/nl.c:40
+#: src/paste.c:51 src/pathchk.c:31 src/pinky.c:37 src/printenv.c:44
+#: src/printf.c:33 src/rm.c:39 src/rmdir.c:37 src/stty.c:67 src/tac.c:56
+#: src/tail.c:73 src/tee.c:38 src/touch.c:43 src/tty.c:44 src/uname.c:54
+#: src/unexpand.c:48 src/uniq.c:41 src/uptime.c:36 src/users.c:34 src/wc.c:45
+#: src/who.c:48 src/yes.c:31
 msgid "David MacKenzie"
 msgstr "David MacKenzie"
 
@@ -885,85 +891,89 @@ msgstr ""
 "  %s -a any/str1 any/str2   → „str1“, следвано от „str2“\n"
 
 #: src/basename.c:169 src/chcon.c:536 src/chmod.c:611 src/chown.c:288
-#: src/chroot.c:279 src/comm.c:495 src/csplit.c:1353 src/dirname.c:115
+#: src/chroot.c:277 src/comm.c:491 src/csplit.c:1353 src/dirname.c:115
 #: src/expr.c:333 src/join.c:1171 src/link.c:74 src/mkdir.c:259
 #: src/mkfifo.c:133 src/mknod.c:174 src/nohup.c:113 src/pathchk.c:146
-#: src/printf.c:732 src/readlink.c:144 src/realpath.c:235 src/rm.c:339
-#: src/rmdir.c:234 src/seq.c:611 src/sleep.c:113 src/stat.c:1956
-#: src/stdbuf.c:368 src/tr.c:1740 src/unlink.c:72
+#: src/printf.c:732 src/readlink.c:146 src/realpath.c:240 src/rm.c:339
+#: src/rmdir.c:235 src/seq.c:611 src/sleep.c:113 src/stat.c:1956
+#: src/stdbuf.c:371 src/tr.c:1739 src/unlink.c:72
 #, c-format
 msgid "missing operand"
 msgstr "липсващ операнд"
 
-#: src/basename.c:175 src/basenc.c:1367 src/comm.c:503 src/cp.c:641
-#: src/date.c:534 src/dircolors.c:482 src/du.c:1002 src/hostid.c:71
+#: src/basename.c:175 src/basenc.c:1784 src/comm.c:499 src/cp.c:641
+#: src/date.c:594 src/dircolors.c:482 src/du.c:1004 src/hostid.c:71
 #: src/hostname.c:91 src/install.c:961 src/join.c:971 src/link.c:82
 #: src/ln.c:593 src/logname.c:68 src/mknod.c:185 src/mv.c:439 src/nproc.c:115
-#: src/od.c:1930 src/ptx.c:1954 src/seq.c:617 src/shuf.c:489 src/sort.c:4732
-#: src/split.c:1593 src/tr.c:1755 src/tsort.c:547 src/tty.c:112 src/uname.c:265
+#: src/od.c:1909 src/ptx.c:1953 src/seq.c:617 src/shuf.c:489 src/sort.c:4738
+#: src/split.c:1594 src/tr.c:1754 src/tsort.c:570 src/tty.c:113 src/uname.c:265
 #: src/uniq.c:503 src/uniq.c:520 src/unlink.c:78 src/uptime.c:202
-#: src/users.c:143 src/wc.c:814 src/who.c:822 src/whoami.c:76
+#: src/users.c:143 src/wc.c:812 src/who.c:822 src/whoami.c:76
 #, c-format
 msgid "extra operand %s"
 msgstr "излишен операнд: „%s“"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/basenc.c:36 src/basenc.c:39
+#: src/basenc.c:37 src/basenc.c:40
 msgid "Simon Josefsson"
 msgstr "Simon Josefsson"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/basenc.c:37 src/env.c:37 src/numfmt.c:42
+#: src/basenc.c:38 src/env.c:37 src/numfmt.c:42
 msgid "Assaf Gordon"
 msgstr "Assaf Gordon"
 
-#: src/basenc.c:100 src/dircolors.c:102 src/uptime.c:149 src/users.c:103
+#: src/basenc.c:103 src/dircolors.c:102 src/uptime.c:149 src/users.c:103
 #, c-format
 msgid "Usage: %s [OPTION]... [FILE]\n"
 msgstr "Употреба: %s [ОПЦИЯ]… [ФАЙЛ]\n"
 
-#: src/basenc.c:105
+#: src/basenc.c:108
 msgid "basenc encode or decode FILE, or standard input, to standard output.\n"
 msgstr "Кодиране/декодиране на входа от ФАЙЛ или стандартния вход към стандартния изход\n"
 
-#: src/basenc.c:109
+#: src/basenc.c:112
 #, c-format
 msgid "Base%d encode or decode FILE, or standard input, to standard output.\n"
 msgstr "Кодиране/декодиране при основа %d на входа от ФАЙЛ или стандартния вход към стандартния изход\n"
 
-#: src/basenc.c:117
+#: src/basenc.c:120
 msgid "      --base64          same as 'base64' program (RFC4648 section 4)\n"
 msgstr "      --base64          същото като програмата „base64“ (RFC4648, раздел 4)\n"
 
-#: src/basenc.c:120
+#: src/basenc.c:123
 msgid "      --base64url       file- and url-safe base64 (RFC4648 section 5)\n"
 msgstr ""
 "      --base64url       вариант на base64 като за имена на файлове и URL-и\n"
 "                        (RFC4648, раздел 5)\n"
 
-#: src/basenc.c:123
+#: src/basenc.c:126
+msgid "      --base58          visually unambiguous base58 encoding\n"
+msgstr "      --base58          кодиране без визуално приличащи си знаци „base58“\n"
+
+#: src/basenc.c:129
 msgid "      --base32          same as 'base32' program (RFC4648 section 6)\n"
 msgstr "      --base32          същото като програмата „base32“ (RFC4648, раздел 6)\n"
 
-#: src/basenc.c:126
+#: src/basenc.c:132
 msgid "      --base32hex       extended hex alphabet base32 (RFC4648 section 7)\n"
 msgstr ""
 "      --base32hex       base32 с разширена шестнадесетична азбука\n"
 "                        (RFC4648, раздел 7)\n"
 
-#: src/basenc.c:129
+#: src/basenc.c:135
 msgid "      --base16          hex encoding (RFC4648 section 8)\n"
 msgstr "      --base16          шестнадесетично кодиране (RFC4648, раздел 8)\n"
 
-#: src/basenc.c:132
+#: src/basenc.c:138
 msgid "      --base2msbf       bit string with most significant bit (msb) first\n"
 msgstr "      --base2msbf       побитов низ със старши бит отпред\n"
 
-#: src/basenc.c:135
+#: src/basenc.c:141
 msgid "      --base2lsbf       bit string with least significant bit (lsb) first\n"
 msgstr "      --base2lsbf       побитов низ със старши бит отзад\n"
 
-#: src/basenc.c:139
+#: src/basenc.c:145
 msgid ""
 "  -d, --decode          decode data\n"
 "  -i, --ignore-garbage  when decoding, ignore non-alphabet characters\n"
@@ -975,7 +985,7 @@ msgstr ""
 "  -w, --wrap=ЗНАЦИ      пренасяне на редовете на всеки толкова ЗНАЦИ (стандартно\n"
 "                        76).  С 0 пренасянето се изключва\n"
 
-#: src/basenc.c:146
+#: src/basenc.c:152
 msgid ""
 "      --z85             ascii85-like encoding (ZeroMQ spec:32/Z85);\n"
 "                        when encoding, input length must be a multiple of 4;\n"
@@ -987,7 +997,7 @@ msgstr ""
 "                          ⁃ при декодиране дължината на входа трябва да е\n"
 "                            кратна на 5\n"
 
-#: src/basenc.c:155
+#: src/basenc.c:161
 msgid ""
 "\n"
 "When decoding, the input may contain newlines in addition to the bytes of\n"
@@ -999,7 +1009,7 @@ msgstr ""
 "За да се продължи работата дори и при получаване на неправилни входни\n"
 "данни, ползвайте опцията „--ignore-garbage“.\n"
 
-#: src/basenc.c:162
+#: src/basenc.c:168
 #, c-format
 msgid ""
 "\n"
@@ -1014,61 +1024,61 @@ msgstr ""
 "За да се продължи работата дори и при получаване на неправилни входни\n"
 "данни, ползвайте опцията „--ignore-garbage“.\n"
 
-#: src/basenc.c:738
+#: src/basenc.c:862
 #, c-format
 msgid "invalid input (length must be multiple of 4 characters)"
 msgstr "грешни входни данни (дължината им трябва да е кратна на 4)"
 
-#: src/basenc.c:1080 src/cat.c:819 src/fmt.c:449
+#: src/basenc.c:1456 src/cat.c:821 src/fmt.c:449
 #, c-format
 msgid "closing standard input"
 msgstr "затваряне на стандартния вход"
 
-#: src/basenc.c:1127 src/basenc.c:1172 src/csplit.c:269 src/csplit.c:1420
+#: src/basenc.c:1533 src/basenc.c:1578 src/csplit.c:269 src/csplit.c:1420
 #: src/fmt.c:501 src/join.c:473 src/shuf.c:224 src/shuf.c:270 src/shuf.c:558
-#: src/tac-pipe.c:73 src/tee.c:328 src/tr.c:1598
+#: src/tac-pipe.c:73 src/tee.c:328 src/tr.c:1597
 #, c-format
 msgid "read error"
 msgstr "грешка при четене"
 
-#: src/basenc.c:1206
+#: src/basenc.c:1594
 #, c-format
 msgid "invalid input"
 msgstr "грешни входни данни"
 
-#: src/basenc.c:1253
+#: src/basenc.c:1645
 msgid "invalid wrap size"
 msgstr "неправилен брой знаци, след които да се пренася"
 
-#: src/basenc.c:1360
+#: src/basenc.c:1777
 #, c-format
 msgid "missing encoding type"
 msgstr "видът кодиране липсва"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/cat.c:47 src/cp.c:43 src/df.c:45 src/du.c:50 src/factor.c:123
+#: src/cat.c:46 src/cp.c:43 src/df.c:44 src/du.c:50 src/factor.c:98
 #: src/split.c:51
 msgid "Torbjorn Granlund"
 msgstr "Torbjörn Granlund"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/cat.c:48 src/comm.c:36 src/ls.c:135 src/rm.c:40 src/split.c:52
+#: src/cat.c:47 src/comm.c:36 src/ls.c:134 src/rm.c:40 src/split.c:52
 #: src/tee.c:37 src/uniq.c:40
 msgid "Richard M. Stallman"
 msgstr "Richard M. Stallman"
 
-#: src/cat.c:90 src/df.c:1512 src/expand.c:67 src/fold.c:65 src/head.c:109
-#: src/ls.c:5402 src/digest.c:423 src/nl.c:177 src/paste.c:423 src/pr.c:2758
-#: src/rm.c:131 src/tac.c:119 src/tail.c:268 src/tee.c:87 src/unexpand.c:76
+#: src/cat.c:89 src/df.c:1504 src/expand.c:67 src/fold.c:76 src/head.c:108
+#: src/ls.c:5394 src/digest.c:479 src/nl.c:177 src/paste.c:423 src/pr.c:2758
+#: src/rm.c:131 src/tac.c:118 src/tail.c:278 src/tee.c:87 src/unexpand.c:76
 #, c-format
 msgid "Usage: %s [OPTION]... [FILE]...\n"
 msgstr "Употреба: %s [ОПЦИЯ]… [ФАЙЛ]…\n"
 
-#: src/cat.c:94
+#: src/cat.c:93
 msgid "Concatenate FILE(s) to standard output.\n"
 msgstr "Последователно извеждане на ФАЙЛовете на стандартния изход\n"
 
-#: src/cat.c:100
+#: src/cat.c:99
 msgid ""
 "\n"
 "  -A, --show-all           equivalent to -vET\n"
@@ -1088,7 +1098,7 @@ msgstr ""
 "  -s, --squeeze-blank      съкращаване на всяка последователност от множество\n"
 "                           празни редове в един\n"
 
-#: src/cat.c:109
+#: src/cat.c:108
 msgid ""
 "  -t                       equivalent to -vT\n"
 "  -T, --show-tabs          display TAB characters as ^I\n"
@@ -1100,7 +1110,7 @@ msgstr ""
 "  -u                       (пренебрегва се)\n"
 "  -v, --show-nonprinting   вариант с „^“ и „M-“, освен за нов ред и табулация\n"
 
-#: src/cat.c:117
+#: src/cat.c:116
 #, c-format
 msgid ""
 "\n"
@@ -1114,18 +1124,18 @@ msgstr ""
 "            изход и после на съдържанието на „g“\n"
 "  %s        Копиране на стандартния вход на стандартния изход\n"
 
-#: src/cat.c:298
+#: src/cat.c:297
 #, c-format
 msgid "cannot do ioctl on %s"
 msgstr "не може да се изпълни „ioctl“ за „%s“"
 
-#: src/cat.c:643 src/dd.c:2465 src/sort.c:407 src/tail.c:2470 src/tee.c:255
+#: src/cat.c:642 src/dd.c:2464 src/sort.c:407 src/tail.c:2425 src/tee.c:255
 #: src/yes.c:132
 #, c-format
 msgid "standard output"
 msgstr "стандартен изход"
 
-#: src/cat.c:729
+#: src/cat.c:731
 #, c-format
 msgid "%s: input file is output file"
 msgstr "%s: входният файл е изходен файл"
@@ -1137,10 +1147,10 @@ msgstr "Russell Coker"
 
 #. This is a proper name. See the gettext manual, section Names.
 #: src/chcon.c:36 src/chmod.c:39 src/chown.c:37 src/cp.c:45 src/cut.c:44
-#: src/dirname.c:32 src/du.c:53 src/head.c:47 src/hostid.c:31 src/hostname.c:31
-#: src/mktemp.c:34 src/mv.c:44 src/nohup.c:33 src/od.c:41 src/pathchk.c:32
-#: src/pwd.c:30 src/rm.c:41 src/sleep.c:32 src/sync.c:30 src/tail.c:76
-#: src/tr.c:38 src/true.c:33
+#: src/dirname.c:32 src/du.c:53 src/head.c:46 src/hostid.c:31 src/hostname.c:31
+#: src/mktemp.c:34 src/mv.c:44 src/nohup.c:33 src/od.c:42 src/pathchk.c:32
+#: src/pwd.c:30 src/rm.c:41 src/sleep.c:32 src/sync.c:30 src/tail.c:75
+#: src/tr.c:37 src/true.c:33
 msgid "Jim Meyering"
 msgstr "Jim Meyering"
 
@@ -1154,7 +1164,7 @@ msgstr "контекстът за сигурност „%s“ не може да
 msgid "failed to set %s security context component to %s"
 msgstr "контекстът за сигурност на „%s“ не може да се зададе на „%s“"
 
-#: src/chcon.c:155 src/chcon.c:547 src/copy.c:1053 src/runcon.c:215
+#: src/chcon.c:155 src/chcon.c:547 src/copy.c:612 src/runcon.c:215
 #: src/stat.c:844
 #, c-format
 msgid "failed to get security context of %s"
@@ -1170,8 +1180,8 @@ msgstr "на файла без етикети „%s“ не може да се �
 msgid "failed to change context of %s to %s"
 msgstr "неуспешна смяна на контекста на „%s“ да е „%s“"
 
-#: src/chcon.c:254 src/chmod.c:239 src/chown-core.c:337 src/copy.c:840
-#: src/du.c:513 src/ls.c:3508
+#: src/chcon.c:254 src/chmod.c:239 src/chown-core.c:337 src/copy.c:399
+#: src/du.c:513 src/ls.c:3494
 #, c-format
 msgid "cannot access %s"
 msgstr "няма достъп до „%s“"
@@ -1298,9 +1308,9 @@ msgstr "„-R --dereference“ изисква „-H“ или „-L“"
 msgid "-R -h requires -P"
 msgstr "„-R -h“ изисква „-P“"
 
-#: src/chcon.c:538 src/chmod.c:613 src/chown.c:290 src/comm.c:497
+#: src/chcon.c:538 src/chmod.c:613 src/chown.c:290 src/comm.c:493
 #: src/csplit.c:1355 src/join.c:1173 src/link.c:76 src/mknod.c:176
-#: src/tr.c:1743
+#: src/tr.c:1742
 #, c-format
 msgid "missing operand after %s"
 msgstr "липсващ операнд след „%s“"
@@ -1642,36 +1652,32 @@ msgstr "неправилен списък с групи „%s“"
 
 #: src/chroot.c:186
 #, c-format
-msgid ""
-"Usage: %s [OPTION] NEWROOT [COMMAND [ARG]...]\n"
-"  or:  %s OPTION\n"
-msgstr ""
-"Употреба: %s [ОПЦИЯ]… КОРЕНОВА_ДИРЕКТОРИЯ [КОМАНДА [АРГУМЕНТ…]]\n"
-"     или: %s ОПЦИЯ\n"
+msgid "Usage: %s [OPTION]... NEWROOT [COMMAND [ARG]...]\n"
+msgstr "Употреба: %s [ОПЦИЯ]… КОРЕНОВА_ДИРЕКТОРИЯ [КОМАНДА [АРГУМЕНТ]…]\n"
 
-#: src/chroot.c:191
+#: src/chroot.c:189
 msgid ""
 "Run COMMAND with root directory set to NEWROOT.\n"
 "\n"
 msgstr "Изпълняване на КОМАНДАта с тази КОРЕНОВА_ДИРЕКТОРИЯ.\n"
 
-#: src/chroot.c:196
+#: src/chroot.c:194
 msgid "      --groups=G_LIST        specify supplementary groups as g1,g2,..,gN\n"
 msgstr "  --groups=ГРУПА_1[,…]   задаване на допълнителни ГРУПА_1, ГРУПА_2 и т.н.\n"
 
-#: src/chroot.c:199
+#: src/chroot.c:197
 msgid "      --userspec=USER:GROUP  specify user and group (ID or name) to use\n"
 msgstr ""
 "  --userspec=ПОТРЕБИТЕЛ:ГРУПА\n"
 "                         задаване на ПОТРЕБИТЕЛя и ГРУПАта, които да се ползват\n"
 "                         (чрез име или идентификатор)\n"
 
-#: src/chroot.c:202
+#: src/chroot.c:200
 #, c-format
 msgid "      --skip-chdir           do not change working directory to %s\n"
 msgstr "  --skip-chdir           без смяна на директорията към „%s“\n"
 
-#: src/chroot.c:208
+#: src/chroot.c:206
 msgid ""
 "\n"
 "If no command is given, run '\"$SHELL\" -i' (default: '/bin/sh -i').\n"
@@ -1679,47 +1685,47 @@ msgstr ""
 "\n"
 "Ако не е посочена команда, се изпълнява „\"${SHELL}\" -i“ (стандартно: „/bin/sh -i“)\n"
 
-#: src/chroot.c:288
+#: src/chroot.c:286
 #, c-format
 msgid "option --skip-chdir only permitted if NEWROOT is old %s"
 msgstr "опцията „--skip-chdir“ е позволена, само ако новата КОРЕНОВА_ДИРЕКТОРИЯ е предишната директория „%s“"
 
-#: src/chroot.c:331
+#: src/chroot.c:329
 #, c-format
 msgid "cannot change root directory to %s"
 msgstr "кореновата директория не може да се смени на „%s“"
 
-#: src/chroot.c:335
+#: src/chroot.c:333
 #, c-format
 msgid "cannot chdir to root directory"
 msgstr "с „chdir“ не може да се влиза в кореновата директория"
 
-#: src/chroot.c:378
+#: src/chroot.c:376
 #, c-format
 msgid "no group specified for unknown uid: %ju"
 msgstr "не е указана група за непознатия идентификатор на потребител: %ju"
 
-#: src/chroot.c:404
+#: src/chroot.c:402
 #, c-format
 msgid "failed to get supplemental groups"
 msgstr "допълнителните групи не може да се получат"
 
-#: src/chroot.c:416
+#: src/chroot.c:414
 #, c-format
 msgid "failed to set supplemental groups"
 msgstr "допълнителните групи не може да се зададат"
 
-#: src/chroot.c:422
+#: src/chroot.c:420
 #, c-format
 msgid "failed to set group-ID"
 msgstr "идентификаторът на група не може да се зададе"
 
-#: src/chroot.c:425
+#: src/chroot.c:423
 #, c-format
 msgid "failed to set user-ID"
 msgstr "идентификаторът на потребител не може да се зададе"
 
-#: src/chroot.c:431 src/nohup.c:228 src/stdbuf.c:389 src/timeout.c:589
+#: src/chroot.c:429 src/nohup.c:229 src/stdbuf.c:392 src/timeout.c:573
 #, c-format
 msgid "failed to run command %s"
 msgstr "командата „%s“ не може да се изпълни"
@@ -1742,19 +1748,19 @@ msgstr "ползва се поддръжка на „avx2“ от хардуер
 msgid "avx2 support not detected"
 msgstr "липсва поддръжка на „avx2“"
 
-#: src/cksum.c:196
+#: src/cksum.c:197
 msgid "using avx512 hardware support"
 msgstr "ползва се поддръжка на „avx512“ от хардуера"
 
-#: src/cksum.c:197
+#: src/cksum.c:198
 msgid "avx512 support not detected"
 msgstr "липсва поддръжка на „avx512“"
 
-#: src/cksum.c:214
+#: src/cksum.c:216
 msgid "using vmull hardware support"
 msgstr "ползва се поддръжка на „vmull“ от хардуера"
 
-#: src/cksum.c:215
+#: src/cksum.c:217
 msgid "vmull support not detected"
 msgstr "липсва поддръжка на „vmull“"
 
@@ -1849,353 +1855,352 @@ msgstr ""
 msgid "file %d is not in sorted order"
 msgstr "ФАЙЛ_%d не е подреден"
 
-#: src/comm.c:401 src/comm.c:409 src/du.c:1120 src/ls.c:3176 src/wc.c:969
+#: src/comm.c:397 src/comm.c:405 src/du.c:1122 src/ls.c:3155 src/wc.c:967
 msgid "total"
 msgstr "общо"
 
-#: src/comm.c:414 src/join.c:1207
+#: src/comm.c:410 src/join.c:1207
 #, c-format
 msgid "input is not in sorted order"
 msgstr "входът не е подреден"
 
-#: src/comm.c:472
+#: src/comm.c:468
 #, c-format
 msgid "multiple output delimiters specified"
 msgstr "указани са множество разделители на изхода"
 
-#: src/copy.c:265 src/copy.c:677 src/copy.c:1561
-#, c-format
-msgid "cannot lseek %s"
-msgstr "не може да се препозиционира с „lseek“ в „%s“"
-
-#: src/copy.c:275 src/copy.c:670
-#, c-format
-msgid "error deallocating %s"
-msgstr "грешка при връщане на заделената памет за „%s“"
-
-#: src/copy.c:377
-#, c-format
-msgid "error copying %s to %s"
-msgstr "грешка при копирането на „%s“ в „%s“"
-
-#: src/copy.c:403 src/dd.c:1889 src/dd.c:2213 src/du.c:1117 src/head.c:156
-#: src/head.c:301 src/head.c:376 src/head.c:572 src/head.c:654 src/head.c:723
-#: src/head.c:772 src/head.c:795 src/tail.c:452 src/tail.c:558 src/tail.c:607
-#: src/tail.c:703 src/tail.c:831 src/tail.c:879 src/tail.c:916 src/tail.c:2063
-#: src/tail.c:2096 src/uniq.c:451
-#, c-format
-msgid "error reading %s"
-msgstr "грешка при четене на „%s“"
-
-#: src/copy.c:436 src/dd.c:2276 src/dd.c:2339 src/head.c:185 src/tail.c:426
-#, c-format
-msgid "error writing %s"
-msgstr "грешка при записа на „%s“"
-
-#: src/copy.c:465
-#, c-format
-msgid "overflow reading %s"
-msgstr "препълване при четене на „%s“"
-
-#: src/copy.c:613
-#, c-format
-msgid "%s: write failed"
-msgstr "%s: неуспешен запис"
-
-#: src/copy.c:663 src/copy.c:1623
-#, c-format
-msgid "failed to extend %s"
-msgstr "неуспешно разширяване на „%s“"
-
-#: src/copy.c:953
+#: src/copy.c:512
 #, c-format
 msgid "clearing permissions for %s"
 msgstr "задаване на правата за достъп до „%s“"
 
-#: src/copy.c:970 src/copy.c:3157 src/cp.c:354
+#: src/copy.c:529 src/copy.c:2584 src/cp.c:354
 #, c-format
 msgid "failed to preserve ownership for %s"
 msgstr "собствеността на „%s“ не можа да се запази"
 
-#: src/copy.c:996
+#: src/copy.c:555
 #, c-format
 msgid "failed to lookup file %s"
 msgstr "файлът „%s“ не може да се търси"
 
-#: src/copy.c:1001
+#: src/copy.c:560
 #, c-format
 msgid "failed to preserve authorship for %s"
 msgstr "авторството на „%s“ не можа да се запази"
 
-#: src/copy.c:1038 src/cp.c:1266 src/install.c:935 src/mkdir.c:276
+#: src/copy.c:597 src/cp.c:1266 src/install.c:935 src/mkdir.c:276
 #: src/mkfifo.c:147 src/mknod.c:203
 #, c-format
 msgid "failed to set default file creation context to %s"
 msgstr "неуспешно задаване на стандартния контекст за създаването на файла да е „%s“"
 
-#: src/copy.c:1068
+#: src/copy.c:627
 #, c-format
 msgid "failed to set default file creation context for %s"
 msgstr "неуспешно задаване на стандартния контекст за създаването на файла „%s“"
 
-#: src/copy.c:1094
+#: src/copy.c:653
 #, c-format
 msgid "failed to set the security context of %s"
 msgstr "неуспешно задаване на контекста за сигурност на „%s“"
 
-#: src/copy.c:1196
+#: src/copy.c:697
 #, c-format
 msgid "failed to clone %s from %s"
 msgstr "„%s“ не може да се клонира от „%s“"
 
-#: src/copy.c:1205 src/copy.c:1327 src/copy.c:2556 src/remove.c:268
+#: src/copy.c:706 src/copy.c:825 src/copy.c:1983 src/remove.c:268
 #: src/remove.c:285 src/remove.c:305 src/remove.c:430 src/remove.c:458
 #, c-format
 msgid "cannot remove %s"
 msgstr "„%s“ не може да се изтрие"
 
-#: src/copy.c:1261 src/csplit.c:612 src/du.c:1009 src/fmt.c:440 src/head.c:878
-#: src/split.c:1609 src/tail.c:2037 src/wc.c:826
+#: src/copy.c:759 src/csplit.c:612 src/du.c:1011 src/fmt.c:440 src/head.c:877
+#: src/split.c:1610 src/tail.c:1992 src/wc.c:824
 #, c-format
 msgid "cannot open %s for reading"
 msgstr "„%s“ не може да се отвори за четене"
 
-#: src/copy.c:1267 src/copy.c:1536 src/dd.c:1812 src/dd.c:2351 src/dd.c:2510
-#: src/head.c:837 src/tail.c:1854 src/tail.c:1930 src/truncate.c:113
+#: src/copy.c:765 src/copy.c:1033 src/dd.c:1811 src/dd.c:2350 src/dd.c:2509
+#: src/head.c:836 src/tail.c:2007 src/truncate.c:113
 #, c-format
 msgid "cannot fstat %s"
 msgstr "не може да се получи информация с „fstat“ за „%s“"
 
-#: src/copy.c:1277
+#: src/copy.c:775
 #, c-format
 msgid "skipping file %s, as it was replaced while being copied"
 msgstr "файлът „%s“ се пропуска, тъй като бе заместен по време на копирането"
 
-#: src/copy.c:1323 src/copy.c:2146 src/copy.c:2561 src/remove.c:400
+#: src/copy.c:821 src/copy.c:1573 src/copy.c:1988 src/remove.c:400
 #, c-format
 msgid "removed %s\n"
 msgstr "„%s“ е изтрит\n"
 
-#: src/copy.c:1410
+#: src/copy.c:908
 #, c-format
 msgid "updating times for %s"
 msgstr "времената за „%s“ се обновяват"
 
-#: src/copy.c:1486
+#: src/copy.c:983
 #, c-format
 msgid "not writing through dangling symlink %s"
 msgstr "без опит за запис през символната връзка „%s“, защото не сочи наникъде"
 
-#: src/copy.c:1507
+#: src/copy.c:1004
 #, c-format
 msgid "cannot create regular file %s"
 msgstr "не може да се създаде обикновен файл „%s“"
 
-#: src/copy.c:1637 src/copy.c:3229
+#: src/copy.c:1065 src/copy.c:2656
 #, c-format
 msgid "preserving times for %s"
 msgstr "времената за „%s“ се запазват"
 
-#: src/copy.c:1712 src/copy.c:1718 src/head.c:886 src/sync.c:160
+#: src/copy.c:1140 src/copy.c:1146 src/head.c:885 src/sync.c:160
 #: src/touch.c:166 src/truncate.c:375
 #, c-format
 msgid "failed to close %s"
 msgstr "неуспешно затваряне на „%s“"
 
-#: src/copy.c:2003
+#: src/copy.c:1430
 #, c-format
 msgid "%s: replace %s, overriding mode %04lo (%s)? "
 msgstr "%s: да се замести ли „%s“ (пренебрегване на правата за достъп: %04lo, „%s“)?"
 
-#: src/copy.c:2004
+#: src/copy.c:1431
 #, c-format
 msgid "%s: unwritable %s (mode %04lo, %s); try anyway? "
 msgstr "%s: не може да се пише в „%s“ (правата за достъп са: %04lo, „%s“).  Да се направи ли опит? "
 
-#: src/copy.c:2011
+#: src/copy.c:1438
 #, c-format
 msgid "%s: overwrite %s? "
 msgstr "%s: да се замести ли „%s“? "
 
-#: src/copy.c:2090
+#: src/copy.c:1517
 #, c-format
 msgid " (backup: %s)"
 msgstr " (резервно копие: „%s“)"
 
-#: src/copy.c:2100
+#: src/copy.c:1527
 #, c-format
 msgid "failed to restore the default file creation context"
 msgstr "неуспешно възстановяване на стандартния контекст при създаване"
 
-#: src/copy.c:2140
+#: src/copy.c:1567
 #, c-format
 msgid "cannot create hard link %s to %s"
 msgstr "не може да се направи твърда връзка „%s“ към „%s“"
 
-#: src/copy.c:2260
+#: src/copy.c:1687
 #, c-format
 msgid "-r not specified; omitting directory %s"
 msgstr "опцията „-r“ липсва, директорията „%s“ се прескача"
 
-#: src/copy.c:2261
+#: src/copy.c:1688
 #, c-format
 msgid "omitting directory %s"
 msgstr "директорията „%s“ се прескача"
 
-#: src/copy.c:2284
+#: src/copy.c:1711
 #, c-format
 msgid "warning: source file %s specified more than once"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: изходния файл „%s“ е посочен повече от един път"
 
-#: src/copy.c:2358 src/ln.c:267
+#: src/copy.c:1785 src/ln.c:267
 #, c-format
 msgid "%s and %s are the same file"
 msgstr "„%s“ и „%s“ са един и същ файл"
 
-#: src/copy.c:2448
+#: src/copy.c:1875
 #, c-format
 msgid "not replacing %s"
 msgstr "без замяна на „%s“"
 
-#: src/copy.c:2450
+#: src/copy.c:1877
 #, c-format
 msgid "skipped %s\n"
 msgstr "пропускане на „%s“\n"
 
-#: src/copy.c:2485 src/ln.c:238
+#: src/copy.c:1912 src/ln.c:238
 #, c-format
 msgid "will not overwrite just-created %s with %s"
 msgstr "току що създаденият „%s“ няма да се замести с „%s“"
 
-#: src/copy.c:2512
+#: src/copy.c:1939
 #, c-format
 msgid "backing up %s might destroy source;  %s not moved"
 msgstr "резервното копиране на „%s“ може да унищожи източника — без преместване на „%s“"
 
-#: src/copy.c:2513
+#: src/copy.c:1940
 #, c-format
 msgid "backing up %s might destroy source;  %s not copied"
 msgstr "резервното копиране на „%s“ може да унищожи източника — без копиране на „%s“"
 
-#: src/copy.c:2539 src/ln.c:300
+#: src/copy.c:1966 src/ln.c:300
 #, c-format
 msgid "cannot backup %s"
 msgstr "не може да се направи резервно копие на „%s“"
 
-#: src/copy.c:2587
+#: src/copy.c:2014
 #, c-format
 msgid "will not copy %s through just-created symlink %s"
 msgstr "„%s“ няма да се копира през току що създадената символна връзка „%s“"
 
-#: src/copy.c:2669
+#: src/copy.c:2096
 #, c-format
 msgid "cannot copy a directory, %s, into itself, %s"
 msgstr "директорията „%s“ не може да се копира в себе си „%s“"
 
-#: src/copy.c:2678
+#: src/copy.c:2105
 #, c-format
 msgid "warning: source directory %s specified more than once"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: изходната директория „%s“ е указана повече от веднъж"
 
-#: src/copy.c:2706
+#: src/copy.c:2133
 #, c-format
 msgid "will not create hard link %s to directory %s"
 msgstr "няма да се направи твърда връзка „%s“ към директорията „%s“"
 
-#: src/copy.c:2735
+#: src/copy.c:2162
 #, c-format
 msgid "exchanged %s <-> %s"
 msgstr "разменени „%s“ с „%s“"
 
-#: src/copy.c:2736
+#: src/copy.c:2163
 #, c-format
 msgid "renamed %s -> %s"
 msgstr "преименуван „%s“ на „%s“"
 
-#: src/copy.c:2773
+#: src/copy.c:2200
 #, c-format
 msgid "cannot move %s to a subdirectory of itself, %s"
 msgstr "„%s“ не може да се премести в поддиректорията си „%s“"
 
-#: src/copy.c:2817
+#: src/copy.c:2244
 #, c-format
 msgid "cannot exchange %s and %s"
 msgstr "„%s“ и „%s“ не може да се разменят"
 
-#: src/copy.c:2830
+#: src/copy.c:2257
 #, c-format
 msgid "cannot overwrite %s"
 msgstr "„%s“ не може да се презапише"
 
-#: src/copy.c:2835
+#: src/copy.c:2262
 #, c-format
 msgid "cannot move %s to %s"
 msgstr "„%s“ не може да се премести в „%s“"
 
-#: src/copy.c:2855
+#: src/copy.c:2282
 #, c-format
 msgid "inter-device move failed: %s to %s; unable to remove target"
 msgstr "преместването между устройства не успя (от „%s“ в „%s“).  Целевият файл не можа да се изтрие"
 
-#: src/copy.c:2862
+#: src/copy.c:2289
 #, c-format
 msgid "copied %s -> %s"
 msgstr "„%s“ копиран в „%s“"
 
-#: src/copy.c:2897
+#: src/copy.c:2324
 #, c-format
 msgid "cannot copy cyclic symbolic link %s"
 msgstr "цикличната символна връзка „%s“ не може да се копира"
 
-#: src/copy.c:2960
+#: src/copy.c:2387
 #, c-format
 msgid "created directory %s\n"
 msgstr "създадена е директория „%s“\n"
 
-#: src/copy.c:3024
+#: src/copy.c:2451
 #, c-format
 msgid "%s: can make relative symbolic links only in current directory"
 msgstr "%s: относителни символни връзки може да се правят само в текущата директория"
 
-#: src/copy.c:3034
+#: src/copy.c:2461
 #, c-format
 msgid "cannot create symbolic link %s to %s"
 msgstr "символната връзка „%s“ към „%s“ не може да се създаде"
 
-#: src/copy.c:3092 src/mkfifo.c:173
+#: src/copy.c:2519 src/mkfifo.c:173
 #, c-format
 msgid "cannot create fifo %s"
 msgstr "именуваният канал „%s“ не може да се създаде"
 
-#: src/copy.c:3101
+#: src/copy.c:2528
 #, c-format
 msgid "cannot create special file %s"
 msgstr "специалният файл „%s“ не може да се създаде"
 
-#: src/copy.c:3112 src/ls.c:3718 src/stat.c:1525
+#: src/copy.c:2539 src/ls.c:3704 src/stat.c:1525
 #, c-format
 msgid "cannot read symbolic link %s"
 msgstr "символната връзка „%s“ не може да се прочете"
 
-#: src/copy.c:3139
+#: src/copy.c:2566
 #, c-format
 msgid "cannot create symbolic link %s"
 msgstr "символната връзка „%s“ не може да се създаде"
 
-#: src/copy.c:3173
+#: src/copy.c:2600
 #, c-format
 msgid "%s has unknown file type"
 msgstr "„%s“ е непознат вид файл"
 
-#: src/copy.c:3343 src/ln.c:388
+#: src/copy.c:2770 src/ln.c:388
 #, c-format
 msgid "cannot un-backup %s"
 msgstr "не може да се възстанови от резервно копие „%s“"
 
-#: src/copy.c:3347
+#: src/copy.c:2774
 #, c-format
 msgid "%s -> %s (unbackup)\n"
 msgstr "„%s“ →  „%s“ (от резервно копие)\n"
+
+#: src/copy-file-data.c:71 src/copy-file-data.c:434 src/copy-file-data.c:529
+#, c-format
+msgid "cannot lseek %s"
+msgstr "не може да се препозиционира с „lseek“ в „%s“"
+
+#: src/copy-file-data.c:81 src/copy-file-data.c:607
+#, c-format
+msgid "error deallocating %s"
+msgstr "грешка при връщане на заделената памет за „%s“"
+
+#: src/copy-file-data.c:171
+#, c-format
+msgid "error copying %s to %s"
+msgstr "грешка при копирането на „%s“ в „%s“"
+
+#: src/copy-file-data.c:197 src/dd.c:1888 src/dd.c:2212 src/du.c:1119
+#: src/head.c:152 src/tail.c:483 src/tail.c:557 src/tail.c:604 src/tail.c:696
+#: src/tail.c:828 src/tail.c:878 src/tail.c:912 src/tail.c:2046 src/uniq.c:451
+#, c-format
+msgid "error reading %s"
+msgstr "грешка при четене на „%s“"
+
+#: src/copy-file-data.c:241 src/dd.c:2275 src/dd.c:2338 src/head.c:190
+#: src/tail.c:455
+#, c-format
+msgid "error writing %s"
+msgstr "грешка при записа на „%s“"
+
+#: src/copy-file-data.c:252
+#, c-format
+msgid "overflow reading %s"
+msgstr "препълване при четене на „%s“"
+
+#: src/copy-file-data.c:394
+#, c-format
+msgid "%s: write failed"
+msgstr "%s: неуспешен запис"
+
+#: src/copy-file-data.c:601
+#, c-format
+msgid "failed to extend %s"
+msgstr "неуспешно разширяване на „%s“"
 
 #. This is a proper name. See the gettext manual, section Names.
 #: src/coreutils.c:46
@@ -2429,16 +2434,17 @@ msgstr ""
 #: src/cp.c:268
 msgid ""
 "\n"
-"When --reflink[=always] is specified, perform a lightweight copy, where the\n"
-"data blocks are copied only when modified.  If this is not possible the copy\n"
-"fails, or if --reflink=auto is specified, fall back to a standard copy.\n"
-"Use --reflink=never to ensure a standard copy is performed.\n"
+"By default or with --reflink=auto, cp will try a lightweight copy, where the\n"
+"data blocks are copied only when modified, falling back to a standard copy\n"
+"if this is not possible.  With --reflink[=always] cp will fail if CoW is not\n"
+"supported, while --reflink=never ensures a standard copy is performed.\n"
 msgstr ""
 "\n"
-"Опцията „--reflink[=always]“ указва евтино копиране — блоковете се копират,\n"
-"само ако са променени.  Ако това не е възможно, копирането е неуспешно.\n"
-"При „--reflink=auto“ първо се опитва евтино копиране, а след това — нормално.\n"
-"При „--reflink=never“ винаги се извършва нормално копиране.\n"
+"Стандартно или с опцията „--reflink[=auto]“ първо се опитва евтино копиране —\n"
+"блоковете се копират, само ако са променени.  Ако това не е възможно, се\n"
+"извършва нормално копиране.  При „--reflink=always“ копирането е неуспешно, ако\n"
+"не се поддържа CoW (копиране при промяна).  При „--reflink=never“ винаги се\n"
+"извършва нормално копиране.\n"
 
 #: src/cp.c:276
 msgid ""
@@ -2493,7 +2499,7 @@ msgstr "опциите „--target-directory“/„-t“ и „--no-target-direc
 msgid "target directory %s"
 msgstr "целева директория „%s“"
 
-#: src/cp.c:681 src/install.c:984 src/ln.c:632 src/mv.c:483
+#: src/cp.c:681 src/install.c:984 src/ln.c:620 src/mv.c:483
 #, c-format
 msgid "target %s"
 msgstr "цел „%s“"
@@ -2533,7 +2539,7 @@ msgstr "опцията „--backup“ е несъвместима с опции�
 msgid "--reflink can be used only with --sparse=auto"
 msgstr "опцията „--reflink“ изисква опцията „--sparse=auto“"
 
-#: src/cp.c:1227 src/install.c:924 src/ln.c:637 src/mv.c:512
+#: src/cp.c:1227 src/install.c:924 src/ln.c:625 src/mv.c:512
 msgid "backup type"
 msgstr "вид на резервните копия"
 
@@ -2577,7 +2583,7 @@ msgstr " при повтаряне %jd\n"
 msgid "%s: %s: match not found"
 msgstr "%s: %s: не е открито съответствие"
 
-#: src/csplit.c:788 src/csplit.c:828 src/nl.c:370 src/tac.c:272
+#: src/csplit.c:788 src/csplit.c:828 src/nl.c:370 src/tac.c:271
 #, c-format
 msgid "error in regular expression search"
 msgstr "грешка при търсене чрез регулярен израз"
@@ -2662,7 +2668,7 @@ msgstr "твърде много означители за преобразува
 msgid "missing %% conversion specification in suffix"
 msgstr "липсва означител %% за преобразуване в суфикса"
 
-#: src/csplit.c:1326 src/dd.c:1587 src/nproc.c:105 src/tail.c:2189
+#: src/csplit.c:1326 src/dd.c:1586 src/nproc.c:105
 msgid "invalid number"
 msgstr "грешно число"
 
@@ -2846,7 +2852,7 @@ msgstr ""
 "неизвеждането на редове, несъдържащи разделител, има смисъл,\n"
 "само ако се работи с полета"
 
-#: src/date.c:130
+#: src/date.c:129
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [+FORMAT]\n"
@@ -2855,7 +2861,7 @@ msgstr ""
 "Употреба: %s [ОПЦИЯ]… [+ФОРМАТ]\n"
 "     или: %s [-u|--utc|--universal] [ММДДччмм[[ГГ]ГГ][.сс]]\n"
 
-#: src/date.c:135
+#: src/date.c:134
 msgid ""
 "Display date and time in the given FORMAT.\n"
 "With -s, or with [MMDDhhmm[[CC]YY][.ss]], set the date and time.\n"
@@ -2863,27 +2869,27 @@ msgstr ""
 "Извеждане на текущата дата и време в дадения ФОРМАТ. С опция „-s“ или дата\n"
 "във формат [ММДДччмм[[ГГ]ГГ][.сс]] — задаване на системните дата и време.\n"
 
-#: src/date.c:142
+#: src/date.c:141
 msgid "  -d, --date=STRING          display time described by STRING, not 'now'\n"
 msgstr ""
 "  -d, --date=НИЗ             извеждане на посоченото с НИЗа време, а не на\n"
 "                             текущия момент\n"
 
-#: src/date.c:145
+#: src/date.c:144
 msgid ""
-"      --debug                annotate the parsed date,\n"
-"                              and warn about questionable usage to stderr\n"
+"      --debug                annotate the parsed date, and\n"
+"                              warn about questionable usage to standard error\n"
 msgstr ""
-"      --debug                обяснение на анализа на датата и предупреждаване\n"
-"                             за възможни проблеми на стандартния изход\n"
+"      --debug                обяснение на анализа на датата и предупреждаване за\n"
+"                             възможни проблеми на изхода за стандартната грешка\n"
 
-#: src/date.c:149
+#: src/date.c:148
 msgid "  -f, --file=DATEFILE        like --date; once for each line of DATEFILE\n"
 msgstr ""
 "  -f, --file=ФАЙЛ_С_ДАТИ     като „--date“, но се изпълнява по веднъж за всеки\n"
 "                             ред от ФАЙЛа_С_ДАТИ\n"
 
-#: src/date.c:152
+#: src/date.c:151
 msgid ""
 "  -I[FMT], --iso-8601[=FMT]  output date/time in ISO 8601 format.\n"
 "                               FMT='date' for date only (the default),\n"
@@ -2900,7 +2906,7 @@ msgstr ""
 "                             зададената точност.\n"
 "                             Напр.: „2006-08-14T02:34:56-06:00“\n"
 
-#: src/date.c:159
+#: src/date.c:158
 msgid ""
 "  --resolution               output the available resolution of timestamps\n"
 "                               Example: 0.000000001\n"
@@ -2908,7 +2914,7 @@ msgstr ""
 "  --resolution               извеждане на точността на времето.\n"
 "                             Напр. 0.000000001\n"
 
-#: src/date.c:163
+#: src/date.c:162
 msgid ""
 "  -R, --rfc-email            output date and time in RFC 5322 format.\n"
 "                               Example: Mon, 14 Aug 2006 02:34:56 -0600\n"
@@ -2916,7 +2922,7 @@ msgstr ""
 "  -R, --rfc-email            извеждане на датата и времето във формат RFC 5322.\n"
 "                             Напр. „Mon, 14 Aug 2006 02:34:56 -0600“\n"
 
-#: src/date.c:167
+#: src/date.c:166
 msgid ""
 "      --rfc-3339=FMT         output date/time in RFC 3339 format.\n"
 "                               FMT='date', 'seconds', or 'ns'\n"
@@ -2930,11 +2936,11 @@ msgstr ""
 "                             зададената точност.\n"
 "                             Напр. „2006-08-14 02:34:56-06:00“\n"
 
-#: src/date.c:173
+#: src/date.c:172
 msgid "  -r, --reference=FILE       display the last modification time of FILE\n"
 msgstr "  -r, --reference=ФАЙЛ       извеждане на времето на промяна на ФАЙЛа\n"
 
-#: src/date.c:176
+#: src/date.c:175
 msgid ""
 "  -s, --set=STRING           set time described by STRING\n"
 "  -u, --utc, --universal     print or set Coordinated Universal Time (UTC)\n"
@@ -2942,7 +2948,7 @@ msgstr ""
 "  -s, --set=НИЗ              задаване на момента време описан в НИЗа\n"
 "  -u, --utc, --universal     извеждане или задаване на време в UTC\n"
 
-#: src/date.c:182
+#: src/date.c:181
 msgid ""
 "\n"
 "All options that specify the date to display are mutually exclusive.\n"
@@ -2952,7 +2958,7 @@ msgstr ""
 "Всички опции, които задават форма̀та на датата са взаимно несъвместими.\n"
 "Напр.: „--date“, „--file“, „--reference“, „--resolution“.\n"
 
-#: src/date.c:187
+#: src/date.c:186
 msgid ""
 "\n"
 "FORMAT controls the output.  Interpreted sequences are:\n"
@@ -2966,7 +2972,7 @@ msgstr ""
 "  %%   знакът „%“\n"
 "  %a   съкратено наименование на деня от седмицата според локала (пн, вт, ср, …)\n"
 
-#: src/date.c:194
+#: src/date.c:193
 msgid ""
 "  %A   locale's full weekday name (e.g., Sunday)\n"
 "  %b   locale's abbreviated month name (e.g., Jan)\n"
@@ -2978,7 +2984,7 @@ msgstr ""
 "  %B   име на месеца според локала, променлива дължина (напр. януари, …)\n"
 "  %c   дата и час според локала (напр. „сб ное  4 12:02:33 EЕТ 1989“)\n"
 
-#: src/date.c:200
+#: src/date.c:199
 msgid ""
 "  %C   century; like %Y, except omit last two digits (e.g., 20)\n"
 "  %d   day of month (e.g., 01)\n"
@@ -2990,7 +2996,7 @@ msgstr ""
 "  %D   дата (нееднозначно) — същото като „%m/%d/%y“\n"
 "  %e   ден от месеца, допълнен с интервал — същото като „%_d“ (напр. „ 1“)\n"
 
-#: src/date.c:206
+#: src/date.c:205
 msgid ""
 "  %F   full date; like %+4Y-%m-%d\n"
 "  %g   last two digits of year of ISO week number (ambiguous; 00-99); see %G\n"
@@ -3001,7 +3007,7 @@ msgstr ""
 "       (нееднозначно, 00-99). Вж. „%G“\n"
 "  %G   година, съдържаща седмица с ISO № (обикновено се комбинира с „%V“)\n"
 
-#: src/date.c:211
+#: src/date.c:210
 msgid ""
 "  %h   same as %b\n"
 "  %H   hour (00..23)\n"
@@ -3013,7 +3019,7 @@ msgstr ""
 "  %I   час (01-12)\n"
 "  %j   поредeн ден в годината (001-366)\n"
 
-#: src/date.c:217
+#: src/date.c:216
 msgid ""
 "  %k   hour, space padded ( 0..23); same as %_H\n"
 "  %l   hour, space padded ( 1..12); same as %_I\n"
@@ -3025,7 +3031,7 @@ msgstr ""
 "  %m   месец (01-12)\n"
 "  %M   минута (00-59)\n"
 
-#: src/date.c:223
+#: src/date.c:222
 msgid ""
 "  %n   a newline\n"
 "  %N   nanoseconds (000000000..999999999)\n"
@@ -3045,7 +3051,7 @@ msgstr ""
 "  %R   24-часово време, същото като %H:%M\n"
 "  %s   секундите изминали от 1 януари 1970, 00:00:00 UTC\n"
 
-#: src/date.c:233
+#: src/date.c:232
 msgid ""
 "  %S   second (00..60)\n"
 "  %t   a tab\n"
@@ -3057,7 +3063,7 @@ msgstr ""
 "  %T   24-часово време, същото като „%H:%M:%S“\n"
 "  %u   ден от седмицата (1-7), 1 е понеделник\n"
 
-#: src/date.c:239
+#: src/date.c:238
 msgid ""
 "  %U   week number of year, with Sunday as first day of week (00..53)\n"
 "  %V   ISO week number, with Monday as first day of week (01..53)\n"
@@ -3069,7 +3075,7 @@ msgstr ""
 "  %w   ден от седмицата (0-6), 0 е неделя\n"
 "  %W   номер на седмицата в годината, понеделник е пръв ден от седмицата (00-53)\n"
 
-#: src/date.c:245
+#: src/date.c:244
 msgid ""
 "  %x   locale's date (can be ambiguous; e.g., 12/31/99)\n"
 "  %X   locale's time representation (e.g., 23:13:48)\n"
@@ -3081,7 +3087,7 @@ msgstr ""
 "  %y   последни две цифри от годината (нееднозначно, 00-99)\n"
 "  %Y   година\n"
 
-#: src/date.c:251
+#: src/date.c:250
 msgid ""
 "  %z   +hhmm numeric time zone (e.g., -0400)\n"
 "  %:z  +hh:mm numeric time zone (e.g., -04:00)\n"
@@ -3099,7 +3105,7 @@ msgstr ""
 "\n"
 "Стандартно „date“ допълва числовите полета с „0“.\n"
 
-#: src/date.c:260
+#: src/date.c:259
 msgid ""
 "The following optional flags may follow '%':\n"
 "\n"
@@ -3118,7 +3124,7 @@ msgstr ""
 "  ⁃ „^“   главни букви при възможност\n"
 "  ⁃ „#“   малки букви при възможност\n"
 
-#: src/date.c:270
+#: src/date.c:269
 msgid ""
 "\n"
 "After any flags comes an optional field width, as a decimal number;\n"
@@ -3133,7 +3139,7 @@ msgstr ""
 "  ⁃ „E“ за алтернативното представяне според локала, ако го има\n"
 "  ⁃ „O“ за алтернативните числови знаци според локала, ако ги има\n"
 
-#: src/date.c:277
+#: src/date.c:276
 msgid ""
 "\n"
 "Examples:\n"
@@ -3159,45 +3165,50 @@ msgstr ""
 "западното крайбрежие на САЩ:\n"
 "  $ date --date='TZ=\"America/Los_Angeles\" 09:00 next Fri'\n"
 
-#: src/date.c:350 src/dd.c:2448 src/head.c:870 src/digest.c:1161
-#: src/digest.c:1636 src/od.c:968 src/od.c:2042 src/pr.c:1151 src/pr.c:1365
-#: src/pr.c:1488 src/stty.c:1389 src/tac.c:452 src/tail.c:375 src/tee.c:179
-#: src/tr.c:1898 src/tsort.c:525 src/wc.c:308
+#: src/date.c:379
+#, c-format
+msgid "output format: %s"
+msgstr "изходен формат: „%s“"
+
+#: src/date.c:415 src/dd.c:2447 src/head.c:869 src/digest.c:1243
+#: src/digest.c:1748 src/od.c:992 src/od.c:2021 src/pr.c:1151 src/pr.c:1365
+#: src/pr.c:1488 src/stty.c:1390 src/tac.c:451 src/tail.c:2407 src/tee.c:179
+#: src/tr.c:1897 src/tsort.c:525 src/wc.c:306
 #, c-format
 msgid "standard input"
 msgstr "стандартен вход"
 
-#: src/date.c:379 src/date.c:633
+#: src/date.c:444 src/date.c:694
 #, c-format
 msgid "invalid date %s"
 msgstr "неправилна дата %s"
 
-#: src/date.c:502 src/date.c:541
-#, c-format
-msgid "multiple output formats specified"
-msgstr "посочени са много формати за изхода"
-
-#: src/date.c:513
+#: src/date.c:573
 #, c-format
 msgid "the options to specify dates for printing are mutually exclusive"
 msgstr "посочените опции за дати за отпечатване са взаимно изключващи се"
 
-#: src/date.c:520
+#: src/date.c:580
 #, c-format
 msgid "the options to print and set the time may not be used together"
 msgstr "не може едновременно да се използват опции за отпечатване и настройка на времето"
 
-#: src/date.c:525
+#: src/date.c:585
 #, c-format
 msgid "only using last of multiple -d options"
 msgstr "при повече от една опция „-d“ се взема предвид последната"
 
-#: src/date.c:528
+#: src/date.c:588
 #, c-format
 msgid "only using last of multiple -s options"
 msgstr "при повече от една опция „-s“ се взема предвид последната"
 
-#: src/date.c:547
+#: src/date.c:601
+#, c-format
+msgid "multiple output formats specified"
+msgstr "посочени са много формати за изхода"
+
+#: src/date.c:607
 #, c-format
 msgid ""
 "the argument %s lacks a leading '+';\n"
@@ -3208,18 +3219,13 @@ msgstr ""
 "При използване на опция за посочване на дата/дати всеки задължителен\n"
 "аргумент трябва да е форматиращ низ, започващ с „+“"
 
-#: src/date.c:641
+#: src/date.c:702
 #, c-format
 msgid "cannot set date"
 msgstr "датата не може да се настрои"
 
-#: src/date.c:656
-#, c-format
-msgid "output format: %s"
-msgstr "изходен формат: „%s“"
-
 #. This is a proper name. See the gettext manual, section Names.
-#: src/dd.c:41 src/factor.c:122 src/rm.c:38 src/tail.c:73 src/touch.c:40
+#: src/dd.c:41 src/factor.c:97 src/rm.c:38 src/tail.c:72 src/touch.c:40
 #: src/wc.c:44
 msgid "Paul Rubin"
 msgstr "Paul Rubin"
@@ -3256,14 +3262,14 @@ msgstr ""
 
 #: src/dd.c:552
 msgid ""
-"  if=FILE         read from FILE instead of stdin\n"
+"  if=FILE         read from FILE instead of standard input\n"
 "  iflag=FLAGS     read as per the comma separated symbol list\n"
 "  obs=BYTES       write BYTES bytes at a time (default: 512)\n"
-"  of=FILE         write to FILE instead of stdout\n"
+"  of=FILE         write to FILE instead of standard output\n"
 "  oflag=FLAGS     write as per the comma separated symbol list\n"
 "  seek=N          (or oseek=N) skip N obs-sized output blocks\n"
 "  skip=N          (or iseek=N) skip N ibs-sized input blocks\n"
-"  status=LEVEL    The LEVEL of information to print to stderr;\n"
+"  status=LEVEL    The LEVEL of information to print to standard error;\n"
 "                  'none' suppresses everything but error messages,\n"
 "                  'noxfer' suppresses the final transfer statistics,\n"
 "                  'progress' shows periodic transfer statistics\n"
@@ -3371,55 +3377,55 @@ msgstr "  cio      паралелни вх./изх. операции за дан
 msgid "  direct    use direct I/O for data\n"
 msgstr "  direct    директни вх./изх. операции за данните\n"
 
-#: src/dd.c:608
+#: src/dd.c:607
 msgid "  directory  fail unless a directory\n"
 msgstr "  directory  изискване на работа с директории\n"
 
-#: src/dd.c:610
+#: src/dd.c:609
 msgid "  dsync     use synchronized I/O for data\n"
 msgstr "  dsync     синхронизирани вх./изх. операции за данните\n"
 
-#: src/dd.c:612
+#: src/dd.c:611
 msgid "  sync      likewise, but also for metadata\n"
 msgstr "  sync      синхронизирани вх./изх. операции и за данните, и за метаданните\n"
 
-#: src/dd.c:613
+#: src/dd.c:612
 msgid "  fullblock  accumulate full blocks of input (iflag only)\n"
 msgstr "  fullblock  натрупване на цели блокове на входа (флаг само за входа)\n"
 
-#: src/dd.c:616
+#: src/dd.c:615
 msgid "  nonblock  use non-blocking I/O\n"
 msgstr "  nonblock  вх./изх. операции без блокиране\n"
 
-#: src/dd.c:618
+#: src/dd.c:617
 msgid "  noatime   do not update access time\n"
 msgstr "  noatime   без промяна на времето за достъп\n"
 
-#: src/dd.c:621
+#: src/dd.c:620
 msgid "  nocache   Request to drop cache.  See also oflag=sync\n"
 msgstr "  nocache   опит за пропускане на кеша.  Вж. и „oflag=sync“\n"
 
-#: src/dd.c:625
+#: src/dd.c:624
 msgid "  noctty    do not assign controlling terminal from file\n"
 msgstr "  noctty    без задаване на управляващ терминал от файл\n"
 
-#: src/dd.c:628
+#: src/dd.c:627
 msgid "  nofollow  do not follow symlinks\n"
 msgstr "  nofollow  без следване на символните връзки\n"
 
-#: src/dd.c:630
+#: src/dd.c:629
 msgid "  nolinks   fail if multiply-linked\n"
 msgstr "  nolinks   отказ за работа при множество твърди връзки\n"
 
-#: src/dd.c:632
+#: src/dd.c:631
 msgid "  binary    use binary I/O for data\n"
 msgstr "  binary    двоични вх./изх. операции за данните\n"
 
-#: src/dd.c:634
+#: src/dd.c:633
 msgid "  text      use text I/O for data\n"
 msgstr "  text      текстови вх./изх. операции за данните\n"
 
-#: src/dd.c:637
+#: src/dd.c:636
 #, c-format
 msgid ""
 "\n"
@@ -3437,38 +3443,38 @@ msgstr ""
 "Възможните опции са::\n"
 "\n"
 
-#: src/dd.c:673
+#: src/dd.c:672
 #, c-format
 msgid "memory exhausted by input buffer of size %td bytes (%s)"
 msgstr "паметта е изчерпана от входен буфер с размер %td байта (%s)"
 
-#: src/dd.c:695
+#: src/dd.c:694
 #, c-format
 msgid "memory exhausted by output buffer of size %td bytes (%s)"
 msgstr "паметта е изчерпана от изходен буфер с размер %td байта (%s)"
 
-#: src/dd.c:761 src/du.c:376
+#: src/dd.c:760 src/du.c:376
 msgid "Infinity"
 msgstr "Безброй"
 
-#: src/dd.c:780
+#: src/dd.c:779
 #, c-format
 msgid "%jd byte copied, %s, %s"
 msgid_plural "%jd bytes copied, %s, %s"
 msgstr[0] "изкопиран е %jd байт, %s, %s"
 msgstr[1] "изкопирани са %jd байта %s, %s"
 
-#: src/dd.c:786
+#: src/dd.c:785
 #, c-format
 msgid "%jd bytes (%s) copied, %s, %s"
 msgstr "изкопирани са %jd байта (%s), %s, %s"
 
-#: src/dd.c:789
+#: src/dd.c:788
 #, c-format
 msgid "%jd bytes (%s, %s) copied, %s, %s"
 msgstr "изкопирани са %jd байта (%s, %s), %s, %s"
 
-#: src/dd.c:823
+#: src/dd.c:822
 #, c-format
 msgid ""
 "%jd+%jd records in\n"
@@ -3477,236 +3483,241 @@ msgstr ""
 "%jd+%jd прочетени блока\n"
 "%jd+%jd записани блока\n"
 
-#: src/dd.c:829
+#: src/dd.c:828
 #, c-format
 msgid "%jd truncated record\n"
 msgid_plural "%jd truncated records\n"
 msgstr[0] "%jd отсечен запис\n"
 msgstr[1] "%jd отсечени записи\n"
 
-#: src/dd.c:940
+#: src/dd.c:939
 #, c-format
 msgid "closing input file %s"
 msgstr "затваряне на входния файл „%s“"
 
-#: src/dd.c:948
+#: src/dd.c:947
 #, c-format
 msgid "closing output file %s"
 msgstr "затваряне на изходния файл „%s“"
 
-#: src/dd.c:1186
+#: src/dd.c:1185
 #, c-format
 msgid "failed to turn off O_DIRECT: %s"
 msgstr "неуспешно изключване на „O_DIRECT“: %s"
 
-#: src/dd.c:1261 src/dd.c:2150
+#: src/dd.c:1260 src/dd.c:2149
 #, c-format
 msgid "writing to %s"
 msgstr "запис в „%s“"
 
-#: src/dd.c:1455
+#: src/dd.c:1454
 #, c-format
 msgid "warning: %s is a zero multiplier; use %s if that is intended"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: „%s“ е нулев суфикс-множител.  Изрично ползвайте „%s“"
 
-#: src/dd.c:1498 src/dd.c:1576
+#: src/dd.c:1497 src/dd.c:1575
 #, c-format
 msgid "unrecognized operand %s"
 msgstr "непознат операнд: %s"
 
-#: src/dd.c:1509
+#: src/dd.c:1508
 msgid "invalid conversion"
 msgstr "неправилно преобразуване"
 
-#: src/dd.c:1512
+#: src/dd.c:1511
 msgid "invalid input flag"
 msgstr "неправилен флаг за входа"
 
-#: src/dd.c:1515 src/dd.c:1614
+#: src/dd.c:1514 src/dd.c:1613
 msgid "invalid output flag"
 msgstr "неправилен флаг за изхода"
 
-#: src/dd.c:1518
+#: src/dd.c:1517
 msgid "invalid status level"
 msgstr "неправилно ниво за състояние"
 
-#: src/dd.c:1664
+#: src/dd.c:1663
 #, c-format
 msgid "cannot combine any two of {ascii,ebcdic,ibm}"
 msgstr "опциите „ascii“, „ebcdic“, „ibm“ са несъвместими една с друга"
 
-#: src/dd.c:1666
+#: src/dd.c:1665
 #, c-format
 msgid "cannot combine block and unblock"
 msgstr "опциите „block“ и „unblock“ са несъвместими една с друга"
 
-#: src/dd.c:1668
+#: src/dd.c:1667
 #, c-format
 msgid "cannot combine lcase and ucase"
 msgstr "опциите „lcase“ и „ucase“ са несъвместими една с друга"
 
-#: src/dd.c:1670
+#: src/dd.c:1669
 #, c-format
 msgid "cannot combine excl and nocreat"
 msgstr "опциите „excl“ и „nocreat“ са несъвместими една с друга"
 
-#: src/dd.c:1673
+#: src/dd.c:1672
 #, c-format
 msgid "cannot combine direct and nocache"
 msgstr "опциите „direct“ и „nocache“ са несъвместими една с друга"
 
-#: src/dd.c:1861
+#: src/dd.c:1860
 #, c-format
 msgid "%s: cannot skip"
 msgstr "%s: неуспешно прескачане"
 
-#: src/dd.c:1862 src/dd.c:1894 src/dd.c:1954
+#: src/dd.c:1861 src/dd.c:1893 src/dd.c:1953
 #, c-format
 msgid "%s: cannot seek"
 msgstr "%s: неуспешно позициониране"
 
-#: src/dd.c:1934
+#: src/dd.c:1933
 #, c-format
 msgid "offset overflow while reading file %s"
 msgstr "препълване на отместването при четене на файла %s"
 
-#: src/dd.c:1946
+#: src/dd.c:1945
 msgid "warning: invalid file offset after failed read"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: неправилно отместване във файла след неуспешно четене"
 
-#: src/dd.c:1950
+#: src/dd.c:1949
 msgid "cannot work around kernel bug after all"
 msgstr "грешката в ядрото, в крайна сметка, не може да се компенсира"
 
-#: src/dd.c:2089
+#: src/dd.c:2088
 #, c-format
 msgid "setting flags for %s"
 msgstr "задаване на флагове за „%s“"
 
-#: src/dd.c:2130
+#: src/dd.c:2129
 #, c-format
 msgid "%s: cannot skip to specified offset"
 msgstr "%s: неуспешно пропускане до зададеното отместване"
 
-#: src/dd.c:2361 src/dd.c:2519
+#: src/dd.c:2360 src/dd.c:2518
 #, c-format
 msgid "failed to truncate to %jd bytes in output file %s"
 msgstr "неуспешно отсичане до %jd байта в изходния файл „%s“"
 
-#: src/dd.c:2397
+#: src/dd.c:2396
 #, c-format
 msgid "fdatasync failed for %s"
 msgstr "неуспешно изпълнение на „fdatasync“ върху %s"
 
-#: src/dd.c:2405
+#: src/dd.c:2404
 #, c-format
 msgid "fsync failed for %s"
 msgstr "неуспешно изпълнение на „fsync“ върху „%s“"
 
-#: src/dd.c:2454 src/dd.c:2494 src/nohup.c:163 src/nohup.c:165
+#: src/dd.c:2453 src/dd.c:2493 src/nohup.c:163 src/nohup.c:165
 #, c-format
 msgid "failed to open %s"
 msgstr "„%s“ не може да се отвори"
 
-#: src/dd.c:2482
+#: src/dd.c:2481
 #, c-format
 msgid "offset too large: cannot truncate to a length of seek=%jd (%td-byte) blocks"
 msgstr "твърде голямо отместване: не може да се отсече до дължината на seek=%jd (%td-byte) блокове"
 
-#: src/dd.c:2542 src/dd.c:2548
+#: src/dd.c:2541 src/dd.c:2547
 #, c-format
 msgid "failed to discard cache for: %s"
 msgstr "неуспешно отхвърляне на кеша „%s“"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/df.c:47 src/du.c:52 src/expr.c:54 src/kill.c:34 src/pathchk.c:30
+#: src/df.c:46 src/du.c:52 src/expr.c:54 src/kill.c:34 src/pathchk.c:30
 #: src/shuf.c:38 src/sleep.c:33 src/sort.c:67
 msgid "Paul Eggert"
 msgstr "Paul Eggert"
 
-#: src/df.c:179
+#: src/df.c:178
 msgid "Filesystem"
 msgstr "Файлова с-ма"
 
-#: src/df.c:182
+#: src/df.c:181
 msgid "Type"
 msgstr "Вид"
 
-#: src/df.c:185 src/df.c:614
+#: src/df.c:184 src/df.c:613
 msgid "blocks"
 msgstr "блокове"
 
-#: src/df.c:188
+#: src/df.c:187
 msgid "Used"
 msgstr "Заети"
 
-#: src/df.c:191
+#: src/df.c:190
 msgid "Available"
 msgstr "Свободни"
 
-#: src/df.c:194
+#: src/df.c:193
 msgid "Use%"
 msgstr "Изп%"
 
-#: src/df.c:197
+#: src/df.c:196
 msgid "Inodes"
 msgstr "I-възли"
 
-#: src/df.c:200
+#: src/df.c:199
 msgid "IUsed"
 msgstr "I-заети"
 
-#: src/df.c:203
+#: src/df.c:202
 msgid "IFree"
 msgstr "I-свбдн"
 
-#: src/df.c:206
+#: src/df.c:205
 msgid "IUse%"
 msgstr "Изп%"
 
-#: src/df.c:209
+#: src/df.c:208
 msgid "Mounted on"
 msgstr "Монтирана на"
 
-#: src/df.c:212
+#: src/df.c:211
 msgid "File"
 msgstr "Файл"
 
-#: src/df.c:455
+#: src/df.c:454
 #, c-format
 msgid "option --output: field %s unknown"
 msgstr "опция „--output“: непознато поле „%s“"
 
-#: src/df.c:462
+#: src/df.c:461
 #, c-format
 msgid "option --output: field %s used more than once"
 msgstr "опция „--output“: повтарящо се поле „%s“"
 
-#: src/df.c:483 src/df.c:523
+#: src/df.c:482 src/df.c:522
 msgid "Size"
 msgstr "Размер"
 
-#: src/df.c:487 src/df.c:525
+#: src/df.c:486 src/df.c:524
 msgid "Avail"
 msgstr "Свобод"
 
-#: src/df.c:548
+#: src/df.c:547
 msgid "Capacity"
 msgstr "Обем"
 
 #. TRANSLATORS: this is the "1K-blocks" header in "df" output.
-#. TRANSLATORS: this is the "1024-blocks" header in "df -P".
-#: src/df.c:617 src/df.c:625
+#: src/df.c:616
 #, c-format
 msgid "%s-%s"
 msgstr "%s-%s"
 
-#: src/df.c:1343
+#. TRANSLATORS: this is the "1024-blocks" header in "df -P".
+#: src/df.c:621
+#, c-format
+msgid "%ju-%s"
+msgstr "%ju-%s"
+
+#: src/df.c:1335
 #, c-format
 msgid "cannot access %s: over-mounted by another device"
 msgstr "няма достъп до „%s“: върху директорията е монтирано друго устройство"
 
-#: src/df.c:1513
+#: src/df.c:1505
 msgid ""
 "Show information about the file system on which each FILE resides,\n"
 "or all file systems by default.\n"
@@ -3717,7 +3728,7 @@ msgstr ""
 
 #. TRANSLATORS: The thousands and decimal separators are best
 #. adjusted to an appropriate default for your locale.
-#: src/df.c:1522
+#: src/df.c:1514
 msgid ""
 "  -a, --all             include pseudo, duplicate, inaccessible file systems\n"
 "  -B, --block-size=SIZE  scale sizes by SIZE before printing them; e.g.,\n"
@@ -3735,7 +3746,7 @@ msgstr ""
 "  -h, --human-readable  основи кратни на 1024 (напр.: 1023M)\n"
 "  -H, --si              основи кратни на 1000 (напр.: 1.1G)\n"
 
-#: src/df.c:1530
+#: src/df.c:1522
 msgid ""
 "  -i, --inodes          list inode information instead of block usage\n"
 "  -k                    like --block-size=1K\n"
@@ -3747,7 +3758,7 @@ msgstr ""
 "  -l, --local           информация само за локалните файлови системи\n"
 "      --no-sync         без „sync“ преди получаване на информацията (стандартно)\n"
 
-#: src/df.c:1537
+#: src/df.c:1529
 msgid ""
 "      --output[=FIELD_LIST]  use the output format defined by FIELD_LIST,\n"
 "                               or print all fields if FIELD_LIST is omitted\n"
@@ -3756,17 +3767,17 @@ msgstr ""
 "                        извеждане на информацията от този СПИСЪК_С_ПОЛЕТА\n"
 "                        или цялата информация, ако такъв не е даден\n"
 
-#: src/df.c:1541
+#: src/df.c:1533
 msgid "  -P, --portability     use the POSIX output format\n"
 msgstr "  -P, --portability     извеждане във формат POSIX\n"
 
-#: src/df.c:1544
+#: src/df.c:1536
 msgid "      --sync            invoke sync before getting usage info\n"
 msgstr ""
 "      --sync            изпълнение на командата „sync“ преди получаване\n"
 "                        на информацията\n"
 
-#: src/df.c:1547
+#: src/df.c:1539
 msgid ""
 "      --total           elide all entries insignificant to available space,\n"
 "                          and produce a grand total\n"
@@ -3774,7 +3785,7 @@ msgstr ""
 "      --total           само информация за наличното пространство и добавяне\n"
 "                        на общ сбор\n"
 
-#: src/df.c:1551
+#: src/df.c:1543
 msgid ""
 "  -t, --type=TYPE       limit listing to file systems of type TYPE\n"
 "  -T, --print-type      print file system type\n"
@@ -3787,7 +3798,7 @@ msgstr ""
 "                        без извеждане на информация за този ВИД файлови системи\n"
 "  -v                    (пренебрегва се)\n"
 
-#: src/df.c:1561
+#: src/df.c:1553
 msgid ""
 "\n"
 "FIELD_LIST is a comma-separated list of columns to be included.  Valid\n"
@@ -3803,25 +3814,25 @@ msgstr ""
 "на блоковете), „used“ (брой използвани блокове), „avail“ (брой налични блокове),\n"
 "„pcent“ (≡100*used/size), „file“ (файлове) and „target“ (точката на монтиране).\n"
 
-#: src/df.c:1598
+#: src/df.c:1590
 #, c-format
 msgid "options %s and %s are mutually exclusive"
 msgstr "опциите „%s“ и „%s“ са несъвместими"
 
-#: src/df.c:1748
+#: src/df.c:1740
 #, c-format
 msgid "file system type %s both selected and excluded"
 msgstr "файловите системи от вида „%s“ са хем избрани, хем изключени"
 
-#: src/df.c:1799
+#: src/df.c:1791
 msgid "Warning: "
 msgstr "Предупреждение: "
 
-#: src/df.c:1801 src/stat.c:958
+#: src/df.c:1793 src/stat.c:958
 msgid "cannot read table of mounted file systems"
 msgstr "таблицата с монтираните файлови системи не може да се прочете"
 
-#: src/df.c:1836
+#: src/df.c:1828
 #, c-format
 msgid "no file systems processed"
 msgstr "нито една файлова система не бе обработена"
@@ -4105,16 +4116,16 @@ msgstr "ПРЕДУПРЕЖДЕНИЕ: резюмирането е несъвме
 msgid "warning: options --apparent-size and -b are ineffective with --inodes"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: опциите „--apparent-size“ и „-b“ се пренебрегват при ползването на опцията „--inodes“"
 
-#: src/du.c:1004 src/sort.c:4734 src/wc.c:816
+#: src/du.c:1006 src/sort.c:4740 src/wc.c:814
 msgid "file operands cannot be combined with --files0-from"
 msgstr "файловите операнди са несъвместими с „--files0-from“"
 
-#: src/du.c:1071 src/sort.c:4755 src/wc.c:880
+#: src/du.c:1073 src/sort.c:4761 src/wc.c:878
 #, c-format
-msgid "when reading file names from stdin, no file name of %s allowed"
+msgid "when reading file names from standard input, no file name of %s allowed"
 msgstr "при четене на файлови имена от стандартния вход, никое файлово име не може да е „%s“"
 
-#: src/du.c:1088 src/du.c:1096 src/wc.c:893 src/wc.c:900
+#: src/du.c:1090 src/du.c:1098 src/wc.c:891 src/wc.c:898
 msgid "invalid zero-length file name"
 msgstr "неправилно файлово име с дължина 0"
 
@@ -4279,16 +4290,16 @@ msgstr ""
 "                              пренебрегване на СИГНАЛа при получаването му\n"
 
 #: src/env.c:146
-msgid "      --list-signal-handling  list non default signal handling to stderr\n"
+msgid "      --list-signal-handling  list non default signal handling to standard error\n"
 msgstr ""
 "      --list-signal-handling  извеждане на зададеното поведение, което не е\n"
 "                              по подразбиране, на стандартната грешка\n"
 
-#: src/env.c:149
+#: src/env.c:150
 msgid "  -v, --debug          print verbose information for each processing step\n"
 msgstr "  -v, --debug          подробна информация при всяка стъпка на обработката\n"
 
-#: src/env.c:154
+#: src/env.c:155
 msgid ""
 "\n"
 "A mere - implies -i.  If no COMMAND, print the resulting environment.\n"
@@ -4296,7 +4307,7 @@ msgstr ""
 "\n"
 "Самотно „-“ означава „-i“.  Ако не е дадена КОМАНДА, полученото обкръжение се отпечатва.\n"
 
-#: src/env.c:158
+#: src/env.c:159
 msgid ""
 "\n"
 "SIG may be a signal name like 'PIPE', or a signal number like '13'.\n"
@@ -4309,97 +4320,97 @@ msgstr ""
 "Може да изброите няколко сигнала, разделени с „,“.   При липсващ сигнал\n"
 "нищо не се прави.\n"
 
-#: src/env.c:186
+#: src/env.c:187
 #, c-format
 msgid "cannot unset %s"
 msgstr "„%s“ не може да се премахне"
 
-#: src/env.c:429
+#: src/env.c:430
 #, c-format
 msgid "'\\c' must not appear in double-quoted -S string"
 msgstr "„\\c“ не може да се поява в низ за опцията „-S“, който е цитиран с двойни кавички"
 
-#: src/env.c:440
+#: src/env.c:441
 #, c-format
 msgid "invalid backslash at end of string in -S"
 msgstr "единична обратна наклонена черта в края на низа, подаден на „-S“"
 
-#: src/env.c:444
+#: src/env.c:445
 #, c-format
 msgid "invalid sequence '\\%c' in -S"
 msgstr "неправилна последователност „\\%c“ в низа към опцията „-S“"
 
-#: src/env.c:458
+#: src/env.c:459
 #, c-format
 msgid "only ${VARNAME} expansion is supported, error at: %s"
 msgstr "поддържа се замяна само на „${VARNAME}“.  Грешката е при: „%s“"
 
-#: src/env.c:483
+#: src/env.c:484
 #, c-format
 msgid "no terminating quote in -S string"
 msgstr "завършващата кавичка в низа към опцията „-S“ липсва"
 
-#: src/env.c:566 src/env.c:655 src/operand2sig.c:88
+#: src/env.c:567 src/env.c:656 src/operand2sig.c:88
 #, c-format
 msgid "%s: invalid signal"
 msgstr "%s: неправилен сигнал"
 
-#: src/env.c:598
+#: src/env.c:599
 #, c-format
 msgid "failed to get signal action for signal %d"
 msgstr "действието при получаването на сигнал %d не може да се открие"
 
-#: src/env.c:606
+#: src/env.c:607
 #, c-format
 msgid "failed to set signal action for signal %d"
 msgstr "действието при получаването на сигнал %d не може да се зададе"
 
-#: src/env.c:663
+#: src/env.c:664
 #, c-format
 msgid "failed to block signal %d"
 msgstr "сигнал %d не бе блокиран"
 
-#: src/env.c:685 src/env.c:726
+#: src/env.c:686 src/env.c:727
 #, c-format
 msgid "failed to get signal process mask"
 msgstr "маската за обработка на сигнали не може да се получи"
 
-#: src/env.c:715
+#: src/env.c:716
 #, c-format
 msgid "failed to set signal process mask"
 msgstr "маската за обработка на сигнали не може да се зададе"
 
-#: src/env.c:822
+#: src/env.c:823
 #, c-format
 msgid "invalid option -- '%c'"
 msgstr "неправилна опция „%c“"
 
-#: src/env.c:823 src/env.c:927
+#: src/env.c:824 src/env.c:928
 #, c-format
 msgid "use -[v]S to pass options in shebang lines"
 msgstr "използвайте „-[v]S“, за да подавате опции към реда, почващ с „#!“"
 
-#: src/env.c:856
+#: src/env.c:857
 #, c-format
 msgid "cannot set %s"
 msgstr "„%s“ не може да се зададе"
 
-#: src/env.c:866
+#: src/env.c:867
 #, c-format
 msgid "cannot specify --null (-0) with command"
 msgstr "не може да зададете „--null“/„-0“ с командата"
 
-#: src/env.c:872
+#: src/env.c:873
 #, c-format
 msgid "must specify command with --chdir (-C)"
 msgstr "трябва да укажете команда с „--chdir“/„-C“"
 
-#: src/env.c:878
+#: src/env.c:879
 #, c-format
 msgid "must specify command with --argv0 (-a)"
 msgstr "трябва да укажете команда с „--argv0“/„-a“"
 
-#: src/env.c:903
+#: src/env.c:904
 #, c-format
 msgid "cannot change directory to %s"
 msgstr "директорията не може да се смени към „%s“"
@@ -4459,11 +4470,11 @@ msgstr "префиксът „/“ е несъвместим с „+“"
 msgid "input line is too long"
 msgstr "входният ред е твърде дълъг"
 
-#: src/expand-common.c:396
+#: src/expand-common.c:397
 msgid "  -t, --tabs=LIST  use comma separated list of tab positions.\n"
 msgstr "  -t, --tabs=СПИСЪК   СПИСЪКът указва позициите на табулациите, разделени с „,“\n"
 
-#: src/expand-common.c:399
+#: src/expand-common.c:400
 msgid ""
 "                     The last specified position can be prefixed with '/'\n"
 "                     to specify a tab size to use after the last\n"
@@ -4666,7 +4677,7 @@ msgstr "аргумент, който не е цяло число, а трябв�
 msgid "division by zero"
 msgstr "делене на нула"
 
-#: src/expr.c:913 src/sort.c:2176
+#: src/expr.c:913 src/sort.c:2184
 #, c-format
 msgid "set LC_ALL='C' to work around the problem"
 msgstr "за да заобиколите този проблем, задайте „LC_ALL='C'“"
@@ -4677,26 +4688,21 @@ msgid "the strings compared were %s and %s"
 msgstr "сравнените низове са „%s“ и „%s“"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/factor.c:124
+#: src/factor.c:99
 msgid "Niels Moller"
 msgstr "Niels Moller"
 
-#: src/factor.c:2072
-#, c-format
-msgid "squfof queue overflow"
-msgstr "Препълване на опашката за разлагане по квадратната форма (squfof)"
-
-#: src/factor.c:2546
+#: src/factor.c:1906
 #, c-format
 msgid "%s is not a valid positive integer"
 msgstr "%s не е правилно положително цяло число"
 
-#: src/factor.c:2586
+#: src/factor.c:1947
 #, c-format
 msgid "Usage: %s [OPTION] [NUMBER]...\n"
 msgstr "Употреба: %s [ОПЦИЯ] [ЧИСЛО]…\n"
 
-#: src/factor.c:2590
+#: src/factor.c:1951
 msgid ""
 "Print the prime factors of each specified integer NUMBER.  If none\n"
 "are specified on the command line, read them from standard input.\n"
@@ -4705,7 +4711,7 @@ msgstr ""
 "Извеждане на простите множители на всички посочени цели ЧИСЛА.  При липса\n"
 "на аргументи на командния ред, числата се четат от стандартния вход.\n"
 
-#: src/factor.c:2620 src/numfmt.c:1626
+#: src/factor.c:1982 src/numfmt.c:1626
 #, c-format
 msgid "error reading input"
 msgstr "грешка при прочитане на входа"
@@ -4786,36 +4792,38 @@ msgstr ""
 msgid "invalid width"
 msgstr "неправилна широчина"
 
-#: src/fold.c:69
+#: src/fold.c:80
 msgid "Wrap input lines in each FILE, writing to standard output.\n"
 msgstr "Пренасяне на входните редове от всеки ФАЙЛ наново при извеждането на стандартния изход\n"
 
-#: src/fold.c:76
+#: src/fold.c:87
 msgid ""
 "  -b, --bytes         count bytes rather than columns\n"
+"  -c, --characters    count characters rather than columns\n"
 "  -s, --spaces        break at spaces\n"
 "  -w, --width=WIDTH   use WIDTH columns instead of 80\n"
 msgstr ""
-"  -b, --bytes         броене на байтовете, вместо колоните\n"
+"  -b, --bytes         броене на байтовете вместо колоните\n"
+"  -c, --characters    броене на знаците вместо колоните\n"
 "  -s, --spaces        прекъсване на работа при интервали\n"
 "  -w, --width=БРОЙ    да се ползва този БРОЙ колони, вместо 80\n"
 
-#: src/fold.c:281 src/pr.c:841
+#: src/fold.c:357 src/pr.c:841
 msgid "invalid number of columns"
 msgstr "неправилен брой знаци"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/getlimits.c:30 src/digest.c:143 src/digest.c:147 src/realpath.c:31
+#: src/getlimits.c:31 src/digest.c:146 src/digest.c:150 src/realpath.c:31
 #: src/stdbuf.c:36 src/timeout.c:77 src/truncate.c:37
 msgid "Padraig Brady"
 msgstr "Padraig Brady"
 
-#: src/getlimits.c:66
+#: src/getlimits.c:67
 #, c-format
 msgid "Usage: %s\n"
 msgstr "Употреба: %s\n"
 
-#: src/getlimits.c:70
+#: src/getlimits.c:71
 msgid ""
 "Output platform dependent limits in a format useful for shell scripts.\n"
 "\n"
@@ -4877,7 +4885,7 @@ msgstr "истинският идентификатор на групата не
 msgid "%s: no such user"
 msgstr "„%s“: няма такъв потребител"
 
-#: src/head.c:113
+#: src/head.c:112
 #, c-format
 msgid ""
 "Print the first %d lines of each FILE to standard output.\n"
@@ -4886,7 +4894,7 @@ msgstr ""
 "Извеждане на първите %d реда от всеки ФАЙЛ на стандартния изход.\n"
 "При повече от един ФАЙЛ се поставят заглавия с имената на файловете.\n"
 
-#: src/head.c:121
+#: src/head.c:120
 #, c-format
 msgid ""
 "  -c, --bytes=[-]NUM       print the first NUM bytes of each file;\n"
@@ -4903,7 +4911,7 @@ msgstr ""
 "                           първите %d), с отрицателно число се извеждат всички,\n"
 "                           освен последните N реда от всеки файл\n"
 
-#: src/head.c:129
+#: src/head.c:128
 msgid ""
 "  -q, --quiet, --silent    never print headers giving file names\n"
 "  -v, --verbose            always print headers giving file names\n"
@@ -4911,11 +4919,11 @@ msgstr ""
 "  -q, --quiet, --silent    без извеждане на заглавия с имената на файловете\n"
 "  -v, --verbose            винаги да се извеждат заглавия с имената на файловете\n"
 
-#: src/head.c:133 src/numfmt.c:935 src/paste.c:439 src/tail.c:319
+#: src/head.c:132 src/numfmt.c:935 src/paste.c:439 src/tail.c:329
 msgid "  -z, --zero-terminated    line delimiter is NUL, not newline\n"
 msgstr "  -z, --zero-terminated     завършване на редовете с нулев байт вместо с нов ред\n"
 
-#: src/head.c:138
+#: src/head.c:137
 msgid ""
 "\n"
 "NUM may have a multiplier suffix:\n"
@@ -4929,30 +4937,30 @@ msgstr ""
 "G≡1024×1024×1024 и т.н. за „T“, „P“, „E“, „Z“, „Y“, „R“ и „Q“.\n"
 "Приемат се и двоични префикси: KiB≡K, MiB≡M и т.н.\n"
 
-#: src/head.c:159
+#: src/head.c:164
 #, c-format
 msgid "%s: file has shrunk too much"
 msgstr "%s: файлът се е свил твърде много"
 
-#: src/head.c:230 src/tail.c:492
+#: src/head.c:229 src/tail.c:396
 #, c-format
 msgid "%s: cannot seek to offset %jd"
 msgstr "%s: не може да се отиде към отместване %jd във файла"
 
-#: src/head.c:231 src/tail.c:496
+#: src/head.c:230 src/tail.c:397
 #, c-format
 msgid "%s: cannot seek to relative offset %jd"
 msgstr "%s: не може да се отиде към относително отместване %jd във файла"
 
-#: src/head.c:904 src/split.c:1412 src/split.c:1420 src/tail.c:2229
+#: src/head.c:903 src/split.c:1412 src/split.c:1420 src/tail.c:2171
 msgid "invalid number of lines"
 msgstr "недопустим брой редове"
 
-#: src/head.c:905 src/split.c:1405 src/tail.c:2230
+#: src/head.c:904 src/split.c:1405 src/tail.c:2172
 msgid "invalid number of bytes"
 msgstr "недопустимо количество байтове"
 
-#: src/head.c:997 src/head.c:1060
+#: src/head.c:996 src/head.c:1059
 #, c-format
 msgid "invalid trailing option -- %c"
 msgstr "неправилна опция — „%c“"
@@ -5154,7 +5162,7 @@ msgstr "собствеността на „%s“ не може да се сме�
 msgid "cannot set timestamps for %s"
 msgstr "времевото клеймо на „%s“ не може да се зададе"
 
-#: src/install.c:500 src/split.c:543 src/timeout.c:569
+#: src/install.c:500 src/split.c:543 src/timeout.c:553
 #, c-format
 msgid "fork system call failed"
 msgstr "неуспешно изпълнение на „fork“"
@@ -5333,7 +5341,7 @@ msgstr "инсталирането на директория е несъвмес
 msgid "failed to access %s"
 msgstr "неуспешен достъп до „%s“"
 
-#: src/install.c:991 src/mkdir.c:290 src/stdbuf.c:349
+#: src/install.c:991 src/mkdir.c:290 src/stdbuf.c:352
 #, c-format
 msgid "invalid mode %s"
 msgstr "неправилен режим „%s“"
@@ -5496,12 +5504,12 @@ msgstr "неправилен номер на файл: %s"
 msgid "conflicting empty-field replacement strings"
 msgstr "несъвместими заменящи низове за празно поле"
 
-#: src/join.c:1119 src/sort.c:4671
+#: src/join.c:1119 src/sort.c:4677
 #, c-format
 msgid "multi-character tab %s"
 msgstr "табулация от множество знаци „%s“"
 
-#: src/join.c:1124 src/sort.c:4676
+#: src/join.c:1124 src/sort.c:4682
 #, c-format
 msgid "incompatible tabs"
 msgstr "несъвместими табулации"
@@ -5581,17 +5589,17 @@ msgstr "не може да се задават сигнали заедно с �
 msgid "no process ID specified"
 msgstr "не е посочен идентификатор на процес"
 
-#: src/libstdbuf.c:109
+#: src/libstdbuf.c:92
 #, c-format
 msgid "invalid buffering mode %s for %s\n"
 msgstr "неправилен режим на буфериране „%s“ за „%s“\n"
 
-#: src/libstdbuf.c:121
+#: src/libstdbuf.c:109
 #, c-format
-msgid "failed to allocate a %ju byte stdio buffer\n"
-msgstr "неуспешно заделяне на буфер за стандартния изход от %ju байта\n"
+msgid "failed to allocate a %lu byte stdio buffer\n"
+msgstr "неуспешно заделяне на буфер за стандартния изход от %lu байта\n"
 
-#: src/libstdbuf.c:130
+#: src/libstdbuf.c:118
 #, c-format
 msgid "could not set buffering of %s to mode %s\n"
 msgstr "режимът на буферирането на „%s“ не може да се зададе да е „%s“\n"
@@ -5771,11 +5779,6 @@ msgstr "опцията „--relative“ изисква „--symbolic“"
 msgid "cannot combine --target-directory and --no-target-directory"
 msgstr "опциите „--target-directory“ и „--no-target-directory“ са несъвместими"
 
-#. This is a proper name. See the gettext manual, section Names.
-#: src/logname.c:28
-msgid "FIXME: unknown"
-msgstr "FIXME: името на автора не се знае"
-
 #: src/logname.c:37
 #, c-format
 msgid "Usage: %s [OPTION]\n"
@@ -5799,7 +5802,7 @@ msgstr "няма входящо име"
 #. Note %b is handled specially by ls and aligned correctly.
 #. Note also that specifying a width as in %5b is erroneous as strftime
 #. will count bytes rather than characters in multibyte locales.
-#: src/ls.c:813
+#: src/ls.c:812
 msgid "%b %e  %Y"
 msgstr "%e %b %Y"
 
@@ -5808,97 +5811,89 @@ msgstr "%e %b %Y"
 #. Note %b is handled specially by ls and aligned correctly.
 #. Note also that specifying a width as in %5b is erroneous as strftime
 #. will count bytes rather than characters in multibyte locales.
-#: src/ls.c:826
+#: src/ls.c:825
 msgid "%b %e %H:%M"
 msgstr "%e %b %H:%M"
 
-#: src/ls.c:2075
+#: src/ls.c:2074
 msgid "invalid line width"
 msgstr "неправилна широчина на реда"
 
-#: src/ls.c:2155
+#: src/ls.c:2154
 msgid "invalid tab size"
 msgstr "неправилен размер на табулатора"
 
-#: src/ls.c:2344
+#: src/ls.c:2343
 #, c-format
 msgid "ignoring invalid width in environment variable COLUMNS: %s"
 msgstr "пренебрегване на неправилната широчина на реда от променливата на средата „COLUMNS“: %s"
 
-#: src/ls.c:2375
+#: src/ls.c:2374
 #, c-format
 msgid "ignoring invalid tab size in environment variable TABSIZE: %s"
 msgstr "пренебрегване на неправилния размер на табулацията от променливата на средата „TABSIZE“: %s"
 
-#: src/ls.c:2420
+#: src/ls.c:2419
 #, c-format
 msgid "--dired and --zero are incompatible"
 msgstr "опциите „--dired“ и „--zero“  са несъвместими"
 
-#: src/ls.c:2457
+#: src/ls.c:2456
 #, c-format
 msgid "invalid time style format %s"
 msgstr "неправилен формат на време: %s"
 
-#: src/ls.c:2482
-msgid "Valid arguments are:\n"
-msgstr "Възможните аргументи са:\n"
-
-#: src/ls.c:2486
-msgid "  - +FORMAT (e.g., +%H:%M) for a 'date'-style format\n"
-msgstr "  ⁃ +ФОРМАТ (напр. „+%H:%M“) за форматиране като дата\n"
-
-#: src/ls.c:2860
+#: src/ls.c:2839
 #, c-format
 msgid "unrecognized prefix: %s"
 msgstr "непознат префикс: %s"
 
-#: src/ls.c:2891
+#: src/ls.c:2870
 #, c-format
 msgid "unparsable value for LS_COLORS environment variable"
 msgstr "неразбираема стойност на променливата на средата „LS_COLORS“"
 
-#: src/ls.c:2963 src/stat.c:1061
+#: src/ls.c:2942 src/stat.c:1061
 #, c-format
 msgid "ignoring invalid value of environment variable QUOTING_STYLE: %s"
 msgstr "пренебрегване на неправилния начин на цитиране от променливата на средата „QUOTING_STYLE“: %s"
 
-#: src/ls.c:3032 src/pwd.c:162
+#: src/ls.c:3011 src/pwd.c:162
 #, c-format
 msgid "cannot open directory %s"
 msgstr "директорията „%s“ не може да се отвори"
 
-#: src/ls.c:3047
+#: src/ls.c:3026
 #, c-format
 msgid "cannot determine device and inode of %s"
 msgstr "устройството и i-възелът на „%s“ не може да се определят"
 
-#: src/ls.c:3056
+#: src/ls.c:3035
 #, c-format
 msgid "%s: not listing already-listed directory"
 msgstr "%s: без извеждане на вече изведена директория"
 
-#: src/ls.c:3081 src/ls.c:3458
+#: src/ls.c:3060 src/ls.c:3444
 #, c-format
 msgid "error canonicalizing %s"
 msgstr "грешка при определянето на каноничния вариант на „%s“"
 
-#: src/ls.c:3141 src/pwd.c:230
+#: src/ls.c:3120 src/pwd.c:230
 #, c-format
 msgid "reading directory %s"
 msgstr "четене на директория „%s“"
 
-#: src/ls.c:3154
+#: src/ls.c:3133
 #, c-format
 msgid "closing directory %s"
 msgstr "затваряне на директория „%s“"
 
-#: src/ls.c:3803
+#: src/ls.c:3789
 #, c-format
 msgid "cannot compare file names %s and %s"
 msgstr "имената на файловете „%s“ и „%s“ не може да се сравнят"
 
-#: src/ls.c:5403
+#: src/ls.c:5395
 msgid ""
 "List information about the FILEs (the current directory by default).\n"
 "Sort entries alphabetically if none of -cftuvSUX nor --sort is specified.\n"
@@ -5907,7 +5902,7 @@ msgstr ""
 "Спазване на азбучна подредба, освен ако има опция „-cftuvSUX“ или „--sort“.\n"
 "\n"
 
-#: src/ls.c:5410
+#: src/ls.c:5402
 msgid ""
 "  -a, --all                  do not ignore entries starting with .\n"
 "  -A, --almost-all           do not list implied . and ..\n"
@@ -5919,7 +5914,7 @@ msgstr ""
 "      --author               с „-l“ извежда автора на всеки файл\n"
 "  -b, --escape               осмично представяне на неграфичните знаци\n"
 
-#: src/ls.c:5416
+#: src/ls.c:5408
 msgid ""
 "      --block-size=SIZE      with -l, scale sizes by SIZE when printing them;\n"
 "                             e.g., '--block-size=M'; see SIZE format below\n"
@@ -5929,11 +5924,11 @@ msgstr ""
 "                             РАЗМЕР при извеждането им, напр. „--block-size=M“.\n"
 "                             Вж. по-долу за възможните стойности  на РАЗМЕРа\n"
 
-#: src/ls.c:5421
+#: src/ls.c:5413
 msgid "  -B, --ignore-backups       do not list implied entries ending with ~\n"
 msgstr "  -B, --ignore-backups       без обектите с имена, завършващи с „~“\n"
 
-#: src/ls.c:5424
+#: src/ls.c:5416
 msgid ""
 "  -c                         with -lt: sort by, and show, ctime (time of last\n"
 "                             change of file status information);\n"
@@ -5947,7 +5942,7 @@ msgstr ""
 "                             с „-l“: показване на ctime, но подредба по името;\n"
 "                             иначе: подредба според ctime, най-новите — отпред.\n"
 
-#: src/ls.c:5431
+#: src/ls.c:5423
 msgid ""
 "  -C                         list entries by columns\n"
 "      --color[=WHEN]         color the output WHEN; more info below\n"
@@ -5961,7 +5956,7 @@ msgstr ""
 "  -d, --directory            извеждане на директориите, вместо съдържанието им\n"
 "  -D, --dired                изход във формат за режима „dired“ на Емакс\n"
 
-#: src/ls.c:5437
+#: src/ls.c:5429
 msgid ""
 "  -f                         same as -a -U\n"
 "  -F, --classify[=WHEN]      append indicator (one of */=>@|) to entries WHEN\n"
@@ -5973,7 +5968,7 @@ msgstr ""
 "                             „*“, „/“, „=“, „>“, „@“, „|“) според КОГАто\n"
 "      --file-type            същото без добавяне на знака „*“\n"
 
-#: src/ls.c:5442
+#: src/ls.c:5434
 msgid ""
 "      --format=WORD          across,horizontal (-x), commas (-m), long (-l),\n"
 "                             single-column (-1), verbose (-l), vertical (-C)\n"
@@ -5987,15 +5982,15 @@ msgstr ""
 "                             „vertical“≡„-C“ (вертикална подредба по колони)\n"
 "\n"
 
-#: src/ls.c:5447
+#: src/ls.c:5439
 msgid "      --full-time            like -l --time-style=full-iso\n"
 msgstr "      --full-time            същото като „-l --time-style=full-iso“\n"
 
-#: src/ls.c:5450
+#: src/ls.c:5442
 msgid "  -g                         like -l, but do not list owner\n"
 msgstr "  -g                         като „-l“, но без извеждане на собственика\n"
 
-#: src/ls.c:5453
+#: src/ls.c:5445
 msgid ""
 "      --group-directories-first\n"
 "                             group directories before files\n"
@@ -6003,11 +5998,11 @@ msgstr ""
 "      --group-directories-first\n"
 "                             групиране на директориите преди файловете\n"
 
-#: src/ls.c:5457
+#: src/ls.c:5449
 msgid "  -G, --no-group             in a long listing, don't print group names\n"
 msgstr "  -G, --no-group             без имена на групите при подробен изход\n"
 
-#: src/ls.c:5460
+#: src/ls.c:5452
 msgid ""
 "  -h, --human-readable       with -l and -s, print sizes like 1K 234M 2G etc.\n"
 "      --si                   likewise, but use powers of 1000 not 1024\n"
@@ -6017,7 +6012,7 @@ msgstr ""
 "      --si                   същото, но се ползват степени на 10 (100), а не на\n"
 "                             2 (1024)\n"
 
-#: src/ls.c:5464
+#: src/ls.c:5456
 msgid ""
 "  -H, --dereference-command-line\n"
 "                             follow symbolic links listed on the command line\n"
@@ -6025,7 +6020,7 @@ msgstr ""
 "  -H, --dereference-command-line\n"
 "                             следване на символните връзки на командния ред\n"
 
-#: src/ls.c:5468
+#: src/ls.c:5460
 msgid ""
 "      --dereference-command-line-symlink-to-dir\n"
 "                             follow each command line symbolic link\n"
@@ -6036,7 +6031,7 @@ msgstr ""
 "                             следване на символните връзки на командния ред, \n"
 "                             които сочат към директории\n"
 
-#: src/ls.c:5474
+#: src/ls.c:5466
 msgid ""
 "      --hide=PATTERN         do not list implied entries matching shell PATTERN\n"
 "                             (overridden by -a or -A)\n"
@@ -6045,13 +6040,13 @@ msgstr ""
 "      --hide=ОБРАЗЕЦ         без извеждане на елементите, пасващи на ОБРАЗЕЦ\n"
 "                             (пренебрегва се, ако има „-a“ или „-A“)\n"
 
-#: src/ls.c:5480
+#: src/ls.c:5472
 msgid "      --hyperlink[=WHEN]     hyperlink file names WHEN\n"
 msgstr ""
 "      --hyperlink[=КОГА]     КОГА да се извеждат хипервръзки за имената на\n"
 "                             файлове\n"
 
-#: src/ls.c:5483
+#: src/ls.c:5475
 msgid ""
 "      --indicator-style=WORD\n"
 "                             append indicator with style WORD to entry names:\n"
@@ -6063,7 +6058,7 @@ msgstr ""
 "                             „none“ (стандартно — без), „slash“ (-p),\n"
 "                             „file-type“ (--file-type), „classify“ (-F)\n"
 
-#: src/ls.c:5490
+#: src/ls.c:5482
 msgid ""
 "  -i, --inode                print the index number of each file\n"
 "  -I, --ignore=PATTERN       do not list implied entries matching shell PATTERN\n"
@@ -6071,7 +6066,7 @@ msgstr ""
 "  -i, --inode                извеждане на но̀мера на i-възела на всеки файл\n"
 "  -I, --ignore=ШАБЛОН        без извеждане на обектите с имена по ШАБЛОНа\n"
 
-#: src/ls.c:5495
+#: src/ls.c:5487
 msgid ""
 "  -k, --kibibytes            default to 1024-byte blocks for file system usage;\n"
 "                             used only with -s and per directory totals\n"
@@ -6081,11 +6076,11 @@ msgstr ""
 "                             на заетото дисково пространство.  Важи само при\n"
 "                             „-s“ и обобщенията по директории\n"
 
-#: src/ls.c:5501
+#: src/ls.c:5493
 msgid "  -l                         use a long listing format\n"
 msgstr "  -l                         формат с подробно изброяване\n"
 
-#: src/ls.c:5504
+#: src/ls.c:5496
 msgid ""
 "  -L, --dereference          when showing file information for a symbolic\n"
 "                             link, show information for the file the link\n"
@@ -6096,13 +6091,13 @@ msgstr ""
 "                             да се показва информация за сочения файл вместо за\n"
 "                             самата символна връзка\n"
 
-#: src/ls.c:5510
+#: src/ls.c:5502
 msgid "  -m                         fill width with a comma separated list of entries\n"
 msgstr ""
 "  -m                         извеждане на елементите по редове, разделени\n"
 "                             със запетая\n"
 
-#: src/ls.c:5514
+#: src/ls.c:5506
 msgid ""
 "  -n, --numeric-uid-gid      like -l, but list numeric user and group IDs\n"
 "  -N, --literal              print entry names without quoting\n"
@@ -6116,11 +6111,11 @@ msgstr ""
 "  -p, --indicator-style=slash\n"
 "                             добавяне на знак „/“ към имената на директориите\n"
 
-#: src/ls.c:5521
+#: src/ls.c:5513
 msgid "  -q, --hide-control-chars   print ? instead of nongraphic characters\n"
 msgstr "  -q, --hide-control-chars   заместване на неграфичните знаци с „?“\n"
 
-#: src/ls.c:5524
+#: src/ls.c:5516
 msgid ""
 "      --show-control-chars   show nongraphic characters as-is (the default,\n"
 "                             unless program is 'ls' and output is a terminal)\n"
@@ -6130,11 +6125,11 @@ msgstr ""
 "                             (стандартно, освен ако програмата е „ls“ и\n"
 "                             изходът е терминал)\n"
 
-#: src/ls.c:5530
+#: src/ls.c:5522
 msgid "  -Q, --quote-name           enclose entry names in double quotes\n"
 msgstr "  -Q, --quote-name           заграждане на имената на елементите с „\"“\n"
 
-#: src/ls.c:5533
+#: src/ls.c:5525
 msgid ""
 "      --quoting-style=WORD   use quoting style WORD for entry names:\n"
 "                             literal, locale, shell, shell-always,\n"
@@ -6158,7 +6153,7 @@ msgstr ""
 "                               обхващащи „\"“);\n"
 "                             ⁃ „escape“ (като литерали на C без обхващащи „\"“).\n"
 
-#: src/ls.c:5540
+#: src/ls.c:5532
 msgid ""
 "  -r, --reverse              reverse order while sorting\n"
 "  -R, --recursive            list subdirectories recursively\n"
@@ -6168,11 +6163,11 @@ msgstr ""
 "  -R, --recursive            рекурсивно извеждане на поддиректориите\n"
 "  -s, --size                 извеждане на размера на всеки файл в блокове\n"
 
-#: src/ls.c:5545
+#: src/ls.c:5537
 msgid "  -S                         sort by file size, largest first\n"
 msgstr "  -S                         подредба според размера, най-големите отпред\n"
 
-#: src/ls.c:5548
+#: src/ls.c:5540
 msgid ""
 "      --sort=WORD            change default 'name' sort to WORD:\n"
 "                               none (-U), size (-S), time (-t),\n"
@@ -6183,7 +6178,7 @@ msgstr ""
 "                             „size“≡„-S“, „time“≡„-t“, „version“≡„-v“,\n"
 "                             „extension“≡„-X“, name, width\n"
 
-#: src/ls.c:5554
+#: src/ls.c:5546
 msgid ""
 "      --time=WORD            select which timestamp used to display or sort;\n"
 "                               access time (-u): atime, access, use;\n"
@@ -6202,7 +6197,7 @@ msgstr ""
 "                             вместо времето на промяна, а с „--sort=time“ се\n"
 "                             подрежда по съответното време (най-новите — отпред)\n"
 
-#: src/ls.c:5564
+#: src/ls.c:5556
 msgid ""
 "      --time-style=TIME_STYLE\n"
 "                             time/date format with -l; see TIME_STYLE below\n"
@@ -6210,7 +6205,7 @@ msgstr ""
 "      --time-style=ФОРМАТ_ЗА_ВРЕМЕТО\n"
 "                               ФОРМАТ_ЗА_ВРЕМЕТО за опцията „-l“, вж. по-долу\n"
 
-#: src/ls.c:5568
+#: src/ls.c:5560
 msgid ""
 "  -t                         sort by time, newest first; see --time\n"
 "  -T, --tabsize=COLS         assume tab stops at each COLS instead of 8\n"
@@ -6218,7 +6213,7 @@ msgstr ""
 "  -t                         подредба по време, от нови към стари (вж. „--time“)\n"
 "  -T, --tabsize=РАЗМЕР       табулаторите са с този РАЗМЕР вместо 8 интервала\n"
 
-#: src/ls.c:5572
+#: src/ls.c:5564
 msgid ""
 "  -u                         with -lt: sort by, and show, access time;\n"
 "                             with -l: show access time and sort by name;\n"
@@ -6230,15 +6225,15 @@ msgstr ""
 "                             с „-l“: показване на времето, но подредба по името;\n"
 "                             иначе: подредба според времето, най-новите — отпред.\n"
 
-#: src/ls.c:5578
+#: src/ls.c:5570
 msgid "  -U                         do not sort directory entries\n"
 msgstr "  -U                         без подредба на записите в директорията\n"
 
-#: src/ls.c:5581
+#: src/ls.c:5573
 msgid "  -v                         natural sort of (version) numbers within text\n"
 msgstr "  -v                         подредба с тълкуване на имената като версии\n"
 
-#: src/ls.c:5584
+#: src/ls.c:5576
 msgid ""
 "  -w, --width=COLS           set output width to COLS.  0 means no limit\n"
 "  -x                         list entries by lines instead of by columns\n"
@@ -6255,7 +6250,7 @@ msgstr ""
 "      --zero                 завършване на всеки ред с нулев байт, а не нов ред\n"
 "  -1                         извеждане по един файл на ред\n"
 
-#: src/ls.c:5595
+#: src/ls.c:5587
 msgid ""
 "\n"
 "The TIME_STYLE argument can be full-iso, long-iso, iso, locale, or +FORMAT.\n"
@@ -6272,7 +6267,7 @@ msgstr ""
 "започва с „posix-“, то той се ползва само извън локала по POSIX.  Променливата\n"
 "на средата „TIME_STYLE“ задава стандартния стил.\n"
 
-#: src/ls.c:5603
+#: src/ls.c:5595
 msgid ""
 "\n"
 "The WHEN argument defaults to 'always' and can also be 'auto' or 'never'.\n"
@@ -6281,7 +6276,7 @@ msgstr ""
 "КОГА може да е „always“ (винаги — стандартно), „auto“ (автоматично) или\n"
 "„never“ (никога)\n"
 
-#: src/ls.c:5607
+#: src/ls.c:5599
 msgid ""
 "\n"
 "Using color to distinguish file types is disabled both by default and\n"
@@ -6296,7 +6291,7 @@ msgstr ""
 "се извежда на терминал.  Променливата на средата „LS_COLORS“ позволява\n"
 "допълнителни настройки.  Може да я зададете с командата „dircolors“.\n"
 
-#: src/ls.c:5614
+#: src/ls.c:5606
 msgid ""
 "\n"
 "Exit status:\n"
@@ -6311,36 +6306,36 @@ msgstr ""
 " 2  — при сериозни проблеми (напр. няма достъп до аргумент на командния ред).\n"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:139
+#: src/digest.c:142
 msgid "Kayvan Aghaiepour"
 msgstr "Kayvan Aghaiepour"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:144
+#: src/digest.c:147
 msgid "Q. Frank Xia"
 msgstr "Q. Frank Xia"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:148
+#: src/digest.c:151
 msgid "Samuel Neves"
 msgstr "Samuel Neves"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:151 src/seq.c:49
+#: src/digest.c:154 src/seq.c:49
 msgid "Ulrich Drepper"
 msgstr "Ulrich Drepper"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:152
+#: src/digest.c:155
 msgid "Scott Miller"
 msgstr "Scott Miller"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/digest.c:153
+#: src/digest.c:156
 msgid "David Madore"
 msgstr "David Madore"
 
-#: src/digest.c:427
+#: src/digest.c:483
 msgid ""
 "Print or verify checksums.\n"
 "By default use the 32 bit CRC algorithm.\n"
@@ -6348,12 +6343,12 @@ msgstr ""
 "Изчисляване, извеждане и проверка на контролни суми.\n"
 "Стандартно се ползва 32-битова проверка на цикличния остатък (CRC).\n"
 
-#: src/digest.c:432
+#: src/digest.c:488
 #, c-format
 msgid "Print or check %s (%d-bit) checksums.\n"
 msgstr "Извеждане или проверка на контролни суми %s (%d-битови).\n"
 
-#: src/digest.c:441
+#: src/digest.c:497
 msgid ""
 "\n"
 "  -r              use BSD sum algorithm (the default), use 1K blocks\n"
@@ -6363,67 +6358,70 @@ msgstr ""
 "  -r             използване на алгоритъма от BSD, блоковете са по 1K\n"
 "  -s, --sysv     използване на алгоритъма от System V, блоковете са по 512B\n"
 
-#: src/digest.c:451
+#: src/digest.c:507
 msgid "  -a, --algorithm=TYPE  select the digest type to use.  See DIGEST below\n"
 msgstr ""
 "  -a, --algorithm=АЛГОРИТЪМ\n"
 "                 избор на начина на изчисляване на контролна сума. Вижте\n"
 "                 раздела АЛГОРИТЪМ по-долу\n"
 
-#: src/digest.c:455
+#: src/digest.c:511
 msgid "      --base64          emit base64-encoded digests, not hexadecimal\n"
 msgstr "      --base64   извеждане на контролни суми в base64, а не в шестнайсетичен вид\n"
 
-#: src/digest.c:463
+#: src/digest.c:519
 msgid "  -b, --binary          read in binary mode (default unless reading tty stdin)\n"
 msgstr ""
 "  -b, --binary   четене в двоичен режим (стандартно, освен при стандартен вход\n"
 "                 от терминал)\n"
 
-#: src/digest.c:468
+#: src/digest.c:524
 msgid "  -b, --binary          read in binary mode\n"
 msgstr "  -b, --binary   четене в двоичен режим\n"
 
-#: src/digest.c:472
+#: src/digest.c:528
 msgid "  -c, --check           read checksums from the FILEs and check them\n"
 msgstr "  -c, --check          изчитане на контролните суми от ФАЙЛовете и проверка\n"
 
-#: src/digest.c:476
+#: src/digest.c:532
 msgid ""
-"  -l, --length=BITS     digest length in bits; must not exceed the max for\n"
-"                          the blake2 algorithm and must be a multiple of 8\n"
+"  -l, --length=BITS     digest length in bits; must not exceed the max size\n"
+"                          and must be a multiple of 8 for blake2b;\n"
+"                          must be 224, 256, 384, or 512 for sha2 or sha3\n"
 msgstr ""
-"  -l, --length=БРОЙ    дължина на контролната сума в БРОЙ битове, трябва да се\n"
-"                       дели на 8 и да е по-малка от максимума за алгоритъма\n"
-"                       „blake2“\n"
+"  -l, --length=БРОЙ    дължина на контролната сума в БРОЙ битове:\n"
+"                       ⁃ за алгоритъма „blake2“ трябва да се дели на 8 да е\n"
+"                       по-малка от максимума за него;\n"
+"                       ⁃ за алгоритмите „sha2“/„sha3“ трябва да е:\n"
+"                       224, 256, 384 или 512.\n"
 
-#: src/digest.c:482
+#: src/digest.c:539
 msgid "      --raw             emit a raw binary digest, not hexadecimal\n"
 msgstr ""
 "      --raw             извеждане на контролната сума в двоичен, а не\n"
 "                        в шестнайсетичен вид\n"
 
-#: src/digest.c:486
+#: src/digest.c:543
 msgid "      --tag             create a BSD-style checksum (the default)\n"
 msgstr "      --tag            създаване на контролна сума в стила на BSD (стандартно)\n"
 
-#: src/digest.c:489
+#: src/digest.c:546
 msgid "      --untagged        create a reversed style checksum, without digest type\n"
 msgstr "      --untagged       създаване на контролна сума без извеждане на вида ѝ\n"
 
-#: src/digest.c:493
+#: src/digest.c:550
 msgid "      --tag             create a BSD-style checksum\n"
 msgstr "      --tag            създаване на контролна сума в стила на BSD\n"
 
-#: src/digest.c:499
+#: src/digest.c:556
 msgid "  -t, --text            read in text mode (default if reading tty stdin)\n"
 msgstr "  -t, --text           четене в текстов режим (при стандартен вход от терминал)\n"
 
-#: src/digest.c:503
+#: src/digest.c:560
 msgid "  -t, --text            read in text mode (default)\n"
 msgstr "  -t, --text           четене в текстов режим (стандартно)\n"
 
-#: src/digest.c:507
+#: src/digest.c:564
 msgid ""
 "  -z, --zero            end each output line with NUL, not newline,\n"
 "                          and disable file name escaping\n"
@@ -6431,7 +6429,7 @@ msgstr ""
 "  -z, --zero           завършване на всеки ред с нулев байт, а не нов ред,\n"
 "                       и без екраниране на знаците в имената\n"
 
-#: src/digest.c:511
+#: src/digest.c:568
 msgid ""
 "\n"
 "The following five options are useful only when verifying checksums:\n"
@@ -6450,11 +6448,11 @@ msgstr ""
 "      --strict          изход при неправилно форматирани редове със суми\n"
 "  -w, --warn            съобщения при неправилно форматирани редове със суми\n"
 
-#: src/digest.c:523
+#: src/digest.c:580
 msgid "      --debug           indicate which implementation used\n"
 msgstr "      --debug          извеждане на ползваната реализация\n"
 
-#: src/digest.c:530
+#: src/digest.c:587
 msgid ""
 "\n"
 "DIGEST determines the digest algorithm and default output format:\n"
@@ -6464,10 +6462,8 @@ msgid ""
 "  crc32b    (only available through cksum)\n"
 "  md5       (equivalent to md5sum)\n"
 "  sha1      (equivalent to sha1sum)\n"
-"  sha224    (equivalent to sha224sum)\n"
-"  sha256    (equivalent to sha256sum)\n"
-"  sha384    (equivalent to sha384sum)\n"
-"  sha512    (equivalent to sha512sum)\n"
+"  sha2      (equivalent to sha{224,256,384,512}sum)\n"
+"  sha3      (only available through cksum)\n"
 "  blake2b   (equivalent to b2sum)\n"
 "  sm3       (only available through cksum)\n"
 "\n"
@@ -6480,15 +6476,13 @@ msgstr ""
 "   ⁃ crc32b    (налично само чрез „cksum“)\n"
 "   ⁃ md5       същото като „md5sum“\n"
 "   ⁃ sha1      същото като „sha1sum“\n"
-"   ⁃ sha224    същото като „sha224sum“\n"
-"   ⁃ sha256    същото като „sha256sum“\n"
-"   ⁃ sha384    същото като „sha384sum“\n"
-"   ⁃ sha512    същото като „sha512sum“\n"
+"   ⁃ sha2      същото като „sha{224,256,384,512}sum“\n"
+"   ⁃ sha3      налично само чрез „cksum“\n"
 "   ⁃ blake2b   същото като „b2sum“\n"
 "   ⁃ sm3       налично само чрез „cksum“\n"
 "\n"
 
-#: src/digest.c:548
+#: src/digest.c:603
 #, c-format
 msgid ""
 "\n"
@@ -6497,7 +6491,7 @@ msgstr ""
 "\n"
 "Изчисляването на контролните суми е описано в %s.\n"
 
-#: src/digest.c:551
+#: src/digest.c:606
 msgid ""
 "When checking, the input should be a former output of this program.\n"
 "The default mode is to print a line with: checksum, a space,\n"
@@ -6513,7 +6507,7 @@ msgstr ""
 "\n"
 "На системи GNU няма разлика между текстов и двоичен режим.\n"
 
-#: src/digest.c:561
+#: src/digest.c:616
 msgid ""
 "When checking, the input should be a former output of this program,\n"
 "or equivalent standalone program.\n"
@@ -6521,149 +6515,159 @@ msgstr ""
 "Входните данни при проверка трябва да са във форма̀та на тази или еквивалентната\n"
 "самостоятелна програма.\n"
 
-#: src/digest.c:1186
+#: src/digest.c:1268
 #, c-format
 msgid "%s: too many checksum lines"
 msgstr "%s: твърде много редове за контролни суми"
 
-#: src/digest.c:1217
+#: src/digest.c:1299
 #, c-format
 msgid "%s: %ju: improperly formatted %s checksum line"
 msgstr "%s: %ju: неправилно форматиран ред с контролна сума „%s“"
 
-#: src/digest.c:1242
+#: src/digest.c:1324
 msgid "FAILED open or read"
 msgstr "НЕУСПЕШНО изпълнение на „open“ или „read“"
 
-#: src/digest.c:1276
+#: src/digest.c:1358
 msgid "FAILED"
 msgstr "НЕУСПЕХ"
 
-#: src/digest.c:1278
+#: src/digest.c:1360
 msgid "OK"
 msgstr "УСПЕХ"
 
-#: src/digest.c:1303
+#: src/digest.c:1385
 #, c-format
 msgid "%s: no properly formatted checksum lines found"
 msgstr "%s: не са открити правилно форматирани редове с контролни суми"
 
-#: src/digest.c:1313
+#: src/digest.c:1395
 #, c-format
 msgid "WARNING: %ju line is improperly formatted"
 msgid_plural "WARNING: %ju lines are improperly formatted"
 msgstr[0] "ПРЕДУПРЕЖДЕНИЕ: %ju ред е неправилно форматиран"
 msgstr[1] "ПРЕДУПРЕЖДЕНИЕ: %ju реда са неправилно форматирани"
 
-#: src/digest.c:1321
+#: src/digest.c:1403
 #, c-format
 msgid "WARNING: %ju listed file could not be read"
 msgid_plural "WARNING: %ju listed files could not be read"
 msgstr[0] "ПРЕДУПРЕЖДЕНИЕ: %ju изброен файл не може да се прочете"
 msgstr[1] "ПРЕДУПРЕЖДЕНИЕ: %ju изброени файла не може да се прочетат"
 
-#: src/digest.c:1329
+#: src/digest.c:1411
 #, c-format
 msgid "WARNING: %ju computed checksum did NOT match"
 msgid_plural "WARNING: %ju computed checksums did NOT match"
 msgstr[0] "ПРЕДУПРЕЖДЕНИЕ: %ju пресметната контролна сума НЕ пасва"
 msgstr[1] "ПРЕДУПРЕЖДЕНИЕ: %ju пресметнати контролни суми НЕ пасват"
 
-#: src/digest.c:1335
+#: src/digest.c:1417
 #, c-format
 msgid "%s: no file was verified"
 msgstr "%s: файлът не е проверен"
 
-#: src/digest.c:1402
+#: src/digest.c:1484
 msgid "invalid length"
 msgstr "неправилна дължина"
 
-#: src/digest.c:1479
+#: src/digest.c:1563
 #, c-format
-msgid "--length is only supported with --algorithm=blake2b"
-msgstr "опцията „--length“ изисква опцията „--algorithm=blake2b“"
+msgid "--length is only supported with --algorithm blake2b, sha2, or sha3"
+msgstr "опцията „--length“ изисква опцията „--algorithm=“ с аргумент „blake2b“, „sha2“ или „sha3“"
 
-#: src/digest.c:1483 src/digest.c:1491
+#: src/digest.c:1569
+#, c-format
+msgid "--algorithm=%s requires specifying --length 224, 256, 384, or 512"
+msgstr "опцията „--algorithm=%s“ изисква указването на „--length“ „224“/„256“/„384“/„512„“"
+
+#: src/digest.c:1579 src/digest.c:1594 src/digest.c:1602
 #, c-format
 msgid "invalid length: %s"
 msgstr "неправилна дължина: %s"
 
-#: src/digest.c:1485
+#: src/digest.c:1580
+#, c-format
+msgid "digest length for %s must be 224, 256, 384, or 512"
+msgstr "дължината на контролната сума за „%s“ трябва да е 224, 256, 384 или 512"
+
+#: src/digest.c:1596
 #, c-format
 msgid "maximum digest length for %s is %d bits"
 msgstr "максималната дължина на контролната сума за „%s“ е %d бита"
 
-#: src/digest.c:1492
+#: src/digest.c:1603
 #, c-format
 msgid "length is not a multiple of 8"
 msgstr "размерът не е кратен на 8"
 
-#: src/digest.c:1516
+#: src/digest.c:1628
 #, c-format
 msgid "--check is not supported with --algorithm={bsd,sysv,crc,crc32b}"
 msgstr "„--check“ е несъвместима с „--algorithm=“{„bsd“/„sysv“/„crc“/„crc32b“}"
 
-#: src/digest.c:1523
+#: src/digest.c:1635
 #, c-format
 msgid "--base64 and --raw are mutually exclusive"
 msgstr "опциите „--base64“ и „--raw“ са несъвместими"
 
-#: src/digest.c:1539
+#: src/digest.c:1651
 #, c-format
 msgid "--tag does not support --text mode"
 msgstr "опцията „--tag“ не поддържа режима на „--text“"
 
-#: src/digest.c:1541
+#: src/digest.c:1653
 #, c-format
 msgid "--text mode is only supported with --untagged"
 msgstr "опцията „--text“ изисква опцията „--untagged“"
 
-#: src/digest.c:1548
+#: src/digest.c:1660
 #, c-format
 msgid "the --zero option is not supported when verifying checksums"
 msgstr "опцията „--zero“ не се поддържа при проверката на контролни суми"
 
-#: src/digest.c:1555
+#: src/digest.c:1667
 #, c-format
 msgid "the --tag option is meaningless when verifying checksums"
 msgstr "опцията „--tag“ е безсмислена при проверка на контролни суми"
 
-#: src/digest.c:1563
+#: src/digest.c:1675
 #, c-format
 msgid "the --binary and --text options are meaningless when verifying checksums"
 msgstr "опциите „--binary“ и „--text“ са безсмислени при проверка на контролни суми"
 
-#: src/digest.c:1571
+#: src/digest.c:1683
 #, c-format
 msgid "the --ignore-missing option is meaningful only when verifying checksums"
 msgstr "опцията „--ignore-missing“ е смислена само при проверка на контролни суми"
 
-#: src/digest.c:1579
+#: src/digest.c:1691
 #, c-format
 msgid "the --status option is meaningful only when verifying checksums"
 msgstr "опцията „--status“ е смислена само при проверка на контролни суми"
 
-#: src/digest.c:1586
+#: src/digest.c:1698
 #, c-format
 msgid "the --warn option is meaningful only when verifying checksums"
 msgstr "опцията „--warn“ е смислена само при проверка на контролни суми"
 
-#: src/digest.c:1593
+#: src/digest.c:1705
 #, c-format
 msgid "the --quiet option is meaningful only when verifying checksums"
 msgstr "опцията „--quiet“ е смислена само при проверка на контролни суми"
 
-#: src/digest.c:1600
+#: src/digest.c:1712
 #, c-format
 msgid "the --strict option is meaningful only when verifying checksums"
 msgstr "опцията „--strict“ е смислена само при проверка на контролни суми"
 
-#: src/digest.c:1612
+#: src/digest.c:1724
 #, c-format
 msgid "the --raw option is not supported with multiple files"
 msgstr "опцията „--raw“ не се поддържа при проверката на контролни суми"
 
-#: src/mkdir.c:57 src/rmdir.c:172
+#: src/mkdir.c:57 src/rmdir.c:173
 #, c-format
 msgid "Usage: %s [OPTION]... DIRECTORY...\n"
 msgstr "Употреба: %s [ОПЦИЯ]… ДИРЕКТОРИЯ…\n"
@@ -7243,15 +7247,15 @@ msgstr "добавяне на изхода към „%s“"
 
 #: src/nohup.c:194
 #, c-format
-msgid "ignoring input and redirecting stderr to stdout"
+msgid "ignoring input and redirecting standard error to standard output"
 msgstr "входът се пренебрегва, а стандартната грешка се пренасочва към стандартния изход"
 
-#: src/nohup.c:195
+#: src/nohup.c:196
 #, c-format
-msgid "redirecting stderr to stdout"
+msgid "redirecting standard error to standard output"
 msgstr "пренасочване на стандартната грешка към стандартния изход"
 
-#: src/nohup.c:199
+#: src/nohup.c:200
 #, c-format
 msgid "failed to redirect standard error"
 msgstr "неуспешно пренасочване на стандартната грешка"
@@ -7261,7 +7265,7 @@ msgstr "неуспешно пренасочване на стандартнат�
 msgid "Giuseppe Scrivano"
 msgstr "Giuseppe Scrivano"
 
-#: src/nproc.c:56 src/pwd.c:55 src/tty.c:64 src/uname.c:114 src/whoami.c:42
+#: src/nproc.c:56 src/pwd.c:55 src/tty.c:65 src/uname.c:114 src/whoami.c:42
 #, c-format
 msgid "Usage: %s [OPTION]...\n"
 msgstr "Употреба: %s [ОПЦИЯ]…\n"
@@ -7672,7 +7676,7 @@ msgstr "неправилна стойност на заглавието „%s“
 msgid "--grouping cannot be combined with --format"
 msgstr "опциите „--grouping“ и „--format“ са несъвместими"
 
-#: src/numfmt.c:1575 src/sort.c:4822
+#: src/numfmt.c:1575 src/sort.c:4829
 #, c-format
 msgid "failed to set locale"
 msgstr "неуспешно задаване на локала"
@@ -7702,7 +7706,7 @@ msgstr "опцията „--header“ се прескача при вход от
 msgid "failed to convert some of the input numbers"
 msgstr "неуспешно преобразуване на някои от входните числа"
 
-#: src/od.c:354
+#: src/od.c:358
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [FILE]...\n"
@@ -7713,7 +7717,7 @@ msgstr ""
 "     или: %s [-abcdfilosx]… [ФАЙЛ] [[+]ОТМЕСТВАНЕ[.][b]]\n"
 "     или: %s --traditional [ОПЦИЯ]… [ФАЙЛ] [[+]ОТМЕСТВАНЕ[.][b] [+][ЕТИКЕТ][.][b]]\n"
 
-#: src/od.c:360
+#: src/od.c:364
 msgid ""
 "\n"
 "Write an unambiguous representation, octal bytes by default,\n"
@@ -7725,7 +7729,7 @@ msgstr ""
 "стандартния изход.  Ако са посочени повече от един ФАЙЛ, те се прилепят и\n"
 "извеждат в посочения ред.\n"
 
-#: src/od.c:368
+#: src/od.c:372
 msgid ""
 "\n"
 "If first and second call formats both apply, the second format is assumed\n"
@@ -7743,7 +7747,7 @@ msgstr ""
 "ползват префикси: „0x“ или „0X“ за шестнадесетично число, и суфикси: „.“ за\n"
 "осмично число и „b“ за множител 512.\n"
 
-#: src/od.c:380
+#: src/od.c:384
 msgid ""
 "  -A, --address-radix=RADIX   output format for file offsets; RADIX is one\n"
 "                                of [doxn], for Decimal, Octal, Hex or None\n"
@@ -7756,7 +7760,7 @@ msgstr ""
 "      --endian={big|little}   размяна на входните байтове според указания ред\n"
 "  -j, --skip-bytes=БРОЙ       пропускане на този БРОЙ байтове от входа\n"
 
-#: src/od.c:386
+#: src/od.c:390
 msgid ""
 "  -N, --read-bytes=BYTES      limit dump to BYTES input bytes\n"
 "  -S BYTES, --strings[=BYTES]  show only NUL terminated strings\n"
@@ -7777,7 +7781,7 @@ msgstr ""
 "                              Ако не е указан, стандартният БРОЙ е 32.\n"
 "      --traditional           да се приемат аргументи в традиционния формат\n"
 
-#: src/od.c:398
+#: src/od.c:402
 msgid ""
 "\n"
 "\n"
@@ -7794,7 +7798,7 @@ msgstr ""
 "  -c   ≡„-t c“  — извеждат се печатими знаци или екранирания с „\\“\n"
 "  -d   ≡„-t u2“ — извеждат се беззнакови двубайтови десетични числа\n"
 
-#: src/od.c:407
+#: src/od.c:411
 msgid ""
 "  -f   same as -t fF, select floats\n"
 "  -i   same as -t dI, select decimal ints\n"
@@ -7810,7 +7814,7 @@ msgstr ""
 "  -s   ≡„-t d2“ — извеждат се двубайтови десетични числа\n"
 "  -x   ≡„-t x2“ — извеждат се двубайтови шестнадесетични числа\n"
 
-#: src/od.c:415
+#: src/od.c:419
 msgid ""
 "\n"
 "\n"
@@ -7824,7 +7828,7 @@ msgstr ""
 "  a          именувани знаци, старшият бит се пренебрегва\n"
 "  c          печатими знаци или екранирания с „\\“\n"
 
-#: src/od.c:422
+#: src/od.c:426
 msgid ""
 "  d[SIZE]    signed decimal, SIZE bytes per integer\n"
 "  f[SIZE]    floating point, SIZE bytes per float\n"
@@ -7838,7 +7842,7 @@ msgstr ""
 "  u[РАЗМЕР]  беззнаково десетично число с този РАЗМЕР в байтове\n"
 "  x[РАЗМЕР]  шестнадесетично число с този РАЗМЕР в байтове\n"
 
-#: src/od.c:429
+#: src/od.c:433
 msgid ""
 "\n"
 "SIZE is a number.  For TYPE in [doux], SIZE may also be C for\n"
@@ -7854,7 +7858,7 @@ msgstr ""
 "„H“ за плаваща запетая с половин точност, „F“ за „sizeof(float)“,\n"
 "„D“ за „sizeof(double)“ или „L“ за „sizeof(long double)“.\n"
 
-#: src/od.c:437
+#: src/od.c:441
 msgid ""
 "\n"
 "Adding a z suffix to any type displays printable characters at the end of\n"
@@ -7865,7 +7869,7 @@ msgstr ""
 "При добавянето на суфикс „z“ към вида печатимите знаци се извеждат в края на\n"
 "всеки ред.\n"
 
-#: src/od.c:442
+#: src/od.c:446
 msgid ""
 "\n"
 "\n"
@@ -7885,12 +7889,12 @@ msgstr ""
 "b≡512, KB≡1000, K≡1024, MB≡1000×1000, M≡1024×1024 и т.н. за „G“, „T“, „P“, „E“,\n"
 "„Z“, „Y“, „R“ и „Q“.  Приемат се и двоични префикси: KiB≡K, MiB≡M и т.н.\n"
 
-#: src/od.c:712 src/od.c:842
+#: src/od.c:757 src/od.c:869
 #, c-format
 msgid "invalid type string %s"
 msgstr "неправилен низ за вида: %s"
 
-#: src/od.c:722
+#: src/od.c:767
 #, c-format
 msgid ""
 "invalid type string %s;\n"
@@ -7899,7 +7903,7 @@ msgstr ""
 "неправилен низ за вид %s.\n"
 "Тази система не поддържа %d-байтови целочислени числа"
 
-#: src/od.c:856
+#: src/od.c:882
 #, c-format
 msgid ""
 "invalid type string %s;\n"
@@ -7908,49 +7912,54 @@ msgstr ""
 "неправилен низ за вид %s.\n"
 "Тази система не поддържа %d-байтови числа с плаваща запетая"
 
-#: src/od.c:872
+#: src/od.c:898
 #, c-format
 msgid "this system doesn't provide a %s floating point type"
 msgstr "тази система не поддържа %s числа с плаваща запетая"
 
-#: src/od.c:929
+#: src/od.c:953
 #, c-format
 msgid "invalid character '%c' in type string %s"
 msgstr "неправилен знак „%c“ в низа за вида: „%s“"
 
-#: src/od.c:1161
+#: src/od.c:1187
 #, c-format
 msgid "cannot skip past end of combined input"
 msgstr "не може да се пропусне след края на комбинирания вход"
 
-#: src/od.c:1718
+#: src/od.c:1254
+#, c-format
+msgid "pseudo address too large for input"
+msgstr "псевдоадресът на входа е прекалено голям"
+
+#: src/od.c:1699
 #, c-format
 msgid "invalid output address radix '%c'; it must be one character from [doxn]"
 msgstr "неправилна основа „%c“ за изхода, тя трябва да бъде знак измежду „doxn“"
 
-#: src/od.c:1757 src/od.c:1838
-#, c-format
-msgid "%s is too large"
-msgstr "„%s“ е твърде дълго"
-
-#: src/od.c:1857
+#: src/od.c:1836
 #, c-format
 msgid "no type may be specified when dumping strings"
 msgstr "при извеждане на низове не може да се посочва вид"
 
-#: src/od.c:1932
+#: src/od.c:1911
 msgid "compatibility mode supports at most one file"
 msgstr "в традиционната употреба се поддържа най-много един файл"
 
-#: src/od.c:1953
+#: src/od.c:1930
 #, c-format
 msgid "skip-bytes + read-bytes is too large"
 msgstr "skip-bytes + read-bytes са твърде много"
 
-#: src/od.c:1996
+#: src/od.c:1972
 #, c-format
 msgid "warning: invalid width %td; using %d instead"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: неправилна широчина %td.  Вместо нея се ползва %d"
+
+#: src/od.c:1991
+#, c-format
+msgid "%td is too large"
+msgstr "„%td“ е твърде голям"
 
 #: src/paste.c:211
 #, c-format
@@ -8439,12 +8448,12 @@ msgstr ""
 #: src/printenv.c:62
 #, c-format
 msgid ""
-"Usage: %s [OPTION]... [VARIABLE]...\n"
+"Usage: %s [OPTION] [VARIABLE]...\n"
 "Print the values of the specified environment VARIABLE(s).\n"
 "If no VARIABLE is specified, print name and value pairs for them all.\n"
 "\n"
 msgstr ""
-"Употреба: %s [ОПЦИЯ]… [ПРОМЕНЛИВА]…\n"
+"Употреба: %s [ОПЦИЯ] [ПРОМЕНЛИВА]…\n"
 "Извеждане на стойностите на указаните ПРОМЕНЛИВи на средата\n"
 "Ако не е посочена ПРОМЕНЛИВА от обкръжението, се извеждат имената\n"
 "и стойностите на всички.\n"
@@ -8574,12 +8583,12 @@ msgstr "François Pinard"
 msgid "%s (for regexp %s)"
 msgstr "%s (за рег. израз „%s“)"
 
-#: src/ptx.c:803
+#: src/ptx.c:802
 #, c-format
 msgid "error: regular expression has a match of length zero: %s"
 msgstr "грешка: регулярният израз напасва и с празен низ: „%s“"
 
-#: src/ptx.c:1683
+#: src/ptx.c:1682
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [INPUT]...   (without -G)\n"
@@ -8588,13 +8597,13 @@ msgstr ""
 "Употреба: %s [ОПЦИЯ]… [ВХОД]…   (без -G)\n"
 "     или: %s -G [ОПЦИЯ]… [ВХОД [ИЗХОД]]\n"
 
-#: src/ptx.c:1687
+#: src/ptx.c:1686
 msgid "Output a permuted index, including context, of the words in the input files.\n"
 msgstr ""
 "Извеждане на азбучен показалец на думите и контекста им във входните файлове\n"
 "\n"
 
-#: src/ptx.c:1694
+#: src/ptx.c:1693
 msgid ""
 "  -A, --auto-reference           output automatically generated references\n"
 "  -G, --traditional              behave more like System V 'ptx'\n"
@@ -8602,7 +8611,7 @@ msgstr ""
 "  -A, --auto-reference           извеждане на автоматично генерираните препратки\n"
 "  -G, --traditional              работа като командата „ptx“ от System V\n"
 
-#: src/ptx.c:1698
+#: src/ptx.c:1697
 msgid ""
 "  -F, --flag-truncation=STRING   use STRING for flagging line truncations.\n"
 "                                 The default is '/'\n"
@@ -8610,7 +8619,7 @@ msgstr ""
 "  -F, --flag-truncation=НИЗ      отбелязване на съкращаването на ред с този НИЗ.\n"
 "                                 Стандартно е „/“\n"
 
-#: src/ptx.c:1702
+#: src/ptx.c:1701
 msgid ""
 "  -M, --macro-name=STRING        macro name to use instead of 'xx'\n"
 "  -O, --format=roff              generate output as roff directives\n"
@@ -8625,7 +8634,7 @@ msgstr ""
 "                                 на изреченията\n"
 "  -T, --format=tex               изход с команди за „TeX“\n"
 
-#: src/ptx.c:1709
+#: src/ptx.c:1708
 msgid ""
 "  -W, --word-regexp=REGEXP       use REGEXP to match each keyword\n"
 "  -b, --break-file=FILE          word break characters in this FILE\n"
@@ -8641,7 +8650,7 @@ msgstr ""
 "  -i, --ignore-file=ФАЙЛ         ФАЙЛ с думи, които да се пренебрегват\n"
 "  -o, --only-file=ФАЙЛ           признават се само думи от този ФАЙЛ\n"
 
-#: src/ptx.c:1717
+#: src/ptx.c:1716
 msgid ""
 "  -r, --references               first field of each line is a reference\n"
 "  -t, --typeset-mode               - not implemented -\n"
@@ -8651,12 +8660,12 @@ msgstr ""
 "  -t, --typeset-mode               • опцията не е реализирана •\n"
 "  -w, --width=БРОЙ               ширина на изхода, препратките не се броят\n"
 
-#: src/ptx.c:1814
+#: src/ptx.c:1813
 #, c-format
 msgid "invalid gap width: %s"
 msgstr "неправилна ширина на мястото между полетата: %s"
 
-#: src/ptx.c:1841
+#: src/ptx.c:1840
 #, c-format
 msgid "invalid line width: %s"
 msgstr "неправилна дължина на реда: %s"
@@ -8710,7 +8719,7 @@ msgstr "аргументите, които не са опции, се прене
 msgid "Dmitry V. Levin"
 msgstr "Dmitry V. Levin"
 
-#: src/readlink.c:61 src/realpath.c:69 src/shred.c:169 src/stat.c:1756
+#: src/readlink.c:61 src/realpath.c:70 src/shred.c:169 src/stat.c:1756
 #: src/touch.c:215
 #, c-format
 msgid "Usage: %s [OPTION]... FILE...\n"
@@ -8749,36 +8758,34 @@ msgid ""
 "                                without requirements on components existence\n"
 "  -n, --no-newline              do not output the trailing delimiter\n"
 "  -q, --quiet\n"
-"  -s, --silent                  suppress most error messages (on by default)\n"
-"  -v, --verbose                 report error messages\n"
+"  -s, --silent                  suppress most error messages (on by default\n"
+"                                if POSIXLY_CORRECT is not set)\n"
+"  -v, --verbose                 report error messages (on by default if\n"
+"                                POSIXLY_CORRECT is set)\n"
 "  -z, --zero                    end each output line with NUL, not newline\n"
 msgstr ""
-"  -e, --canonicalize-existing   привеждане в канонична форма чрез рекурсивно\n"
-"  -m, --canonicalize-missing    проследяване на всяка символна връзка във всеки\n"
+"  -m, --canonicalize-missing    привеждане в канонична форма чрез рекурсивно\n"
+"                                проследяване на всяка символна връзка във всеки\n"
 "                                компонент на даденото име.  Без изискване за\n"
 "                                съществуване на компонентите\n"
 "  -n, --no-newline              без извеждане на крайните разделители\n"
-"  -q, --quiet                   без повечето съобщения за грешка\n"
-"  -s, --silent                  без повечето съобщения за грешка\n"
+"  -q, --quiet                   без повечето съобщения за грешка (стандартно)\n"
+"  -s, --silent                  без повечето съобщения за грешка (стандартно)\n"
 "  -v, --verbose                 със съобщенията за грешки\n"
 "  -z, --zero                    разделяне на редовете с нулев байт, а не нов ред\n"
 
-#: src/readlink.c:151
+#: src/readlink.c:153
 #, c-format
 msgid "ignoring --no-newline with multiple arguments"
 msgstr "опцията „--no-newline“ с множество аргументи се прескача"
 
-#: src/realpath.c:70
-msgid ""
-"Print the resolved absolute file name;\n"
-"all but the last component must exist\n"
-"\n"
-msgstr ""
-"Извеждане на абсолютното име на файл, което е определено,\n"
-"но последният компонент трябва да съществува\n"
+#: src/realpath.c:71
+msgid "Print the resolved absolute file name.\n"
+msgstr "Извеждане на абсолютното име на файл, което е определено;\n"
 
-#: src/realpath.c:75
+#: src/realpath.c:74
 msgid ""
+"  -E, --canonicalize           all but the last component must exist (default)\n"
 "  -e, --canonicalize-existing  all components of the path must exist\n"
 "  -m, --canonicalize-missing   no path components need exist or be a directory\n"
 "  -L, --logical                resolve '..' components before symlinks\n"
@@ -8789,6 +8796,8 @@ msgid ""
 "  -s, --strip, --no-symlinks   don't expand symlinks\n"
 "  -z, --zero                   end each output line with NUL, not newline\n"
 msgstr ""
+"  -E, --canonicalize           всички компоненти на пътя без последния трябва\n"
+"                               да съществуват (стандартно)\n"
 "  -e, --canonicalize-existing  всички компоненти на пътя трябва да съществуват\n"
 "  -m, --canonicalize-missing   без проверка дали всички елементи на пътя са\n"
 "                               съществуващи директории\n"
@@ -8803,7 +8812,6 @@ msgstr ""
 "                               в тази ДИРЕКТОРИЯ\n"
 "  -s, --strip, --no-symlinks   без заместване на символните връзки\n"
 "  -z, --zero                   завършване на редовете с нулев байт, а не нов ред\n"
-"\n"
 
 #: src/relpath.c:130
 msgid "generating relative path"
@@ -9019,22 +9027,22 @@ msgid_plural "%s: remove %ju arguments? "
 msgstr[0] "%s: да се изтрие ли %ju аргумент?"
 msgstr[1] "%s: да се изтрият ли %ju аргумента?"
 
-#: src/rmdir.c:131 src/rmdir.c:244
+#: src/rmdir.c:132 src/rmdir.c:245
 #, c-format
 msgid "removing directory, %s"
 msgstr "изтриване на директорията „%s“"
 
-#: src/rmdir.c:150
+#: src/rmdir.c:151
 #, c-format
 msgid "failed to remove directory %s"
 msgstr "неуспешно изтриване на директорията „%s“"
 
-#: src/rmdir.c:155 src/rmdir.c:287
+#: src/rmdir.c:156 src/rmdir.c:287
 #, c-format
 msgid "failed to remove %s"
 msgstr "файлът „%s“ не може да се изтрие"
 
-#: src/rmdir.c:173
+#: src/rmdir.c:174
 msgid ""
 "Remove the DIRECTORY(ies), if they are empty.\n"
 "\n"
@@ -9042,7 +9050,7 @@ msgstr ""
 "Изтриване на ДИРЕКТОРИите, ако са празни.\n"
 "\n"
 
-#: src/rmdir.c:177
+#: src/rmdir.c:178
 msgid ""
 "      --ignore-fail-on-non-empty\n"
 "                    ignore each failure to remove a non-empty directory\n"
@@ -9051,7 +9059,7 @@ msgstr ""
 "                  пренебрегване на проблемите поради триенето на непразни\n"
 "                  директории\n"
 
-#: src/rmdir.c:181
+#: src/rmdir.c:182
 msgid ""
 "  -p, --parents     remove DIRECTORY and its ancestors;\n"
 "                    e.g., 'rmdir -p a/b' is similar to 'rmdir a/b a'\n"
@@ -9061,7 +9069,7 @@ msgstr ""
 "                  изтриването на родителските ДИРЕКТОРИи.  Напр.\n"
 "                  „rmdir -p a/b“ е същото като „rmdir a/b a“.\n"
 
-#: src/rmdir.c:186
+#: src/rmdir.c:187
 msgid "  -v, --verbose     output a diagnostic for every directory processed\n"
 msgstr "  -v, --verbose   извеждане на съобщение за всяка обработена директория\n"
 
@@ -9251,7 +9259,7 @@ msgstr "във форматиращия низ „%s“ има непознат�
 msgid "format string may not be specified when printing equal width strings"
 msgstr "не може да се използва форматен низ, когато се извеждат низове с еднаква ширина"
 
-#: src/seq.c:668
+#: src/seq.c:670
 #, c-format
 msgid "invalid Zero increment value: %s"
 msgstr "стъпката не трябва да е нула: %s"
@@ -9520,7 +9528,7 @@ msgstr "%s: не може да се отвори в режим за писане
 msgid "invalid number of passes"
 msgstr "неправилен брой итерации"
 
-#: src/shred.c:1199 src/shuf.c:460 src/sort.c:4644
+#: src/shred.c:1199 src/shuf.c:460 src/sort.c:4650
 #, c-format
 msgid "multiple random sources specified"
 msgstr "указани са множество източници на случайност"
@@ -9583,7 +9591,7 @@ msgstr "неправилен входен диапазон"
 msgid "invalid line count: %s"
 msgstr "нeправилен брой редове: %s"
 
-#: src/shuf.c:454 src/sort.c:4638
+#: src/shuf.c:454 src/sort.c:4644
 #, c-format
 msgid "multiple output files specified"
 msgstr "указани са множество изходни файлове"
@@ -9616,12 +9624,12 @@ msgstr ""
 "времена.\n"
 "\n"
 
-#: src/sleep.c:129 src/timeout.c:380
+#: src/sleep.c:131 src/timeout.c:371
 #, c-format
 msgid "invalid time interval %s"
 msgstr "неправилен интервал за време „%s“"
 
-#: src/sleep.c:140 src/tail.c:1329
+#: src/sleep.c:142 src/tail.c:1314
 #, c-format
 msgid "cannot read realtime clock"
 msgstr "часовникът в реално време не може да се чете"
@@ -9730,8 +9738,8 @@ msgstr ""
 
 #: src/sort.c:479
 msgid ""
-"      --debug               annotate the part of the line used to sort,\n"
-"                              and warn about questionable usage to stderr\n"
+"      --debug               annotate the part of the line used to sort, and\n"
+"                              warn about questionable usage to standard error\n"
 "      --files0-from=F       read input from the files specified by\n"
 "                            NUL-terminated names in file F;\n"
 "                            If F is - then read names from standard input\n"
@@ -9840,8 +9848,8 @@ msgstr "„%s“ [-d] бе прекратен неочаквано"
 msgid "cannot create temporary file in %s"
 msgstr "не може да се създаде временен файл в „%s“"
 
-#: src/sort.c:995 src/sort.c:2156 src/sort.c:3281 src/sort.c:3924
-#: src/sort.c:4015 src/sort.c:4018
+#: src/sort.c:995 src/sort.c:2164 src/sort.c:3287 src/sort.c:3930
+#: src/sort.c:4021 src/sort.c:4024
 msgid "open failed"
 msgstr "неуспешно отваряне"
 
@@ -9849,7 +9857,7 @@ msgstr "неуспешно отваряне"
 msgid "fflush failed"
 msgstr "неуспешно изчистване на буферите с „fflush“"
 
-#: src/sort.c:1019 src/sort.c:2159 src/sort.c:4906
+#: src/sort.c:1019 src/sort.c:2167 src/sort.c:4913
 msgid "close failed"
 msgstr "неуспешно затваряне"
 
@@ -9896,182 +9904,182 @@ msgstr "паралелността не може да е 0"
 msgid "stat failed"
 msgstr "неуспешно изпълнение на „stat“"
 
-#: src/sort.c:1803
+#: src/sort.c:1811
 msgid "read failed"
 msgstr "неуспешно прочитане"
 
-#: src/sort.c:2175
+#: src/sort.c:2183
 #, c-format
 msgid "string transformation failed"
 msgstr "неуспешно преобразуване на низове"
 
-#: src/sort.c:2178
+#: src/sort.c:2186
 #, c-format
 msgid "the original string was %s"
 msgstr "първоначалният низ бе „%s“"
 
-#: src/sort.c:2341
+#: src/sort.c:2349
 #, c-format
 msgid "^ no match for key\n"
 msgstr "↑ няма съвпадение по ключа\n"
 
-#: src/sort.c:2529
+#: src/sort.c:2537
 #, c-format
 msgid "obsolescent key %s used; consider %s instead"
 msgstr "използваният ключ „%s“ е остарял, заменете го с „%s“"
 
-#: src/sort.c:2536
+#: src/sort.c:2544
 #, c-format
 msgid "key %lu has zero width and will be ignored"
 msgstr "ключ №%lu е с нулева дължина и се прескача"
 
-#: src/sort.c:2545
+#: src/sort.c:2553
 #, c-format
 msgid "leading blanks are significant in key %lu; consider also specifying 'b'"
 msgstr "водещите интервали се значими за ключ №%lu.  Може да укажете и опцията „b“"
 
-#: src/sort.c:2559
+#: src/sort.c:2567
 #, c-format
 msgid "key %lu is numeric and spans multiple fields"
 msgstr "ключ №%lu е число и заема няколко полета"
 
-#: src/sort.c:2594
+#: src/sort.c:2602
 #, c-format
 msgid "field separator %s is treated as a group separator in numbers"
 msgstr "разделителят на полета „%s“ се обработва като разделител на групи в число"
 
-#: src/sort.c:2607
+#: src/sort.c:2615
 #, c-format
 msgid "field separator %s is treated as a decimal point in numbers"
 msgstr "разделителят на полета „%s“ се обработва като десетична запетая в число"
 
-#: src/sort.c:2615
+#: src/sort.c:2623
 #, c-format
 msgid "field separator %s is treated as a minus sign in numbers"
 msgstr "разделителят на полета „%s“ се обработва като отрицателен знак в число"
 
-#: src/sort.c:2622
+#: src/sort.c:2630
 #, c-format
 msgid "field separator %s is treated as a plus sign in numbers"
 msgstr "разделителят на полета „%s“ се обработва като положителен знак в число"
 
-#: src/sort.c:2634
+#: src/sort.c:2642
 #, c-format
 msgid "numbers use %s as a decimal point in this locale"
 msgstr "числата ползват „%s“ като десетична запетая в този локал"
 
-#: src/sort.c:2642
+#: src/sort.c:2650
 #, c-format
 msgid "the multi-byte number group separator in this locale is not supported"
 msgstr "в този локал не се поддържа многобайтов разделител на групи в числа"
 
-#: src/sort.c:2658
+#: src/sort.c:2666
 #, c-format
 msgid "option '-%s' is ignored"
 msgid_plural "options '-%s' are ignored"
 msgstr[0] "опцията „-%s“ се прескача"
 msgstr[1] "опциите „-%s“ се прескачат"
 
-#: src/sort.c:2664
+#: src/sort.c:2672
 #, c-format
 msgid "option '-r' only applies to last-resort comparison"
 msgstr "опцията „-r“ се отнася само за последната (резервна) подредба"
 
-#: src/sort.c:2941 src/sort.c:2950
+#: src/sort.c:2949 src/sort.c:2958
 msgid "write failed"
 msgstr "неуспешен запис"
 
-#: src/sort.c:2993
+#: src/sort.c:3000
 #, c-format
-msgid "%s: %s:%s: disorder: "
-msgstr "%s: %s:%s: разбърканост: "
+msgid "%s: %s:%ju: disorder: "
+msgstr "%s: %s:%ju: разбърканост: "
 
-#: src/sort.c:2996
+#: src/sort.c:3002
 msgid "standard error"
 msgstr "стандартна грешка"
 
-#: src/sort.c:3908
+#: src/sort.c:3914
 msgid "cannot read"
 msgstr "не може да се прочете"
 
-#: src/sort.c:4182
+#: src/sort.c:4188
 #, c-format
 msgid "%s: invalid field specification %s"
 msgstr "%s: неправилно указано поле — „%s“"
 
-#: src/sort.c:4191
+#: src/sort.c:4197
 #, c-format
 msgid "options '-%s' are incompatible"
 msgstr "опциите „-%s“ са несъвместими"
 
-#: src/sort.c:4241
+#: src/sort.c:4247
 #, c-format
 msgid "%s: invalid count at start of %s"
 msgstr "%s: грешен номер на ред в началото на „%s“"
 
-#: src/sort.c:4502
+#: src/sort.c:4508
 msgid "invalid number after '-'"
 msgstr "грешно число след „--“"
 
-#: src/sort.c:4505 src/sort.c:4591 src/sort.c:4619
+#: src/sort.c:4511 src/sort.c:4597 src/sort.c:4625
 msgid "invalid number after '.'"
 msgstr "грешно число след „.“"
 
-#: src/sort.c:4518 src/sort.c:4624
+#: src/sort.c:4524 src/sort.c:4630
 msgid "stray character in field spec"
 msgstr "излишен знак в указателя на поле"
 
-#: src/sort.c:4565
+#: src/sort.c:4571
 #, c-format
 msgid "multiple compress programs specified"
 msgstr "указани са множество програми за компресиране"
 
-#: src/sort.c:4582
+#: src/sort.c:4588
 msgid "invalid number at field start"
 msgstr "неправилно число в началото на поле"
 
-#: src/sort.c:4586 src/sort.c:4614
+#: src/sort.c:4592 src/sort.c:4620
 msgid "field number is zero"
 msgstr "номерът на поле е 0"
 
-#: src/sort.c:4595
+#: src/sort.c:4601
 msgid "character offset is zero"
 msgstr "отместването по знак е 0"
 
-#: src/sort.c:4610
+#: src/sort.c:4616
 msgid "invalid number after ','"
 msgstr "неправилно число след „.“"
 
-#: src/sort.c:4660
+#: src/sort.c:4666
 #, c-format
 msgid "empty tab"
 msgstr "празна табулация"
 
-#: src/sort.c:4743 src/wc.c:840
+#: src/sort.c:4749 src/wc.c:838
 #, c-format
 msgid "cannot read file names from %s"
 msgstr "имената на файловете не може да се прочетат от „%s“"
 
-#: src/sort.c:4765
+#: src/sort.c:4772
 #, c-format
 msgid "%s:%lu: invalid zero-length file name"
 msgstr "„%s:%lu“: име с нулева дължина е неправилно за файл"
 
-#: src/sort.c:4771
+#: src/sort.c:4778
 #, c-format
 msgid "no input from %s"
 msgstr "няма вход от „%s“"
 
-#: src/sort.c:4824
+#: src/sort.c:4831
 #, c-format
 msgid "text ordering performed using %s sorting rules"
 msgstr "подредба според правилата „%s“"
 
-#: src/sort.c:4828
+#: src/sort.c:4835
 msgid "text ordering performed using simple byte comparison"
 msgstr "подредба чрез побайтово сравнение"
 
-#: src/sort.c:4860
+#: src/sort.c:4867
 #, c-format
 msgid "extra operand %s not allowed with -%c"
 msgstr "опцията „-%2$c“ е несъвместима с допълнителния операнд „%1$s“"
@@ -10149,11 +10157,11 @@ msgid ""
 "\n"
 "CHUNKS may be:\n"
 "  N       split into N files based on size of input\n"
-"  K/N     output Kth of N to stdout\n"
+"  K/N     output Kth of N to standard output\n"
 "  l/N     split into N files without splitting lines/records\n"
-"  l/K/N   output Kth of N to stdout without splitting lines/records\n"
+"  l/K/N   output Kth of N to standard output without splitting lines/records\n"
 "  r/N     like 'l' but use round robin distribution\n"
-"  r/K/N   likewise but only output Kth of N to stdout\n"
+"  r/K/N   likewise but only output Kth of N to standard output\n"
 msgstr ""
 "\n"
 "ПАРЧЕТАта може да са:\n"
@@ -10294,20 +10302,20 @@ msgstr "неправилен размер на входно/изходен бл�
 
 #: src/split.c:1561
 #, c-format
-msgid "--filter does not process a chunk extracted to stdout"
-msgstr "опцията „--filter“ не се прилага към парчета, изведени на стандартния вход"
+msgid "--filter does not process a chunk extracted to standard output"
+msgstr "опцията „--filter“ не се прилага към парчета, изведени на стандартния изход"
 
-#: src/split.c:1574
+#: src/split.c:1575
 #, c-format
 msgid "invalid number of lines: %s"
 msgstr "недопустим брой редове: %s"
 
-#: src/split.c:1601
+#: src/split.c:1602
 #, c-format
 msgid "numerical suffix start value is too large for the suffix length"
 msgstr "началната стойност на числовия суфикс е прекалено голяма за дължината му"
 
-#: src/split.c:1638
+#: src/split.c:1639
 #, c-format
 msgid "%s: cannot determine file size"
 msgstr "%s: размерът на файла не може да се определи"
@@ -10696,27 +10704,27 @@ msgstr ""
 "Някои филтри, като „dd“, „cat“ и др.) не използват потоци за входно/изходни\n"
 "операции и не се влияят от промяната на настройките чрез „stdbuf“.\n"
 
-#: src/stdbuf.c:244
+#: src/stdbuf.c:247
 #, c-format
 msgid "failed to find %s"
 msgstr "командата „%s“ не е открита"
 
-#: src/stdbuf.c:267 src/stdbuf.c:298
+#: src/stdbuf.c:270 src/stdbuf.c:301
 #, c-format
 msgid "failed to update the environment with %s"
 msgstr "неуспешна промяна на средата чрез „%s“"
 
-#: src/stdbuf.c:343
+#: src/stdbuf.c:346
 #, c-format
-msgid "line buffering stdin is meaningless"
+msgid "line buffering standard input is meaningless"
 msgstr "поредовото буфериране на стандартния вход е безсмислено"
 
-#: src/stdbuf.c:374
+#: src/stdbuf.c:377
 #, c-format
 msgid "you must specify a buffering mode option"
 msgstr "трябва да укажете опция за режима на буфериране"
 
-#: src/stty.c:544
+#: src/stty.c:545
 #, c-format
 msgid ""
 "Usage: %s [-F DEVICE | --file=DEVICE] [SETTING]...\n"
@@ -10727,15 +10735,15 @@ msgstr ""
 "     или: %s [-F УСТРОЙСТВО | --file=УСТРОЙСТВО] [-a|--all]\n"
 "     или: %s [-F УСТРОЙСТВО | --file=УСТРОЙСТВО] [-g|--save]\n"
 
-#: src/stty.c:550
+#: src/stty.c:551
 msgid "Print or change terminal characteristics.\n"
 msgstr "Извеждане или промяна на характеристиките на терминала.\n"
 
-#: src/stty.c:556
+#: src/stty.c:557
 msgid ""
 "  -a, --all          print all current settings in human-readable form\n"
 "  -g, --save         print all current settings in a stty-readable form\n"
-"  -F, --file=DEVICE  open and use the specified DEVICE instead of stdin\n"
+"  -F, --file=DEVICE  open and use DEVICE instead of standard input\n"
 msgstr ""
 "  -a, --all          извеждане на всички настройки във формат, четим от хора\n"
 "  -g, --save         извеждане на всички настройки във формат, четим от stty\n"
@@ -10743,7 +10751,7 @@ msgstr ""
 "                     отваряне и използване на посоченото УСТРОЙСТВО вместо\n"
 "                     стандартния вход\n"
 
-#: src/stty.c:563
+#: src/stty.c:564
 msgid ""
 "\n"
 "Optional - before SETTING indicates negation.  An * marks non-POSIX\n"
@@ -10754,7 +10762,7 @@ msgstr ""
 "са означени настройките, която не са от POSIX.  Кои настройки са допустими\n"
 "зависи от използваната система.\n"
 
-#: src/stty.c:568
+#: src/stty.c:569
 msgid ""
 "\n"
 "Special characters:\n"
@@ -10762,17 +10770,17 @@ msgstr ""
 "\n"
 "Специални знаци:\n"
 
-#: src/stty.c:572
+#: src/stty.c:573
 msgid " * discard CHAR  CHAR will toggle discarding of output\n"
 msgstr " • discard ЗНАК  ЗНАК, превключващ изхвърлянето на изхода\n"
 
-#: src/stty.c:577
+#: src/stty.c:578
 msgid " * dsusp CHAR    CHAR will send a terminal stop signal once input flushed\n"
 msgstr ""
 " • dsusp ЗНАК    ЗНАК, изпращащ сигнал „terminal stop“ (спиране на\n"
 "                 терминала), при изчистването на буферите на входа\n"
 
-#: src/stty.c:581
+#: src/stty.c:582
 msgid ""
 "   eof CHAR      CHAR will send an end of file (terminate the input)\n"
 "   eol CHAR      CHAR will end the line\n"
@@ -10780,11 +10788,11 @@ msgstr ""
 "   eof ЗНАК      ЗНАК, изпращащ сигнал край на файл (ще прекрати входа)\n"
 "   eol ЗНАК      ЗНАК, завършващ реда\n"
 
-#: src/stty.c:586
+#: src/stty.c:587
 msgid " * eol2 CHAR     alternate CHAR for ending the line\n"
 msgstr " • eol2 ЗНАК     алтернативен ЗНАК за край на ред\n"
 
-#: src/stty.c:590
+#: src/stty.c:591
 msgid ""
 "   erase CHAR    CHAR will erase the last character typed\n"
 "   intr CHAR     CHAR will send an interrupt signal\n"
@@ -10794,23 +10802,23 @@ msgstr ""
 "   intr ЗНАК     ЗНАК, изпращащ сигнал за прекъсване\n"
 "   kill ЗНАК     ЗНАК, изтриващ текущия ред\n"
 
-#: src/stty.c:596
+#: src/stty.c:597
 msgid " * lnext CHAR    CHAR will enter the next character quoted\n"
 msgstr " • lnext ЗНАК    ЗНАК, въвеждащ следващия знак цитиран\n"
 
-#: src/stty.c:601
+#: src/stty.c:602
 msgid " * status CHAR   CHAR will send an info signal\n"
 msgstr " • status CHAR   ЗНАК, изпращащ сигнал за информация\n"
 
-#: src/stty.c:605
+#: src/stty.c:606
 msgid "   quit CHAR     CHAR will send a quit signal\n"
 msgstr "   quit ЗНАК     ЗНАК, изпращащ сигнал за прекратяване (quit)\n"
 
-#: src/stty.c:609
+#: src/stty.c:610
 msgid " * rprnt CHAR    CHAR will redraw the current line\n"
 msgstr " • rprnt ЗНАК    ЗНАК, извеждащ целия текущ ред наново\n"
 
-#: src/stty.c:613
+#: src/stty.c:614
 msgid ""
 "   start CHAR    CHAR will restart the output after stopping it\n"
 "   stop CHAR     CHAR will stop the output\n"
@@ -10820,18 +10828,18 @@ msgstr ""
 "   stop ЗНАК     ЗНАК, спиращ извеждането\n"
 "   susp ЗНАК     ЗНАК, изпращащ сигнал „спиране на терминала“\n"
 
-#: src/stty.c:619
+#: src/stty.c:620
 msgid " * swtch CHAR    CHAR will switch to a different shell layer\n"
 msgstr ""
 " • swtch ЗНАК    ЗНАК, превключващ към друг слой на обвивката (остарял начин\n"
 "                 за управление на задачите под System V)\n"
 "\n"
 
-#: src/stty.c:624
+#: src/stty.c:625
 msgid " * werase CHAR   CHAR will erase the last word typed\n"
 msgstr " • werase ЗНАК   ЗНАК, изтриващ последната въведена дума\n"
 
-#: src/stty.c:628
+#: src/stty.c:629
 msgid ""
 "\n"
 "Special settings:\n"
@@ -10841,7 +10849,7 @@ msgstr ""
 "Специални настройки:\n"
 "  N             задаване на скорост за входа и изхода от N бода\n"
 
-#: src/stty.c:634
+#: src/stty.c:635
 msgid ""
 "   cols N        tell the kernel that the terminal has N columns\n"
 " * columns N     same as cols N\n"
@@ -10849,30 +10857,30 @@ msgstr ""
 "   cols N        задаване към ядрото, че терминалът има N колони\n"
 " • columns N     същото като „cols N“\n"
 
-#: src/stty.c:639
+#: src/stty.c:640
 #, c-format
 msgid " * [-]drain      wait for transmission before applying settings (%s by default)\n"
 msgstr ""
 " • [-]drain      изчакване за предаване на данни, преди прилагането на\n"
 "                 настройките (стандартно е „%s“)\n"
 
-#: src/stty.c:641
+#: src/stty.c:642
 msgid "on"
 msgstr "вкл."
 
-#: src/stty.c:641
+#: src/stty.c:642
 msgid "off"
 msgstr "изкл."
 
-#: src/stty.c:642
+#: src/stty.c:643
 msgid "   ispeed N      set the input speed to N\n"
 msgstr "   ispeed N      скоростта на входа да е N\n"
 
-#: src/stty.c:646
+#: src/stty.c:647
 msgid " * line N        use line discipline N\n"
 msgstr " • line N        дисциплината на реда да е N\n"
 
-#: src/stty.c:650
+#: src/stty.c:651
 msgid ""
 "   min N         with -icanon, set N characters minimum for a completed read\n"
 "   ospeed N      set the output speed to N\n"
@@ -10880,7 +10888,7 @@ msgstr ""
 "   min N         с „-icanon“ — задаване на поне N знака за завършено четене\n"
 "   ospeed N      задаване на скорост на изхода N бода\n"
 
-#: src/stty.c:655
+#: src/stty.c:656
 msgid ""
 "   rows N        tell the kernel that the terminal has N rows\n"
 "   size          print the number of rows and columns according to the kernel\n"
@@ -10888,7 +10896,7 @@ msgstr ""
 "   rows N        задаване към ядрото, че терминалът има N реда\n"
 "   size          извеждане на броя редове и колони според ядрото\n"
 
-#: src/stty.c:660
+#: src/stty.c:661
 msgid ""
 "   speed         print the terminal speed\n"
 "   time N        with -icanon, set read timeout of N tenths of a second\n"
@@ -10897,7 +10905,7 @@ msgstr ""
 "   time N        с „-icanon“ — изтичане на времето за четене при изминаване\n"
 "                 на N десети от секундата\n"
 
-#: src/stty.c:664
+#: src/stty.c:665
 msgid ""
 "\n"
 "Control settings:\n"
@@ -10909,19 +10917,19 @@ msgstr ""
 "   [-]clocal     забраняване на сигналите за управление на модем\n"
 "   [-]cread      позволяване на получаването на входа\n"
 
-#: src/stty.c:671
+#: src/stty.c:672
 msgid " * [-]crtscts    enable RTS/CTS handshaking\n"
 msgstr " • [-]crtscts    включване на ръкостискане по „RTS/CTS“\n"
 
-#: src/stty.c:676
+#: src/stty.c:677
 msgid " * [-]cdtrdsr    enable DTR/DSR handshaking\n"
 msgstr " • [-]cdtrdsr    включване на ръкостискане по „DTR/DSR“\n"
 
-#: src/stty.c:680
+#: src/stty.c:681
 msgid "   csN           set character size to N bits, N in [5..8]\n"
 msgstr "   csN           задаване на размер на знака от N бита, N e 5/6/7/8\n"
 
-#: src/stty.c:683
+#: src/stty.c:684
 msgid ""
 "   [-]cstopb     use two stop bits per character (one with '-')\n"
 "   [-]hup        send a hangup signal when the last process closes the tty\n"
@@ -10937,13 +10945,13 @@ msgstr ""
 "                 такъв на входа\n"
 "   [-]parodd     задаване на текова четност (четна с „-“)\n"
 
-#: src/stty.c:691
+#: src/stty.c:692
 msgid " * [-]cmspar     use \"stick\" (mark/space) parity\n"
 msgstr ""
 " • [-]cmspar     псевдо проверка по четност (stick parity) — битът е винаги\n"
 "                 1 (mark) или 0 (space)\n"
 
-#: src/stty.c:695
+#: src/stty.c:696
 msgid ""
 "\n"
 "Input settings:\n"
@@ -10962,11 +10970,11 @@ msgstr ""
 "   [-]igncr      пренебрегване на знаците за връщане на каретката\n"
 "   [-]ignpar     пренебрегване на знаците с грешка на четността\n"
 
-#: src/stty.c:705
+#: src/stty.c:706
 msgid " * [-]imaxbel    beep and do not flush a full input buffer on a character\n"
 msgstr " • [-]imaxbel    звуков сигнал без изчистване на пълен входен буфер при нов знак\n"
 
-#: src/stty.c:709
+#: src/stty.c:710
 msgid ""
 "   [-]inlcr      translate newline to carriage return\n"
 "   [-]inpck      enable input parity checking\n"
@@ -10977,19 +10985,19 @@ msgstr ""
 "   [-]inpck      включване на проверка за четността на входа\n"
 "   [-]istrip     изчистване на старшия (8-мия) бит от входните знаци\n"
 
-#: src/stty.c:715
+#: src/stty.c:716
 msgid " * [-]iutf8      assume input characters are UTF-8 encoded\n"
 msgstr " • [-]iutf8      приемане, че входните знаци са кодирани в UTF-8\n"
 
-#: src/stty.c:720
+#: src/stty.c:721
 msgid " * [-]iuclc      translate uppercase characters to lowercase\n"
 msgstr " • [-]iuclc      заместване на главните знаци с малки\n"
 
-#: src/stty.c:725
+#: src/stty.c:726
 msgid " * [-]ixany      let any character restart output, not only start character\n"
 msgstr " • [-]ixany      всеки знак да рестартира извеждането (не само знакът за старт)\n"
 
-#: src/stty.c:729
+#: src/stty.c:730
 msgid ""
 "   [-]ixoff      enable sending of start/stop characters\n"
 "   [-]ixon       enable XON/XOFF flow control\n"
@@ -11001,7 +11009,7 @@ msgstr ""
 "   [-]parmrk     маркиране на грешките по четност (с последователност 255-0)\n"
 "   [-]tandem     същото като „[-]ixoff“\n"
 
-#: src/stty.c:735
+#: src/stty.c:736
 msgid ""
 "\n"
 "Output settings:\n"
@@ -11009,57 +11017,57 @@ msgstr ""
 "\n"
 "Настройки на изхода:\n"
 
-#: src/stty.c:740
+#: src/stty.c:741
 msgid " * bsN           backspace delay style, N in [0..1]\n"
 msgstr " • bsN           забавяне на обратното триене, N е 0/1\n"
 
-#: src/stty.c:745
+#: src/stty.c:746
 msgid " * crN           carriage return delay style, N in [0..3]\n"
 msgstr " • crN           забавяне на връщането на каретката, N е 0/1/2/3\n"
 
-#: src/stty.c:750
+#: src/stty.c:751
 msgid " * ffN           form feed delay style, N in [0..1]\n"
 msgstr " • ffN           забавяне при подаването на формуляра, N е 0/1\n"
 
-#: src/stty.c:755
+#: src/stty.c:756
 msgid " * nlN           newline delay style, N in [0..1]\n"
 msgstr " • nlN           забавяне на новия ред, N е 0/1\n"
 
-#: src/stty.c:760
+#: src/stty.c:761
 msgid " * [-]ocrnl      translate carriage return to newline\n"
 msgstr " • [-]ocrnl      заместване на връщането на каретката с нов ред\n"
 
-#: src/stty.c:765
+#: src/stty.c:766
 msgid " * [-]ofdel      use delete characters for fill instead of NUL characters\n"
 msgstr " • [-]ofdel      запълване с изтриващи знаци, а не с нулеви байтове\n"
 
-#: src/stty.c:770
+#: src/stty.c:771
 msgid " * [-]ofill      use fill (padding) characters instead of timing for delays\n"
 msgstr " • [-]ofill      забавяне чрез извеждане на запълващи знаци, а не с таймери\n"
 
-#: src/stty.c:775
+#: src/stty.c:776
 msgid " * [-]olcuc      translate lowercase characters to uppercase\n"
 msgstr " • [-]olcuc      заместване на малките букви с главни\n"
 
-#: src/stty.c:780
+#: src/stty.c:781
 msgid " * [-]onlcr      translate newline to carriage return-newline\n"
 msgstr ""
 " • [-]onlcr      заместване на новите редове с комбинация от\n"
 "                 връщане на каретката и нов ред\n"
 
-#: src/stty.c:785
+#: src/stty.c:786
 msgid " * [-]onlret     newline performs a carriage return\n"
 msgstr " • [-]onlret     знакът за нов ред извежда връщане на каретката\n"
 
-#: src/stty.c:790
+#: src/stty.c:791
 msgid " * [-]onocr      do not print carriage returns in the first column\n"
 msgstr " • [-]onocr      без извеждане на връщането на каретката в първата колона\n"
 
-#: src/stty.c:794
+#: src/stty.c:795
 msgid "   [-]opost      postprocess output\n"
 msgstr "   [-]opost      допълнителна, последваща обработка на изхода\n"
 
-#: src/stty.c:798
+#: src/stty.c:799
 msgid ""
 " * tabN          horizontal tab delay style, N in [0..3]\n"
 " * tabs          same as tab0\n"
@@ -11069,11 +11077,11 @@ msgstr ""
 " • tabs          същото като „tab0“\n"
 " • -tabs         същото като „tab3“\n"
 
-#: src/stty.c:805
+#: src/stty.c:806
 msgid " * vtN           vertical tab delay style, N in [0..1]\n"
 msgstr " • vtN           забавяне при вертикална табулация, N е 0/1\n"
 
-#: src/stty.c:809
+#: src/stty.c:810
 msgid ""
 "\n"
 "Local settings:\n"
@@ -11084,7 +11092,7 @@ msgstr ""
 "   [-]crterase   локално извеждане на изтриващите знаци като\n"
 "                 backspace-space-backspace\n"
 
-#: src/stty.c:815
+#: src/stty.c:816
 msgid ""
 " * crtkill       kill all line by obeying the echoprt and echoe settings\n"
 " * -crtkill      kill all line by obeying the echoctl and echok settings\n"
@@ -11092,21 +11100,21 @@ msgstr ""
 " • crtkill       заличаване на реда според настройките „echoprt“ и „echoe“\n"
 " • -crtkill      заличаване на реда според настройките „echoctl“ и „echok“\n"
 
-#: src/stty.c:821
+#: src/stty.c:822
 msgid " * [-]ctlecho    echo control characters in hat notation ('^c')\n"
 msgstr ""
 " • [-]ctlecho    локално извеждане на контролните знаци, екранирани с „шапки“\n"
 "                 (напр. „^c“)\n"
 
-#: src/stty.c:825
+#: src/stty.c:826
 msgid "   [-]echo       echo input characters\n"
 msgstr "   [-]echo       локално извеждане на входните знаци\n"
 
-#: src/stty.c:829
+#: src/stty.c:830
 msgid " * [-]echoctl    same as [-]ctlecho\n"
 msgstr " • [-]echoctl    същото като „[-]ctlecho“\n"
 
-#: src/stty.c:833
+#: src/stty.c:834
 msgid ""
 "   [-]echoe      same as [-]crterase\n"
 "   [-]echok      echo a newline after a kill character\n"
@@ -11114,31 +11122,31 @@ msgstr ""
 "   [-]echoe      същото като „[-]crterase“\n"
 "   [-]echok      локално извеждане на нов ред след заличаващ знак\n"
 
-#: src/stty.c:838
+#: src/stty.c:839
 msgid " * [-]echoke     same as [-]crtkill\n"
 msgstr " • [-]echoke     същото като „[-]crtkill“\n"
 
-#: src/stty.c:842
+#: src/stty.c:843
 msgid "   [-]echonl     echo newline even if not echoing other characters\n"
 msgstr ""
 "   [-]echonl     локално извеждане на новите редове, дори когато другите знаци\n"
 "                 не се извеждат\n"
 
-#: src/stty.c:846
+#: src/stty.c:847
 msgid " * [-]echoprt    echo erased characters backward, between '\\' and '/'\n"
 msgstr " • [-]echoprt    локално извеждане между „\\“ и „/“ на изтритите знаци\n"
 
-#: src/stty.c:851
+#: src/stty.c:852
 msgid " * [-]extproc    enable \"LINEMODE\"; useful with high latency links\n"
 msgstr ""
 " • [-]extproc    включване на поредов режим „LINEMODE“ — полезно при връзки\n"
 "                 с висока латентност\n"
 
-#: src/stty.c:856
+#: src/stty.c:857
 msgid " * [-]flusho     discard output\n"
 msgstr " • [-]flusho     изхвърляне на изхода\n"
 
-#: src/stty.c:860
+#: src/stty.c:861
 #, c-format
 msgid ""
 "   [-]icanon     enable special characters: %s\n"
@@ -11147,7 +11155,7 @@ msgstr ""
 "   [-]icanon     включване на управляващите знаци: %s\n"
 "   [-]iexten     включване на управляващите знаци извън POSIX\n"
 
-#: src/stty.c:871
+#: src/stty.c:872
 msgid ""
 "   [-]isig       enable interrupt, quit, and suspend special characters\n"
 "   [-]noflsh     disable flushing after interrupt and quit special characters\n"
@@ -11157,23 +11165,23 @@ msgstr ""
 "   [-]noflsh     без изчистване на буферите след знаците за\n"
 "                 „interrupt“ и „quit“\n"
 
-#: src/stty.c:876
+#: src/stty.c:877
 msgid " * [-]prterase   same as [-]echoprt\n"
 msgstr " • [-]prterase   същото като „[-]echoprt“\n"
 
-#: src/stty.c:881
+#: src/stty.c:882
 msgid " * [-]tostop     stop background jobs that try to write to the terminal\n"
 msgstr ""
 " • [-]tostop     спиране на фоновите задачи, които извеждат информация\n"
 "                 на терминала\n"
 
-#: src/stty.c:886
+#: src/stty.c:887
 msgid " * [-]xcase      with icanon, escape with '\\' for uppercase characters\n"
 msgstr ""
 " • [-]xcase      с „icanon“ — заместване на главните букви с екранирани\n"
 "                 с „\\“ малки букви\n"
 
-#: src/stty.c:890
+#: src/stty.c:891
 msgid ""
 "\n"
 "Combination settings:\n"
@@ -11181,11 +11189,11 @@ msgstr ""
 "\n"
 "Комбинирани настройки:\n"
 
-#: src/stty.c:895
+#: src/stty.c:896
 msgid " * [-]LCASE      same as [-]lcase\n"
 msgstr " • [-]LCASE      същото като „[-]lcase“\n"
 
-#: src/stty.c:899
+#: src/stty.c:900
 msgid ""
 "   cbreak        same as -icanon\n"
 "   -cbreak       same as icanon\n"
@@ -11193,7 +11201,7 @@ msgstr ""
 "   cbreak        същото като „-icanon“\n"
 "   -cbreak       същото като „icanon“\n"
 
-#: src/stty.c:903
+#: src/stty.c:904
 msgid ""
 "   cooked        same as brkint ignpar istrip icrnl ixon opost isig\n"
 "                 icanon, eof and eol characters to their default values\n"
@@ -11204,12 +11212,12 @@ msgstr ""
 "                 стандартното си значение\n"
 "   -cooked       същото като „raw“\n"
 
-#: src/stty.c:908
+#: src/stty.c:909
 #, c-format
 msgid "   crt           same as %s\n"
 msgstr "   crt           същото като „%s“\n"
 
-#: src/stty.c:918
+#: src/stty.c:919
 #, c-format
 msgid ""
 "   dec           same as %s intr ^c erase 0177\n"
@@ -11218,11 +11226,11 @@ msgstr ""
 "   dec           същото като „%s intr ^c erase 0177\n"
 "                 kill ^u“\n"
 
-#: src/stty.c:933
+#: src/stty.c:934
 msgid " * [-]decctlq    same as [-]ixany\n"
 msgstr " • [-]decctlq    същото като „[-]ixany“\n"
 
-#: src/stty.c:937
+#: src/stty.c:938
 msgid ""
 "   ek            erase and kill characters to their default values\n"
 "   evenp         same as parenb -parodd cs7\n"
@@ -11232,11 +11240,11 @@ msgstr ""
 "   evenp         същото като „parenb -parodd cs7“\n"
 "   -evenp        същото като „-parenb cs8“\n"
 
-#: src/stty.c:943
+#: src/stty.c:944
 msgid " * [-]lcase      same as xcase iuclc olcuc\n"
 msgstr " • [-]lcase      същото като „xcase iuclc olcuc“\n"
 
-#: src/stty.c:947
+#: src/stty.c:948
 msgid ""
 "   litout        same as -parenb -istrip -opost cs8\n"
 "   -litout       same as parenb istrip opost cs7\n"
@@ -11244,7 +11252,7 @@ msgstr ""
 "   litout        същото като „-parenb -istrip -opost cs8“\n"
 "   -litout       същото като „parenb istrip opost cs7“\n"
 
-#: src/stty.c:951
+#: src/stty.c:952
 #, c-format
 msgid ""
 "   nl            same as %s\n"
@@ -11253,7 +11261,7 @@ msgstr ""
 "   nl            същото като „%s“\n"
 "   -nl           същото като „%s“\n"
 
-#: src/stty.c:969
+#: src/stty.c:970
 msgid ""
 "   oddp          same as parenb parodd cs7\n"
 "   -oddp         same as -parenb cs8\n"
@@ -11267,7 +11275,7 @@ msgstr ""
 "   pass8         същото като „-parenb -istrip cs8“\n"
 "   -pass8        същото като „parenb istrip cs7“\n"
 
-#: src/stty.c:976
+#: src/stty.c:977
 #, c-format
 msgid ""
 "   raw           same as -ignbrk -brkint -ignpar -parmrk -inpck -istrip\n"
@@ -11280,7 +11288,7 @@ msgstr ""
 "                 -isig%s min 1 time 0“\n"
 "   -raw          същото като „cooked“\n"
 
-#: src/stty.c:995
+#: src/stty.c:996
 #, c-format
 msgid ""
 "   sane          same as cread -ignbrk brkint -inlcr -igncr icrnl\n"
@@ -11297,7 +11305,7 @@ msgstr ""
 "                 %s“\n"
 "                 всички управляващи знаци запазват стандартната си стойност\n"
 
-#: src/stty.c:1081
+#: src/stty.c:1082
 msgid ""
 "\n"
 "Handle the tty line connected to standard input.  Without arguments,\n"
@@ -11312,89 +11320,89 @@ msgstr ""
 "„0x37“, „0177“ или „127“.  Специалните стойности „^-“ и „undef“ се използват,\n"
 "за да сe изключат съответните управляващи знаци.\n"
 
-#: src/stty.c:1108
+#: src/stty.c:1109
 #, c-format
 msgid "missing argument to %s"
 msgstr "липсва аргумент за %s"
 
-#: src/stty.c:1151 src/stty.c:1273
+#: src/stty.c:1152 src/stty.c:1274
 #, c-format
 msgid "invalid argument %s"
 msgstr "неправилен аргумент %s"
 
-#: src/stty.c:1177
+#: src/stty.c:1178
 #, c-format
 msgid "invalid ispeed %s"
 msgstr "неправилна скорост на входа (ispeed) %s"
 
-#: src/stty.c:1191
+#: src/stty.c:1192
 #, c-format
 msgid "invalid ospeed %s"
 msgstr "неправилна скорост на изхода (ospeed) %s"
 
-#: src/stty.c:1210
+#: src/stty.c:1211
 #, c-format
 msgid "%s: error setting %s"
 msgstr "%s: грешка при задаване на %s"
 
-#: src/stty.c:1250
+#: src/stty.c:1251
 #, c-format
 msgid "invalid line discipline %s"
 msgstr "неправилна дисциплина на редовете: %s"
 
-#: src/stty.c:1343
+#: src/stty.c:1344
 #, c-format
 msgid "only one device may be specified"
 msgstr "може да се посочва само едно устройство"
 
-#: src/stty.c:1381
+#: src/stty.c:1382
 #, c-format
 msgid ""
 "the options for verbose and stty-readable output styles are\n"
 "mutually exclusive"
 msgstr "опциите за четим от хора и четим от stty стилове са несъвместими"
 
-#: src/stty.c:1387
+#: src/stty.c:1388
 #, c-format
 msgid "when specifying an output style, modes may not be set"
 msgstr "при посочване на изходен стил не може да се настройват режими"
 
-#: src/stty.c:1405
+#: src/stty.c:1406
 #, c-format
 msgid "%s: couldn't reset non-blocking mode"
 msgstr "%s: не може наново да се зададе режим без блокиране"
 
-#: src/stty.c:1447
+#: src/stty.c:1448
 #, c-format
 msgid "indx: mode: actual mode"
 msgstr "инд.:режим:реален режим"
 
-#: src/stty.c:1458
+#: src/stty.c:1459
 #, c-format
 msgid "%s: unable to perform all requested operations"
 msgstr "%s: не може да се осъществят всички поискани операции"
 
-#: src/stty.c:1730
+#: src/stty.c:1731
 #, c-format
 msgid "unsupported ispeed %s"
 msgstr "неподдържана скорост на входа (ispeed) %s"
 
-#: src/stty.c:1736
+#: src/stty.c:1737
 #, c-format
 msgid "unsupported ospeed %s"
 msgstr "неподдържана скорост на изхода (ospeed) %s"
 
-#: src/stty.c:1822
+#: src/stty.c:1823
 #, c-format
 msgid "%s: no size information for this device"
 msgstr "%s: няма информация за размера на това устройство"
 
-#: src/stty.c:2084
+#: src/stty.c:2085
 #, c-format
 msgid "asymmetric input (%lu), output (%lu) speeds not supported"
 msgstr "не се поддържат асиметрични скорости на вход (%lu) и изход (%lu)"
 
-#: src/stty.c:2364
+#: src/stty.c:2330
 msgid "invalid integer argument"
 msgstr "неправилен целочислен аргумент"
 
@@ -11450,7 +11458,7 @@ msgstr "опциите „--data“ и „--file-system“ са несъвмес
 msgid "--data needs at least one argument"
 msgstr "опцията „--data“ изисква поне един аргумент"
 
-#: src/system.h:323
+#: src/system.h:331
 #, c-format
 msgid ""
 "\n"
@@ -11463,15 +11471,15 @@ msgstr ""
 "се предпочита пред версията, описана тук.  Проверете документацията на\n"
 "използваната от вас обвивка за поддържаните от нея опции.\n"
 
-#: src/system.h:329
+#: src/system.h:337
 msgid "      --help        display this help and exit\n"
 msgstr "      --help     извеждане на тази помощ и изход\n"
 
-#: src/system.h:331
+#: src/system.h:339
 msgid "      --version     output version information and exit\n"
 msgstr "      --version  извеждане на версията и изход\n"
 
-#: src/system.h:535
+#: src/system.h:541
 msgid ""
 "\n"
 "With no FILE, or when FILE is -, read standard input.\n"
@@ -11479,7 +11487,7 @@ msgstr ""
 "\n"
 "Ако ФАЙЛ няма или е „-“, се чете от стандартния вход.\n"
 
-#: src/system.h:542
+#: src/system.h:548
 msgid ""
 "\n"
 "Mandatory arguments to long options are mandatory for short options too.\n"
@@ -11488,7 +11496,7 @@ msgstr ""
 "Аргументите, които са задължителни за дългите опции, са задължителни и за късите\n"
 "варианти.\n"
 
-#: src/system.h:550
+#: src/system.h:556
 msgid ""
 "\n"
 "The SIZE argument is an integer and optional unit (example: 10K is 10*1024).\n"
@@ -11503,7 +11511,7 @@ msgstr ""
 "„M“(≡1000×1000), „GB“, „TB“, „PB“, „EB“, „ZB“, „YB“ са за степените на 1000.\n"
 "Приемат се и двоични префикси: KiB≡K, MiB≡M и т.н.\n"
 
-#: src/system.h:560
+#: src/system.h:566
 #, c-format
 msgid ""
 "\n"
@@ -11521,7 +11529,7 @@ msgstr ""
 "Иначе се използват единици от по 1024 байта (или 512, ако е зададена\n"
 "променливата „POSIXLY_CORRECT“).\n"
 
-#: src/system.h:570
+#: src/system.h:576
 msgid ""
 "\n"
 "UPDATE controls which existing files in the destination are replaced.\n"
@@ -11545,7 +11553,7 @@ msgstr ""
 "„older“ е стандартната стойност при задаване на „--update“ без аргумент —\n"
 "заместват се само файловете, които са по-стари от съответния им източник.\n"
 
-#: src/system.h:587
+#: src/system.h:593
 msgid ""
 "\n"
 "The backup suffix is '~', unless set with --suffix or SIMPLE_BACKUP_SUFFIX.\n"
@@ -11559,7 +11567,7 @@ msgstr ""
 "версиите може да се посочва с „--backup“ или с променливата „VERSION_CONTROL“.\n"
 "Допустимите стойности са:\n"
 
-#: src/system.h:594
+#: src/system.h:600
 msgid ""
 "  none, off       never make backups (even if --backup is given)\n"
 "  numbered, t     make numbered backups\n"
@@ -11571,7 +11579,7 @@ msgstr ""
 "  ⁃ existing, nil   номерирани, ако вече има номерирани, иначе — прости\n"
 "  ⁃ simple, never   винаги да се правят прости резервни копия\n"
 
-#: src/system.h:605
+#: src/system.h:611
 #, c-format
 msgid ""
 "\n"
@@ -11596,7 +11604,7 @@ msgstr ""
 "                         символна връзка\n"
 "  -P                     без обхождане на символните връзки\n"
 
-#: src/system.h:623
+#: src/system.h:629
 #, c-format
 msgid ""
 "\n"
@@ -11613,34 +11621,20 @@ msgstr ""
 "  ⁃ 127  ако КОМАНДАта не е открита\n"
 "  ⁃      изходният код но КОМАНДАта в останалите случаи\n"
 
-#: src/system.h:654
-#, c-format
-msgid ""
-"\n"
-"%s online help: <%s>\n"
-msgstr ""
-"\n"
-"Помощ за „%s“: <%s>\n"
-
-#: src/system.h:658
-#, c-format
-msgid "Report %s bugs to: <%s>\n"
-msgstr "Докладвайте грешки в „%s“: <%s>\n"
-
 #. TRANSLATORS: Replace LANG_CODE in this URL with your language code
 #. <https://translationproject.org/team/LANG_CODE.html> to form one of
 #. the URLs at https://translationproject.org/team/.  Otherwise, replace
 #. the entire URL with your translation team's email address.
-#: src/system.h:672
+#: src/system.h:671
 msgid "Report any translation bugs to <https://translationproject.org/team/>\n"
 msgstr "Докладвайте за грешки и проблеми с превода на <https://translationproject.org/team/bg.html>\n"
 
-#: src/system.h:679
+#: src/system.h:678
 #, c-format
 msgid "Full documentation <%s%s>\n"
 msgstr "Пълна документация <%s%s>\n"
 
-#: src/system.h:681
+#: src/system.h:680
 #, c-format
 msgid "or available locally via: info '(coreutils) %s%s'\n"
 msgstr ""
@@ -11648,12 +11642,12 @@ msgstr ""
 "\n"
 "  info '(coreutils) %s%s'\n"
 
-#: src/system.h:692
+#: src/system.h:691
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "За повече информация изпълнете „%s --help“.\n"
 
-#: src/system.h:738
+#: src/system.h:737
 #, c-format
 msgid ""
 "WARNING: Circular directory structure.\n"
@@ -11668,16 +11662,24 @@ msgstr ""
 "Следната директория е част от цикъла:\n"
 "  „%s“\n"
 
+#: src/system.h:830
+msgid "Valid arguments are:\n"
+msgstr "Възможните аргументи са:\n"
+
+#: src/system.h:835
+msgid "  - +FORMAT (e.g., +%H:%M) for a 'date'-style format\n"
+msgstr "  ⁃ +ФОРМАТ (напр. „+%H:%M“) за форматиране като дата\n"
+
 #. This is a proper name. See the gettext manual, section Names.
-#: src/tac.c:56
+#: src/tac.c:55
 msgid "Jay Lepreau"
 msgstr "Jay Lepreau"
 
-#: src/tac.c:123
+#: src/tac.c:122
 msgid "Write each FILE to standard output, last line first.\n"
 msgstr "Извеждане в обратен ред на редовете от всеки ФАЙЛ на стандартния изход.\n"
 
-#: src/tac.c:130
+#: src/tac.c:129
 msgid ""
 "  -b, --before             attach the separator before instead of after\n"
 "  -r, --regex              interpret the separator as a regular expression\n"
@@ -11687,37 +11689,37 @@ msgstr ""
 "  -r, --regex              интерпретиране на разделителя като регулярен израз\n"
 "  -s, --separator=НИЗ      за разделител да се ползва НИЗът, а не знакът за нов ред\n"
 
-#: src/tac.c:210 src/tac.c:220 src/tac.c:328
+#: src/tac.c:209 src/tac.c:219 src/tac.c:327
 #, c-format
 msgid "%s: seek failed"
 msgstr "%s: неуспешно позициониране със „seek“ във файл"
 
-#: src/tac.c:263
+#: src/tac.c:262
 #, c-format
 msgid "record too large"
 msgstr "твърде дълъг запис"
 
-#: src/tac.c:399 src/tac.c:411
+#: src/tac.c:398 src/tac.c:410
 #, c-format
 msgid "%s: write error"
 msgstr "%s: грешка при запис"
 
-#: src/tac.c:460
+#: src/tac.c:459
 #, c-format
 msgid "failed to open %s for reading"
 msgstr "„%s“ не може да се отвори за четене"
 
-#: src/tac.c:528
+#: src/tac.c:527
 #, c-format
 msgid "separator cannot be empty"
 msgstr "разделителят не може да е празен"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/tail.c:75
+#: src/tail.c:74
 msgid "Ian Lance Taylor"
 msgstr "Ian Lance Taylor"
 
-#: src/tail.c:272
+#: src/tail.c:282
 #, c-format
 msgid ""
 "Print the last %d lines of each FILE to standard output.\n"
@@ -11726,7 +11728,7 @@ msgstr ""
 "Извеждане на последните %d реда от всеки ФАЙЛ на стандартния изход.\n"
 "Когато има повече от един ФАЙЛ, пред всеки се поставя заглавие с името му.\n"
 
-#: src/tail.c:280
+#: src/tail.c:290
 msgid ""
 "  -c, --bytes=[+]NUM       output the last NUM bytes; or use -c +NUM to\n"
 "                             output starting with byte NUM of each file\n"
@@ -11735,7 +11737,7 @@ msgstr ""
 "                           „+“ води до извеждане на съдържанието на всеки файл\n"
 "                           след този БАЙТ\n"
 
-#: src/tail.c:284
+#: src/tail.c:294
 msgid ""
 "  -f, --follow[={name|descriptor}]\n"
 "                           output appended data as the file grows;\n"
@@ -11747,7 +11749,7 @@ msgstr ""
 "                           на аргумент е еднозначна с „--follow=descriptor“\n"
 "  -F                       същото като „--follow=name --retry“\n"
 
-#: src/tail.c:290
+#: src/tail.c:300
 #, c-format
 msgid ""
 "  -n, --lines=[+]NUM       output the last NUM lines, instead of the last %d;\n"
@@ -11757,7 +11759,7 @@ msgstr ""
 "                            „+“ води до извеждане на съдържанието на всеки файл\n"
 "                           след този РЕД\n"
 
-#: src/tail.c:296
+#: src/tail.c:306
 #, c-format
 msgid ""
 "      --max-unchanged-stats=N\n"
@@ -11775,9 +11777,9 @@ msgstr ""
 "                           подмяна на журналните файлове).  При наличието на\n"
 "                           „inotify“ рядко се налага ползвате тази опция\n"
 
-#: src/tail.c:306
+#: src/tail.c:316
 msgid ""
-"      --pid=PID            with -f, terminate after process ID, PID dies;\n"
+"      --pid=PID            with -f, exit after PID no longer exists;\n"
 "                             can be repeated to watch multiple processes\n"
 "  -q, --quiet, --silent    never output headers giving file names\n"
 "      --retry              keep trying to open a file if it is inaccessible\n"
@@ -11789,7 +11791,7 @@ msgstr ""
 "      --retry              продължаване с опитите да се отворят и недостъпните\n"
 "                           файлове\n"
 
-#: src/tail.c:312
+#: src/tail.c:322
 msgid ""
 "  -s, --sleep-interval=N   with -f, sleep for approximately N seconds\n"
 "                             (default 1.0) between iterations;\n"
@@ -11803,7 +11805,7 @@ msgstr ""
 "                           всеки N секунди\n"
 "  -v, --verbose            заглавията винаги да съдържат имената на файловете\n"
 
-#: src/tail.c:324
+#: src/tail.c:334
 msgid ""
 "\n"
 "NUM may have a multiplier suffix:\n"
@@ -11818,7 +11820,7 @@ msgstr ""
 "G≡1024×1024×1024 и т.н. за „T“, „P“, „E“, „Z“, „Y“, „R“ и „Y“.\n"
 "Приемат се и двоични префикси: KiB≡K, MiB≡M и т.н.\n"
 
-#: src/tail.c:332
+#: src/tail.c:342
 msgid ""
 "With --follow (-f), tail defaults to following the file descriptor, which\n"
 "means that even if a tail'ed file is renamed, tail will continue to track\n"
@@ -11834,164 +11836,159 @@ msgstr ""
 "ползвайте „--follow=name“.  Така се следи файлът с точно това име, без\n"
 "преименуването, изтриването и създаването да пречат.\n"
 
-#: src/tail.c:404
-#, c-format
-msgid "closing %s (fd=%d)"
-msgstr "Затваряне на „%s“ (файлов дескриптор=%d)"
-
-#: src/tail.c:501
+#: src/tail.c:398
 #, c-format
 msgid "%s: cannot seek to end-relative offset %jd"
 msgstr "%s: не може да се отиде на отместване „%jd“ спрямо края на файла"
 
-#: src/tail.c:955
+#: src/tail.c:434
+#, c-format
+msgid "closing %s (fd=%d)"
+msgstr "Затваряне на „%s“ (файлов дескриптор=%d)"
+
+#: src/tail.c:949
 #, c-format
 msgid "cannot determine location of %s. reverting to polling"
 msgstr "местоположението на „%s“ не може да се определи, ще се ползва периодична проверка"
 
-#: src/tail.c:1000
+#: src/tail.c:988
 #, c-format
 msgid "%s has been replaced with an untailable symbolic link"
 msgstr "„%s“ е заменен със символна връзка, с която командата „tail“ не може да работи"
 
-#: src/tail.c:1015
+#: src/tail.c:1002
 #, c-format
 msgid "%s has become inaccessible"
 msgstr "„%s“ е станал недостъпен"
 
-#: src/tail.c:1033
+#: src/tail.c:1018
 #, c-format
 msgid "%s has been replaced with an untailable file%s"
 msgstr "„%s“ е заменен с файл, с който командата „tail“ не може да работи%s"
 
-#: src/tail.c:1035 src/tail.c:2074
+#: src/tail.c:1020 src/tail.c:2024
 msgid "; giving up on this name"
 msgstr ", името няма да се обработва повече"
 
-#: src/tail.c:1041
+#: src/tail.c:1025
 #, c-format
 msgid "%s has been replaced with an untailable remote file"
 msgstr "„%s“ е заменен с отдалечен файл, с който командата „tail“ не може да работи"
 
-#: src/tail.c:1062
+#: src/tail.c:1048
 #, c-format
 msgid "%s has become accessible"
 msgstr "„%s“ е станал достъпен"
 
-#: src/tail.c:1074
+#: src/tail.c:1060
 #, c-format
 msgid "%s has appeared;  following new file"
 msgstr "„%s“ се е появил — следва се краят на новия файл"
 
-#: src/tail.c:1084
+#: src/tail.c:1070
 #, c-format
 msgid "%s has been replaced;  following new file"
 msgstr "„%s“ е заменен — следва се краят на новия файл"
 
-#: src/tail.c:1219
+#: src/tail.c:1198
 #, c-format
 msgid "%s: cannot change nonblocking mode"
 msgstr "%s: не може да се смени режимът към такъв без блокиране"
 
-#: src/tail.c:1272 src/tail.c:1445
+#: src/tail.c:1252 src/tail.c:1426
 #, c-format
 msgid "%s: file truncated"
 msgstr "%s: файлът бе отсечен"
 
-#: src/tail.c:1309 src/tail.c:1639
+#: src/tail.c:1291 src/tail.c:1616
 #, c-format
 msgid "no files remaining"
 msgstr "няма повече файлове"
 
-#: src/tail.c:1541
+#: src/tail.c:1518
 #, c-format
 msgid "cannot watch parent directory of %s"
 msgstr "текущата родителска директория не може да се наблюдава (в момента е „%s“)"
 
-#: src/tail.c:1544 src/tail.c:1561 src/tail.c:1756
+#: src/tail.c:1521 src/tail.c:1538 src/tail.c:1731
 #, c-format
 msgid "inotify resources exhausted"
 msgstr "ресурсите за „inotify“ са изчерпани"
 
-#: src/tail.c:1565 src/tail.c:1762
+#: src/tail.c:1542 src/tail.c:1737
 #, c-format
 msgid "cannot watch %s"
 msgstr "„%s“ не може да се наблюдава"
 
-#: src/tail.c:1609
+#: src/tail.c:1586
 #, c-format
 msgid "%s was replaced"
 msgstr "„%s“ бе заменен"
 
-#: src/tail.c:1682
+#: src/tail.c:1657
 #, c-format
 msgid "error waiting for inotify and output events"
 msgstr "грешка при изчакването на изходни събития и такива от „inotify“"
 
-#: src/tail.c:1701
+#: src/tail.c:1676
 #, c-format
 msgid "error reading inotify event"
 msgstr "грешка при четене на събития от „inotify“"
 
-#: src/tail.c:1719
+#: src/tail.c:1694
 #, c-format
 msgid "directory containing watched file was removed"
 msgstr "директория с наблюдавани файлове е премахната"
 
-#: src/tail.c:2072
+#: src/tail.c:2021
 #, c-format
 msgid "%s: cannot follow end of this type of file%s"
 msgstr "%s: краят на този вид файлове не може да се следва%s"
 
-#: src/tail.c:2252
+#: src/tail.c:2194
 msgid "invalid maximum number of unchanged stats between opens"
 msgstr "неправилен максимален брой достъпвания без промяна на информацията за достъп"
 
-#: src/tail.c:2266
+#: src/tail.c:2208
 msgid "invalid PID"
 msgstr "неправилен номер на процес"
 
-#: src/tail.c:2282
+#: src/tail.c:2226
 #, c-format
 msgid "invalid number of seconds: %s"
 msgstr "неправилен брой секунди: %s"
 
-#: src/tail.c:2301
+#: src/tail.c:2245
 #, c-format
 msgid "option used in invalid context -- %c"
 msgstr "опцията е използвана в неправилен контекст — „%c“"
 
-#: src/tail.c:2313
+#: src/tail.c:2257
 #, c-format
 msgid "warning: --retry ignored; --retry is useful only when following"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: опцията „--retry“ се пренебрегва — тя важи само при следване"
 
-#: src/tail.c:2317
+#: src/tail.c:2261
 #, c-format
 msgid "warning: --retry only effective for the initial open"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: опцията „--retry“ важи само при първоначалното отваряне"
 
-#: src/tail.c:2322
-#, c-format
-msgid "warning: PID ignored; --pid=PID is useful only when following"
-msgstr "ПРЕДУПРЕЖДЕНИЕ: номерът на процес се пренебрегва, опцията „--pid=PID“ важи само при следване"
-
-#: src/tail.c:2325
+#: src/tail.c:2268
 #, c-format
 msgid "warning: --pid=PID is not supported on this system"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: опцията „--pid=PID“ не се поддържа на тази система"
 
-#: src/tail.c:2427
+#: src/tail.c:2377
 #, c-format
 msgid "cannot follow %s by name"
 msgstr "„%s“ не може да се следва според името"
 
-#: src/tail.c:2442
+#: src/tail.c:2392
 #, c-format
 msgid "warning: following standard input indefinitely is ineffective"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: безкрайното следване на стандартния вход е безполезно"
 
-#: src/tail.c:2537
+#: src/tail.c:2492
 #, c-format
 msgid "inotify cannot be used, reverting to polling"
 msgstr "„inotify“ липсва, ще се ползва периодична проверка"
@@ -12068,54 +12065,46 @@ msgstr "„%s“ не може да се отвори за запис"
 msgid "failed to rewind stream for %s"
 msgstr "неуспешно пренавиване на потока за „%s“"
 
-#: src/test.c:121
+#: src/test.c:133
 #, c-format
 msgid "missing argument after %s"
 msgstr "липсва аргумент след „%s“"
 
-#: src/test.c:157
+#: src/test.c:169
 #, c-format
 msgid "invalid integer %s"
 msgstr "неправилно цяло число „%s“"
 
-#: src/test.c:235
+#: src/test.c:259
 #, c-format
 msgid "%s expected"
 msgstr "очаква се „%s“"
 
-#: src/test.c:238
+#: src/test.c:262
 #, c-format
 msgid "%s expected, found %s"
 msgstr "очаква се „%s“, а е получено „%s“"
 
-#: src/test.c:319
-msgid "-nt does not accept -l"
-msgstr "опцията „-nt“ е несъвместима с „-l“"
-
 #: src/test.c:332
+#, c-format
+msgid "%s does not accept -l"
+msgstr "опцията „%s“ е несъвместима с „-l“"
+
+#: src/test.c:341
 msgid "-ef does not accept -l"
 msgstr "опцията „-ef“ е несъвместима с „-l“"
 
-#: src/test.c:348
-msgid "-ot does not accept -l"
-msgstr "опцията „-ot“ е несъвместима с „-l“"
-
-#: src/test.c:357
-#, c-format
-msgid "%s: unknown binary operator"
-msgstr "%s: непознат бинарен оператор"
-
-#: src/test.c:401
+#: src/test.c:374
 #, c-format
 msgid "%s: unary operator expected"
 msgstr "%s: очаква се унарен оператор"
 
-#: src/test.c:637
+#: src/test.c:610
 #, c-format
 msgid "%s: binary operator expected"
 msgstr "%s: очаква се бинарен оператор"
 
-#: src/test.c:695
+#: src/test.c:668
 msgid ""
 "Usage: test EXPRESSION\n"
 "  or:  test\n"
@@ -12129,7 +12118,7 @@ msgstr ""
 "     или: [ ]\n"
 "     или: [ ОПЦИЯ\n"
 
-#: src/test.c:702
+#: src/test.c:675
 msgid ""
 "Exit with the status determined by EXPRESSION.\n"
 "\n"
@@ -12137,7 +12126,7 @@ msgstr ""
 "Изход с код-състояние, определен от ИЗРАЗ.\n"
 "\n"
 
-#: src/test.c:708
+#: src/test.c:681
 msgid ""
 "\n"
 "An omitted EXPRESSION defaults to false.  Otherwise,\n"
@@ -12147,7 +12136,7 @@ msgstr ""
 "Ако ИЗРАЗът е изпуснат, се приема лъжа.  Иначе ИЗРАЗ е истина и лъжа и определя\n"
 "кода за изход.  Той може да бъде:\n"
 
-#: src/test.c:713
+#: src/test.c:686
 msgid ""
 "\n"
 "  ( EXPRESSION )               EXPRESSION is true\n"
@@ -12161,7 +12150,7 @@ msgstr ""
 "  ИЗРАЗ_1 -a ИЗРАЗ_2           както ИЗРАЗ_1, така и ИЗРАЗ_2 са истина\n"
 "  ИЗРАЗ_1 -o ИЗРАЗ_2           поне един от ИЗРАЗ_1 и ИЗРАЗ_2 е истина\n"
 
-#: src/test.c:720
+#: src/test.c:693
 msgid ""
 "\n"
 "  -n STRING            the length of STRING is nonzero\n"
@@ -12181,7 +12170,7 @@ msgstr ""
 "  STRING1 > STRING2    STRING2 предхожда STRING1 в текущия локал\n"
 "  STRING1 < STRING2    STRING1 предхожда STRING2 в текущия локал\n"
 
-#: src/test.c:730
+#: src/test.c:703
 msgid ""
 "\n"
 "  INTEGER1 -eq INTEGER2   INTEGER1 is equal to INTEGER2\n"
@@ -12199,7 +12188,7 @@ msgstr ""
 "  ЦЯЛО_1 -lt ЦЯЛО_2       ЦЯЛО_1 е по-малко от ЦЯЛО_2\n"
 "  ЦЯЛО_1 -ne ЦЯЛО_2       ЦЯЛО_1 е различно от ЦЯЛО_2\n"
 
-#: src/test.c:739
+#: src/test.c:712
 msgid ""
 "\n"
 "  FILE1 -ef FILE2   FILE1 and FILE2 have the same device and inode numbers\n"
@@ -12211,7 +12200,7 @@ msgstr ""
 "  ФАЙЛ_1 -nt ФАЙЛ_2   ФАЙЛ_1 е по-нов (според датата на изменение) от ФАЙЛ_2\n"
 "  ФАЙЛ_1 -ot ФАЙЛ_2   ФАЙЛ_1 е по-стар (според датата на изменение) от ФАЙЛ_2\n"
 
-#: src/test.c:745
+#: src/test.c:718
 msgid ""
 "\n"
 "  -b FILE     FILE exists and is block special\n"
@@ -12225,7 +12214,7 @@ msgstr ""
 "  -d ФАЙЛ     ФАЙЛът съществува и е директория\n"
 "  -e ФАЙЛ     ФАЙЛът съществува\n"
 
-#: src/test.c:752
+#: src/test.c:725
 msgid ""
 "  -f FILE     FILE exists and is a regular file\n"
 "  -g FILE     FILE exists and is set-group-ID\n"
@@ -12239,7 +12228,7 @@ msgstr ""
 "  -G ФАЙЛ     ФАЙЛът съществува и се притежава от действащата група\n"
 "  -k ФАЙЛ     ФАЙЛът съществува и е с лепкав бит\n"
 
-#: src/test.c:759
+#: src/test.c:732
 msgid ""
 "  -L FILE     FILE exists and is a symbolic link (same as -h)\n"
 "  -N FILE     FILE exists and has been modified since it was last read\n"
@@ -12255,7 +12244,7 @@ msgstr ""
 "  -r ФАЙЛ     ФАЙЛът съществува и е достъпен за четене от потребителя\n"
 "  -s ФАЙЛ     ФАЙЛът съществува и има ненулев размер\n"
 
-#: src/test.c:767
+#: src/test.c:740
 msgid ""
 "  -S FILE     FILE exists and is a socket\n"
 "  -t FD       file descriptor FD is opened on a terminal\n"
@@ -12270,7 +12259,7 @@ msgstr ""
 "  -x ФАЙЛ     ФАЙЛът съществува и е изпълним файл (при директория:\n"
 "              може да се търси)\n"
 
-#: src/test.c:774
+#: src/test.c:747
 msgid ""
 "\n"
 "Except for -h and -L, all FILE-related tests dereference symbolic links.\n"
@@ -12284,7 +12273,7 @@ msgstr ""
 "\n"
 "Вместо ЦЯЛО число може да ползвате и „-l НИЗ“, което дава дължината на НИЗа.\n"
 
-#: src/test.c:780
+#: src/test.c:753
 msgid ""
 "\n"
 "Binary -a and -o are ambiguous.  Use 'test EXPR1 && test EXPR2'\n"
@@ -12294,7 +12283,7 @@ msgstr ""
 "Двоичните „-a“ и „-o“ не са еднозначни!  Вместо тях ползвайте:\n"
 "„test ИЗРАЗ_1 && test ИЗРАЗ_2“ или „test ИЗРАЗ_1 || test ИЗРАЗ_2“.\n"
 
-#: src/test.c:785
+#: src/test.c:758
 msgid ""
 "\n"
 "'[' honors --help and --version, but 'test' treats them as STRINGs.\n"
@@ -12303,26 +12292,26 @@ msgstr ""
 "„[“ приема опциите „--help“ и „--version“, а „test“ ги обработва по същия\n"
 "начин както произволен друг непразен НИЗ.\n"
 
-#: src/test.c:789
+#: src/test.c:762
 msgid "test and/or ["
 msgstr "„test“ и/или „[“"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/test.c:801
+#: src/test.c:774
 msgid "Kevin Braunsdorf"
 msgstr "Kevin Braunsdorf"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/test.c:802
+#: src/test.c:775
 msgid "Matthew Bradburn"
 msgstr "Matthew Bradburn"
 
-#: src/test.c:856
+#: src/test.c:829
 #, c-format
 msgid "missing %s"
 msgstr "липсва „%s“"
 
-#: src/test.c:870
+#: src/test.c:843
 #, c-format
 msgid "extra argument %s"
 msgstr "излишен аргумент „%s“"
@@ -12349,18 +12338,14 @@ msgstr "изпращане на сигнал „%s“ на командата �
 
 #: src/timeout.c:256
 #, c-format
-msgid ""
-"Usage: %s [OPTION] DURATION COMMAND [ARG]...\n"
-"  or:  %s [OPTION]\n"
-msgstr ""
-"Употреба: %s [ОПЦИЯ]… ПЕРИОД КОМАНДА [АРГУМЕНТ]…\n"
-"     или: %s [ОПЦИЯ]\n"
+msgid "Usage: %s [OPTION]... DURATION COMMAND [ARG]...\n"
+msgstr "Употреба: %s [ОПЦИЯ]… ПЕРИОД КОМАНДА [АРГУМЕНТ]…\n"
 
-#: src/timeout.c:260
+#: src/timeout.c:259
 msgid "Start COMMAND, and kill it if still running after DURATION.\n"
 msgstr "Изпълнение на КОМАНДАта и последващо прекратяване, ако не е приключила при изтичането на този ПЕРИОД.\n"
 
-#: src/timeout.c:266
+#: src/timeout.c:265
 msgid ""
 "  -f, --foreground\n"
 "                 when not running timeout directly from a shell prompt,\n"
@@ -12373,7 +12358,7 @@ msgstr ""
 "                 сигналите на терминала.  В този режим дъщерните процеси на\n"
 "                 командата не се ограничават по време\n"
 
-#: src/timeout.c:272
+#: src/timeout.c:271
 msgid ""
 "  -k, --kill-after=DURATION\n"
 "                 also send a KILL signal if COMMAND is still running\n"
@@ -12384,7 +12369,7 @@ msgstr ""
 "                 изпълнението си след това време за ИЗЧАКВАНЕ след\n"
 "                 изпращането на първоначалния сигнал\n"
 
-#: src/timeout.c:277
+#: src/timeout.c:276
 msgid ""
 "  -p, --preserve-status\n"
 "                 exit with the same status as COMMAND,\n"
@@ -12394,7 +12379,7 @@ msgstr ""
 "                 изход със същия код както КОМАНДАта, дори и ПЕРИОДът за\n"
 "                 изпълнението ѝ да изтече\n"
 
-#: src/timeout.c:282
+#: src/timeout.c:281
 msgid ""
 "  -s, --signal=SIGNAL\n"
 "                 specify the signal to be sent on timeout;\n"
@@ -12407,14 +12392,14 @@ msgstr ""
 "                 списък със сигнали може да получите като изпълните командата:\n"
 "                 „kill -l“\n"
 
-#: src/timeout.c:288
-msgid "  -v, --verbose  diagnose to stderr any signal sent upon timeout\n"
+#: src/timeout.c:287
+msgid "  -v, --verbose  diagnose to standard error any signal sent upon timeout\n"
 msgstr ""
 "  -v, --verbose  извеждане на стандартната грешка на изпратените сигнали\n"
 "                 при изтичането на периода\n"
 "                 \n"
 
-#: src/timeout.c:295
+#: src/timeout.c:294
 msgid ""
 "\n"
 "DURATION is a floating point number with an optional suffix:\n"
@@ -12429,7 +12414,7 @@ msgstr ""
 "  ⁃ „d“ за дни.\n"
 "Продължителност „0“ маха ограничението при изпълнение.\n"
 
-#: src/timeout.c:300
+#: src/timeout.c:299
 msgid ""
 "\n"
 "Upon timeout, send the TERM signal to COMMAND, if no other SIGNAL specified.\n"
@@ -12441,7 +12426,7 @@ msgstr ""
 "„TERM“ убива процеси, които не го блокират или прихващат.  Ако това се случи,\n"
 "пробвайте със сигнала „KILL“ (9), защото той сработва винаги.\n"
 
-#: src/timeout.c:306
+#: src/timeout.c:305
 msgid ""
 "\n"
 "Exit status:\n"
@@ -12461,32 +12446,32 @@ msgstr ""
 "  ⁃ 137  ако КОМАНДАта или „timeout“ получи сигнал „KILL“ (9) (137 = 128+9)\n"
 "  ⁃      изходният код но КОМАНДАта в останалите случаи\n"
 
-#: src/timeout.c:401 src/timeout.c:458
+#: src/timeout.c:385 src/timeout.c:442
 #, c-format
 msgid "warning: sigprocmask"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: неуспешно изпълнение на „sigprocmask“"
 
-#: src/timeout.c:480
+#: src/timeout.c:464
 #, c-format
 msgid "warning: disabling core dumps failed"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: неуспешно изключване на разтоварването на паметта във файл „core“"
 
-#: src/timeout.c:577
+#: src/timeout.c:561
 #, c-format
 msgid "child failed to reset signal mask"
 msgstr "дъщерният процес не можа да изчисти маската за обработка на сигнали"
 
-#: src/timeout.c:609
+#: src/timeout.c:593
 #, c-format
 msgid "error waiting for command"
 msgstr "грешка при изчакване на командата"
 
-#: src/timeout.c:620
+#: src/timeout.c:604
 #, c-format
 msgid "the monitored command dumped core"
 msgstr "изпълняваната команда разтовари паметта си във файл „core“"
 
-#: src/timeout.c:638
+#: src/timeout.c:622
 #, c-format
 msgid "unknown status from command (%d)"
 msgstr "непознат код за състояние от командата: %d"
@@ -12591,12 +12576,12 @@ msgstr ""
 "ПРЕДУПРЕЖДЕНИЕ: „touch %s“ e остарял вариант!  Ползвайте:\n"
 "„touch -t %04ld%02d%02d%02d%02d.%02d“"
 
-#: src/tr.c:287
+#: src/tr.c:286
 #, c-format
 msgid "Usage: %s [OPTION]... STRING1 [STRING2]\n"
 msgstr "Употреба: %s [ОПЦИЯ]… НИЗ_1 [НИЗ_2]\n"
 
-#: src/tr.c:291
+#: src/tr.c:290
 msgid ""
 "Translate, squeeze, and/or delete characters from standard input,\n"
 "writing to standard output.  STRING1 and STRING2 specify arrays of\n"
@@ -12621,7 +12606,7 @@ msgstr ""
 "  -t, --truncate-set1     първоначално МАСИВ_1 се съкращава до дължината\n"
 "                          на МАСИВ_2\n"
 
-#: src/tr.c:305
+#: src/tr.c:304
 msgid ""
 "\n"
 "ARRAYs are specified as strings of characters.  Most represent themselves.\n"
@@ -12649,7 +12634,7 @@ msgstr ""
 "  \\r              връщане на курсора (return)\n"
 "  \\t              хоризонтална табулация\n"
 
-#: src/tr.c:319
+#: src/tr.c:318
 msgid ""
 "  \\v              vertical tab\n"
 "  CHAR1-CHAR2     all characters from CHAR1 to CHAR2 in ascending order\n"
@@ -12673,7 +12658,7 @@ msgstr ""
 "  [:cntrl:]       всички управляващи знаци\n"
 "  [:digit:]       всички цифри\n"
 
-#: src/tr.c:330
+#: src/tr.c:329
 msgid ""
 "  [:graph:]       all printable characters, not including space\n"
 "  [:lower:]       all lower case letters\n"
@@ -12693,7 +12678,7 @@ msgstr ""
 "  [:xdigit:]      всички шестнадесетични цифри\n"
 "  [=ЗНАК=]        всички знаци, еквивалентни на ЗНАКа\n"
 
-#: src/tr.c:340
+#: src/tr.c:339
 msgid ""
 "\n"
 "Translation occurs if -d is not given and both STRING1 and STRING2 appear.\n"
@@ -12713,7 +12698,7 @@ msgstr ""
 "задължително трябва да използвате другия във втория масив. Свиването се прилага\n"
 "след извършването на замяната или триенето.\n"
 
-#: src/tr.c:508
+#: src/tr.c:507
 #, c-format
 msgid ""
 "warning: the ambiguous octal escape \\%c%c%c is being\n"
@@ -12722,52 +12707,52 @@ msgstr ""
 "ПРЕДУПРЕЖДЕНИЕ: нееднозначната осмична последователност: „\\%c%c%c“\n"
 "                е интерпретирана като двубайтовата последователност: „\\0%c%c, %c“"
 
-#: src/tr.c:517
+#: src/tr.c:516
 #, c-format
 msgid "warning: an unescaped backslash at end of string is not portable"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: самотна обратна наклонена черта в края на форматиращ низ"
 
-#: src/tr.c:667
+#: src/tr.c:666
 #, c-format
 msgid "range-endpoints of '%s-%s' are in reverse collating sequence order"
 msgstr "границите на интервала „%s-%s“ са в обратен ред"
 
-#: src/tr.c:809
+#: src/tr.c:808
 #, c-format
 msgid "invalid repeat count %s in [c*n] construct"
 msgstr "неправилен брой повторения %s в конструкция „[c*n]“"
 
-#: src/tr.c:886
+#: src/tr.c:885
 #, c-format
 msgid "missing character class name '[::]'"
 msgstr "името на класа̀ знаци „[::]“ липсва"
 
-#: src/tr.c:889
+#: src/tr.c:888
 #, c-format
 msgid "missing equivalence class character '[==]'"
 msgstr "знакът за клас на еквивалентност „[==]“ липсва"
 
-#: src/tr.c:904
+#: src/tr.c:903
 #, c-format
 msgid "invalid character class %s"
 msgstr "неправилен клас от знаци „%s“"
 
-#: src/tr.c:923
+#: src/tr.c:922
 #, c-format
 msgid "%s: equivalence class operand must be a single character"
 msgstr "%s: класът на еквивалентност трябва да се означи само един знак"
 
-#: src/tr.c:1200
+#: src/tr.c:1199
 #, c-format
 msgid "misaligned [:upper:] and/or [:lower:] construct"
 msgstr "лошо подравнена [:upper:] и/или [:lower:] конструкция"
 
-#: src/tr.c:1304
+#: src/tr.c:1303
 #, c-format
 msgid "too many characters in set"
 msgstr "множество с твърде много знаци"
 
-#: src/tr.c:1388
+#: src/tr.c:1387
 #, c-format
 msgid ""
 "when translating with string1 longer than string2,\n"
@@ -12776,22 +12761,22 @@ msgstr ""
 "при замяна, когато МНОЖЕСТВО_1 e по-дълго от МНОЖЕСТВО_2,\n"
 "второто не трябва да завършва с клас от знаци"
 
-#: src/tr.c:1443
+#: src/tr.c:1442
 #, c-format
 msgid "the [c*] repeat construct may not appear in string1"
 msgstr "конструкцията „[c*]“ не може да се появява в МНОЖЕСТВО_1"
 
-#: src/tr.c:1451
+#: src/tr.c:1450
 #, c-format
 msgid "only one [c*] repeat construct may appear in string2"
 msgstr "в МНОЖЕСТВО_2 може да се среща само конструкцията за повторение „[c*]“"
 
-#: src/tr.c:1457
+#: src/tr.c:1456
 #, c-format
 msgid "[=c=] expressions may not appear in string2 when translating"
 msgstr "при заместване не може да се срещат конструкции „[=c=]“ в МНОЖЕСТВО_2"
 
-#: src/tr.c:1462
+#: src/tr.c:1461
 #, c-format
 msgid ""
 "when translating, the only character classes that may appear in\n"
@@ -12800,12 +12785,12 @@ msgstr ""
 "при заместване единствените класове знаци, които може да се срещат в\n"
 "МНОЖЕСТВО_2 са „upper“ и „lower“"
 
-#: src/tr.c:1477
+#: src/tr.c:1476
 #, c-format
 msgid "when not truncating set1, string2 must be non-empty"
 msgstr "когато МНОЖЕСТВО_1 не се съкращава, МНОЖЕСТВО_2 не може да е празно"
 
-#: src/tr.c:1486
+#: src/tr.c:1485
 #, c-format
 msgid ""
 "when translating with complemented character classes,\n"
@@ -12814,20 +12799,20 @@ msgstr ""
 "при заместване с допълващи (обратни) класове знаци, МНОЖЕСТВО_2 трябва\n"
 "да покрива всички знаци от МНОЖЕСТВО_1"
 
-#: src/tr.c:1494
+#: src/tr.c:1493
 #, c-format
 msgid "the [c*] construct may appear in string2 only when translating"
 msgstr "конструкцията „[c*]“ може да се среща в МНОЖЕСТВО_2 само при заместване"
 
-#: src/tr.c:1746
+#: src/tr.c:1745
 msgid "Two strings must be given when both deleting and squeezing repeats."
 msgstr "Трябва да сe посочат двe множества при едновременно изтриване на знаци и отстраняване на повторения."
 
-#: src/tr.c:1748
+#: src/tr.c:1747
 msgid "Two strings must be given when translating."
 msgstr "При замяна трябва да се посочат двe множества."
 
-#: src/tr.c:1758
+#: src/tr.c:1757
 msgid "Only one string may be given when deleting without squeezing repeats."
 msgstr "Трябва да се посочи само един низ при изтриване без отстраняване на повторенията."
 
@@ -12988,7 +12973,7 @@ msgstr "%s: входните данни съдържат нечетен брой
 msgid "%s: input contains a loop:"
 msgstr "%s: входният файл съдържа цикъл:"
 
-#: src/tty.c:65
+#: src/tty.c:66
 msgid ""
 "Print the file name of the terminal connected to standard input.\n"
 "\n"
@@ -12998,7 +12983,12 @@ msgstr ""
 "\n"
 "  -s, --silent, --quiet   без извеждане, връщане само на код за изход\n"
 
-#: src/tty.c:126
+#: src/tty.c:129
+#, c-format
+msgid "ttyname error"
+msgstr "грешка за име на терминал (ttyname)"
+
+#: src/tty.c:130
 msgid "not a tty"
 msgstr "не е „tty“"
 
@@ -13342,22 +13332,22 @@ msgstr ""
 "                          „auto“ (автоматично), „always“ (винаги),\n"
 "                          „only“ (само общ сбор), „never“ (никога)\n"
 
-#: src/wc.c:945
+#: src/wc.c:943
 #, c-format
 msgid "total lines"
 msgstr "общо редове"
 
-#: src/wc.c:951
+#: src/wc.c:949
 #, c-format
 msgid "total words"
 msgstr "общо думи"
 
-#: src/wc.c:957
+#: src/wc.c:955
 #, c-format
 msgid "total characters"
 msgstr "общо знаци"
 
-#: src/wc.c:963
+#: src/wc.c:961
 #, c-format
 msgid "total bytes"
 msgstr "общо байтове"
@@ -13465,7 +13455,7 @@ msgstr "  -l, --login       извеждане на процесите за вл
 #: src/who.c:649
 msgid ""
 "      --lookup      attempt to canonicalize hostnames via DNS\n"
-"  -m                only hostname and user associated with stdin\n"
+"  -m                only hostname and user associated with standard input\n"
 "  -p, --process     print active processes spawned by init\n"
 msgstr ""
 "      --lookup      опит за извеждане на канонични мрежови имена на компютрите\n"
