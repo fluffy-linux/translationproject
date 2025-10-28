@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gdbm 1.23.90\n"
+"Project-Id-Version: gdbm 1.26\n"
 "Report-Msgid-Bugs-To: bug-gdbm@gnu.org\n"
-"POT-Creation-Date: 2024-06-17 17:56+0300\n"
-"PO-Revision-Date: 2025-01-30 20:52+0100\n"
+"POT-Creation-Date: 2025-07-30 13:18+0300\n"
+"PO-Revision-Date: 2025-10-12 17:56+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.7\n"
 
 #: src/bucket.c:399 src/bucket.c:685 src/falloc.c:211 src/falloc.c:337
 #: src/findkey.c:124 src/gdbmstore.c:168 src/update.c:36 src/update.c:76
@@ -217,45 +217,44 @@ msgstr "რეალური ბილიკის სახელის ამ
 msgid "Function usage error"
 msgstr "ფუნქციის გამოყენების შეცდომა"
 
-#: src/recover.c:272
+#: src/recover.c:270
 #, c-format
 msgid "can't read bucket #%d: %s"
 msgstr "ვერ წავიკითხე ბაკეტი #%d: %s"
 
-#: src/recover.c:300
+#: src/recover.c:298
 #, c-format
 msgid "can't read key pair %d:%d (%lu:%d): %s"
 msgstr "ვერ წავიკითხე გასაღებების წყვილი %d:%d (%lu:%d): %s"
 
-#: src/recover.c:330
+#: src/recover.c:328
 #, c-format
 msgid "ignoring duplicate key %d:%d (%lu:%d)"
 msgstr "გამოტოვებულია დუბლირებული გასაღები %d:%d (%lu:%d)"
 
-#: src/recover.c:340
+#: src/recover.c:338
 #, c-format
 msgid "fatal: can't store element %d:%d (%lu:%d): %s"
 msgstr "ფატალური შეცდომა: ვერ დავიმახსოვრე ელემენტი %d:%d (%lu:%d): %s"
 
 #: tools/datconv.c:291
-#, c-format
 msgid "(not enough data)"
 msgstr "(არასაკმარისი მონაცემები)"
 
-#: tools/datconv.c:383
+#: tools/datconv.c:391
 msgid "cannot convert"
 msgstr "გადაყვანა შეუძლებელია"
 
-#: tools/datconv.c:392
+#: tools/datconv.c:400
 #, c-format
 msgid "cannot convert value #%d: %s"
 msgstr "ვერ გადავიყვანე მნიშვნელობა #%d: %s"
 
-#: tools/datconv.c:418 tools/datconv.c:467
+#: tools/datconv.c:426 tools/datconv.c:475
 msgid "mixing tagged and untagged values is not allowed"
 msgstr "ჭდის მქონე და გარეშე მნიშვნელობების შერევა დაშვებული არაა"
 
-#: tools/datconv.c:472
+#: tools/datconv.c:480
 #, c-format
 msgid "%s: no such field in datum"
 msgstr "%s: მონაცემებში ასეთი ველი არაა"
@@ -395,7 +394,7 @@ msgstr "gdbm_setopt ჩავარდა: %s"
 msgid "error restoring metadata: %s (%s)"
 msgstr "მეტამონაცემების აღდგენის შეცდომა: %s (%s)"
 
-#: tools/gdbm_load.c:306 tools/gdbmshell.c:1674
+#: tools/gdbm_load.c:306 tools/gdbmshell.c:1810
 #, c-format
 msgid "cannot load from %s"
 msgstr "%s-დან ჩატვირთვა შეუძლებელია"
@@ -404,29 +403,29 @@ msgstr "%s-დან ჩატვირთვა შეუძლებელი�
 msgid "gdbm_setopt failed"
 msgstr "gdbm_setopt ჩავარდა"
 
-#: tools/gdbmshell.c:64 tools/gdbmshell.c:157 tools/gdbmshell.c:361
-#: tools/gdbmshell.c:497 tools/gdbmshell.c:905 tools/gdbmshell.c:942
-#: tools/gdbmshell.c:951
+#: tools/gdbmshell.c:65 tools/gdbmshell.c:158 tools/gdbmshell.c:331
+#: tools/gdbmshell.c:467 tools/gdbmshell.c:856 tools/gdbmshell.c:890
+#: tools/gdbmshell.c:899
 #, c-format
 msgid "%s failed"
 msgstr "%s -ის შეცდომა"
 
-#: tools/gdbmshell.c:120
+#: tools/gdbmshell.c:121
 #, c-format
 msgid "database %s already exists; overwrite"
 msgstr "ბაზა %s უკვე არსებბს. გადავაწერე"
 
-#: tools/gdbmshell.c:151
+#: tools/gdbmshell.c:152
 #, c-format
 msgid "cannot open database %s"
 msgstr "ბაზა %s ვერ გავხსენი"
 
-#: tools/gdbmshell.c:252
+#: tools/gdbmshell.c:247
 #, c-format
 msgid "Bucket #%d"
 msgstr "ბაკეტი #%d"
 
-#: tools/gdbmshell.c:255
+#: tools/gdbmshell.c:250
 #, c-format
 msgid ""
 "address     = %lu\n"
@@ -439,7 +438,7 @@ msgstr ""
 "ჰეშის პრეფიქსი = %08x\n"
 "მიმართვები  = %u"
 
-#: tools/gdbmshell.c:270
+#: tools/gdbmshell.c:265
 #, c-format
 msgid ""
 "count       = %d\n"
@@ -448,16 +447,15 @@ msgstr ""
 "რაოდენობა       = %d\n"
 "ჩატვირთვის ფაქტორი = %3d\n"
 
-#: tools/gdbmshell.c:275
+#: tools/gdbmshell.c:270
 msgid "Hash Table:\n"
 msgstr "ჰეშის ცხრილი:\n"
 
-#: tools/gdbmshell.c:277
-#, c-format
+#: tools/gdbmshell.c:272
 msgid "    #    hash value     key size    data size     data adr home  key start\n"
 msgstr "    #    ჰეშის_მნიშ     გასაღ. ზომა    მონაც. ზომა     მისაც. მისამ. საწყ  გასაღების დაწყ\n"
 
-#: tools/gdbmshell.c:295
+#: tools/gdbmshell.c:290
 #, c-format
 msgid ""
 "\n"
@@ -466,21 +464,20 @@ msgstr ""
 "\n"
 "ხელმისაწვდ. რაოდ = %d\n"
 
-#: tools/gdbmshell.c:296
-#, c-format
+#: tools/gdbmshell.c:291
 msgid "Address           size\n"
 msgstr "მისამართი           ზომა\n"
 
-#: tools/gdbmshell.c:347
+#: tools/gdbmshell.c:317
 msgid "header block"
 msgstr "თავსართის ბლოკი"
 
-#: tools/gdbmshell.c:349
+#: tools/gdbmshell.c:319
 #, c-format
 msgid "block = %lu"
 msgstr "ბლოკი = %lu"
 
-#: tools/gdbmshell.c:350
+#: tools/gdbmshell.c:320
 #, c-format
 msgid ""
 "\n"
@@ -491,7 +488,7 @@ msgstr ""
 "ზომა  = %d\n"
 "რაოდენობა = %d\n"
 
-#: tools/gdbmshell.c:374
+#: tools/gdbmshell.c:344
 #, c-format
 msgid ""
 "Bucket Cache (size %zu/%zu):\n"
@@ -500,141 +497,141 @@ msgstr ""
 "ბაკეტის კეში (ზომა %zu/%zu):\n"
 "  ინდექსი:         მისამართი  შეიცვალა  მონაც_ჰეში \n"
 
-#: tools/gdbmshell.c:381
+#: tools/gdbmshell.c:351
 msgid "True"
 msgstr "ჭეშმარიტი"
 
-#: tools/gdbmshell.c:381
+#: tools/gdbmshell.c:351
 msgid "False"
 msgstr "მცდარი"
 
-#: tools/gdbmshell.c:386
-#, c-format
-msgid "Bucket cache is empty.\n"
-msgstr "ბაკეტის ჰეში ცარიელია\n"
+#: tools/gdbmshell.c:356
+msgid "Bucket cache is empty."
+msgstr "ბაკეტის კეში ცარიელია."
 
-#: tools/gdbmshell.c:463
+#: tools/gdbmshell.c:433
 msgid "nothing to close"
 msgstr "დასახური არაფერია"
 
-#: tools/gdbmshell.c:506
+#: tools/gdbmshell.c:476
 msgid "count buffer overflow"
 msgstr "რაოდენობის ბუფერის გადასვსება"
 
-#: tools/gdbmshell.c:509
+#: tools/gdbmshell.c:479
 #, c-format
 msgid "There is %s item in the database.\n"
 msgid_plural "There are %s items in the database.\n"
 msgstr[0] "ბაზაში %s ელემენტია.\n"
 msgstr[1] "ბაზაში %s ელემენტია.\n"
 
-#: tools/gdbmshell.c:526 tools/gdbmshell.c:550 tools/gdbmshell.c:630
+#: tools/gdbmshell.c:496 tools/gdbmshell.c:520 tools/gdbmshell.c:601
 msgid "No such item found"
 msgstr "ასეთი ელემენტი ვერ ვიპოვე"
 
-#: tools/gdbmshell.c:529
+#: tools/gdbmshell.c:499
 msgid "Can't delete"
 msgstr "ვერ წავშალე"
 
-#: tools/gdbmshell.c:553
+#: tools/gdbmshell.c:523
 msgid "Can't fetch data"
 msgstr "მონაცემები ვერ გამოვითხოვე"
 
-#: tools/gdbmshell.c:566
+#: tools/gdbmshell.c:536
 msgid "Item not inserted"
 msgstr "ელემენტი ჩასმული არაა"
 
-#: tools/gdbmshell.c:594
-#, c-format
+#: tools/gdbmshell.c:565
 msgid "No such item found.\n"
 msgstr "ასეთი ელემენტი ვერ ვიპოვე.\n"
 
-#: tools/gdbmshell.c:597
+#: tools/gdbmshell.c:568
 msgid "Can't find first key"
 msgstr "პირველი გასაღები ვერ ვიპოვე"
 
-#: tools/gdbmshell.c:634
+#: tools/gdbmshell.c:605
 msgid "Can't find next key"
 msgstr "შემდეგი გასაღები ვერ ვიპოვე"
 
-#: tools/gdbmshell.c:645
+#: tools/gdbmshell.c:616
 msgid "Reorganization failed"
 msgstr "გადალაგება ჩავარდა"
 
-#: tools/gdbmshell.c:649
+#: tools/gdbmshell.c:620
 msgid "Reorganization succeeded."
 msgstr "გადალაგება წარმატებულია."
 
-#: tools/gdbmshell.c:702 tools/gdbmshell.c:751 tools/gdbmshell.c:1599
-#: tools/gdbmshell.c:1635
+#: tools/gdbmshell.c:673 tools/gdbmshell.c:722 tools/gdbmshell.c:1735
+#: tools/gdbmshell.c:1771
 #, c-format
 msgid "unrecognized argument: %s"
 msgstr "უცნობი არგუმენტი: %s"
 
-#: tools/gdbmshell.c:710
+#: tools/gdbmshell.c:681
 #, c-format
 msgid "%s: bad argument type"
 msgstr "%s: არასწორი არგუმენტის ტიპი"
 
-#: tools/gdbmshell.c:715
+#: tools/gdbmshell.c:686
 msgid "unexpected compound statement"
 msgstr "მოულოდნელი შეერთებული პროცედურა"
 
-#: tools/gdbmshell.c:724 tools/gdbmshell.c:734 tools/gdbmshell.c:744
-#: tools/gdbmshell.c:856 tools/gdbmshell.c:865
+#: tools/gdbmshell.c:695 tools/gdbmshell.c:705 tools/gdbmshell.c:715
+#: tools/gdbmshell.c:796 tools/gdbmshell.c:805
 #, c-format
 msgid "not a number (stopped near %s)"
 msgstr "რიცხვი არაა (გავჩერდი %s-თან ახლოს)"
 
-#: tools/gdbmshell.c:757
+#: tools/gdbmshell.c:728
 msgid "unexpected datum"
 msgstr "მოულოდნელი თარიღი"
 
-#: tools/gdbmshell.c:767
-#, c-format
-msgid "Recovery succeeded.\n"
-msgstr "აღდგენა წარმატებულია.\n"
+#: tools/gdbmshell.c:738
+msgid "Recovery succeeded."
+msgstr "აღდგენა წარმატებულია."
 
-#: tools/gdbmshell.c:771
+#: tools/gdbmshell.c:742
 #, c-format
 msgid "Keys recovered: %lu, failed: %lu, duplicate: %lu\n"
 msgstr "გასაღებები აღდგენილი: %lu, ჩავარდა: %lu, დუბლირებულია: %lu\n"
 
-#: tools/gdbmshell.c:776
+#: tools/gdbmshell.c:747
 #, c-format
 msgid "Buckets recovered: %lu, failed: %lu\n"
 msgstr "ბაკეტები აღდგენილია: %lu, ჩავარდა: %lu\n"
 
-#: tools/gdbmshell.c:784
+#: tools/gdbmshell.c:755
 #, c-format
 msgid "Original database preserved in file %s"
 msgstr "ორიგინალი ბაზა შენახულია ფაილში %s"
 
-#: tools/gdbmshell.c:792
+#: tools/gdbmshell.c:763
 msgid "Recovery failed"
 msgstr "აღდგენა ჩავარდა"
 
-#: tools/gdbmshell.c:843 tools/gdbmshell.c:926
-#, c-format
-msgid "no current bucket\n"
-msgstr "მიმდინარე ბაკეტის გარეშე\n"
+#: tools/gdbmshell.c:783 tools/gdbmshell.c:1696
+msgid "no current bucket"
+msgstr "მიმდინარე ბაკეტის გარეშე"
 
-#: tools/gdbmshell.c:893
+#: tools/gdbmshell.c:823
 #, c-format
 msgid "bucket number out of range (0..%lu)"
 msgstr "ბაკეტის ნომერი დაშვებულ შუალედს გარეთაა (0..%lu)"
 
-#: tools/gdbmshell.c:936 tools/gdbmshell.c:948
+#: tools/gdbmshell.c:874
+#, c-format
+msgid "no current bucket\n"
+msgstr "მიმდინარე ბაკეტის გარეშე\n"
+
+#: tools/gdbmshell.c:884 tools/gdbmshell.c:896
 #, c-format
 msgid "no sibling\n"
 msgstr "დის გარეშე\n"
 
-#: tools/gdbmshell.c:996
-#, c-format
-msgid "Hash table directory.\n"
-msgstr "ჰეშ ცხრილის საქაღალდე.\n"
+#: tools/gdbmshell.c:927
+msgid "Hash table directory."
+msgstr "ჰეშ ცხრილის საქაღალდე."
 
-#: tools/gdbmshell.c:997
+#: tools/gdbmshell.c:929
 #, c-format
 msgid ""
 "  Size =  %d.  Capacity = %lu.  Bits = %d,  Buckets = %zu.\n"
@@ -643,20 +640,19 @@ msgstr ""
 "  ზომა =  %d.  მოცულობა = %lu.  ბიტები = %d,  ბაკეტები = %zu.\n"
 "\n"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Index"
 msgstr "ინდექსი"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Hash Pfx"
 msgstr "ჰეშის პრეფიქსი"
 
-#: tools/gdbmshell.c:1004
+#: tools/gdbmshell.c:936
 msgid "Bucket address"
 msgstr "ბაკეტის მისამართი"
 
-#: tools/gdbmshell.c:1072
-#, c-format
+#: tools/gdbmshell.c:972
 msgid ""
 "\n"
 "File Header: \n"
@@ -666,68 +662,67 @@ msgstr ""
 "ფაილის თავსართი: \n"
 "\n"
 
-#: tools/gdbmshell.c:1073
+#: tools/gdbmshell.c:973
 #, c-format
 msgid "  type            = %s\n"
 msgstr "  ტიპი            = %s\n"
 
-#: tools/gdbmshell.c:1074
+#: tools/gdbmshell.c:974
 #, c-format
 msgid "  directory start = %lu\n"
 msgstr "  საქაღალდე იწყება = %lu\n"
 
-#: tools/gdbmshell.c:1076
+#: tools/gdbmshell.c:976
 #, c-format
 msgid "  directory size  = %d\n"
 msgstr "  საქაღალდის ზომა  = %d\n"
 
-#: tools/gdbmshell.c:1077
+#: tools/gdbmshell.c:977
 #, c-format
 msgid "  directory depth = %d\n"
 msgstr "  საქაღალდის სიღრმე = %d\n"
 
-#: tools/gdbmshell.c:1078
+#: tools/gdbmshell.c:978
 #, c-format
 msgid "  block size      = %d\n"
 msgstr "  ბლოკის ზომა      = %d\n"
 
-#: tools/gdbmshell.c:1079
+#: tools/gdbmshell.c:979
 #, c-format
 msgid "  bucket elems    = %d\n"
 msgstr "  ბაკეტის ელემენტები    = %d\n"
 
-#: tools/gdbmshell.c:1080
+#: tools/gdbmshell.c:980
 #, c-format
 msgid "  bucket size     = %d\n"
 msgstr "  ბაკეტის ზომა     = %d\n"
 
-#: tools/gdbmshell.c:1081
+#: tools/gdbmshell.c:981
 #, c-format
 msgid "  header magic    = %x\n"
 msgstr "  თავსართის ჯადოსნური რიცხვი    = %x\n"
 
-#: tools/gdbmshell.c:1082
+#: tools/gdbmshell.c:982
 #, c-format
 msgid "  next block      = %lu\n"
 msgstr "  შემდეგი ბლოკი      = %lu\n"
 
-#: tools/gdbmshell.c:1085
+#: tools/gdbmshell.c:985
 #, c-format
 msgid "  avail size      = %d\n"
 msgstr "  ხელმისაწვ. ზომა      = %d\n"
 
-#: tools/gdbmshell.c:1086
+#: tools/gdbmshell.c:986
 #, c-format
 msgid "  avail count     = %d\n"
 msgstr "  ხელმისაწვ. რაოდ.     = %d\n"
 
-#: tools/gdbmshell.c:1087
+#: tools/gdbmshell.c:987
 #, c-format
 msgid "  avail next block= %lu\n"
 msgstr "  ხელმისაწვ. შემდ. ბლოკი= %lu\n"
 
-#: tools/gdbmshell.c:1092
-#, c-format
+#: tools/gdbmshell.c:992
 msgid ""
 "\n"
 "Extended Header: \n"
@@ -737,377 +732,393 @@ msgstr ""
 "გაფართოებული თავსართი: \n"
 "\n"
 
-#: tools/gdbmshell.c:1093
+#: tools/gdbmshell.c:993
 #, c-format
 msgid "      version = %d\n"
 msgstr "      ვერსია = %d\n"
 
-#: tools/gdbmshell.c:1094
+#: tools/gdbmshell.c:994
 #, c-format
 msgid "      numsync = %u\n"
 msgstr "      სინქრრაოდ = %u\n"
 
-#: tools/gdbmshell.c:1208
+#: tools/gdbmshell.c:1108
 msgid "bad file mode"
 msgstr "არასწორი ფაილის რეჟიმი"
 
-#: tools/gdbmshell.c:1218
+#: tools/gdbmshell.c:1118
 msgid "insufficient precision"
 msgstr "არასაკმარისი სიზუსტე"
 
 #. TRANSLATORS: Stands for "Not Available".
-#: tools/gdbmshell.c:1231
+#: tools/gdbmshell.c:1131
 msgid "N/A"
 msgstr "N/A"
 
-#: tools/gdbmshell.c:1239 tools/gdbmshell.c:1244
+#: tools/gdbmshell.c:1140 tools/gdbmshell.c:1145
 msgid "can't open database"
 msgstr "მონაცემთა ბაზის გახსნა შეუძლებელია"
 
-#: tools/gdbmshell.c:1249
+#: tools/gdbmshell.c:1150
 msgid "not a regular file"
 msgstr "არ წარმოადგენს ჩვეულებრივ ფაილს"
 
-#: tools/gdbmshell.c:1254
+#: tools/gdbmshell.c:1155
 msgid "ERROR"
 msgstr "ERROR"
 
-#: tools/gdbmshell.c:1264
+#: tools/gdbmshell.c:1165
 #, c-format
 msgid "%s: ERROR: can't stat: %s"
 msgstr "%s: შეცდომა: ვერ აღმოვაჩინე: %s"
 
-#: tools/gdbmshell.c:1288
+#: tools/gdbmshell.c:1190
 msgid "Invalid arguments in call to gdbm_latest_snapshot"
 msgstr "არასწორი არგუმენტები gdbm_latest_snapshot-ის გამოძახებისას"
 
-#: tools/gdbmshell.c:1293
+#: tools/gdbmshell.c:1195
 msgid "Function is not implemented: GDBM is built without crash-tolerance support"
 msgstr "ფუნქცია განხორციელებული არაა: GDBM ავარიებისგან დაცვის გარეშეა აგებული"
 
-#: tools/gdbmshell.c:1301
+#: tools/gdbmshell.c:1203
 msgid "Selected the most recent snapshot"
 msgstr "ავირჩიეთ უახლესი სწრაფი ასლი"
 
-#: tools/gdbmshell.c:1305
+#: tools/gdbmshell.c:1207
 msgid "Neither snapshot is readable"
 msgstr "სწრაფი ასლები წაკითხვადი არაა"
 
-#: tools/gdbmshell.c:1310
+#: tools/gdbmshell.c:1212
 msgid "Error selecting snapshot"
 msgstr "სწრაფი ასლის მონიშვნის შეცდომა"
 
-#: tools/gdbmshell.c:1315
+#: tools/gdbmshell.c:1217
 msgid "Snapshot modes and dates are the same"
 msgstr "სწრაფი ასლის რეჟიმები და თარიღები ტოლია"
 
-#: tools/gdbmshell.c:1320
+#: tools/gdbmshell.c:1222
 msgid "Snapshot sync counters differ by more than 1"
 msgstr "სწრაფი ასლის სინქრონიზაციის რაოდენობები ერთზე მეტით განსხვავდება"
 
-#: tools/gdbmshell.c:1348
+#: tools/gdbmshell.c:1250
 #, c-format
 msgid "unexpected error code: %d"
 msgstr "მოულოდნელი შეცდომის კოდი: %d"
 
-#: tools/gdbmshell.c:1368
+#: tools/gdbmshell.c:1270
 #, c-format
 msgid "hash value = %x, bucket #%u, slot %u"
 msgstr "ჰეშის მნიშვნ. = %x, ბაკეტის #%u, slot %u"
 
-#: tools/gdbmshell.c:1374
+#: tools/gdbmshell.c:1276
 #, c-format
 msgid "hash value = %x"
 msgstr "ჰეშის მნიშვნ. = %x"
 
-#: tools/gdbmshell.c:1427
+#: tools/gdbmshell.c:1313
 #, c-format
 msgid "unrecognized parameter: %s\n"
 msgstr "უცნობი პარამეტრი: %s\n"
 
-#: tools/gdbmshell.c:1434
+#: tools/gdbmshell.c:1320
 msgid "select bucket first\n"
 msgstr "ჯერ ბაკეტი აირციეთ\n"
 
-#: tools/gdbmshell.c:1485
+#: tools/gdbmshell.c:1345
 #, c-format
 msgid "error reading entry %d"
 msgstr "შეცდომა %d-ე ელემენტის წაკითხვისას"
 
-#: tools/gdbmshell.c:1494 tools/gdbmshell.c:1532
+#: tools/gdbmshell.c:1354 tools/gdbmshell.c:1392
 msgid "the key was:"
 msgstr "გასაღები იყო:"
 
-#: tools/gdbmshell.c:1608
+#: tools/gdbmshell.c:1590
+#, c-format
+msgid "Bucket #%d, collisions: %d"
+msgstr "ბაკეტი #%d, კოლიზიები: %d"
+
+#: tools/gdbmshell.c:1609
+msgid "error reading entry"
+msgstr "ჩანაწერის წაკითხვის შეცდომა"
+
+#: tools/gdbmshell.c:1688
+#, c-format
+msgid "%s(%d) failed"
+msgstr "%s(%d) ჩავარდა"
+
+#: tools/gdbmshell.c:1744
 msgid "error dumping database"
 msgstr "ბაზის გატანის შეცდომა"
 
-#: tools/gdbmshell.c:1667
+#: tools/gdbmshell.c:1803
 msgid "error restoring metadata"
 msgstr "მეტამონაცემების აღდგენის შეცდომა"
 
-#: tools/gdbmshell.c:1700
+#: tools/gdbmshell.c:1836
 #, c-format
 msgid "Database file: %s\n"
 msgstr "ბაზის ფაილი: %s\n"
 
-#: tools/gdbmshell.c:1702
+#: tools/gdbmshell.c:1838
 msgid "Database is open"
 msgstr "ბაზა ღიაა"
 
-#: tools/gdbmshell.c:1704
+#: tools/gdbmshell.c:1840
 msgid "Database is not open"
 msgstr "ბაზა ღია არაა"
 
-#: tools/gdbmshell.c:1759
+#: tools/gdbmshell.c:1895
 #, c-format
 msgid "unknown debug flag: %s"
 msgstr "უცნობი გამართვის ალამი: %s"
 
-#: tools/gdbmshell.c:1762
+#: tools/gdbmshell.c:1898
 #, c-format
 msgid "invalid type of argument %d"
 msgstr "არასწორი ტიპი არგუმენტისთვის %d"
 
-#: tools/gdbmshell.c:1767
-#, c-format
+#: tools/gdbmshell.c:1903
 msgid "Debug flags:"
 msgstr "გამართვის ალმები:"
 
-#: tools/gdbmshell.c:1773
+#: tools/gdbmshell.c:1909
 msgid "none"
 msgstr "არაფერი"
 
-#: tools/gdbmshell.c:1777
+#: tools/gdbmshell.c:1913
 msgid "compiled without debug support"
 msgstr "აგებულია გამართვის მხარდაჭერის გარეშე"
 
-#: tools/gdbmshell.c:1828
+#: tools/gdbmshell.c:1964
 #, c-format
 msgid "command failed with status %d"
 msgstr "ბრძანება ჩავარდა სტატუსით %d"
 
-#: tools/gdbmshell.c:1831
+#: tools/gdbmshell.c:1967
 #, c-format
 msgid "command terminated on signal %d"
 msgstr "ბრძანება შეჩერდა სიგნალით %d"
 
 #. TRANSLATORS: %s is the stream name
-#: tools/gdbmshell.c:1901
+#: tools/gdbmshell.c:2037
 #, c-format
 msgid "input history is not available for %s input stream"
 msgstr "შეყვანის ისტორია ხელმიუწვდომელია შეყვანის ნაკადით %s"
 
-#: tools/gdbmshell.c:1994
+#: tools/gdbmshell.c:2125
 msgid "count (number of entries)"
 msgstr "რაოდენობა (ელემენტების რაოდენობა)"
 
-#: tools/gdbmshell.c:2004 tools/gdbmshell.c:2032 tools/gdbmshell.c:2085
-#: tools/gdbmshell.c:2194
+#: tools/gdbmshell.c:2135 tools/gdbmshell.c:2163 tools/gdbmshell.c:2216
+#: tools/gdbmshell.c:2325
 msgid "KEY"
 msgstr "ღილაკი"
 
-#: tools/gdbmshell.c:2007
+#: tools/gdbmshell.c:2138
 msgid "delete a record"
 msgstr "ჩანაწერის წაშლა"
 
-#: tools/gdbmshell.c:2017 tools/gdbmshell.c:2045 tools/gdbmtool.c:93
+#: tools/gdbmshell.c:2148 tools/gdbmshell.c:2176 tools/gdbmtool.c:93
 msgid "FILE"
 msgstr "FILE"
 
-#: tools/gdbmshell.c:2022
+#: tools/gdbmshell.c:2153
 msgid "export"
 msgstr "გატანა"
 
-#: tools/gdbmshell.c:2035
+#: tools/gdbmshell.c:2166
 msgid "fetch record"
 msgstr "ჩანაწერის გამოთხოვა"
 
-#: tools/gdbmshell.c:2050
+#: tools/gdbmshell.c:2181
 msgid "import"
 msgstr "შემოტანა"
 
-#: tools/gdbmshell.c:2062
+#: tools/gdbmshell.c:2193
 msgid "list"
 msgstr "სა"
 
-#: tools/gdbmshell.c:2072
+#: tools/gdbmshell.c:2203
 msgid "[KEY]"
 msgstr "[გასაღები]"
 
-#: tools/gdbmshell.c:2075
+#: tools/gdbmshell.c:2206
 msgid "continue iteration: get next key and datum"
 msgstr "იტერაციის გაგრძელება: შემდეგი გასაღებისა და თარიღის მიღება"
 
-#: tools/gdbmshell.c:2086
+#: tools/gdbmshell.c:2217
 msgid "DATA"
 msgstr "მონაცემები"
 
-#: tools/gdbmshell.c:2089
+#: tools/gdbmshell.c:2220
 msgid "store"
 msgstr "დამახსოვრება"
 
-#: tools/gdbmshell.c:2098
+#: tools/gdbmshell.c:2229
 msgid "begin iteration: get first key and datum"
 msgstr "იტერაციის დაწყება: პირველი გასაღებისა და თარიღის მიღება"
 
-#: tools/gdbmshell.c:2107
+#: tools/gdbmshell.c:2238
 msgid "reorganize"
 msgstr "გადალაგება"
 
-#: tools/gdbmshell.c:2126
+#: tools/gdbmshell.c:2257
 msgid "recover the database"
 msgstr "ბაზის აღდგენა"
 
-#: tools/gdbmshell.c:2135
+#: tools/gdbmshell.c:2266
 msgid "print avail list"
 msgstr "ხელმისაწვდომი სიის გამოტანა"
 
-#: tools/gdbmshell.c:2145
+#: tools/gdbmshell.c:2276
 msgid "[NUMBER]"
 msgstr "[რიცხვი]"
 
-#: tools/gdbmshell.c:2148
+#: tools/gdbmshell.c:2279
 msgid "print a bucket"
 msgstr "ბაკეტის გამოტანა"
 
-#: tools/gdbmshell.c:2157
+#: tools/gdbmshell.c:2288
 msgid "print current bucket"
 msgstr "მიმდინარე ბაკეტის გამოტანა"
 
-#: tools/gdbmshell.c:2166
+#: tools/gdbmshell.c:2297
 msgid "print sibling bucket"
 msgstr "და ბაკეტის გამოტანა"
 
-#: tools/gdbmshell.c:2175
+#: tools/gdbmshell.c:2306
 msgid "print hash directory"
 msgstr "ჰეშის საქაღალდის გამოტანა"
 
-#: tools/gdbmshell.c:2184
+#: tools/gdbmshell.c:2315
 msgid "print database file header"
 msgstr "ბაზის ფაილის თავსართის გამოტანა"
 
-#: tools/gdbmshell.c:2197
+#: tools/gdbmshell.c:2328
 msgid "hash value of key"
 msgstr "გასაღების ჰეშის მნიშვნელობა"
 
-#: tools/gdbmshell.c:2205
+#: tools/gdbmshell.c:2336
 msgid "print the bucket cache"
 msgstr "ბაკეტის ჰეშის გამოტანა"
 
-#: tools/gdbmshell.c:2214
+#: tools/gdbmshell.c:2345
 msgid "print current program status"
 msgstr "მიმდინარე პროგრამის სტატუსის გამოტანა"
 
-#: tools/gdbmshell.c:2222
+#: tools/gdbmshell.c:2353
 msgid "Synchronize the database with disk copy"
 msgstr "ბაზის სინქრონიზაცია დისკის ასლთან"
 
-#: tools/gdbmshell.c:2231
+#: tools/gdbmshell.c:2362
 msgid "Upgrade the database to extended format"
 msgstr "ბაზის განახლება გაფართოებულ ფორმატამდე"
 
-#: tools/gdbmshell.c:2240
+#: tools/gdbmshell.c:2371
 msgid "Downgrade the database to standard format"
 msgstr "ბაზის ვერსიის ჩამოწევა სტანდარტულ ფორმატამდე"
 
-#: tools/gdbmshell.c:2254
+#: tools/gdbmshell.c:2385
 msgid "analyze two database snapshots"
 msgstr "ორი ბაზის სწრაფი ასლის ანალიზი"
 
-#: tools/gdbmshell.c:2262
+#: tools/gdbmshell.c:2393
 msgid "print version of gdbm"
 msgstr "gdbm-ის ვერსიის გამოტანა"
 
-#: tools/gdbmshell.c:2270
+#: tools/gdbmshell.c:2401
 msgid "print this help list"
 msgstr "ამ დახმარების სიის გამოტანა"
 
-#: tools/gdbmshell.c:2279
+#: tools/gdbmshell.c:2409
 msgid "quit the program"
 msgstr "პროგრამიდან გასვლა"
 
-#: tools/gdbmshell.c:2291
+#: tools/gdbmshell.c:2421
 msgid "set or list variables"
 msgstr "ცვლადების გამოტანა ან დაყენება"
 
-#: tools/gdbmshell.c:2302
+#: tools/gdbmshell.c:2432
 msgid "unset variables"
 msgstr "დაუყენებელი ცვლადები"
 
-#: tools/gdbmshell.c:2314
+#: tools/gdbmshell.c:2444
 msgid "define datum structure"
 msgstr "აღწერეთ თარიღის სტრუქტურა"
 
-#: tools/gdbmshell.c:2325
+#: tools/gdbmshell.c:2455
 msgid "source command script"
 msgstr "ბრძანების სკრიპტის ჩასმა"
 
-#: tools/gdbmshell.c:2333
+#: tools/gdbmshell.c:2463
 msgid "close the database"
 msgstr "ბაზის დახურვა"
 
-#: tools/gdbmshell.c:2345
+#: tools/gdbmshell.c:2475
 msgid "open new database"
 msgstr "ახალი ბაზის გახსნა"
 
-#: tools/gdbmshell.c:2354
+#: tools/gdbmshell.c:2484
 msgid "[FROM]"
 msgstr "[საიდან]"
 
-#: tools/gdbmshell.c:2355
+#: tools/gdbmshell.c:2485
 msgid "[COUNT]"
 msgstr "[რაოდენობა]"
 
-#: tools/gdbmshell.c:2358
+#: tools/gdbmshell.c:2488
 msgid "show input history"
 msgstr "შეყვანის ისტორიის ჩვენება"
 
-#: tools/gdbmshell.c:2367
+#: tools/gdbmshell.c:2497
 msgid "query/set debug level"
 msgstr "გამართვის დონის გამოთხოვა/დაყენება"
 
-#: tools/gdbmshell.c:2386
+#: tools/gdbmshell.c:2516
 msgid "invoke the shell"
 msgstr "გარსის გაშვება"
 
-#: tools/gdbmshell.c:2398
+#: tools/gdbmshell.c:2528
 msgid "describe GDBM error code"
 msgstr "'GDBM'-ის შეცდომის კოდის აღწერა"
 
-#: tools/gdbmshell.c:2547
+#: tools/gdbmshell.c:2537 tools/gdbmshell.c:2538
+msgid "[BUCKET]"
+msgstr "[ბაკეტი]"
+
+#: tools/gdbmshell.c:2541
+msgid "find colliding entries in buckets"
+msgstr "კოლიზიების პოვნა ბაკეტებში"
+
+#: tools/gdbmshell.c:2693
 msgid "Invalid command. Try ? for help."
 msgstr "არასწორი ბრძანება. დახმარებისთვის სცადეთ ?."
 
-#: tools/gdbmshell.c:2548
+#: tools/gdbmshell.c:2694
 msgid "Unknown command"
 msgstr "უცნობი ბრძანება"
 
-#: tools/gdbmshell.c:2863
+#: tools/gdbmshell.c:3009
 #, c-format
 msgid "cannot coerce %s to %s"
 msgstr "%s-ის %s-ში გადაყვანა შეუძლებელია"
 
-#: tools/gdbmshell.c:3044
+#: tools/gdbmshell.c:3191
 #, c-format
 msgid "%s: not enough arguments"
 msgstr "%s: არასაკმარისი არგუმენტები"
 
-#: tools/gdbmshell.c:3052
+#: tools/gdbmshell.c:3199
 msgid "unexpected eof"
 msgstr "მოულოდნელი EOF"
 
-#: tools/gdbmshell.c:3068
+#: tools/gdbmshell.c:3215
 #, c-format
 msgid "%s: too many arguments"
 msgstr "%s: მეტისმეტად ბევრი არგუმენტი"
 
-#: tools/gdbmshell.c:3129
-#, c-format
-msgid "cannot run pager `%s': %s"
-msgstr "დასათვალიერებელი პროგრამის '%s' გაშვება შეუძლებელია: %s"
-
-#: tools/gdbmshell.c:3234
+#: tools/gdbmshell.c:3370
 #, c-format
 msgid ""
 "\n"
@@ -1222,51 +1233,51 @@ msgstr "უცნობი პარამეტრი %c; მეტი ინ�
 msgid "--file and command cannot be used together"
 msgstr "--file-ს და ბრძანებას ერთად ვერ გამოიყენებთ"
 
-#: tools/gram.y:179
+#: tools/gram.y:187
 #, c-format
 msgid "duplicate tag: %s"
 msgstr "დუბლიკატი ჭდე: %s"
 
-#: tools/gram.y:261
+#: tools/gram.y:269
 #, c-format
 msgid "expected \"key\" or \"content\", but found \"%s\""
 msgstr "მოველოდი \"key\"-ს ან \"content\"-ს, მაგრამ აღმოჩენილია \"%s\""
 
-#: tools/gram.y:333 tools/gram.y:362 tools/gram.y:394
+#: tools/gram.y:341 tools/gram.y:370 tools/gram.y:402
 #, c-format
 msgid "no such variable: %s"
 msgstr "ასეთი ცვლადი არ არსებობს: %s"
 
-#: tools/gram.y:337
+#: tools/gram.y:345
 #, c-format
 msgid "%s is not a boolean variable"
 msgstr "%s ლოგიკური ცვლადი არაა"
 
-#: tools/gram.y:341
+#: tools/gram.y:349
 #, c-format
 msgid "%s: setting is not allowed"
 msgstr "%s: პარამეტრი დაშვებული არაა"
 
-#: tools/gram.y:345
+#: tools/gram.y:353
 msgid "can't set variable"
 msgstr "ცვლადი ვერ დავაყენე"
 
-#: tools/gram.y:349 tools/gram.y:374
+#: tools/gram.y:357 tools/gram.y:382
 #, c-format
 msgid "unexpected error setting %s: %d"
 msgstr "მოულოდნელი შეცდომის პარამეტრი %s: %d"
 
-#: tools/gram.y:366
+#: tools/gram.y:374
 #, c-format
 msgid "%s: bad variable type"
 msgstr "%s: არასწორი ცვლადის ტიპი"
 
-#: tools/gram.y:370
+#: tools/gram.y:378
 #, c-format
 msgid "%s: value %s is not allowed"
 msgstr "%s: მნიშვნელობა %s დაშვებული არაა"
 
-#: tools/gram.y:398
+#: tools/gram.y:406
 #, c-format
 msgid "%s: variable cannot be unset"
 msgstr "%s: ცვლადის დაყენების გაუქმება შეუძლებელია"
@@ -1298,6 +1309,20 @@ msgstr "%s აქ უკვე ჩასმულია"
 #: tools/lex.l:259 tools/lex.l:269
 msgid "invalid #line statement"
 msgstr "არასწორი #line გამოსახულება"
+
+#: tools/lex.l:350
+msgid "malformed pipeline"
+msgstr "არასწორი ფაიფლაინი"
+
+#: tools/pagerfile.c:44
+#, c-format
+msgid "cannot run pager `%s': %s"
+msgstr "დასათვალიერებელი პროგრამის '%s' გაშვება შეუძლებელია: %s"
+
+#: tools/pagerfile.c:215
+#, c-format
+msgid "cannot run command `%s': %s"
+msgstr "ვერ გავუშვი ბრძანება '%s': %s"
 
 #: tools/parseopt.c:49
 msgid "give this help list"
@@ -1384,7 +1409,7 @@ msgstr "(C)"
 msgid "Please, reply 'y' or 'n'"
 msgstr "უპასუხეთ 'y'(დიახ) ან 'n'(არა)"
 
-#: tools/var.c:792
+#: tools/var.c:795
 #, c-format
 msgid "unrecognized error code: %s"
 msgstr "უცნობი შეცდომის კოდი: %s"
