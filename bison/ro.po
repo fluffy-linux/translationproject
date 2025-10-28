@@ -1,811 +1,1314 @@
-# Mesajele Ón limba rom‚n„ pentru GNU Bison.
+# Mesajele √Æn limba rom√¢nƒÉ pentru GNU Bison.
 # Copyright (C) 2004 Free Software Foundation, Inc.
-# Acest fi∫ier este distribuit sub aceea∫i licen˛„ ca ∫i pachetul bison.
+# This file is distributed under the same license as the bison package.
+# Acest fi≈üier este distribuit sub aceea≈üi licen≈£ƒÉ ca ≈üi pachetul bison.
+#
 # Laurentiu Buzdugan <lbuz@rolix.org>, 2003,2004,2005.
-#
-#
+# Traducere fƒÉcutƒÉ de LB, pentru versiunea bison 2.0a.
+# Actualizare a mesajelor, de la fi»ôierul ‚Äûbison-3.7.90.pot‚Äù.
+# Actualizare a codƒÉrii caracteror, la codarea de caractere UTF-8.
+# Actualizare a diacriticelor de la ‚Äûcu sedilƒÉ‚Äù la ‚Äûcu virgulƒÉ‚Äù.
+# Actualizare a algoritmului formelor de plural (de la ‚ÄûdouƒÉ‚Äù la ‚Äûtrei‚Äù).
+# NU »ôi a mesajelor traduse (acestea au rƒÉmas neschimbate).
+# Eliminare a mesajelor ce-au dispƒÉrut √Æn ultima versiune.
+# ActualizƒÉri realizate de Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 15.01.2022.
+# ActualizƒÉri realizate de Adela-Mihaela Vais <adela.vais99@gmail.com>, 04.10.2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bison 2.0a\n"
+"Project-Id-Version: bison 3.7.90\n"
 "Report-Msgid-Bugs-To: bug-bison@gnu.org\n"
-"POT-Creation-Date: 2005-05-22 21:13-0700\n"
-"PO-Revision-Date: 2005-06-03 12:00-0500\n"
-"Last-Translator: Laurentiu Buzdugan <lbuz@rolix.org>\n"
+"POT-Creation-Date: 2021-08-13 08:22+0200\n"
+"PO-Revision-Date: 2025-10-04 19:01+0100\n"
+"Last-Translator: Adela-Mihaela Vais <adela.vais99@gmail.com>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
+"Language: ro\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ISO-8859-2\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+"X-Generator: Poedit 2.3.1\n"
 
-#: src/complain.c:51 src/complain.c:66
-msgid "warning: "
-msgstr "avertisment: "
+#: examples/c/bistromathic/parse.y:152 examples/java/calc/Calc.y:83
+msgid "number"
+msgstr "numƒÉr"
 
-#: src/complain.c:122 src/complain.c:138
-msgid "fatal error: "
-msgstr "eroare fatal„: "
+#: examples/c/bistromathic/parse.y:154
+msgid "function"
+msgstr "func≈£ie"
 
-#: src/conflicts.c:76
+#: examples/c/bistromathic/parse.y:155
+msgid "variable"
+msgstr "variabilƒÉ"
+
+#: examples/c/bistromathic/parse.y:194
+msgid "error: division by zero"
+msgstr "eroare: √ÆmpƒÉr»õire la zero"
+
+#: examples/c/bistromathic/parse.y:372
+#, fuzzy, c-format
+msgid "syntax error: invalid character: %c"
+msgstr "eroare de sintaxƒÉ: caracter invalid: %c"
+
+#: examples/c/bistromathic/parse.y:389
+#, fuzzy
+msgid "%@: syntax error"
+msgstr "%@: eroare de sintaxƒÉ"
+
+#: examples/c/bistromathic/parse.y:390
+#, fuzzy
+msgid "%@: syntax error: unexpected %u"
+msgstr "%@: eroare de sintaxƒÉ, %u nea≈üteptat"
+
+#. TRANSLATORS: '%@' is a location in a file, '%u' is an
+#. "unexpected token", and '%0e', '%1e'... are expected tokens
+#. at this point.
+#.
+#. For instance on the expression "1 + * 2", you'd get
+#.
+#. 1.5: syntax error: expected - or ( or number or function or variable before *
+#: examples/c/bistromathic/parse.y:398
+#, fuzzy
+msgid "%@: syntax error: expected %0e before %u"
+msgstr "%@: eroare de sintaxƒÉ: a≈ütept %0e √Ænainte de %u"
+
+#: examples/c/bistromathic/parse.y:399
+#, fuzzy
+msgid "%@: syntax error: expected %0e or %1e before %u"
+msgstr "%@: eroare de sintaxƒÉ: a≈ütept %0e sau %1e sau %u"
+
+#: examples/c/bistromathic/parse.y:400
+#, fuzzy
+msgid "%@: syntax error: expected %0e or %1e or %2e before %u"
+msgstr "%@: eroare de sintaxƒÉ: a»ôtept %0e sau %1e sau %2e √Ænainte de %u"
+
+#: examples/c/bistromathic/parse.y:401
+#, fuzzy
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e before %u"
+msgstr "%@: eroare de sintaxƒÉ: a»ôtept %0e sau %1e sau %2e sau %3e √Ænainte de %u"
+
+#: examples/c/bistromathic/parse.y:402
+#, fuzzy
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e before %u"
+msgstr "%@: eroare de sintaxƒÉ: a»ôtept %0e sau %1e sau %2e sau %3e sau %4e √Ænainte de %u"
+
+#: examples/c/bistromathic/parse.y:403
+#, fuzzy
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e before %u"
+msgstr "%@: eroare de sintaxƒÉ: a»ôtept %0e sau %1e sau %2e sau %3e sau %4e sau %5e √Ænainte de %u"
+
+#: examples/c/bistromathic/parse.y:404
+#, fuzzy
+msgid "%@: syntax error: expected %0e or %1e or %2e or %3e or %4e or %5e etc., before %u"
+msgstr "%@: eroare de sintaxƒÉ: a»ôtept %0e sau %1e sau %2e sau %3e sau %4e sau %5e etc., √Ænainte de %u"
+
+#: examples/java/calc/Calc.y:81
+msgid "end of line"
+msgstr "final de linie"
+
+#: src/complain.c:153
+msgid "S/R conflicts (enabled by default)"
+msgstr "Conflicte S/R (activate implicit)"
+
+#: src/complain.c:154
+msgid "R/R conflicts (enabled by default)"
+msgstr "Conflicte R/R (activate implicit)"
+
+#: src/complain.c:155 src/getargs.c:214
+msgid "generate conflict counterexamples"
+msgstr ""
+
+#: src/complain.c:156
+msgid "string aliases not attached to a symbol"
+msgstr "aliasuri de »ôiruri neata»ôate unui simbol"
+
+#: src/complain.c:157
+msgid "obsolete constructs"
+msgstr "constructe √Ænvechite"
+
+#: src/complain.c:158
 #, c-format
-msgid "    Conflict between rule %d and token %s resolved as shift"
-msgstr "    Conflict Óntre regula %d ∫i elementul (token) %s rezolvat ca shift"
+msgid "empty rules without %empty"
+msgstr "reguli goale fƒÉrƒÉ %empty"
 
-#: src/conflicts.c:84
+#: src/complain.c:159
+msgid "unset or unused midrule values"
+msgstr ""
+
+#: src/complain.c:160
+msgid "useless precedence and associativity"
+msgstr "preceden»õƒÉ »ôi asociativitate inutile"
+
+#: src/complain.c:161
+msgid "incompatibilities with POSIX Yacc"
+msgstr "incompatibilitƒÉ»õi cu POSIX Yacc"
+
+#: src/complain.c:162
+msgid "all other warnings (enabled by default)"
+msgstr "toate celelalte avertismente (activate implicit)"
+
+#: src/complain.c:163
+msgid "all the warnings except 'counterexamples', 'dangling-alias' and 'yacc'"
+msgstr "toate avertismentele, cu excep»õia 'counterexamples', 'dangling-alias' »ôi 'yacc'"
+
+#: src/complain.c:164
+msgid "turn off warnings in CATEGORY"
+msgstr "dezactiveazƒÉ avertismentele din CATEGORIA"
+
+#: src/complain.c:165
+msgid "turn off all the warnings"
+msgstr "dezactiveazƒÉ toate avertismentele"
+
+#: src/complain.c:166
+msgid "treat warnings as errors"
+msgstr "tratazƒÉ avertismentele ca erori"
+
+#: src/complain.c:192
+msgid "Warning categories include:"
+msgstr "Categoriile de avertismente includ:"
+
+#: src/complain.c:297
+msgid "warning"
+msgstr "avertisment"
+
+#: src/complain.c:299
+#, fuzzy
+msgid "error"
+msgstr "eroare"
+
+#: src/complain.c:301
+#, fuzzy
+msgid "fatal error"
+msgstr "eroare fatalƒÉ"
+
+#: src/complain.c:501
+msgid "note"
+msgstr ""
+
+#: src/complain.c:594
 #, c-format
-msgid "    Conflict between rule %d and token %s resolved as reduce"
-msgstr "    Conflict Óntre regula %d ∫i elementul (token) %s rezolvat ca reduce"
+msgid "POSIX Yacc does not support %s"
+msgstr "POSIX Yacc nu acceptƒÉ %s"
 
-#: src/conflicts.c:91
+#: src/complain.c:603
+#, fuzzy, c-format
+msgid "deprecated directive: %s, use %s"
+msgstr "directivƒÉ √ÆnvechitƒÉ: %s, folose»ôte %s"
+
+#: src/complain.c:616
+#, fuzzy, c-format
+msgid "duplicate directive"
+msgstr "directivƒÉ duplicatƒÉ"
+
+#: src/complain.c:618
+#, fuzzy, c-format
+msgid "duplicate directive: %s"
+msgstr "directivƒÉ duplicatƒÉ: %s"
+
+#: src/complain.c:619 src/complain.c:628 src/reader.c:156 src/symtab.c:330
+#: src/symtab.c:339 src/symtab.c:569
+#, fuzzy
+msgid "previous declaration"
+msgstr "declara»õie anterioarƒÉ"
+
+#: src/complain.c:627
 #, c-format
-msgid "    Conflict between rule %d and token %s resolved as an error"
-msgstr "    Conflict Óntre regula %d ∫i elementul (token) %s rezolvat ca eroare"
+msgid "only one %s allowed per rule"
+msgstr "este permis doar un %s pe regulƒÉ"
 
-#: src/conflicts.c:399
+#: src/complain.c:647
+msgid "syntax error"
+msgstr "eroare de sintaxƒÉ"
+
+#: src/complain.c:648
+#, fuzzy
+msgid "unexpected %0$s"
+msgstr "%0$s nea»ôteptat"
+
+#: src/complain.c:649
+msgid "expected %1$s before %0$s"
+msgstr "a»ôtept %1$s √Ænainte de %0$s"
+
+#: src/complain.c:650
+msgid "expected %1$s or %2$s before %0$s"
+msgstr "a»ôtept %1$s sau %2$s √Ænainte de %0$s"
+
+#: src/complain.c:651
+msgid "expected %1$s or %2$s or %3$s before %0$s"
+msgstr "a»ôtept %1$s sau %2$s sau %3$s √Ænainte de %0$s"
+
+#: src/complain.c:652
+#, fuzzy
+msgid "expected %1$s or %2$s or %3$s or %4$s before %0$s"
+msgstr "a»ôtept %1$s sau %2$s sau %3$s sau %4$s √Ænainte de %0$s"
+
+#: src/conflicts.c:88
+#, fuzzy, c-format
+msgid "Conflict between rule %d and token %s resolved as shift"
+msgstr "Conflict √Æntre regula %d ≈üi elementul (token) %s rezolvat ca shift"
+
+#: src/conflicts.c:98
+#, fuzzy, c-format
+msgid "Conflict between rule %d and token %s resolved as reduce"
+msgstr "Conflict √Æntre regula %d ≈üi elementul (token) %s rezolvat ca reduce"
+
+#: src/conflicts.c:107
+#, fuzzy, c-format
+msgid "Conflict between rule %d and token %s resolved as an error"
+msgstr "Conflict √Æntre regula %d ≈üi elementul (token) %s rezolvat ca eroare"
+
+#: src/conflicts.c:610
+#, c-format
+msgid "State %d "
+msgstr "Stare %d "
+
+#: src/conflicts.c:613
 #, c-format
 msgid "conflicts: %d shift/reduce, %d reduce/reduce\n"
 msgstr "conflicte: %d shift/reduce, %d reduce/reduce\n"
 
-#: src/conflicts.c:402
+#: src/conflicts.c:616
 #, c-format
 msgid "conflicts: %d shift/reduce\n"
 msgstr "conflicte: %d shift/reduce\n"
 
-#: src/conflicts.c:404
+#: src/conflicts.c:618
 #, c-format
 msgid "conflicts: %d reduce/reduce\n"
 msgstr "conflicte: %d reduce/reduce\n"
 
-#: src/conflicts.c:422
+#: src/conflicts.c:661
 #, c-format
-msgid "State %d "
-msgstr "Stare %d"
+msgid "shift/reduce conflicts for rule %d: %d found, %d expected"
+msgstr "conflicte shift/reduce pentru regula %d: %d gƒÉsite, %d a»ôteptate"
 
-#: src/conflicts.c:487
+#: src/conflicts.c:667
+#, c-format
+msgid "reduce/reduce conflicts for rule %d: %d found, %d expected"
+msgstr "conflicte reduce/reduce pentru regula %d: %d gƒÉsite, %d a»ôteptate"
+
+#: src/conflicts.c:685
 #, c-format
 msgid "%%expect-rr applies only to GLR parsers"
-msgstr "%% expect-rr poate fi folosit numai pentru parsere GLR"
+msgstr "%%expect-rr poate fi folosit numai pentru parsere GLR"
 
-#: src/conflicts.c:511
+#: src/conflicts.c:705
 #, c-format
-msgid "expected %d shift/reduce conflict"
-msgid_plural "expected %d shift/reduce conflicts"
-msgstr[0] "am a∫teptat %d conflict shift/reduce"
-msgstr[1] "am a∫teptat %d conflicte shift/reduce"
+msgid "shift/reduce conflicts: %d found, %d expected"
+msgstr "conflicte shift/reduce: %d gƒÉsite, %d a»ôteptate"
 
-#: src/conflicts.c:515
+#: src/conflicts.c:714
+#, fuzzy, c-format
+msgid "%d shift/reduce conflict"
+msgid_plural "%d shift/reduce conflicts"
+msgstr[0] "%d conflict shift/reduce"
+msgstr[1] "%d de conflicte shift/reduce"
+msgstr[2] "%d conflicte shift/reduce"
+
+#: src/conflicts.c:734
 #, c-format
-msgid "expected %d reduce/reduce conflict"
-msgid_plural "expected %d reduce/reduce conflicts"
-msgstr[0] "am a∫teptat %d conflict reduce/reduce"
-msgstr[1] "am a∫teptat %d conflicte reduce/reduce"
+msgid "reduce/reduce conflicts: %d found, %d expected"
+msgstr "conflicte reduce/reduce: %d gƒÉsite, %d a»ôteptate"
 
-#: src/files.c:101
+#: src/conflicts.c:743
+#, fuzzy, c-format
+msgid "%d reduce/reduce conflict"
+msgid_plural "%d reduce/reduce conflicts"
+msgstr[0] "%d conflict reduce/reduce"
+msgstr[1] "%d de conflicte reduce/reduce"
+msgstr[2] "%d conflicte reduce/reduce"
+
+#: src/conflicts.c:755
+msgid "rerun with option '-Wcounterexamples' to generate conflict counterexamples"
+msgstr "ruleazƒÉ din nou cu op»õiunea '-Wcounterexamples' pentru a genera contraexemple de conflicte"
+
+#: src/counterexample.c:122 src/counterexample.c:124
+msgid "Example"
+msgstr "Exemplu"
+
+#: src/counterexample.c:122
+msgid "First example"
+msgstr "Primul exemplu"
+
+#: src/counterexample.c:124
+msgid "Second example"
+msgstr "Al doile exemplu"
+
+#: src/counterexample.c:126
+msgid "Shift derivation"
+msgstr ""
+
+#: src/counterexample.c:126
+msgid "First reduce derivation"
+msgstr ""
+
+#: src/counterexample.c:128
+msgid "Reduce derivation"
+msgstr ""
+
+#: src/counterexample.c:128
+msgid "Second reduce derivation"
+msgstr ""
+
+#: src/counterexample.c:1293 src/counterexample.c:1297
+#, fuzzy, c-format
+msgid "shift/reduce conflict on token %s"
+msgstr "conflict shift/reduce pentru token-ul %s"
+
+#: src/counterexample.c:1298 src/counterexample.c:1340
+msgid ":"
+msgstr ":"
+
+#: src/counterexample.c:1328 src/counterexample.c:1336
 #, c-format
-msgid "cannot open file `%s'"
-msgstr "nu am putut deschide fi∫ierul `%s'"
+msgid "reduce/reduce conflict on token %s"
+msgid_plural "reduce/reduce conflict on tokens %s"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
-#: src/files.c:117
-msgid "I/O error"
-msgstr "Eroare I/O"
+#: src/files.c:144
+#, fuzzy, c-format
+msgid "%s: cannot open"
+msgstr "nu am putut deschide fi≈üierul `%s'"
 
-#: src/files.c:120
+#: src/files.c:160
+#, c-format
+msgid "input/output error"
+msgstr ""
+
+#: src/files.c:163
+#, c-format
 msgid "cannot close file"
-msgstr "nu pot Ónchide fi∫ierul"
+msgstr "nu pot √Ænchide fi≈üierul"
 
-#: src/files.c:338
+#: src/files.c:510
+#, c-format
+msgid "refusing to overwrite the input file %s"
+msgstr ""
+
+#: src/files.c:518
 #, c-format
 msgid "conflicting outputs to file %s"
-msgstr "ie∫iri Ón conflict Ón fi∫ierul %s"
+msgstr "ie≈üiri √Æn conflict √Æn fi≈üierul %s"
 
-#: src/getargs.c:188
-#, c-format
-msgid "Try `%s --help' for more information.\n"
-msgstr "Œncerca˛i `%s --help' pentru informa˛ii suplimentare.\n"
+#: src/fixits.c:122
+#, fuzzy, c-format
+msgid "%s: cannot backup"
+msgstr "%s: nu pot da √Ænapoi"
 
-#: src/getargs.c:194
-msgid "GNU bison generates parsers for LALR(1) grammars.\n"
-msgstr "GNU bison genereaz„ parsere pentru gramatici LALR(1).\n"
+#: src/getargs.c:174
+msgid "colorize the output"
+msgstr "coloreazƒÉ ie»ôirea"
 
-#: src/getargs.c:198
-#, c-format
-msgid "Usage: %s [OPTION]... FILE\n"
-msgstr "Folosire: %s [OPﬁIUNE]... FI™IER\n"
+#: src/getargs.c:175
+msgid "don't colorize the output"
+msgstr "nu colora ie»ôirea"
 
-#: src/getargs.c:202
-msgid ""
-"If a long option shows an argument as mandatory, then it is mandatory\n"
-"for the equivalent short option also.  Similarly for optional arguments.\n"
+#: src/getargs.c:176
+msgid "colorize if the output device is a tty"
+msgstr "coloreazƒÉ dacƒÉ dispozitivul de ie»ôire este un tty"
+
+#. TRANSLATORS: Use the same translation for WHEN as in the
+#. --color=WHEN help message.
+#: src/getargs.c:197
+msgid "WHEN can be one of the following:"
 msgstr ""
-"Dac„ o op˛iune lung„ arat„ un argument ca necesar, atunci el este necesar\n"
-"∫i pentru op˛iunea scurt„ echivalent„. Similar pentru argumentele op˛ionale.\n"
 
-#: src/getargs.c:208
-msgid ""
-"Operation modes:\n"
-"  -h, --help      display this help and exit\n"
-"  -V, --version   output version information and exit\n"
-"  -y, --yacc      emulate POSIX yacc\n"
+#: src/getargs.c:210
+msgid "describe the states"
+msgstr "descrie stƒÉrile"
+
+#: src/getargs.c:211
+msgid "complete the core item sets with their closure"
 msgstr ""
-"Moduri de operare:\n"
-"  -h, --help      afi∫eaz„ acest mesaj ∫i termin„\n"
-"  -V, --version   afi∫eaz„ informa˛ii despre versiune ∫i termin„\n"
-"  -y, --yacc      emuleaz„ POSIX yacc\n"
+
+#: src/getargs.c:212
+msgid "explicitly associate lookahead tokens to items"
+msgstr ""
+
+#: src/getargs.c:213
+#, fuzzy
+msgid "describe shift/reduce conflicts solving"
+msgstr "descrie rezolvarea conflictelor shift/reduce"
 
 #: src/getargs.c:215
-msgid ""
-"Parser:\n"
-"  -S, --skeleton=FILE        specify the skeleton to use\n"
-"  -t, --debug                instrument the parser for debugging\n"
-"      --locations            enable locations computation\n"
-"  -p, --name-prefix=PREFIX   prepend PREFIX to the external symbols\n"
-"  -l, --no-lines             don't generate `#line' directives\n"
-"  -n, --no-parser            generate the tables only\n"
-"  -k, --token-table          include a table of token names\n"
+msgid "include all the above information"
+msgstr "include toate informa»õiile de mai sus"
+
+#: src/getargs.c:216
+msgid "disable the report"
+msgstr "dezactiveazƒÉ raportul"
+
+#. TRANSLATORS: Use the same translation for THINGS as in the
+#. --report=THINGS help message.
+#: src/getargs.c:239
+msgid "THINGS is a list of comma separated words that can include:"
 msgstr ""
-"Parser:\n"
-"  -S, --skeleton=FI™IER      specific„ scheletul de folosit\n"
-"  -t, --debug                instrumenteaz„ parserul pentru depanare\n"
-"      --locations            activeaz„ calculul loca˛iilor\n"
-"  -p, --name-prefix=PREFIX   pune prefix PREFIX la simbolurile externe\n"
-"  -l, --no-lines             nu genera directive `#line'\n"
-"  -n, --no-parser            genereaz„ numai tabelele\n"
-"  -k, --token-table          include un tabel cu nume de elemente\n"
 
-#: src/getargs.c:227
-msgid ""
-"Output:\n"
-"  -d, --defines              also produce a header file\n"
-"  -r, --report=THINGS        also produce details on the automaton\n"
-"  -v, --verbose              same as `--report=state'\n"
-"  -b, --file-prefix=PREFIX   specify a PREFIX for output files\n"
-"  -o, --output=FILE          leave output to FILE\n"
-"  -g, --graph                also produce a VCG description of the automaton\n"
+#: src/getargs.c:302
+msgid "TRACES is a list of comma separated words that can include:"
 msgstr ""
-"Ie∫ire:\n"
-"  -d, --defines              creaz„ ∫i un fi∫ier header\n"
-"  -r, --report=LUCRURI       creaz„ ∫i detalii despre automaton\n"
-"  -v, --verbose              la fel ca `--report=state'\n"
-"  -b, --file-prefix=PREFIX   specific„ un PREFIX pentru fi∫ierele ie∫ire\n"
-"  -o, --output=FI™IER        creaz„ ie∫ire Ón FI™IER\n"
-"  -g, --graph                creaz„ ∫i o descriere VCG a automaton-ului\n"
 
-#: src/getargs.c:238
-msgid ""
-"THINGS is a list of comma separated words that can include:\n"
-"  `state'        describe the states\n"
-"  `itemset'      complete the core item sets with their closure\n"
-"  `look-ahead'   explicitly associate look-ahead tokens to items\n"
-"  `solved'       describe shift/reduce conflicts solving\n"
-"  `all'          include all the above information\n"
-"  `none'         disable the report\n"
+#: src/getargs.c:314
+msgid "show errors with carets"
 msgstr ""
-"LUCRURI este o list„ de cuvinte separate de virgul„ ce pot fi:\n"
-"  `state'        descrie st„rile\n"
-"  `itemset'      completeaz„ seturile de elemente nucleu cu Ónchiderea lor\n"
-"  `look-ahead'   asociaz„ explicit lookaheads la elemente\n"
-"  `solved'       descrie rezolvarea conflictelor shift/reduce\n"
-"  `all'          include toat„ informa˛ia de mai sus\n"
-"  `none'         deactiveaz„ raportarea\n"
 
-#: src/getargs.c:249
-msgid "Report bugs to <bug-bison@gnu.org>.\n"
-msgstr "Raporta˛i bug-uri la <bug-bison@gnu.org>.\n"
+#: src/getargs.c:315
+msgid "show machine-readable fixes"
+msgstr ""
 
-#: src/getargs.c:266
+#: src/getargs.c:316
+#, fuzzy
+msgid "do not generate any file"
+msgstr "nu genera niciun fi»ôier"
+
+#: src/getargs.c:317
+msgid "all of the above"
+msgstr ""
+
+#: src/getargs.c:318
+msgid "disable all of the above"
+msgstr ""
+
+#. TRANSLATORS: Use the same translation for FEATURES as in the
+#. --feature=FEATURES help message.
+#: src/getargs.c:340
+msgid "FEATURES is a list of comma separated words that can include:"
+msgstr ""
+
+#: src/getargs.c:355
+#, fuzzy, c-format
+msgid "Try '%s --help' for more information.\n"
+msgstr "√éncearcƒÉ `%s --help' pentru informa≈£ii suplimentare.\n"
+
+#: src/getargs.c:364
 #, c-format
-msgid "bison (GNU Bison) %s"
-msgstr "bison (GNU Bison) %s"
+msgid "Usage: %s [OPTION]... FILE\n"
+msgstr "Folosire: %s [OP≈¢IUNE]... FI≈ûIER\n"
 
-#: src/getargs.c:268
+#: src/getargs.c:365
+msgid ""
+"Generate a deterministic LR or generalized LR (GLR) parser employing\n"
+"LALR(1), IELR(1), or canonical LR(1) parser tables.\n"
+"\n"
+msgstr ""
+
+#: src/getargs.c:371
+msgid "Mandatory arguments to long options are mandatory for short options too.\n"
+msgstr ""
+
+#: src/getargs.c:374
+msgid "The same is true for optional arguments.\n"
+msgstr ""
+
+#: src/getargs.c:379
+msgid ""
+"Operation Modes:\n"
+"  -h, --help                 display this help and exit\n"
+"  -V, --version              output version information and exit\n"
+"      --print-localedir      output directory containing locale-dependent data\n"
+"                             and exit\n"
+"      --print-datadir        output directory containing skeletons and XSLT\n"
+"                             and exit\n"
+"  -u, --update               apply fixes to the source grammar file and exit\n"
+"  -f, --feature[=FEATURES]   activate miscellaneous features\n"
+"\n"
+msgstr ""
+
+#: src/getargs.c:395
+msgid ""
+"Diagnostics:\n"
+"  -W, --warnings[=CATEGORY]  report the warnings falling in CATEGORY\n"
+"      --color[=WHEN]         whether to colorize the diagnostics\n"
+"      --style=FILE           specify the CSS FILE for colorizer diagnostics\n"
+"\n"
+msgstr ""
+
+#: src/getargs.c:409
+#, c-format
+msgid ""
+"Tuning the Parser:\n"
+"  -L, --language=LANGUAGE          specify the output programming language\n"
+"  -S, --skeleton=FILE              specify the skeleton to use\n"
+"  -t, --debug                      instrument the parser for tracing\n"
+"                                   same as '-Dparse.trace'\n"
+"      --locations                  enable location support\n"
+"  -D, --define=NAME[=VALUE]        similar to '%define NAME VALUE'\n"
+"  -F, --force-define=NAME[=VALUE]  override '%define NAME VALUE'\n"
+"  -p, --name-prefix=PREFIX         prepend PREFIX to the external symbols\n"
+"                                   deprecated by '-Dapi.prefix={PREFIX}'\n"
+"  -l, --no-lines                   don't generate '#line' directives\n"
+"  -k, --token-table                include a table of token names\n"
+"  -y, --yacc                       emulate POSIX Yacc\n"
+msgstr ""
+
+#: src/getargs.c:426
+msgid ""
+"Output Files:\n"
+"  -H, --header=[FILE]           also produce a header file\n"
+"  -d                            likewise but cannot specify FILE (for POSIX Yacc)\n"
+"  -r, --report=THINGS           also produce details on the automaton\n"
+"      --report-file=FILE        write report to FILE\n"
+"  -v, --verbose                 same as '--report=state'\n"
+"  -b, --file-prefix=PREFIX      specify a PREFIX for output files\n"
+"  -o, --output=FILE             leave output to FILE\n"
+"  -g, --graph[=FILE]            also output a graph of the automaton\n"
+"      --html[=FILE]             also output an HTML report of the automaton\n"
+"  -x, --xml[=FILE]              also output an XML report of the automaton\n"
+"  -M, --file-prefix-map=OLD=NEW replace prefix OLD with NEW when writing file paths\n"
+"                                in output files\n"
+msgstr ""
+
+#: src/getargs.c:446
+#, fuzzy, c-format
+msgid "Report bugs to <%s>.\n"
+msgstr "Raporta≈£i bug-uri la <%s>.\n"
+
+#: src/getargs.c:447
+#, c-format
+msgid "%s home page: <%s>.\n"
+msgstr ""
+
+#: src/getargs.c:448
+msgid "General help using GNU software: <https://www.gnu.org/gethelp/>.\n"
+msgstr ""
+
+#. TRANSLATORS: Replace LANG_CODE in this URL with your language code to
+#. form one of the URLs at https://translationproject.org/team/.
+#. Otherwise, replace the entire URL with your translation team's
+#. email address.
+#: src/getargs.c:462
+msgid "Report translation bugs to <https://translationproject.org/team/>.\n"
+msgstr ""
+
+#: src/getargs.c:465
+msgid "For complete documentation, run: info bison.\n"
+msgstr ""
+
+#: src/getargs.c:483
 msgid "Written by Robert Corbett and Richard Stallman.\n"
-msgstr "Scris de Robert Corbett ∫i Richard Stallman.\n"
+msgstr "Scris de Robert Corbett ≈üi Richard Stallman.\n"
 
-#: src/getargs.c:272
+#: src/getargs.c:487
 #, c-format
 msgid "Copyright (C) %d Free Software Foundation, Inc.\n"
 msgstr "Copyright (C) %d Free Software Foundation, Inc.\n"
 
-#: src/getargs.c:274
+#: src/getargs.c:490
 msgid ""
 "This is free software; see the source for copying conditions.  There is NO\n"
 "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
 msgstr ""
-"Acesta este software liber; vede˛i codul surs„ pentru condi˛ii despre copiere.\n"
-"Nu exist„ nici o garan˛ie; nici chiar pentru COMERCIALIZARE sau de POTRIVIRE\n"
+"Acesta este software liber; vede≈£i codul sursƒÉ pentru condi≈£ii despre copiere.\n"
+"Nu existƒÉ nici o garan≈£ie; nici chiar pentru COMERCIALIZARE sau de POTRIVIRE\n"
 "PENTRU UN SCOP ANUME.\n"
 
-#: src/getargs.c:440
+#: src/getargs.c:512
+#, fuzzy, c-format
+msgid "multiple skeleton declarations are invalid"
+msgstr "mai multe declara»õii din schelet sunt invalide"
+
+#: src/getargs.c:529
+#, fuzzy, c-format
+msgid "%s: invalid language"
+msgstr "%s: limbaj invalid"
+
+#: src/getargs.c:532
+#, fuzzy
+msgid "multiple language declarations are invalid"
+msgstr "mai multe declara»õii de limbaj sunt invalide"
+
+#: src/getargs.c:749
+#, fuzzy, c-format
+msgid "invalid argument for %s: %s"
+msgstr "argument invalid pentru %s: %s"
+
+#: src/getargs.c:857
 #, c-format
-msgid "missing operand after `%s'"
-msgstr "operator lips„ dup„ `%s'"
+msgid "deprecated option: %s, use %s"
+msgstr ""
 
-#: src/getargs.c:442
-#, c-format
-msgid "extra operand `%s'"
-msgstr "extra operator `%s'"
+#: src/getargs.c:891
+#, fuzzy, c-format
+msgid "missing operand"
+msgstr "operator lipsƒÉ"
 
-#: src/gram.c:139
-msgid "empty"
-msgstr "gole∫te"
+#: src/getargs.c:893
+#, fuzzy, c-format
+msgid "extra operand %s"
+msgstr "extra operator %s"
 
-#: src/gram.c:233
+#: src/gram.c:222
 msgid "Grammar"
-msgstr "Gramatic„"
+msgstr "GramaticƒÉ"
 
-#: src/gram.c:321 src/reduce.c:394
-msgid "warning"
-msgstr "avertisment"
-
-#: src/main.c:124
-msgid "rule never reduced because of conflicts"
-msgstr "regula nu este redus„ niciodat„ din cauza conflictelor"
-
-#: parse-gram.c:733
-msgid "syntax error: cannot back up"
-msgstr "eroare de sintax„: nu pot da Ónapoi"
-
-#: parse-gram.c:833
-msgid "Stack now"
-msgstr "Stiva curent„"
-
-#: parse-gram.c:861
+#: src/graphviz.c:46
 #, c-format
-msgid "Reducing stack by rule %d (line %u), "
-msgstr "Stiv„ redus„ folosind regula %d (linia %u), "
+msgid ""
+"// Generated by %s.\n"
+"// Report bugs to <%s>.\n"
+"// Home page: <%s>.\n"
+"\n"
+msgstr ""
 
-#: parse-gram.c:1202 parse-gram.c:2001
-msgid "parser stack overflow"
-msgstr "dep„sire de stiv„ pentru parser"
+#: src/i18n-strings.c:35
+msgid "end of file"
+msgstr ""
 
-#: parse-gram.c:1242
+#: src/i18n-strings.c:36
+#, fuzzy
+msgid "invalid token"
+msgstr "element (token) invalid"
+
+#: src/location.c:138 src/scan-gram.l:957
 #, c-format
-msgid "Stack size increased to %lu\n"
-msgstr "Dimensiune stivei crescut„ la %lu\n"
+msgid "line number overflow"
+msgstr ""
 
-#: parse-gram.c:1249
+#: src/location.c:140
 #, c-format
-msgid "Entering state %d\n"
-msgstr "Intru Ón starea %d\n"
+msgid "column number overflow"
+msgstr ""
 
-#: parse-gram.c:1273
-msgid "Reading a token: "
-msgstr "Citesc un element (token): "
-
-#: parse-gram.c:1280
-msgid "Now at end of input.\n"
-msgstr "Acum la sf‚r∫itul intr„rii.\n"
-
-#: parse-gram.c:1285
-msgid "Next token is"
-msgstr "Urm„torul element (token) este"
-
-#: parse-gram.c:1306 parse-gram.c:1976
-msgid "Shifting"
-msgstr "Shift-ez"
-
-#: parse-gram.y:367 src/parse-gram.y:367
-msgid "POSIX forbids declarations in the grammar"
-msgstr "POSIX interzice declara˛ii Ón gramatic„"
-
-#: parse-gram.c:1803
+#: src/location.c:143
 #, c-format
-msgid "syntax error, unexpected %s"
-msgstr "eroare de sintax„, %s nea∫teptat"
+msgid "byte number overflow"
+msgstr ""
 
-#: parse-gram.c:1804
+#. TRANSLATORS: This is used when a line is too long, and is
+#. displayed truncated.  Use an ellipsis appropriate for your
+#. language, remembering that "‚Ä¶" (U+2026 HORIZONTAL ELLIPSIS)
+#. sometimes misdisplays and that "..." (three ASCII periods) is a
+#. safer choice in some locales.
+#: src/location.c:242
+msgid "..."
+msgstr "..."
+
+#: src/main.c:166
+#, fuzzy
+msgid "rule useless in parser due to conflicts"
+msgstr "regulƒÉ nefolositƒÉ de parser din cauza conflictelor"
+
+#: src/main.c:268
 #, c-format
-msgid "syntax error, unexpected %s, expecting %s"
-msgstr "eroare de sintax„, %s nea∫teptat, a∫tept %s"
+msgid "fix-its can be applied.  Rerun with option '--update'."
+msgstr ""
 
-#: parse-gram.c:1805
+#: src/muscle-tab.c:527
+#, fuzzy, c-format
+msgid "%%define variable %s redefined"
+msgstr "variabila %%define %s este redefinitƒÉ"
+
+#: src/muscle-tab.c:530 src/symtab.c:350
+msgid "previous definition"
+msgstr "defini»õie anterioarƒÉ"
+
+#: src/muscle-tab.c:589 src/muscle-tab.c:690 src/muscle-tab.c:749
 #, c-format
-msgid "syntax error, unexpected %s, expecting %s or %s"
-msgstr "eroare de sintax„, %s nea∫teptat, a∫tept %s sau %s"
+msgid "%s: undefined %%define variable %s"
+msgstr ""
 
-#: parse-gram.c:1806
+#: src/muscle-tab.c:623
 #, c-format
-msgid "syntax error, unexpected %s, expecting %s or %s or %s"
-msgstr "eroare de sintax„, %s nea∫teptat, a∫tept %s sau %s sau %s"
+msgid "%%define variable '%s' requires '{...}' values"
+msgstr ""
 
-#: parse-gram.c:1807
+#: src/muscle-tab.c:628
 #, c-format
-msgid "syntax error, unexpected %s, expecting %s or %s or %s or %s"
-msgstr "eroare de sintax„, %s nea∫teptat, a∫tept %s sau %s sau %s sau %s"
+msgid "%%define variable '%s' requires keyword values"
+msgstr ""
 
-#: parse-gram.c:1881
-msgid "syntax error; also memory exhausted"
-msgstr "eroare de sintax„ ∫i memorie epuizat„"
+#: src/muscle-tab.c:633
+#, c-format
+msgid "%%define variable '%s' requires '\"...\"' values"
+msgstr ""
 
-#: parse-gram.c:1885
-msgid "syntax error"
-msgstr "eroare de sintax„"
+#: src/muscle-tab.c:684
+#, c-format
+msgid "invalid value for %%define Boolean variable %s"
+msgstr ""
 
-#: parse-gram.c:1904
-msgid "Error: discarding"
-msgstr "Eroare: elimin"
+#: src/muscle-tab.c:737
+#, c-format
+msgid "invalid value for %%define variable %s: %s"
+msgstr ""
 
-#: parse-gram.c:1958 parse-gram.c:2017
-msgid "Error: popping"
-msgstr "Eroare: scot (popping)"
+#: src/muscle-tab.c:741
+#, fuzzy, c-format
+msgid "accepted value: %s"
+msgstr "valoare acceptatƒÉ: %s"
 
-#: parse-gram.c:2008
-msgid "Error: discarding lookahead"
-msgstr "Eroare: elimin lookahead"
+#: src/parse-gram.y:168
+msgid "string"
+msgstr ""
 
-#: parse-gram.y:498 src/parse-gram.y:498
+#: src/parse-gram.y:169
+msgid "translatable string"
+msgstr ""
+
+#: src/parse-gram.y:214
+msgid "[identifier]"
+msgstr ""
+
+#: src/parse-gram.y:215
+msgid "character literal"
+msgstr ""
+
+#: src/parse-gram.y:217
+msgid "epilogue"
+msgstr ""
+
+#: src/parse-gram.y:219
+msgid "identifier"
+msgstr ""
+
+#: src/parse-gram.y:220
+msgid "identifier:"
+msgstr ""
+
+#: src/parse-gram.y:225
+msgid "<tag>"
+msgstr ""
+
+#: src/parse-gram.y:250
+msgid "integer literal"
+msgstr ""
+
+#: src/parse-gram.y:780
+#, c-format
+msgid "character literals cannot be nonterminals"
+msgstr ""
+
+#: src/parse-gram.y:786
+#, c-format
+msgid "character literals cannot be used together with %s"
+msgstr ""
+
+#: src/parse-gram.y:789
+#, fuzzy, c-format
+msgid "definition of %s"
+msgstr "defini≈£ia lui %s"
+
+#: src/parse-gram.y:940
+#, c-format
 msgid "missing identifier in parameter declaration"
-msgstr "identificator lips„ Ón declara˛ia parametrului"
+msgstr "identificator lipsƒÉ √Æn declara≈£ia parametrului"
 
-#: src/print.c:49
+#: src/parse-gram.y:1062
+#, fuzzy, c-format
+msgid "invalid version requirement: %s"
+msgstr "cerin»õƒÉ de versiune invalidƒÉ: %s"
+
+#: src/parse-gram.y:1073
 #, c-format
-msgid " type %d is %s\n"
-msgstr " tipul %d este %s\n"
+msgid "require bison %s, but have %s"
+msgstr ""
 
-#: src/print.c:165
+#: src/print-graph.c:62 src/print.c:352
+#, fuzzy, c-format
+msgid "State %d"
+msgstr "Stare %d"
+
+#: src/print-xml.c:574
+#, fuzzy, c-format
+msgid "%s failed with status %d"
+msgstr "programul auxiliar `%s' a e≈üuat (stare de terminare %d)"
+
+#: src/print.c:143
 #, c-format
 msgid "shift, and go to state %d\n"
-msgstr "shift, ∫i mergi Ón starea %d\n"
+msgstr "shift, ≈üi mergi √Æn starea %d\n"
 
-#: src/print.c:167
+#: src/print.c:145
 #, c-format
 msgid "go to state %d\n"
-msgstr "mergi Ón starea %d\n"
+msgstr "mergi √Æn starea %d\n"
 
-#: src/print.c:204
+#: src/print.c:180
 msgid "error (nonassociative)\n"
 msgstr "eroare (ne-asociativitate)\n"
 
-#: src/print.c:292
-#, c-format
-msgid "reduce using rule %d (%s)"
-msgstr "reduce folosind regula %d (%s)"
-
-#: src/print.c:294
+#: src/print.c:202
 #, c-format
 msgid "accept"
 msgstr "accept"
 
-#: src/print.c:325 src/print.c:391
+#: src/print.c:204
+#, c-format
+msgid "reduce using rule %d (%s)"
+msgstr "reduce folosind regula %d (%s)"
+
+#: src/print.c:242 src/print.c:316
 msgid "$default"
 msgstr "$implicit"
 
-#: src/print.c:420
-#, c-format
-msgid "state %d"
-msgstr "stare %d"
-
-#: src/print.c:456
+#: src/print.c:378
 msgid "Terminals, with rules where they appear"
 msgstr "Terminale, cu reguli acolo unde acestea apar"
 
-#: src/print.c:483
+#: src/print.c:405
 msgid "Nonterminals, with rules where they appear"
 msgstr "Non-terminale, cu reguli acolo unde acestea apar"
 
-#: src/print.c:512
-#, c-format
-msgid " on left:"
-msgstr " pe st‚nga:"
+#: src/print.c:431
+#, fuzzy
+msgid "on left:"
+msgstr "pe st√¢nga:"
 
-#: src/print.c:527
-#, c-format
-msgid " on right:"
-msgstr " pe dreapta:"
+#: src/print.c:440
+#, fuzzy
+msgid "on right:"
+msgstr "pe dreapta:"
 
-#: src/print.c:555
-msgid "Rules never reduced"
-msgstr "Regulile nu au fost reduse"
+#: src/print.c:462
+#, fuzzy
+msgid "Rules useless in parser due to conflicts"
+msgstr "Reguli inutile √Æn parser din cauza conflictelor"
 
-#: src/reader.c:56
-#, c-format
-msgid "multiple %s declarations"
-msgstr "declara˛ii %s multiple"
-
-#: src/reader.c:118
+#: src/reader.c:151
 #, c-format
 msgid "result type clash on merge function %s: <%s> != <%s>"
-msgstr "tipul rezultatului Ón conflict cu func˛ia de combinare %s: <%s> != <%s>"
+msgstr "tipul rezultatului √Æn conflict cu func≈£ia de combinare %s: <%s> != <%s>"
 
-#: src/reader.c:216
+#: src/reader.c:226
+#, c-format
+msgid "duplicated symbol name for %s ignored"
+msgstr ""
+
+#: src/reader.c:262
 #, c-format
 msgid "rule given for %s, which is a token"
-msgstr "regula dat„ pentru %s, care este un element (token)"
+msgstr "regula datƒÉ pentru %s, care este un element (token)"
 
-#: src/reader.c:245
+#: src/reader.c:321
 #, c-format
 msgid "type clash on default action: <%s> != <%s>"
-msgstr "conflict de tip pentru ac˛iunea implicit„: <%s> != <%s>"
+msgstr "conflict de tip pentru ac≈£iunea implicitƒÉ: <%s> != <%s>"
 
-#: src/reader.c:251
-msgid "empty rule for typed nonterminal, and no action"
-msgstr "regul„ vid„ pentru nonterminal cu tip, ∫i nici o ac˛iune"
-
-#: src/reader.c:321 src/reader.c:335 src/reader.c:348
+#: src/reader.c:345
 #, c-format
-msgid "only one %s allowed per rule"
-msgstr "un singur %s permis pe fiecare regul„"
+msgid "empty rule for typed nonterminal, and no action"
+msgstr "regulƒÉ vidƒÉ pentru nonterminal cu tip, ≈üi nici o ac≈£iune"
 
-#: src/reader.c:331 src/reader.c:346
+#: src/reader.c:389
+#, fuzzy, c-format
+msgid "unused value: $%d"
+msgstr "valoare nefolositƒÉ: %s"
+
+#: src/reader.c:391
+#, c-format
+msgid "unset value: $$"
+msgstr ""
+
+#: src/reader.c:401
+#, c-format
+msgid "%%empty on non-empty rule"
+msgstr ""
+
+#: src/reader.c:411
+#, c-format
+msgid "empty rule without %%empty"
+msgstr ""
+
+#: src/reader.c:427
+#, c-format
+msgid "token for %%prec is not defined: %s"
+msgstr ""
+
+#: src/reader.c:432
+#, c-format
+msgid "only midrule actions can be typed: %s"
+msgstr ""
+
+#: src/reader.c:559 src/reader.c:581 src/reader.c:652
 #, c-format
 msgid "%s affects only GLR parsers"
-msgstr "%s afecteaz„ numai parsere GLR"
+msgstr "%s afecteazƒÉ numai parsere GLR"
 
-#: src/reader.c:333
+#: src/reader.c:562
 #, c-format
 msgid "%s must be followed by positive number"
-msgstr "%s trebuie s„ fie urmat de numere pozitive"
+msgstr "%s trebuie sƒÉ fie urmat de un numƒÉr pozitiv"
 
-#: src/reader.c:492
-msgid "no rules in the input grammar"
-msgstr "nici o regul„ Ón gramatica furnizat„"
-
-#: src/reduce.c:242
-msgid "useless rule"
-msgstr "regul„ f„r„ rost"
-
-#: src/reduce.c:303
+#: src/reader.c:617
 #, c-format
-msgid "useless nonterminal: %s"
-msgstr "nonterminal f„r„ rost: %s"
+msgid "POSIX Yacc does not support typed midrule actions"
+msgstr ""
 
-#: src/reduce.c:351
-msgid "Useless nonterminals"
-msgstr "Nonterminale f„r„ rost"
-
-#: src/reduce.c:364
-msgid "Terminals which are not used"
-msgstr "Terminale care nu sunt folosite"
-
-#: src/reduce.c:373
-msgid "Useless rules"
-msgstr "Reguli f„r„ rost"
-
-#: src/reduce.c:389
+#: src/reader.c:717
 #, c-format
-msgid "%d rule never reduced\n"
-msgid_plural "%d rules never reduced\n"
-msgstr[0] "%d regul„ niciodat„ redus„\n"
-msgstr[1] "%d reguli niciodat„ reduse\n"
+msgid "rule is too long"
+msgstr "regula este prea lungƒÉ"
 
-#: src/reduce.c:397
-#, c-format
-msgid "%d useless nonterminal"
-msgid_plural "%d useless nonterminals"
-msgstr[0] "%d nonterminal f„r„ rost"
-msgstr[1] "%d nonterminale f„r„ rost"
-
-#: src/reduce.c:403
-#, c-format
-msgid " and "
-msgstr " ∫i "
-
-#: src/reduce.c:406
-#, c-format
-msgid "%d useless rule"
-msgid_plural "%d useless rules"
-msgstr[0] "%d regul„ f„r„ rost"
-msgstr[1] "%d reguli f„r„ rost"
-
-#: src/reduce.c:436
-#, c-format
-msgid "start symbol %s does not derive any sentence"
-msgstr "simbol de start %s nu deriveaz„ nici o propozi˛ie"
-
-#: src/scan-gram.l:163
-msgid "stray `,' treated as white space"
-msgstr "Virgul„ `,' r„t„cit„ tratat„ ca spa˛iu gol"
-
-#: src/scan-gram.l:226
-#, c-format
-msgid "invalid directive: %s"
-msgstr "directiv„ invalid„: %s"
-
-#: src/scan-gram.l:284
-#, c-format
-msgid "invalid character: %s"
-msgstr "caracter invalid: %s"
-
-#: src/scan-gram.l:404
-msgid "invalid null character"
-msgstr "caracter null invalid"
-
-#: src/scan-gram.l:417 src/scan-gram.l:429 src/scan-gram.l:450
-#, c-format
-msgid "invalid escape sequence: %s"
-msgstr "secven˛„ escape invalid„: %s"
-
-#: src/scan-gram.l:419 src/scan-gram.l:431 src/scan-gram.l:452
-#, c-format
-msgid "invalid null character: %s"
-msgstr "caracter null invalid: %s"
-
-#: src/scan-gram.l:457
-#, c-format
-msgid "unrecognized escape sequence: %s"
-msgstr "secven˛„ escape nerecunoscut„: %s"
-
-#: src/scan-gram.l:539
-#, c-format
-msgid "missing `{' in `%s'"
-msgstr "`{' lips„ Ón `%s'"
-
-#: src/scan-gram.l:784
-#, c-format
-msgid "$$ of `%s' has no declared type"
-msgstr "$$ a lui `%s' nu are nici un tip declarat"
-
-#: src/scan-gram.l:805
-#, c-format
-msgid "$%d of `%s' has no declared type"
-msgstr "$%d a lui `%s' nu are nici un tip declarat"
-
-#: src/scan-gram.l:814 src/scan-gram.l:883 src/scan-gram.l:934
-#, c-format
-msgid "integer out of range: %s"
-msgstr "Óntreg Ón afara domeniului: %s"
-
-#: src/scan-gram.l:850 src/scan-gram.l:918
-#, c-format
-msgid "invalid value: %s"
-msgstr "valoare invalid„: %s"
-
-#: src/scan-gram.l:1038
-#, c-format
-msgid "missing `%s' at end of file"
-msgstr "`%s' lips„ la sf‚r∫itul fi∫ierului"
-
-#: src/scan-gram.l:1049
-#, c-format
-msgid "missing `%s' at end of line"
-msgstr "`%s' lips„ la sf‚r∫itul liniei"
-
-#: src/symlist.c:97 src/symlist.c:108
-msgid "invalid $ value"
-msgstr "valoare $ invalid„"
-
-#: src/symtab.c:70
-#, c-format
-msgid "too many symbols in input grammar (limit is %d)"
-msgstr "prea multe simboluri Ón gramatica de intrare (limita este %d)"
-
-#: src/symtab.c:85
-#, c-format
-msgid "%s redeclaration for %s"
-msgstr "redeclarare %s pentru %s"
-
-#: src/symtab.c:86
-msgid "first declaration"
-msgstr "prima declara˛ie"
-
-#: src/symtab.c:173
-#, c-format
-msgid "symbol %s redefined"
-msgstr "simbol %s redefinit"
-
-#: src/symtab.c:196
-#, c-format
-msgid "redefining user token number of %s"
-msgstr "num„rul elementului (token) definit de utilizator redefinit pentru %s"
-
-#: src/symtab.c:223
-#, c-format
-msgid "symbol %s is used, but is not defined as a token and has no rules"
-msgstr "simbolul %s e folosit, dar nu este definit ca element (token) ∫i nu are nici o regul„"
-
-#: src/symtab.c:248
-#, c-format
-msgid "symbol `%s' used more than once as a literal string"
-msgstr "simbolul `%s' este folosit de mai multe ori ca ∫ir literar"
-
-#: src/symtab.c:251
-#, c-format
-msgid "symbol `%s' given more than one literal string"
-msgstr "simbolului `%s' Ói este dat mai mult de un singur ∫ir literar"
-
-#: src/symtab.c:399
-#, c-format
-msgid "tokens %s and %s both assigned number %d"
-msgstr "ambelor elementele (tokens) %s ∫i %s le sunt alocate acela∫i num„r %d"
-
-#: src/symtab.c:622
+#: src/reader.c:923
 #, c-format
 msgid "the start symbol %s is undefined"
 msgstr "simbolul de start %s nu este definit"
 
-#: src/symtab.c:626
+#: src/reader.c:933
 #, c-format
 msgid "the start symbol %s is a token"
 msgstr "simbolul de start %s este un element (token)"
 
-#: lib/argmatch.c:137
+#: src/reader.c:951
 #, c-format
-msgid "invalid argument %s for %s"
-msgstr "argument invalid %s pentru %s"
+msgid "no rules in the input grammar"
+msgstr "nicio regulƒÉ √Æn gramatica furnizatƒÉ"
 
-#: lib/argmatch.c:138
+#: src/reduce.c:225
+#, fuzzy
+msgid "rule useless in grammar"
+msgstr "regulƒÉ nefolositƒÉ √Æn gramatica furnizatƒÉ"
+
+#: src/reduce.c:281
 #, c-format
-msgid "ambiguous argument %s for %s"
-msgstr "argument ambiguu %s pentru %s"
-
-#: lib/argmatch.c:157
-#, c-format
-msgid "Valid arguments are:"
-msgstr "Argumente valide sunt:"
-
-#: lib/bitset_stats.c:179
-#, c-format
-msgid "%u bitset_allocs, %u freed (%.2f%%).\n"
-msgstr "%u bitset_allocs, %u eliberate (%.2f%%).\n"
-
-#: lib/bitset_stats.c:182
-#, c-format
-msgid "%u bitset_sets, %u cached (%.2f%%)\n"
-msgstr "%u bitset_sets, %u stocate (cached) (%.2f%%)\n"
-
-#: lib/bitset_stats.c:185
-#, c-format
-msgid "%u bitset_resets, %u cached (%.2f%%)\n"
-msgstr "%u bitset_resets, %u stocate (cached) (%.2f%%)\n"
-
-#: lib/bitset_stats.c:188
-#, c-format
-msgid "%u bitset_tests, %u cached (%.2f%%)\n"
-msgstr "%u bitset_tests, %u stocate (cached) (%.2f%%)\n"
-
-#: lib/bitset_stats.c:192
-#, c-format
-msgid "%u bitset_lists\n"
-msgstr "%u bitset_lists\n"
-
-#: lib/bitset_stats.c:194
-msgid "count log histogram\n"
-msgstr "num„r„ histograma jurnal\n"
-
-#: lib/bitset_stats.c:197
-msgid "size log histogram\n"
-msgstr "dimensiune histogram„ jurnal\n"
-
-#: lib/bitset_stats.c:200
-msgid "density histogram\n"
-msgstr "densitate histogram„\n"
-
-#: lib/bitset_stats.c:214
-#, c-format
-msgid ""
-"Bitset statistics:\n"
-"\n"
+msgid "nonterminal useless in grammar: %s"
 msgstr ""
-"Statistici bitset:\n"
-"\n"
 
-#: lib/bitset_stats.c:217
+#: src/reduce.c:322
+#, fuzzy
+msgid "Nonterminals useless in grammar"
+msgstr "Neterminali nefolosi»õi √Æn gramaticƒÉ"
+
+#: src/reduce.c:334
+#, fuzzy
+msgid "Terminals unused in grammar"
+msgstr "Elemente (tokeni) terminale nefolosite √Æn gramaticƒÉ"
+
+#: src/reduce.c:343
+#, fuzzy
+msgid "Rules useless in grammar"
+msgstr "Reguli nefolosite √Æn gramatica furnizatƒÉ"
+
+#: src/reduce.c:356
 #, c-format
-msgid "Accumulated runs = %u\n"
-msgstr "Rul„ri acumulate = %u\n"
+msgid "%d nonterminal useless in grammar"
+msgid_plural "%d nonterminals useless in grammar"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
-#: lib/bitset_stats.c:261 lib/bitset_stats.c:266
-msgid "Could not read stats file."
-msgstr "Nu am putut citi fi∫ierul de statistici."
-
-#: lib/bitset_stats.c:263
+#: src/reduce.c:361
 #, c-format
-msgid "Bad stats file size.\n"
-msgstr "Dimensiune fi∫ier cu statistici incorect„.\n"
+msgid "%d rule useless in grammar"
+msgid_plural "%d rules useless in grammar"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
-#: lib/bitset_stats.c:289 lib/bitset_stats.c:291
-msgid "Could not write stats file."
-msgstr "Nu am putut scrie fi∫ier statistici."
-
-#: lib/bitset_stats.c:294
-msgid "Could not open stats file for writing."
-msgstr "Nu am putut deschide fi∫ierul de statistici pentru scriere."
-
-#: lib/error.c:121
-msgid "Unknown system error"
-msgstr "Eroare de sistem necunoscut„"
-
-#: lib/getopt.c:551 lib/getopt.c:570
+#: src/reduce.c:392
 #, c-format
-msgid "%s: option `%s' is ambiguous\n"
-msgstr "%s: op˛iunea `%s' este ambigu„\n"
+msgid "start symbol %s does not derive any sentence"
+msgstr "simbolul de start %s nu deriveazƒÉ nici o propozi≈£ie"
 
-#: lib/getopt.c:603 lib/getopt.c:607
+#: src/scan-code.l:160
 #, c-format
-msgid "%s: option `--%s' doesn't allow an argument\n"
-msgstr "%s: op˛iunea `--%s' nu permite un argument\n"
-
-#: lib/getopt.c:616 lib/getopt.c:621
-#, c-format
-msgid "%s: option `%c%s' doesn't allow an argument\n"
-msgstr "%s: op˛iunea `%c%s' nu permite un argument\n"
-
-#: lib/getopt.c:667 lib/getopt.c:689 lib/getopt.c:1020 lib/getopt.c:1042
-#, c-format
-msgid "%s: option `%s' requires an argument\n"
-msgstr "%s: op˛iunea `%s' necesit„ un argument\n"
-
-#: lib/getopt.c:727 lib/getopt.c:730
-#, c-format
-msgid "%s: unrecognized option `--%s'\n"
-msgstr "%s: op˛iune nerecunoscut„ `--%s'\n"
-
-#: lib/getopt.c:738 lib/getopt.c:741
-#, c-format
-msgid "%s: unrecognized option `%c%s'\n"
-msgstr "%s: op˛iune nerecunoscut„ `%c%s'\n"
-
-#: lib/getopt.c:796 lib/getopt.c:799
-#, c-format
-msgid "%s: illegal option -- %c\n"
-msgstr "%s: op˛iune ilegal„ -- %c\n"
-
-#: lib/getopt.c:805 lib/getopt.c:808
-#, c-format
-msgid "%s: invalid option -- %c\n"
-msgstr "%s: op˛iune ilegal„ -- %c\n"
-
-#: lib/getopt.c:863 lib/getopt.c:882 lib/getopt.c:1095 lib/getopt.c:1116
-#, c-format
-msgid "%s: option requires an argument -- %c\n"
-msgstr "%s: op˛iunea necesit„ un argument -- %c\n"
-
-#: lib/getopt.c:935 lib/getopt.c:954
-#, c-format
-msgid "%s: option `-W %s' is ambiguous\n"
-msgstr "%s: op˛iunea `-W %s' este ambigu„\n"
-
-#: lib/getopt.c:978 lib/getopt.c:999
-#, c-format
-msgid "%s: option `-W %s' doesn't allow an argument\n"
-msgstr "%s: op˛iunea `-W %s' nu permite un argument\n"
-
-#: lib/obstack.c:438 lib/obstack.c:441
-msgid "memory exhausted"
-msgstr "memorie epuizat„"
-
-#: lib/quotearg.c:240
-msgid "`"
-msgstr "`"
-
-#: lib/quotearg.c:241
-msgid "'"
-msgstr "'"
-
-#: lib/subpipe.c:163
-#, c-format
-msgid "subsidiary program `%s' could not be invoked"
-msgstr "programul auxiliar `%s' nu poate fi invocat"
-
-#: lib/subpipe.c:165
-#, c-format
-msgid "subsidiary program `%s' not found"
-msgstr "programul auxiliar `%s' nu a fost g„sit"
-
-#: lib/subpipe.c:167
-#, c-format
-msgid "subsidiary program `%s' failed"
-msgstr "programul auxiliar `%s' a e∫uat"
-
-#: lib/subpipe.c:168
-#, c-format
-msgid "subsidiary program `%s' failed (exit status %d)"
-msgstr "programul auxiliar `%s' a e∫uat (stare de terminare %d)"
-
-#: lib/timevar.c:475
-msgid ""
-"\n"
-"Execution times (seconds)\n"
+msgid "stray '%s'"
 msgstr ""
-"\n"
-"Timp de execu˛ie (secunde)\n"
 
-#: lib/timevar.c:525
-msgid " TOTAL                 :"
-msgstr " TOTAL                 :"
-
-#: lib/timevar.c:561
+#: src/scan-code.l:332
 #, c-format
-msgid "time in %s: %ld.%06ld (%ld%%)\n"
-msgstr "timp Ón %s: %ld.%06ld (%ld%%)\n"
+msgid "refers to: %c%s at %s"
+msgstr ""
+
+#: src/scan-code.l:356
+#, c-format
+msgid "possibly meant: %c"
+msgstr ""
+
+#: src/scan-code.l:365
+#, c-format
+msgid ", hiding %c"
+msgstr ""
+
+#: src/scan-code.l:373
+#, c-format
+msgid " at %s"
+msgstr ""
+
+#: src/scan-code.l:377
+#, c-format
+msgid ", cannot be accessed from midrule action at $%d"
+msgstr ""
+
+#: src/scan-code.l:416 src/scan-gram.l:879
+#, c-format
+msgid "integer out of range: %s"
+msgstr "√Æntreg √Æn afara domeniului: %s"
+
+#: src/scan-code.l:505
+#, fuzzy, c-format
+msgid "invalid reference: %s"
+msgstr "referin»õƒÉ invalidƒÉ: %s"
+
+#: src/scan-code.l:512
+#, c-format
+msgid "syntax error after '%c', expecting integer, letter, '_', '[', or '$'"
+msgstr ""
+
+#: src/scan-code.l:518
+#, c-format
+msgid "symbol not found in production before $%d: %.*s"
+msgstr ""
+
+#: src/scan-code.l:523
+#, c-format
+msgid "symbol not found in production: %.*s"
+msgstr ""
+
+#: src/scan-code.l:537
+#, c-format
+msgid "misleading reference: %s"
+msgstr ""
+
+#: src/scan-code.l:552
+#, fuzzy, c-format
+msgid "ambiguous reference: %s"
+msgstr "referin»õƒÉ ambiguƒÉ: %s"
+
+#: src/scan-code.l:588
+#, c-format
+msgid "explicit type given in untyped grammar"
+msgstr ""
+
+#: src/scan-code.l:643
+#, fuzzy, c-format
+msgid "$$ for the midrule at $%d of %s has no declared type"
+msgstr "$$ pentru regula intermediarƒÉ de la $%d din %s nu are tip declarat"
+
+#: src/scan-code.l:649
+#, fuzzy, c-format
+msgid "$$ of %s has no declared type"
+msgstr "$$ a lui `%s' nu are niciun tip declarat"
+
+#: src/scan-code.l:675
+#, fuzzy, c-format
+msgid "$%s of %s has no declared type"
+msgstr "$%s a lui `%s' nu are niciun tip declarat"
+
+#: src/scan-code.l:698
+#, c-format
+msgid "multiple occurrences of $%d with api.value.automove"
+msgstr ""
+
+#: src/scan-gram.l:93
+#, fuzzy, c-format
+msgid "invalid number after \\-escape: %s"
+msgstr "numƒÉr invalid dupƒÉ \\-escape: %s"
+
+#: src/scan-gram.l:214
+#, fuzzy, c-format
+msgid "stray ',' treated as white space"
+msgstr "VirgulƒÉ `,' rƒÉtƒÉcitƒÉ tratatƒÉ ca spa≈£iu gol"
+
+#: src/scan-gram.l:309
+#, c-format
+msgid "invalid directive: %s"
+msgstr "directivƒÉ invalidƒÉ: %s"
+
+#: src/scan-gram.l:331
+#, fuzzy, c-format
+msgid "invalid identifier: %s"
+msgstr "identificator invalid: %s"
+
+#: src/scan-gram.l:385
+#, fuzzy
+msgid "invalid character"
+msgid_plural "invalid characters"
+msgstr[0] "caracter invalid"
+msgstr[1] "caractere invalide"
+msgstr[2] "caractere invalide"
+
+#: src/scan-gram.l:405
+#, c-format
+msgid "invalid null character"
+msgstr "caracter null invalid"
+
+#: src/scan-gram.l:463
+#, c-format
+msgid "unexpected identifier in bracketed name: %s"
+msgstr ""
+
+#: src/scan-gram.l:487
+#, c-format
+msgid "an identifier expected"
+msgstr ""
+
+#: src/scan-gram.l:494
+msgid "invalid character in bracketed name"
+msgid_plural "invalid characters in bracketed name"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: src/scan-gram.l:567 src/scan-gram.l:582
+#, c-format
+msgid "POSIX Yacc does not support string literals"
+msgstr ""
+
+#: src/scan-gram.l:605
+#, c-format
+msgid "empty character literal"
+msgstr ""
+
+#: src/scan-gram.l:611
+#, c-format
+msgid "extra characters in character literal"
+msgstr ""
+
+#: src/scan-gram.l:690
+#, fuzzy, c-format
+msgid "invalid character after \\-escape: %s"
+msgstr "caracter invalid dupƒÉ \\-escape: %s"
+
+#: src/scan-gram.l:872
+#, c-format
+msgid "POSIX Yacc does not support hexadecimal literals"
+msgstr ""
+
+#: src/scan-gram.l:1010
+#, fuzzy, c-format
+msgid "missing %s at end of file"
+msgstr "`%s' lipsƒÉ la sf√¢r≈üitul fi≈üierului"
+
+#: src/scan-gram.l:1021
+#, fuzzy, c-format
+msgid "missing %s at end of line"
+msgstr "`%s' lipsƒÉ la sf√¢r≈üitul liniei"
+
+#: src/scan-skel.l:158
+#, c-format
+msgid "unclosed %s directive in skeleton"
+msgstr ""
+
+#: src/scan-skel.l:269
+#, c-format
+msgid "too few arguments for %s directive in skeleton"
+msgstr ""
+
+#: src/scan-skel.l:276
+#, c-format
+msgid "too many arguments for %s directive in skeleton"
+msgstr ""
+
+#: src/symtab.c:129
+#, c-format
+msgid "POSIX Yacc forbids dashes in symbol names: %s"
+msgstr ""
+
+#: src/symtab.c:329
+#, c-format
+msgid "%s redeclaration for %s"
+msgstr "redeclarare a lui %s pentru %s"
+
+#: src/symtab.c:338
+#, fuzzy, c-format
+msgid "%s redeclaration for <%s>"
+msgstr "redeclarare a lui %s pentru <%s>"
+
+#: src/symtab.c:347
+#, fuzzy, c-format
+msgid "symbol %s redeclared as a token"
+msgstr "simbolul %s redeclarat ca element (token)"
+
+#: src/symtab.c:348
+#, fuzzy, c-format
+msgid "symbol %s redeclared as a nonterminal"
+msgstr "simbolul %s redeclarat ca non-terminal"
+
+#: src/symtab.c:388
+#, fuzzy, c-format
+msgid "symbol %s is used, but is not defined as a token and has no rules; did you mean %s?"
+msgstr "simbolul %s e folosit, dar nu este definit ca element (token) ≈üi nu are nici o regulƒÉ; ai vrut sƒÉ folose≈üti %s?"
+
+#: src/symtab.c:398
+#, c-format
+msgid "symbol %s is used, but is not defined as a token and has no rules"
+msgstr "simbolul %s e folosit, dar nu este definit ca element (token) ≈üi nu are nici o regulƒÉ"
+
+#: src/symtab.c:537
+#, c-format
+msgid "POSIX yacc reserves %%type to nonterminals"
+msgstr ""
+
+#: src/symtab.c:567
+#, fuzzy, c-format
+msgid "symbol %s redeclared"
+msgstr "simbol %s redeclarat"
+
+#: src/symtab.c:591
+#, c-format
+msgid "nonterminals cannot be given a token code"
+msgstr ""
+
+#: src/symtab.c:594
+#, fuzzy, c-format
+msgid "redefining code of token %s"
+msgstr "numƒÉrul elementului (token) definit de utilizator redefinit pentru %s"
+
+#: src/symtab.c:597
+#, c-format
+msgid "code of token %s too large"
+msgstr ""
+
+#: src/symtab.c:634
+#, c-format
+msgid "string literal %s not attached to a symbol"
+msgstr ""
+
+#: src/symtab.c:662
+#, c-format
+msgid "useless %s for type <%s>"
+msgstr ""
+
+#: src/symtab.c:667
+#, c-format
+msgid "type <%s> is used, but is not associated to any symbol"
+msgstr ""
+
+#: src/symtab.c:712
+#, c-format
+msgid "nonterminals cannot be given a string alias"
+msgstr ""
+
+#: src/symtab.c:715
+#, fuzzy, c-format
+msgid "symbol %s used more than once as a literal string"
+msgstr "simbolul `%s' este folosit de mai multe ori ca ≈üir literar"
+
+#: src/symtab.c:718
+#, fuzzy, c-format
+msgid "symbol %s given more than one literal string"
+msgstr "simbolului `%s' √Æi este dat mai mult de un singur ≈üir literar"
+
+#: src/symtab.c:752
+#, c-format
+msgid "code %d reassigned to token %s"
+msgstr ""
+
+#: src/symtab.c:755
+#, fuzzy, c-format
+msgid "previous declaration for %s"
+msgstr "redeclarare pentru %s"
+
+#: src/symtab.c:1083
+#, c-format
+msgid "token number too large"
+msgstr ""
+
+#: src/symtab.c:1332
+#, c-format
+msgid "useless precedence and associativity for %s"
+msgstr ""
+
+#: src/symtab.c:1335
+#, c-format
+msgid "useless precedence for %s"
+msgstr ""
+
+#: src/symtab.c:1339
+#, c-format
+msgid "useless associativity for %s, use %%precedence"
+msgstr ""
