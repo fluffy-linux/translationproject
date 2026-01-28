@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grub 2.12-rc1\n"
+"Project-Id-Version: grub 2.14-rc1\n"
 "Report-Msgid-Bugs-To: bug-grub@gnu.org\n"
-"POT-Creation-Date: 2023-07-10 17:58+0200\n"
-"PO-Revision-Date: 2025-08-07 12:24+0200\n"
+"POT-Creation-Date: 2025-10-28 16:54+0100\n"
+"PO-Revision-Date: 2026-01-16 11:56+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.8\n"
 
 #: grub-core/bus/usb/serial/ftdi.c:145 grub-core/bus/usb/serial/pl2303.c:158
 #: grub-core/term/ieee1275/escc.c:169 grub-core/term/ns8250.c:262
@@ -26,14 +26,14 @@ msgstr "სერიული პორტის მხარდაუჭერ�
 
 #: grub-core/bus/usb/serial/ftdi.c:151 grub-core/bus/usb/serial/pl2303.c:164
 #: grub-core/term/efi/serial.c:116 grub-core/term/ieee1275/escc.c:175
-#: grub-core/term/ns8250.c:268 grub-core/term/serial.c:285
-#: grub-core/term/serial.c:301
+#: grub-core/term/ns8250.c:268 grub-core/term/serial.c:288
+#: grub-core/term/serial.c:304
 msgid "unsupported serial port parity"
 msgstr "სერიული პორტის მხარდაუჭერელი ლუწობა"
 
 #: grub-core/bus/usb/serial/ftdi.c:157 grub-core/bus/usb/serial/pl2303.c:170
 #: grub-core/term/efi/serial.c:122 grub-core/term/ieee1275/escc.c:181
-#: grub-core/term/ns8250.c:273 grub-core/term/serial.c:325
+#: grub-core/term/ns8250.c:273 grub-core/term/serial.c:328
 msgid "unsupported serial port stop bits number"
 msgstr "სერიული პორტის გაჩერების ბიტების მხარდაუჭერელი რაოდენობა"
 
@@ -43,130 +43,131 @@ msgstr "სერიული პორტის გაჩერების ბ
 msgid "unsupported serial port word length"
 msgstr "სერიული პორტის სიტყვის მხარდაუჭერელი სიგრძე"
 
-#: grub-core/commands/acpi.c:43
+#: grub-core/commands/acpi.c:57
 msgid "Don't load host tables specified by comma-separated list."
 msgstr "ჰოსტის მძიმით დაშორებული სიით მითითებული ცხრილები არ ჩაიტვირთება."
 
-#: grub-core/commands/acpi.c:46
+#: grub-core/commands/acpi.c:60
 msgid "Load only tables specified by comma-separated list."
 msgstr "მხოლოდ მძიმით დაშორებული სიით მითითებული ცხრილების ჩატვირთვა."
 
-#: grub-core/commands/acpi.c:47
+#: grub-core/commands/acpi.c:61
 msgid "Export version 1 tables to the OS."
 msgstr "პირველი ვერსიის ცხრილების ოს-ისთვის გატანა."
 
-#: grub-core/commands/acpi.c:48
+#: grub-core/commands/acpi.c:62
 msgid "Export version 2 and version 3 tables to the OS."
 msgstr "მეორე და მესამე ვერსიის ცხრილების ოს-ისთვის გატანა."
 
-#: grub-core/commands/acpi.c:49
+#: grub-core/commands/acpi.c:63
 msgid "Set OEMID of RSDP, XSDT and RSDT."
 msgstr "RSDP-ის, XSDT-ის და RSDT-ის OEMID-ის დაყენება."
 
-#: grub-core/commands/acpi.c:51
+#: grub-core/commands/acpi.c:65
 msgid "Set OEMTABLE ID of RSDP, XSDT and RSDT."
 msgstr "RSDP-ის, XSDT-ის და RSDT-ის OEMTABLE-ის დაყენება."
 
-#: grub-core/commands/acpi.c:53
+#: grub-core/commands/acpi.c:67
 msgid "Set OEMTABLE revision of RSDP, XSDT and RSDT."
 msgstr "RSDP-ის, XSDT-ის და RSDT-ის OEMTABLE-ის დაყენება."
 
-#: grub-core/commands/acpi.c:55
+#: grub-core/commands/acpi.c:69
 msgid "Set creator field of RSDP, XSDT and RSDT."
 msgstr "RSDP-ის, XSDT-ის და RSDT-ის creator ველის დაყენება."
 
-#: grub-core/commands/acpi.c:57
+#: grub-core/commands/acpi.c:71
 msgid "Set creator revision of RSDP, XSDT and RSDT."
 msgstr "RSDP-ის, XSDT-ის და RSDT-ის creator ველის რევიზიის დაყენება."
 
 #. TRANSLATORS: "hangs" here is a noun, not a verb.
-#: grub-core/commands/acpi.c:59
+#: grub-core/commands/acpi.c:73
 msgid "Don't update EBDA. May fix failures or hangs on some BIOSes but makes it ineffective with OS not receiving RSDP from GRUB."
 msgstr "EBDA არ განახლდება. შეიძლება, გაასწოროს შეცდომები და დაკიდებები ზოგიერთ BIOS-ებზე, მაგრამ ხდის არაეფექტურს ოს-ებთან, რომელიც GRUB-დან RSDP-ს არ მიიღებს."
 
-#: grub-core/commands/acpi.c:655 grub-core/commands/acpi.c:672
+#: grub-core/commands/acpi.c:680 grub-core/commands/acpi.c:697
 #: grub-core/commands/i386/pc/play.c:105 grub-core/commands/keylayouts.c:230
 #: grub-core/commands/keylayouts.c:245 grub-core/commands/keylayouts.c:263
 #: grub-core/efiemu/loadcore.c:350 grub-core/kern/elf.c:117
 #: grub-core/kern/elfXX.c:29 grub-core/kern/elfXX.c:156
 #: grub-core/kern/verifiers.c:156 grub-core/loader/arm/linux.c:320
-#: grub-core/loader/arm64/xen_boot.c:342 grub-core/loader/efi/chainloader.c:283
-#: grub-core/loader/efi/chainloader.c:304
-#: grub-core/loader/efi/chainloader.c:336 grub-core/loader/efi/fdt.c:145
-#: grub-core/loader/efi/linux.c:527 grub-core/loader/i386/bsd.c:1282
-#: grub-core/loader/i386/bsd.c:2123 grub-core/loader/i386/bsdXX.c:20
+#: grub-core/loader/arm64/xen_boot.c:346 grub-core/loader/efi/chainloader.c:278
+#: grub-core/loader/efi/chainloader.c:299
+#: grub-core/loader/efi/chainloader.c:331 grub-core/loader/efi/fdt.c:155
+#: grub-core/loader/efi/linux.c:551 grub-core/loader/i386/bsd.c:1282
+#: grub-core/loader/i386/bsd.c:2127 grub-core/loader/i386/bsdXX.c:20
 #: grub-core/loader/i386/bsdXX.c:39 grub-core/loader/i386/bsdXX.c:70
-#: grub-core/loader/i386/bsdXX.c:375 grub-core/loader/i386/bsdXX.c:394
-#: grub-core/loader/i386/bsdXX.c:541 grub-core/loader/i386/bsdXX.c:557
-#: grub-core/loader/i386/bsdXX.c:643 grub-core/loader/i386/bsdXX.c:666
+#: grub-core/loader/i386/bsdXX.c:379 grub-core/loader/i386/bsdXX.c:398
+#: grub-core/loader/i386/bsdXX.c:545 grub-core/loader/i386/bsdXX.c:561
+#: grub-core/loader/i386/bsdXX.c:647 grub-core/loader/i386/bsdXX.c:670
 #: grub-core/loader/i386/coreboot/chainloader.c:112
 #: grub-core/loader/i386/coreboot/chainloader.c:148
 #: grub-core/loader/i386/coreboot/chainloader.c:170
-#: grub-core/loader/i386/linux.c:675 grub-core/loader/i386/linux.c:791
-#: grub-core/loader/i386/linux.c:1011 grub-core/loader/i386/multiboot_mbi.c:171
+#: grub-core/loader/i386/linux.c:703 grub-core/loader/i386/linux.c:819
+#: grub-core/loader/i386/linux.c:1040 grub-core/loader/i386/multiboot_mbi.c:174
 #: grub-core/loader/i386/pc/chainloader.c:202
 #: grub-core/loader/i386/pc/linux.c:150 grub-core/loader/i386/pc/linux.c:326
 #: grub-core/loader/i386/pc/linux.c:368 grub-core/loader/i386/pc/plan9.c:457
 #: grub-core/loader/i386/pc/plan9.c:550 grub-core/loader/i386/pc/plan9.c:566
-#: grub-core/loader/i386/xen.c:941 grub-core/loader/i386/xen_file.c:72
+#: grub-core/loader/i386/xen.c:940 grub-core/loader/i386/xen_file.c:72
 #: grub-core/loader/i386/xen_fileXX.c:43 grub-core/loader/i386/xen_fileXX.c:186
-#: grub-core/loader/i386/xen_fileXX.c:339 grub-core/loader/ia64/efi/linux.c:423
-#: grub-core/loader/ia64/efi/linux.c:471 grub-core/loader/linux.c:332
+#: grub-core/loader/i386/xen_fileXX.c:339 grub-core/loader/ia64/efi/linux.c:424
+#: grub-core/loader/ia64/efi/linux.c:472 grub-core/loader/linux.c:332
 #: grub-core/loader/macho.c:84 grub-core/loader/macho.c:109
 #: grub-core/loader/machoXX.c:33 grub-core/loader/machoXX.c:46
 #: grub-core/loader/machoXX.c:76 grub-core/loader/machoXX.c:116
 #: grub-core/loader/machoXX.c:131 grub-core/loader/machoXX.c:147
 #: grub-core/loader/machoXX.c:196 grub-core/loader/machoXX.c:317
-#: grub-core/loader/multiboot.c:434 grub-core/loader/multiboot_elfxx.c:198
+#: grub-core/loader/multiboot.c:427 grub-core/loader/multiboot_elfxx.c:198
 #: grub-core/loader/multiboot_elfxx.c:267
 #: grub-core/loader/multiboot_elfxx.c:315 grub-core/loader/multiboot_mbi2.c:135
 #: grub-core/loader/xnu.c:756 grub-core/loader/xnu.c:814
 #: grub-core/loader/xnu.c:835 grub-core/loader/xnu.c:890
 #: grub-core/loader/xnu.c:933 grub-core/loader/xnu.c:971
 #: grub-core/loader/xnu_resume.c:68 grub-core/loader/xnu_resume.c:153
-#: grub-core/loader/xnu_resume.c:165 util/grub-mkimagexx.c:2417
+#: grub-core/loader/xnu_resume.c:165 util/grub-mkimagexx.c:2499
 #, c-format
 msgid "premature end of file %s"
 msgstr "ფაილის მოულოდნელი დასასრული: %s"
 
-#: grub-core/commands/acpi.c:784
+#: grub-core/commands/acpi.c:809
 msgid "[-1|-2] [--exclude=TABLE1,TABLE2|--load-only=TABLE1,TABLE2] FILE1 [FILE2] [...]"
 msgstr "[-1|-2] [--exclude=ცხრილი1,ცხრილი2|--load-only=ცხრილი1,ცხრილი2] ფაილი1 [ფაილი2] [...]"
 
-#: grub-core/commands/acpi.c:787
+#: grub-core/commands/acpi.c:812
 msgid "Load host ACPI tables and tables specified by arguments."
 msgstr "ჰოსტისა ACPI-სა და არგუმენტებით მითითებული ცხრილების ჩატვირთვა."
 
-#: grub-core/commands/acpihalt.c:368 grub-core/kern/err.c:110
+#: grub-core/commands/acpihalt.c:368 grub-core/kern/err.c:119
 #: grub-core/kern/fs.c:79
 #, c-format
 msgid "error: %s.\n"
 msgstr "შეცდომა: %s.\n"
 
-#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:143
-#: grub-core/kern/efi/mm.c:156 grub-core/kern/emu/misc.c:96
-#: grub-core/kern/emu/misc.c:108 grub-core/kern/emu/misc.c:118
-#: grub-core/kern/emu/misc.c:147 grub-core/kern/emu/mm.c:34
+#: grub-core/commands/acpihalt.c:368 grub-core/kern/efi/mm.c:145
+#: grub-core/kern/efi/mm.c:158 grub-core/kern/emu/misc.c:100
+#: grub-core/kern/emu/misc.c:112 grub-core/kern/emu/misc.c:122
+#: grub-core/kern/emu/misc.c:151 grub-core/kern/emu/mm.c:34
 #: grub-core/kern/emu/mm.c:44 grub-core/kern/emu/mm.c:73
 #: grub-core/kern/mm.c:552 grub-core/lib/relocator.c:1286
-#: grub-core/lib/relocator.c:1443 grub-core/lib/relocator.c:1542
-#: grub-core/loader/arm/linux.c:260 grub-core/loader/arm64/xen_boot.c:330
-#: grub-core/loader/arm64/xen_boot.c:353 grub-core/loader/efi/chainloader.c:296
-#: grub-core/loader/efi/linux.c:408 grub-core/loader/efi/linux.c:430
-#: grub-core/loader/efi/linux.c:518 grub-core/loader/efi/linux.c:537
+#: grub-core/lib/relocator.c:1444 grub-core/lib/relocator.c:1546
+#: grub-core/loader/arm/linux.c:260 grub-core/loader/arm64/xen_boot.c:334
+#: grub-core/loader/arm64/xen_boot.c:357 grub-core/loader/efi/chainloader.c:291
+#: grub-core/loader/efi/linux.c:432 grub-core/loader/efi/linux.c:454
+#: grub-core/loader/efi/linux.c:542 grub-core/loader/efi/linux.c:561
 #: grub-core/osdep/unix/dl.c:48 grub-core/osdep/windows/dl.c:46
 #: grub-core/script/lexer.c:161 grub-core/script/lexer.c:197
+#: grub-core/video/efi_gop.c:485
 msgid "out of memory"
 msgstr "არასაკმარისი მეხსიერება"
 
-#: grub-core/commands/acpihalt.c:374 grub-core/disk/cryptodisk.c:806
-#: grub-core/disk/cryptodisk.c:850 grub-core/kern/emu/hostdisk.c:307
-#: grub-core/kern/emu/hostfs.c:149 grub-core/kern/emu/misc.c:216
+#: grub-core/commands/acpihalt.c:374 grub-core/disk/cryptodisk.c:815
+#: grub-core/disk/cryptodisk.c:859 grub-core/kern/emu/hostdisk.c:307
+#: grub-core/kern/emu/hostfs.c:149 grub-core/kern/emu/misc.c:220
 #: grub-core/osdep/linux/ofpath.c:195 grub-core/osdep/linux/ofpath.c:521
 #: grub-core/osdep/linux/ofpath.c:534 util/glue-efi.c:90 util/glue-efi.c:104
-#: util/grub-editenv.c:161 util/grub-fstest.c:583
-#: util/grub-install-common.c:1117 util/grub-mkrescue.c:658
-#: util/grub-mkrescue.c:931 util/grub-mount.c:525 util/grub-render-label.c:176
+#: util/grub-editenv.c:229 util/grub-editenv.c:344 util/grub-fstest.c:588
+#: util/grub-install-common.c:1163 util/grub-mkrescue.c:662
+#: util/grub-mkrescue.c:935 util/grub-mount.c:526 util/grub-render-label.c:176
 #: util/misc.c:95 util/setup.c:817 util/setup.c:836
 #, c-format
 msgid "cannot read `%s': %s"
@@ -177,103 +178,165 @@ msgstr "%s-დან წაკითხვის შეცდომა: %s"
 msgid "ACPI shutdown failed"
 msgstr "ACPI-ით გამორთვის შეცდომა"
 
+#: grub-core/commands/appendedsig/appendedsig.c:134
+msgid "hash file of the binary."
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:135
+msgid "hash file of the certificate."
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1672
+msgid "<SIGNED_FILE>"
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1673
+msgid "Verify SIGNED_FILE against the trusted X.509 certificates in the db list"
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1675
+msgid "Show the list of trusted X.509 certificates from the db list"
+msgstr "სანდო X.509 სერტიფიკატები სიის ჩვენება ბაზის სიიდან"
+
+#: grub-core/commands/appendedsig/appendedsig.c:1676
+#: grub-core/commands/appendedsig/appendedsig.c:1678
+msgid "<X509_CERTIFICATE>"
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1677
+msgid "Add trusted X509_CERTIFICATE to the db list"
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1679
+msgid "Add distrusted X509_CERTIFICATE to the dbx list"
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1682
+msgid "Show the list of distrusted certificates and certificate/binary hashes from the dbx list"
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1684
+msgid "BINARY HASH FILE"
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1685
+msgid "Add trusted BINARY HASH to the db list."
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1687
+msgid ""
+"[-b|--binary-hash] FILE [BINARY HASH FILE]\n"
+"[-c|--cert-hash] FILE [CERTFICATE HASH FILE]"
+msgstr ""
+
+#: grub-core/commands/appendedsig/appendedsig.c:1689
+msgid "Add distrusted CERTFICATE/BINARY HASH to the dbx list."
+msgstr ""
+
 #: grub-core/commands/arc/lsdev.c:51
 msgid "List devices."
 msgstr "მოწყობილობების სია."
 
-#: grub-core/commands/bli.c:49
+#: grub-core/commands/bli.c:50
 #, c-format
 msgid "cannot open device: %s"
 msgstr "მოწყობილობის გახსნის შეცდომა: '%s'"
 
-#: grub-core/commands/bli.c:54
+#: grub-core/commands/bli.c:71
 #, c-format
 msgid "cannot open disk: %s"
 msgstr "დისკის გახსნის შეცდომა: %s"
 
-#: grub-core/commands/bli.c:62
+#: grub-core/commands/bli.c:79
 #, c-format
 msgid "this is not a GPT partition table: %s"
 msgstr "ეს GPT დანაყოფების ცხრილი არაა: %s"
 
-#: grub-core/commands/bli.c:69
+#: grub-core/commands/bli.c:86
 #, c-format
 msgid "read error: %s"
 msgstr "read -ის შეცდომა: %s"
 
-#: grub-core/commands/bli.c:94 grub-core/commands/bli.c:98
+#: grub-core/commands/bli.c:111 grub-core/commands/bli.c:115
+#: grub-core/commands/blsuki.c:1134
 msgid "unable to find boot device"
 msgstr "ჩატვირთვადი მოწყობილობის პოვნა შეუძლებელია"
 
-#: grub-core/commands/bli.c:107
+#: grub-core/commands/bli.c:124
 msgid "unable to determine partition UUID of boot device"
 msgstr "ჩატვირთვადი მოწყობილობის UUID-ის გამოცნობა შეუძლებელია"
 
+#: grub-core/commands/bli.c:141
+msgid "cannot allocate active PCR banks string"
+msgstr "აქტიური PCR ბანკების სტრიქონის გამოყოფა შეუძლებელია"
+
 #: grub-core/commands/blocklist.c:124 grub-core/commands/cat.c:57
-#: grub-core/commands/configfile.c:35 grub-core/commands/efi/loadbios.c:169
-#: grub-core/commands/file.c:160 grub-core/commands/hexdump.c:47
-#: grub-core/commands/legacycfg.c:228 grub-core/commands/legacycfg.c:334
-#: grub-core/commands/minicmd.c:44 grub-core/commands/syslinuxcfg.c:146
+#: grub-core/commands/configfile.c:35 grub-core/commands/efi/loadbios.c:150
+#: grub-core/commands/file.c:160 grub-core/commands/hexdump.c:48
+#: grub-core/commands/legacycfg.c:227 grub-core/commands/legacycfg.c:333
+#: grub-core/commands/minicmd.c:48 grub-core/commands/syslinuxcfg.c:146
 #: grub-core/commands/testload.c:60 grub-core/commands/testspeed.c:52
-#: grub-core/disk/loopback.c:98 grub-core/efiemu/main.c:293
+#: grub-core/disk/loopback.c:102 grub-core/efiemu/main.c:293
 #: grub-core/font/font_cmd.c:32 grub-core/kern/emu/hostdisk.c:519
 #: grub-core/loader/arm/linux.c:365 grub-core/loader/arm/linux.c:410
-#: grub-core/loader/arm/linux.c:473 grub-core/loader/arm64/xen_boot.c:384
-#: grub-core/loader/arm64/xen_boot.c:397 grub-core/loader/arm64/xen_boot.c:448
-#: grub-core/loader/efi/chainloader.c:232 grub-core/loader/efi/linux.c:377
-#: grub-core/loader/efi/linux.c:480 grub-core/loader/emu/linux.c:119
-#: grub-core/loader/emu/linux.c:152 grub-core/loader/i386/bsd.c:1468
-#: grub-core/loader/i386/bsd.c:1813 grub-core/loader/i386/bsd.c:2091
+#: grub-core/loader/arm/linux.c:473 grub-core/loader/arm64/xen_boot.c:388
+#: grub-core/loader/arm64/xen_boot.c:401 grub-core/loader/arm64/xen_boot.c:452
+#: grub-core/loader/efi/chainloader.c:230 grub-core/loader/efi/linux.c:401
+#: grub-core/loader/efi/linux.c:504 grub-core/loader/emu/linux.c:119
+#: grub-core/loader/emu/linux.c:152 grub-core/loader/i386/bsd.c:1474
+#: grub-core/loader/i386/bsd.c:1817 grub-core/loader/i386/bsd.c:2095
 #: grub-core/loader/i386/coreboot/chainloader.c:438
-#: grub-core/loader/i386/linux.c:664 grub-core/loader/i386/linux.c:1047
+#: grub-core/loader/i386/linux.c:692 grub-core/loader/i386/linux.c:1076
 #: grub-core/loader/i386/pc/chainloader.c:290
 #: grub-core/loader/i386/pc/freedos.c:105 grub-core/loader/i386/pc/linux.c:139
 #: grub-core/loader/i386/pc/linux.c:406 grub-core/loader/i386/pc/ntldr.c:85
 #: grub-core/loader/i386/pc/plan9.c:409
 #: grub-core/loader/i386/pc/pxechainloader.c:94
-#: grub-core/loader/i386/pc/truecrypt.c:96 grub-core/loader/i386/xen.c:643
-#: grub-core/loader/i386/xen.c:776 grub-core/loader/i386/xen.c:851
-#: grub-core/loader/i386/xen.c:861 grub-core/loader/i386/xnu.c:487
-#: grub-core/loader/ia64/efi/linux.c:459 grub-core/loader/ia64/efi/linux.c:539
+#: grub-core/loader/i386/pc/truecrypt.c:96 grub-core/loader/i386/xen.c:642
+#: grub-core/loader/i386/xen.c:775 grub-core/loader/i386/xen.c:850
+#: grub-core/loader/i386/xen.c:860 grub-core/loader/i386/xnu.c:487
+#: grub-core/loader/ia64/efi/linux.c:460 grub-core/loader/ia64/efi/linux.c:540
 #: grub-core/loader/mips/linux.c:238 grub-core/loader/mips/linux.c:429
 #: grub-core/loader/multiboot.c:322 grub-core/loader/multiboot.c:374
 #: grub-core/loader/multiboot.c:384
-#: grub-core/loader/powerpc/ieee1275/linux.c:255
-#: grub-core/loader/powerpc/ieee1275/linux.c:327
+#: grub-core/loader/powerpc/ieee1275/linux.c:280
+#: grub-core/loader/powerpc/ieee1275/linux.c:352
 #: grub-core/loader/sparc64/ieee1275/linux.c:305
 #: grub-core/loader/sparc64/ieee1275/linux.c:381 grub-core/loader/xnu.c:370
 #: grub-core/loader/xnu.c:479 grub-core/loader/xnu.c:797
-#: grub-core/loader/xnu.c:911 grub-core/loader/xnu.c:1296
-#: grub-core/loader/xnu.c:1446 grub-core/loader/xnu.c:1472
-#: grub-core/video/readers/jpeg.c:916 grub-core/video/readers/png.c:1118
+#: grub-core/loader/xnu.c:911 grub-core/loader/xnu.c:1297
+#: grub-core/loader/xnu.c:1447 grub-core/loader/xnu.c:1473
+#: grub-core/video/readers/jpeg.c:920 grub-core/video/readers/png.c:1118
 msgid "filename expected"
 msgstr "მოველოდით ფაილის სახელს"
 
 #. TRANSLATORS: "embed" is a verb (command description).  "
-#: grub-core/commands/blocklist.c:156 grub-core/commands/cat.c:163
+#: grub-core/commands/blocklist.c:156 grub-core/commands/blsuki.c:80
+#: grub-core/commands/blsuki.c:91 grub-core/commands/cat.c:163
 #: grub-core/commands/configfile.c:65 grub-core/commands/configfile.c:68
 #: grub-core/commands/configfile.c:74 grub-core/commands/configfile.c:80
 #: grub-core/commands/configfile.c:86 grub-core/commands/hashsum.c:34
-#: grub-core/commands/legacycfg.c:853 grub-core/commands/legacycfg.c:860
-#: grub-core/commands/legacycfg.c:865 grub-core/commands/legacycfg.c:870
-#: grub-core/commands/macbless.c:222 grub-core/commands/minicmd.c:201
+#: grub-core/commands/legacycfg.c:852 grub-core/commands/legacycfg.c:859
+#: grub-core/commands/legacycfg.c:864 grub-core/commands/legacycfg.c:869
+#: grub-core/commands/macbless.c:222 grub-core/commands/minicmd.c:212
 #: grub-core/commands/syslinuxcfg.c:186 grub-core/commands/syslinuxcfg.c:194
 #: grub-core/commands/syslinuxcfg.c:200 grub-core/commands/syslinuxcfg.c:206
 #: grub-core/commands/testload.c:165 grub-core/efiemu/main.c:312
 #: grub-core/kern/emu/main.c:100 grub-core/kern/emu/main.c:103
-#: grub-core/loader/i386/bsd.c:2144 grub-core/loader/i386/bsd.c:2147
-#: grub-core/loader/i386/bsd.c:2150
+#: grub-core/loader/i386/bsd.c:2148 grub-core/loader/i386/bsd.c:2151
+#: grub-core/loader/i386/bsd.c:2154
 #: grub-core/loader/i386/coreboot/chainloader.c:505
-#: grub-core/loader/ia64/efi/linux.c:594 include/grub/util/install.h:32
+#: grub-core/loader/ia64/efi/linux.c:595 include/grub/util/install.h:32
 #: include/grub/util/install.h:64 include/grub/util/install.h:66
-#: util/grub-glue-efi.c:52 util/grub-glue-efi.c:54 util/grub-glue-efi.c:56
-#: util/grub-install.c:254 util/grub-install.c:301 util/grub-mkfont.c:982
-#: util/grub-mkimage.c:68 util/grub-mkimage.c:74 util/grub-mkimage.c:76
-#: util/grub-mkimage.c:78 util/grub-mkimage.c:81 util/grub-mkimage.c:84
+#: include/grub/util/install.h:72 util/grub-glue-efi.c:52
+#: util/grub-glue-efi.c:54 util/grub-glue-efi.c:56 util/grub-install.c:254
+#: util/grub-install.c:301 util/grub-mkfont.c:982 util/grub-mkimage.c:68
+#: util/grub-mkimage.c:74 util/grub-mkimage.c:76 util/grub-mkimage.c:78
+#: util/grub-mkimage.c:79 util/grub-mkimage.c:82 util/grub-mkimage.c:85
 #: util/grub-mklayout.c:52 util/grub-mklayout.c:54 util/grub-mkrescue.c:97
 #: util/grub-mkrescue.c:101 util/grub-mkrescue.c:104 util/grub-mkrescue.c:105
-#: util/grub-mkrescue.c:106 util/grub-mkstandalone.c:47
-#: util/grub-mkstandalone.c:49 util/grub-probe.c:732
+#: util/grub-mkrescue.c:106 util/grub-mkstandalone.c:50
+#: util/grub-mkstandalone.c:52 util/grub-probe.c:732
 #: util/grub-render-label.c:59 util/grub-render-label.c:70
 #: util/grub-render-label.c:72 util/grub-setup.c:78 util/grub-setup.c:80
 #: util/grub-setup.c:84 util/grub-syslinux2cfg.c:74
@@ -286,20 +349,89 @@ msgstr "ფაილი"
 msgid "Print a block list."
 msgstr "ბლოკების სიის ჩვენება."
 
-#: grub-core/commands/boot.c:197 grub-core/commands/legacycfg.c:552
-#: grub-core/commands/legacycfg.c:593 grub-core/loader/efi/linux.c:389
-#: grub-core/loader/i386/bsd.c:1805 grub-core/loader/i386/bsd.c:1906
-#: grub-core/loader/i386/bsd.c:2013 grub-core/loader/i386/bsd.c:2046
-#: grub-core/loader/i386/bsd.c:2095 grub-core/loader/i386/linux.c:1053
-#: grub-core/loader/i386/pc/linux.c:412 grub-core/loader/i386/xen.c:783
-#: grub-core/loader/i386/xen.c:866 grub-core/loader/ia64/efi/linux.c:545
+#. TRANSLATORS: platform here isn't identifier. It can be translated.
+#: grub-core/commands/blsuki.c:76 grub-core/commands/blsuki.c:87
+#: grub-core/commands/hashsum.c:35 grub-core/commands/ls.c:156
+#: grub-core/commands/macbless.c:225 grub-core/commands/syslinuxcfg.c:51
+#: grub-core/commands/syslinuxcfg.c:54 grub-core/kern/emu/main.c:106
+#: include/grub/util/install.h:50 include/grub/util/install.h:53
+#: include/grub/util/install.h:56 include/grub/util/install.h:59
+#: util/grub-install.c:250 util/grub-install.c:252 util/grub-install.c:297
+#: util/grub-install.c:299 util/grub-mkimage.c:64 util/grub-mkimage.c:67
+#: util/grub-mknetdir.c:46 util/grub-mknetdir.c:48 util/grub-mkrescue.c:99
+#: util/grub-setup.c:82 util/grub-syslinux2cfg.c:63 util/grub-syslinux2cfg.c:65
+#: util/grub-syslinux2cfg.c:67 util/grub-syslinux2cfg.c:71
+#: util/grub-reboot.in:54 util/grub-set-default.in:54
+msgid "DIR"
+msgstr "საქაღალდე"
+
+#: grub-core/commands/blsuki.c:87
+msgid "Specify path to find UKI entries."
+msgstr "მიუთითეთ ბილიკი UKI ჩანაწერების საპოვნელად."
+
+#: grub-core/commands/blsuki.c:89
+msgid "Allow the default UKI entry to be added to the GRUB menu."
+msgstr ""
+
+#: grub-core/commands/blsuki.c:90
+msgid "Allow the non-default UKI entries to be added to the GRUB menu."
+msgstr ""
+
+#: grub-core/commands/blsuki.c:91
+msgid "Allow specificUKII entries to be added to the GRUB menu."
+msgstr ""
+
+#: grub-core/commands/blsuki.c:269
+#, c-format
+msgid "duplicate file: `%s'"
+msgstr "დუბლირებული ფაილი: '%s'"
+
+#: grub-core/commands/blsuki.c:994
+msgid "overflow detected creating argv list"
+msgstr "argv სიის შექმნისას აღმოჩენილია გადავსება"
+
+#: grub-core/commands/blsuki.c:1139
+#, c-format
+msgid "variable '%s' isn't set"
+msgstr "ცვლადი '%s' დაყენებული არაა"
+
+#: grub-core/commands/blsuki.c:1302 grub-core/fs/fshelp.c:284
+#: grub-core/fs/minix.c:649 grub-core/fs/ufs.c:662 grub-core/fs/ufs.c:758
+#: grub-core/kern/fs.c:172 grub-core/kern/fs.c:188
+#, c-format
+msgid "invalid file name `%s'"
+msgstr "ფაილის სახელი არასწორია: %s"
+
+#: grub-core/commands/blsuki.c:1479
+msgid "[-p|--path] [-f|--enable-fallback] DIR [-d|--show-default] [-n|--show-non-default] [-e|--entry] FILE"
+msgstr "[-p|--path] [-f|--enable-fallback] სქღლდ [-d|--show-default] [-n|--show-non-default] [-e|--entry] ფაილი"
+
+#: grub-core/commands/blsuki.c:1480
+msgid "Import Boot Loader Specification snippets."
+msgstr ""
+
+#: grub-core/commands/blsuki.c:1484
+msgid "[-p|--path] DIR [-f|--enable-fallback] [-d|--show-default] [-n|--show-non-default] [-e|--entry] FILE"
+msgstr "[-p|--path] სქღლდ [-f|--enable-fallback] [-d|--show-default] [-n|--show-non-default] [-e|--entry] ფაილი"
+
+#: grub-core/commands/blsuki.c:1485
+msgid "Import Unified Kernel Images"
+msgstr ""
+
+#: grub-core/commands/boot.c:197 grub-core/commands/legacycfg.c:551
+#: grub-core/commands/legacycfg.c:592 grub-core/loader/efi/linux.c:413
+#: grub-core/loader/i386/bsd.c:1809 grub-core/loader/i386/bsd.c:1910
+#: grub-core/loader/i386/bsd.c:2017 grub-core/loader/i386/bsd.c:2050
+#: grub-core/loader/i386/bsd.c:2099 grub-core/loader/i386/linux.c:1082
+#: grub-core/loader/i386/pc/linux.c:412 grub-core/loader/i386/xen.c:782
+#: grub-core/loader/i386/xen.c:865 grub-core/loader/ia64/efi/linux.c:546
 #: grub-core/loader/mips/linux.c:432 grub-core/loader/multiboot.c:388
-#: grub-core/loader/powerpc/ieee1275/linux.c:333
+#: grub-core/loader/powerpc/ieee1275/linux.c:358
 #: grub-core/loader/sparc64/ieee1275/linux.c:387 grub-core/loader/xnu.c:591
 #: grub-core/loader/xnu.c:687 grub-core/loader/xnu.c:800
 #: grub-core/loader/xnu.c:914 grub-core/loader/xnu.c:1110
-#: grub-core/loader/xnu.c:1277 grub-core/loader/xnu.c:1308
-#: grub-core/loader/xnu.c:1449
+#: grub-core/loader/xnu.c:1278 grub-core/loader/xnu.c:1309
+#: grub-core/loader/xnu.c:1450
 msgid "you need to load the kernel first"
 msgstr "ჯერ ჩატვირთეთ ბირთვი"
 
@@ -333,7 +465,7 @@ msgstr "დისკის ქეშის შესახებ ინფორ
 msgid "Accept DOS-style CR/NL line endings."
 msgstr "DOS-ის სტილის CR/NL ხაზის დაბოლოებების მიღება."
 
-#: grub-core/commands/cat.c:163 grub-core/commands/minicmd.c:201
+#: grub-core/commands/cat.c:163 grub-core/commands/minicmd.c:212
 msgid "Show the contents of a file."
 msgstr "ფაილის შიგთავსის ჩვენება."
 
@@ -342,11 +474,11 @@ msgid "Enable verbose output"
 msgstr "უფრო მეტის ჩვენება"
 
 #: grub-core/commands/cmp.c:51 grub-core/commands/i386/pc/drivemap.c:236
-#: grub-core/commands/i386/wrmsr.c:61 grub-core/commands/iorw.c:86
+#: grub-core/commands/i386/wrmsr.c:50 grub-core/commands/iorw.c:86
 #: grub-core/commands/memrw.c:85 grub-core/commands/password.c:75
-#: grub-core/commands/password_pbkdf2.c:94 grub-core/commands/pgp.c:826
+#: grub-core/commands/password_pbkdf2.c:94 grub-core/commands/pgp.c:774
 #: grub-core/commands/regexp.c:113 grub-core/mmap/mmap.c:520
-#: grub-core/net/dns.c:635 grub-core/net/net.c:1198
+#: grub-core/net/dns.c:645 grub-core/net/net.c:1250
 msgid "two arguments expected"
 msgstr "საჭიროა ორი არგუმენტი"
 
@@ -502,43 +634,44 @@ msgstr "ROM-ის გამოსახულება არსებობს
 msgid "Can't enable ROM area."
 msgstr "ROM-ის მეხსიერების ჩართვის შეცდომა."
 
-#: grub-core/commands/efi/loadbios.c:210
+#: grub-core/commands/efi/loadbios.c:191
 msgid "Create BIOS-like structures for backward compatibility with existing OS."
 msgstr "BIOS-ის მსგავსი სტრუქტურების შექმნა არსებულ ოს-თან უკუთავსებადობისთვის."
 
-#: grub-core/commands/efi/loadbios.c:215
+#: grub-core/commands/efi/loadbios.c:196
 msgid "BIOS_DUMP [INT10_DUMP]"
 msgstr "BIOS_DUMP [INT10_DUMP]"
 
-#: grub-core/commands/efi/loadbios.c:216
+#: grub-core/commands/efi/loadbios.c:197
 msgid "Load BIOS dump."
 msgstr "BIOS-ის დამპის ჩატვირთვა."
 
-#: grub-core/commands/efi/tpm.c:141
+#: grub-core/commands/efi/tpm.c:170
 msgid "command failed"
 msgstr "ბრძანება ჩავარდა"
 
-#: grub-core/commands/efi/tpm.c:143
+#: grub-core/commands/efi/tpm.c:172
 msgid "invalid parameter"
 msgstr "არასწორი პარამეტრი"
 
-#: grub-core/commands/efi/tpm.c:145
+#: grub-core/commands/efi/tpm.c:174
 msgid "output buffer too small"
 msgstr "გამოტანის ბაფერი მეტისმეტად პატარაა"
 
-#: grub-core/commands/efi/tpm.c:147
+#: grub-core/commands/efi/tpm.c:176
 msgid "TPM unavailable"
 msgstr "TPM ხელმიუწვდომელია"
 
-#: grub-core/commands/efi/tpm.c:149
+#: grub-core/commands/efi/tpm.c:178
 msgid "unknown TPM error"
 msgstr "უცნობი TPM-ის შეცდომა"
 
-#: grub-core/commands/efi/tpm.c:174 grub-core/commands/efi/tpm.c:208
+#: grub-core/commands/efi/tpm.c:203 grub-core/commands/efi/tpm.c:237
+#: grub-core/lib/efi/tcg2.c:165
 msgid "cannot allocate TPM event buffer"
 msgstr "tpm-ის მოვლენების ბუფერის გამოყოფის შეცდომა"
 
-#: grub-core/commands/efi/tpm.c:249
+#: grub-core/commands/efi/tpm.c:278
 msgid "cannot allocate CC event buffer"
 msgstr "cc მოვლენის ბუფერის გამოყოფა შეუძლებელია"
 
@@ -550,7 +683,7 @@ msgstr "სტრიქონი ..."
 msgid "Evaluate arguments as GRUB commands"
 msgstr "არგუმენტების, როგორც GRUB-ის ბრძანებების მიღება"
 
-#: grub-core/commands/extcmd.c:120 grub-core/kern/command.c:88
+#: grub-core/commands/extcmd.c:123 grub-core/kern/command.c:88
 #, c-format
 msgid "%s: the command is not allowed when lockdown is enforced"
 msgstr "%s: ბრძანება დაშვებული არაა, როცა ჩაკეტვა ნაძალადევია"
@@ -685,25 +818,25 @@ msgstr "შემოწმება, წარმოადგენს თუ �
 
 #. TRANSLATORS: it's a standalone boolean value,
 #. opposite of "true".
-#: grub-core/commands/file.c:688 grub-core/commands/i386/cmostest.c:63
+#: grub-core/commands/file.c:690 grub-core/commands/i386/cmostest.c:63
 #: grub-core/commands/i386/cpuid.c:71 grub-core/commands/keystatus.c:65
 #: grub-core/commands/keystatus.c:69 grub-core/commands/keystatus.c:78
-#: grub-core/commands/test.c:436 grub-core/commands/true.c:39
-#: grub-core/script/execute.c:247 grub-core/script/execute.c:1044
+#: grub-core/commands/test.c:451 grub-core/commands/true.c:39
+#: grub-core/script/execute.c:255 grub-core/script/execute.c:1064
 msgid "false"
 msgstr "მცდარი"
 
-#: grub-core/commands/file.c:697
+#: grub-core/commands/file.c:699
 msgid "OPTIONS FILE"
 msgstr "პარამეტრები ფაილი"
 
-#: grub-core/commands/file.c:698
+#: grub-core/commands/file.c:700
 msgid "Check if FILE is of specified type."
 msgstr "შემოწმება, არის თუ არა ფაილი მითითებული ტიპის."
 
 #. TRANSLATORS: It means that the specified partition e.g.
 #. hd0,msdos1=/dev/sda1 doesn't exist.
-#: grub-core/commands/gptsync.c:140 grub-core/kern/disk.c:258
+#: grub-core/commands/gptsync.c:140 grub-core/kern/disk.c:262
 msgid "no such partition"
 msgstr "დანაყოფი არ არსებობს"
 
@@ -741,21 +874,6 @@ msgstr "ფაილების ჰეშების შედარება 
 #: grub-core/commands/hashsum.c:35
 msgid "Base directory for hash list."
 msgstr "ჰეშის სიის საბაზისო საქაღალდე."
-
-#. TRANSLATORS: platform here isn't identifier. It can be translated.
-#: grub-core/commands/hashsum.c:35 grub-core/commands/ls.c:150
-#: grub-core/commands/macbless.c:225 grub-core/commands/syslinuxcfg.c:51
-#: grub-core/commands/syslinuxcfg.c:54 grub-core/kern/emu/main.c:106
-#: include/grub/util/install.h:50 include/grub/util/install.h:53
-#: include/grub/util/install.h:56 include/grub/util/install.h:59
-#: util/grub-install.c:250 util/grub-install.c:252 util/grub-install.c:297
-#: util/grub-install.c:299 util/grub-mkimage.c:64 util/grub-mkimage.c:67
-#: util/grub-mknetdir.c:46 util/grub-mknetdir.c:48 util/grub-mkrescue.c:99
-#: util/grub-setup.c:82 util/grub-syslinux2cfg.c:63 util/grub-syslinux2cfg.c:65
-#: util/grub-syslinux2cfg.c:67 util/grub-syslinux2cfg.c:71
-#: util/grub-reboot.in:54 util/grub-set-default.in:54
-msgid "DIR"
-msgstr "საქაღალდე"
 
 #: grub-core/commands/hashsum.c:37
 msgid "Don't stop after first error."
@@ -853,18 +971,18 @@ msgstr "SMART-ის ჩართ/გამორთ (0/1)."
 msgid "Do not print messages."
 msgstr "შეტყობინებების არ გამოტანა."
 
-#: grub-core/commands/hdparm.c:286 grub-core/commands/i386/rdmsr.c:68
-#: grub-core/commands/iorw.c:48 grub-core/commands/legacycfg.c:779
-#: grub-core/commands/legacycfg.c:831 grub-core/commands/macbless.c:190
-#: grub-core/commands/memrw.c:48 grub-core/commands/pgp.c:738
-#: grub-core/commands/pgp.c:792 grub-core/commands/search.c:324
-#: grub-core/commands/search_wrap.c:182 grub-core/commands/setpci.c:242
+#: grub-core/commands/hdparm.c:286 grub-core/commands/i386/rdmsr.c:57
+#: grub-core/commands/iorw.c:48 grub-core/commands/legacycfg.c:778
+#: grub-core/commands/legacycfg.c:830 grub-core/commands/macbless.c:190
+#: grub-core/commands/memrw.c:48 grub-core/commands/pgp.c:686
+#: grub-core/commands/pgp.c:740 grub-core/commands/search.c:379
+#: grub-core/commands/search_wrap.c:184 grub-core/commands/setpci.c:242
 #: grub-core/commands/sleep.c:71 grub-core/fs/zfs/zfsinfo.c:279
-#: grub-core/fs/zfs/zfsinfo.c:358 grub-core/gettext/gettext.c:492
+#: grub-core/fs/zfs/zfsinfo.c:358 grub-core/gettext/gettext.c:497
 #: grub-core/kern/corecmd.c:68 grub-core/kern/corecmd.c:82
-#: grub-core/mmap/mmap.c:433 grub-core/net/dns.c:711 grub-core/net/dns.c:743
-#: grub-core/net/net.c:709 grub-core/net/net.c:1081
-#: grub-core/normal/context.c:194 grub-core/script/execute.c:131
+#: grub-core/mmap/mmap.c:433 grub-core/net/dns.c:721 grub-core/net/dns.c:753
+#: grub-core/net/net.c:729 grub-core/net/net.c:1133
+#: grub-core/normal/context.c:194 grub-core/script/execute.c:139
 #: grub-core/term/gfxterm_background.c:136
 msgid "one argument expected"
 msgstr "საჭიროა ერთი არგუმენტი"
@@ -889,19 +1007,23 @@ msgstr "[შაბლონი ...]"
 msgid "Show a help message."
 msgstr "დახმარების შეტყობინების ჩვენება."
 
-#: grub-core/commands/hexdump.c:31
+#: grub-core/commands/hexdump.c:32
 msgid "Skip offset bytes from the beginning of file."
 msgstr "ფაილის დასაწყისიდან ბაიტების წანაცვლება."
 
-#: grub-core/commands/hexdump.c:33
+#: grub-core/commands/hexdump.c:34
 msgid "Read only LENGTH bytes."
 msgstr "მხოლოდ LENGTH ბაიტის წაკითხვა."
 
-#: grub-core/commands/hexdump.c:125
+#: grub-core/commands/hexdump.c:57
+msgid "memory reading is disabled in lockdown mode"
+msgstr ""
+
+#: grub-core/commands/hexdump.c:130
 msgid "[OPTIONS] FILE_OR_DEVICE"
 msgstr "[პარამეტრები] ფაილი_ან_მოწყობილობა"
 
-#: grub-core/commands/hexdump.c:126
+#: grub-core/commands/hexdump.c:131
 msgid "Show raw contents of a file or memory."
 msgstr "მეხსიერების ან ფაილის გაუშიფრავი შიგთავსის ჩვენება."
 
@@ -1068,20 +1190,20 @@ msgid "Invalid tempo in %s"
 msgstr "არასწორი ტემპი %s-ში"
 
 #: grub-core/commands/i386/pc/play.c:151 grub-core/commands/macbless.c:172
-#: grub-core/fs/archelp.c:260 grub-core/fs/bfs.c:623 grub-core/fs/bfs.c:706
-#: grub-core/fs/btrfs.c:1855 grub-core/fs/btrfs.c:1884
-#: grub-core/fs/btrfs.c:1928 grub-core/fs/btrfs.c:2016
-#: grub-core/fs/btrfs.c:2040 grub-core/fs/fshelp.c:257 grub-core/fs/jfs.c:707
-#: grub-core/fs/minix.c:430 grub-core/fs/ufs.c:544 grub-core/fs/zfs/zfs.c:2091
-#: grub-core/fs/zfs/zfs.c:2103 grub-core/fs/zfs/zfs.c:2310
-#: grub-core/net/http.c:128
+#: grub-core/fs/archelp.c:275 grub-core/fs/bfs.c:624 grub-core/fs/bfs.c:707
+#: grub-core/fs/btrfs.c:1861 grub-core/fs/btrfs.c:1890
+#: grub-core/fs/btrfs.c:1940 grub-core/fs/btrfs.c:2036
+#: grub-core/fs/btrfs.c:2060 grub-core/fs/fshelp.c:260 grub-core/fs/jfs.c:750
+#: grub-core/fs/minix.c:431 grub-core/fs/ufs.c:545 grub-core/fs/zfs/zfs.c:2147
+#: grub-core/fs/zfs/zfs.c:2159 grub-core/fs/zfs/zfs.c:2366
+#: grub-core/net/http.c:124
 #, c-format
 msgid "file `%s' not found"
 msgstr "ფაილი \"%s\" ვერ მოიძებნა"
 
 #: grub-core/commands/i386/pc/play.c:162 grub-core/commands/i386/pc/play.c:171
-#: grub-core/kern/misc.c:493 grub-core/script/execute.c:138
-#: grub-core/script/execute.c:244
+#: grub-core/kern/misc.c:587 grub-core/script/execute.c:146
+#: grub-core/script/execute.c:252
 msgid "unrecognized number"
 msgstr "უცნობი რიცხვი"
 
@@ -1183,31 +1305,33 @@ msgstr "წაკითხული მნიშვნელობის მი�
 msgid "VARNAME"
 msgstr "ცვლადმნიშვნ"
 
-#: grub-core/commands/i386/rdmsr.c:55 grub-core/commands/i386/rdmsr.c:60
-#: grub-core/commands/i386/rdmsr.c:65 grub-core/commands/i386/wrmsr.c:48
-#: grub-core/commands/i386/wrmsr.c:53 grub-core/commands/i386/wrmsr.c:58
-msgid "unsupported instruction"
-msgstr "მხარდაუჭერელი ინსტრუქცია"
+#: grub-core/commands/i386/rdmsr.c:54
+msgid "RDMSR is unsupported"
+msgstr "RDMSR მხარდაჭერილი არაა"
 
-#: grub-core/commands/i386/rdmsr.c:77 grub-core/commands/i386/wrmsr.c:70
-#: grub-core/commands/i386/wrmsr.c:78 grub-core/net/dns.c:725
+#: grub-core/commands/i386/rdmsr.c:66 grub-core/commands/i386/wrmsr.c:59
+#: grub-core/commands/i386/wrmsr.c:67 grub-core/net/dns.c:735
 msgid "invalid argument"
 msgstr "არასწორი არგუმენტი"
 
-#: grub-core/commands/i386/rdmsr.c:94 grub-core/commands/memrw.c:126
-#: grub-core/commands/memrw.c:130 grub-core/commands/memrw.c:134
+#: grub-core/commands/i386/rdmsr.c:83 grub-core/commands/memrw.c:126
+#: grub-core/commands/memrw.c:131 grub-core/commands/memrw.c:136
 msgid "ADDR"
 msgstr "მისამართი"
 
-#: grub-core/commands/i386/rdmsr.c:95
+#: grub-core/commands/i386/rdmsr.c:84
 msgid "Read a CPU model specific register."
 msgstr "CPU-ის მოდელის სპეციფიკური რეგისტრის წაკითხვა."
 
-#: grub-core/commands/i386/wrmsr.c:87
+#: grub-core/commands/i386/wrmsr.c:47
+msgid "WRMSR is unsupported"
+msgstr "WRMSR მხარდაჭერილი არაა"
+
+#: grub-core/commands/i386/wrmsr.c:76
 msgid "ADDR VALUE"
 msgstr "მისამართი მნიშვნელობა"
 
-#: grub-core/commands/i386/wrmsr.c:88
+#: grub-core/commands/i386/wrmsr.c:77
 msgid "Write a value to a CPU model specific register."
 msgstr "CPU-ის მოდელის სპეციფიკურ რეგისტრიში მნიშვნელობის ჩაწერა."
 
@@ -1248,8 +1372,8 @@ msgstr "პორტში 8-ბიტიანი მნიშვნელო�
 msgid "Write 16-bit VALUE to PORT."
 msgstr "პორტში 16-ბიტიანი მნიშვნელობის ჩაწერა."
 
-#: grub-core/commands/iorw.c:144 grub-core/commands/memrw.c:138
-#: grub-core/commands/memrw.c:142 grub-core/commands/memrw.c:146
+#: grub-core/commands/iorw.c:144 grub-core/commands/memrw.c:141
+#: grub-core/commands/memrw.c:145 grub-core/commands/memrw.c:149
 msgid "ADDR VALUE [MASK]"
 msgstr "მისამართი მნიშვნელობა [ნიღაბი]"
 
@@ -1260,7 +1384,7 @@ msgstr "პორტში 32-ბიტიანი მნიშვნელო�
 #: grub-core/commands/keylayouts.c:215 grub-core/commands/loadenv.c:61
 #: grub-core/commands/nativedisk.c:189 grub-core/efiemu/main.c:235
 #: grub-core/font/font.c:464 grub-core/gfxmenu/gfxmenu.c:63
-#: grub-core/kern/device.c:42 grub-core/kern/dl.c:760
+#: grub-core/kern/device.c:42 grub-core/kern/dl.c:883
 #, c-format
 msgid "variable `%s' isn't set"
 msgstr "გარემოს ცვლადი დაყენებული არაა: %s"
@@ -1288,66 +1412,66 @@ msgstr "შეამოწმეთ Alt ღილაკი."
 msgid "Check key modifier status."
 msgstr "ღილაკის მოდიფიკატორის სტატუსის შემოწმება."
 
-#: grub-core/commands/legacycfg.c:531 grub-core/commands/legacycfg.c:545
-#: grub-core/commands/legacycfg.c:565 grub-core/commands/legacycfg.c:578
+#: grub-core/commands/legacycfg.c:530 grub-core/commands/legacycfg.c:544
+#: grub-core/commands/legacycfg.c:564 grub-core/commands/legacycfg.c:577
 #: grub-core/commands/time.c:43 grub-core/script/function.c:119
 #: util/grub-file.c:100 util/grub-fstest.c:57 util/grub-mount.c:68
 #, c-format
 msgid "can't find command `%s'"
 msgstr "ბრძანების პოვნა შეუძლებელია: '%s'"
 
-#: grub-core/commands/legacycfg.c:832 grub-core/normal/auth.c:225
-#: util/grub-mkpasswd-pbkdf2.c:139
+#: grub-core/commands/legacycfg.c:831 grub-core/normal/auth.c:258
+#: util/grub-mkpasswd-pbkdf2.c:136
 msgid "Enter password: "
 msgstr "შეიყვანეთ პაროლი: "
 
 #. TRANSLATORS: "legacy config" means
 #. "config as used by grub-legacy".
-#: grub-core/commands/legacycfg.c:856
+#: grub-core/commands/legacycfg.c:855
 msgid "Parse legacy config in same context"
 msgstr "მოძველებული კონფიგურაცის იგივე კონტექსტში დამუშავება"
 
-#: grub-core/commands/legacycfg.c:861
+#: grub-core/commands/legacycfg.c:860
 msgid "Parse legacy config in new context"
 msgstr "მოძველებული კონფიგურაცის ახალ კონტექსტში დამუშავება"
 
-#: grub-core/commands/legacycfg.c:866
+#: grub-core/commands/legacycfg.c:865
 msgid "Parse legacy config in same context taking only menu entries"
 msgstr "მოძველებული კონფიგურაცის იგივე კონტექსტში დამუშავება, მხოლოდ მენიუს პუნქტებით"
 
-#: grub-core/commands/legacycfg.c:871
+#: grub-core/commands/legacycfg.c:870
 msgid "Parse legacy config in new context taking only menu entries"
 msgstr "მოძველებული კონფიგურაცის ახალ კონტექსტში დამუშავება, მხოლოდ მენიუს პუნქტებით"
 
-#: grub-core/commands/legacycfg.c:875
+#: grub-core/commands/legacycfg.c:874
 msgid "[--no-mem-option] [--type=TYPE] FILE [ARG ...]"
 msgstr "[--no-mem-option] [--type=ტიპი] ფაილი [არგ ...]"
 
-#: grub-core/commands/legacycfg.c:876
+#: grub-core/commands/legacycfg.c:875
 msgid "Simulate grub-legacy `kernel' command"
 msgstr "GRUB-ის მოძველებულ ვერსიის 'kernel' ბრძანების სიმულაცია"
 
-#: grub-core/commands/legacycfg.c:880 grub-core/commands/legacycfg.c:884
+#: grub-core/commands/legacycfg.c:879 grub-core/commands/legacycfg.c:883
 msgid "FILE [ARG ...]"
 msgstr "ფაილი [არგ ...]"
 
-#: grub-core/commands/legacycfg.c:881
+#: grub-core/commands/legacycfg.c:880
 msgid "Simulate grub-legacy `initrd' command"
 msgstr "GRUB-ის მოძველებულ ვერსიის 'initrd' ბრძანების სიმულაცია"
 
-#: grub-core/commands/legacycfg.c:885
+#: grub-core/commands/legacycfg.c:884
 msgid "Simulate grub-legacy `modulenounzip' command"
 msgstr "GRUB-ის მოძველებულ ვერსიის 'modulenounzip' ბრძანების სიმულაცია"
 
-#: grub-core/commands/legacycfg.c:889 grub-core/commands/legacycfg.c:894
+#: grub-core/commands/legacycfg.c:888 grub-core/commands/legacycfg.c:893
 msgid "[--md5] PASSWD [FILE]"
 msgstr "[--md5] პაროლი [ფაილი]"
 
-#: grub-core/commands/legacycfg.c:890
+#: grub-core/commands/legacycfg.c:889
 msgid "Simulate grub-legacy `password' command"
 msgstr "GRUB-ის მოძველებულ ვერსიის 'password' ბრძანების სიმულაცია"
 
-#: grub-core/commands/legacycfg.c:895
+#: grub-core/commands/legacycfg.c:894
 msgid "Simulate grub-legacy `password' command in menu entry mode"
 msgstr "მენიუს პუნქტში GRUB-ის მოძველებულ ვერსიის 'password' ბრძანების სიმულაცია"
 
@@ -1401,11 +1525,11 @@ msgstr "ყველა ფაილის სია."
 msgid "Network protocols:"
 msgstr "ქსელური პროტოკოლები:"
 
-#: grub-core/commands/ls.c:295
+#: grub-core/commands/ls.c:304
 msgid "[-l|-h|-a] [FILE ...]"
 msgstr "[-l|-h|-a] [ფაილი ...]"
 
-#: grub-core/commands/ls.c:296
+#: grub-core/commands/ls.c:305
 msgid "List devices and files."
 msgstr "ყველა მოწყობლობის და ფაილის სია."
 
@@ -1487,39 +1611,43 @@ msgstr ""
 msgid "Bless DIR of HFS or HFS+ partition for PPC macs."
 msgstr ""
 
-#: grub-core/commands/memrw.c:126
+#: grub-core/commands/memrw.c:127
 msgid "Read 8-bit value from ADDR."
 msgstr "ADDR-დან 8-ბიტიანი მნიშვნელობის წაკითხვა."
 
-#: grub-core/commands/memrw.c:130
+#: grub-core/commands/memrw.c:132
 msgid "Read 16-bit value from ADDR."
 msgstr "ADDR-დან 16-ბიტიანი მნიშვნელობის წაკითხვა."
 
-#: grub-core/commands/memrw.c:134
+#: grub-core/commands/memrw.c:137
 msgid "Read 32-bit value from ADDR."
 msgstr "ADDR-დან 32-ბიტიანი მნიშვნელობის წაკითხვა."
 
-#: grub-core/commands/memrw.c:139
+#: grub-core/commands/memrw.c:142
 msgid "Write 8-bit VALUE to ADDR."
 msgstr "მისამართში 8-ბიტიანი მნიშვნელობის ჩაწერა."
 
-#: grub-core/commands/memrw.c:143
+#: grub-core/commands/memrw.c:146
 msgid "Write 16-bit VALUE to ADDR."
 msgstr "მისამართში 16-ბიტიანი მნიშვნელობის ჩაწერა."
 
-#: grub-core/commands/memrw.c:147
+#: grub-core/commands/memrw.c:150
 msgid "Write 32-bit VALUE to ADDR."
 msgstr "მისამართში 32-ბიტიანი მნიშვნელობის ჩაწერა."
 
-#: grub-core/commands/memtools.c:140
+#: grub-core/commands/memtools.c:152
 msgid "List free and allocated memory blocks."
 msgstr ""
 
-#: grub-core/commands/memtools.c:142
+#: grub-core/commands/memtools.c:154
 msgid "List free memory blocks."
 msgstr "თავისუფალი მეხსიერების ბლოკების სია."
 
-#: grub-core/commands/memtools.c:144
+#: grub-core/commands/memtools.c:156
+msgid "List memory regions."
+msgstr "მეხსიერების რეგიონების სია."
+
+#: grub-core/commands/memtools.c:158
 msgid "Stress test large allocations."
 msgstr "დიდი გამოყოფების სტრესული შემოწმება."
 
@@ -1528,10 +1656,10 @@ msgid "Menu entry type."
 msgstr "მენიუს პუნქტის ტიპი."
 
 #: grub-core/commands/menuentry.c:31 grub-core/commands/menuentry.c:38
-#: grub-core/commands/menuentry.c:39 grub-core/gettext/gettext.c:520
-#: util/grub-fstest.c:526 util/grub-install.c:291 util/grub-install.c:304
+#: grub-core/commands/menuentry.c:39 grub-core/gettext/gettext.c:525
+#: util/grub-fstest.c:531 util/grub-install.c:291 util/grub-install.c:304
 #: util/grub-mknetdir.c:51 util/grub-mkrescue.c:109 util/grub-mkrescue.c:110
-#: util/grub-mount.c:472 util/grub-render-label.c:65
+#: util/grub-mount.c:473 util/grub-render-label.c:65
 msgid "STRING"
 msgstr "სტრიქონი"
 
@@ -1567,16 +1695,16 @@ msgstr "მენიუს პუნქტის იდენტიფიკა�
 msgid "This entry can be booted by any user."
 msgstr "ეს პუნქტი შეიძლება ნებისმიერი მომხმარებლის მიერ ჩაიტვირთოს."
 
-#: grub-core/commands/menuentry.c:323 grub-core/commands/menuentry.c:328
+#: grub-core/commands/menuentry.c:328 grub-core/commands/menuentry.c:333
 #: grub-core/tests/test_blockarg.c:46
 msgid "BLOCK"
 msgstr "ბლოკი"
 
-#: grub-core/commands/menuentry.c:323
+#: grub-core/commands/menuentry.c:328
 msgid "Define a menu entry."
 msgstr "მენიუს პუნქტის აღწერა."
 
-#: grub-core/commands/menuentry.c:328
+#: grub-core/commands/menuentry.c:333
 msgid "Define a submenu."
 msgstr "ქვემენიუს აღწერა."
 
@@ -1585,36 +1713,36 @@ msgstr "ქვემენიუს აღწერა."
 #. (how many modules or open descriptors use it).
 #. Dependencies are the other modules it uses.
 #.
-#: grub-core/commands/minicmd.c:165
+#: grub-core/commands/minicmd.c:169
 msgid "Name\tRef Count\tDependencies\n"
 msgstr "Name\tRef Count\tDependencies\n"
 
-#: grub-core/commands/minicmd.c:204
+#: grub-core/commands/minicmd.c:215
 msgid "Show this message."
 msgstr "ამ შეტყობინების ჩვენება."
 
-#: grub-core/commands/minicmd.c:207
+#: grub-core/commands/minicmd.c:218
 msgid "ADDR [SIZE]"
 msgstr "მისამართი [ზომა]"
 
-#: grub-core/commands/minicmd.c:207
+#: grub-core/commands/minicmd.c:218
 msgid "Show memory contents."
 msgstr "მეხსიერების შემცველობის ჩვენება."
 
-#: grub-core/commands/minicmd.c:210 grub-core/kern/corecmd.c:191
+#: grub-core/commands/minicmd.c:221 grub-core/kern/corecmd.c:191
 #: util/grub-install.c:275
 msgid "MODULE"
 msgstr "მოდული"
 
-#: grub-core/commands/minicmd.c:210
+#: grub-core/commands/minicmd.c:221
 msgid "Remove a module."
 msgstr "მოდულის წაშლა."
 
-#: grub-core/commands/minicmd.c:213
+#: grub-core/commands/minicmd.c:224
 msgid "Show loaded modules."
 msgstr "ჩატვირთული მოდულების ჩვენება."
 
-#: grub-core/commands/minicmd.c:216
+#: grub-core/commands/minicmd.c:227
 msgid "Exit from GRUB."
 msgstr "GRUB-დან გასვლა."
 
@@ -1755,8 +1883,8 @@ msgstr "[მატ]:[სლოტი][.ფუნქ]"
 
 #: grub-core/commands/pcidump.c:109 grub-core/commands/pcidump.c:137
 #: grub-core/commands/setpci.c:183 grub-core/commands/setpci.c:213
-#: grub-core/fs/zfs/zfs.c:3828 grub-core/kern/emu/hostdisk.c:458
-#: grub-core/kern/emu/hostdisk.c:473 grub-core/kern/file.c:44
+#: grub-core/fs/zfs/zfs.c:3958 grub-core/kern/emu/hostdisk.c:458
+#: grub-core/kern/emu/hostdisk.c:473 grub-core/kern/file.c:45
 #, c-format
 msgid "missing `%c' symbol"
 msgstr "აკლია სიმბოლო '%c'"
@@ -1779,59 +1907,59 @@ msgstr "საჯარო გასაღების ფაილის ხე
 #: grub-core/commands/pgp.c:103 grub-core/commands/pgp.c:107
 #: grub-core/commands/pgp.c:114 grub-core/commands/pgp.c:119
 #: grub-core/commands/pgp.c:124 grub-core/commands/pgp.c:128
-#: grub-core/commands/pgp.c:268 grub-core/commands/pgp.c:276
-#: grub-core/commands/pgp.c:281 grub-core/commands/pgp.c:289
-#: grub-core/commands/pgp.c:320 grub-core/commands/pgp.c:327
-#: grub-core/commands/pgp.c:332 grub-core/commands/pgp.c:342
-#: grub-core/commands/pgp.c:468 grub-core/commands/pgp.c:471
-#: grub-core/commands/pgp.c:474 grub-core/commands/pgp.c:477
-#: grub-core/commands/pgp.c:484 grub-core/commands/pgp.c:490
-#: grub-core/commands/pgp.c:665
+#: grub-core/commands/pgp.c:250 grub-core/commands/pgp.c:258
+#: grub-core/commands/pgp.c:263 grub-core/commands/pgp.c:271
+#: grub-core/commands/pgp.c:302 grub-core/commands/pgp.c:309
+#: grub-core/commands/pgp.c:314 grub-core/commands/pgp.c:324
+#: grub-core/commands/pgp.c:405 grub-core/commands/pgp.c:408
+#: grub-core/commands/pgp.c:411 grub-core/commands/pgp.c:414
+#: grub-core/commands/pgp.c:421 grub-core/commands/pgp.c:424
+#: grub-core/commands/pgp.c:613
 msgid "bad signature"
 msgstr "არასწორი ხელმოწერა"
 
-#: grub-core/commands/pgp.c:637
+#: grub-core/commands/pgp.c:570
 msgid "public key %08"
 msgstr "საჯარო გასაღები %08"
 
-#: grub-core/commands/pgp.c:651 grub-core/disk/diskfilter.c:799
-#: grub-core/disk/diskfilter.c:809 grub-core/fs/ntfs.c:404
-#: grub-core/fs/zfs/zfs.c:1941 grub-core/normal/menu.c:427
+#: grub-core/commands/pgp.c:582 grub-core/disk/diskfilter.c:812
+#: grub-core/disk/diskfilter.c:822 grub-core/fs/ntfs.c:736
+#: grub-core/fs/zfs/zfs.c:1997 grub-core/normal/menu.c:428
 #, c-format
 msgid "module `%s' isn't loaded"
 msgstr "მოდული ჩატვირთული არაა: '%s'"
 
 #. TRANSLATORS: %08x is 32-bit key id.
-#: grub-core/commands/pgp.c:812
+#: grub-core/commands/pgp.c:760
 #, c-format
 msgid "public key %08x not found"
 msgstr "საჯარო გასაღები %08x ნაპოვნი არაა"
 
-#: grub-core/commands/pgp.c:994
+#: grub-core/commands/pgp.c:942
 msgid "[-s|--skip-sig] FILE SIGNATURE_FILE [PUBKEY_FILE]"
 msgstr ""
 
-#: grub-core/commands/pgp.c:995
+#: grub-core/commands/pgp.c:943
 msgid "Verify detached signature."
 msgstr "მოხსნილი ხელმოწერის შემოწმება."
 
-#: grub-core/commands/pgp.c:998
+#: grub-core/commands/pgp.c:946
 msgid "[-s|--skip-sig] PUBKEY_FILE"
 msgstr "[-s|--skip-sig] საჯ_გასაღ_ფაილი"
 
-#: grub-core/commands/pgp.c:999
+#: grub-core/commands/pgp.c:947
 msgid "Add PUBKEY_FILE to trusted keys."
 msgstr "PUBKEY_FILE-ის სანდო გასაღებებში ჩამატება."
 
-#: grub-core/commands/pgp.c:1003
+#: grub-core/commands/pgp.c:951
 msgid "Show the list of trusted keys."
 msgstr "სანდო გასაღებების სიის ჩვენება."
 
-#: grub-core/commands/pgp.c:1005
+#: grub-core/commands/pgp.c:953
 msgid "PUBKEY_ID"
 msgstr "საჯგასაღ_ID"
 
-#: grub-core/commands/pgp.c:1006
+#: grub-core/commands/pgp.c:954
 msgid "Remove PUBKEY_ID from trusted keys."
 msgstr "PUBKEY_ID-ის სანდო გასაღებების სიიდან წაშლა."
 
@@ -1871,24 +1999,36 @@ msgstr "დანაყოფის UUID-ის გამოცნობა."
 msgid "filesystem `%s' does not support labels"
 msgstr "ფაილურ სისტემას ჭდეების მხარდაჭერა არ გააჩნია: %s"
 
-#: grub-core/commands/probe.c:243 grub-core/fs/zfs/zfsinfo.c:430
+#: grub-core/commands/probe.c:243 grub-core/fs/zfs/zfsinfo.c:433
 #: grub-core/loader/i386/bsd.c:170 util/grub-setup.c:223
 msgid "DEVICE"
 msgstr "მოწყობილობა"
 
 #: grub-core/commands/probe.c:244
 msgid "Retrieve device info."
-msgstr "მოწყობილობის ინფორმაციის გამოთხვა."
+msgstr "მოწყობილობის ინფორმაციის გამოთხოვა."
 
-#: grub-core/commands/read.c:33
+#: grub-core/commands/read.c:34
 msgid "Do not echo input"
 msgstr "შეყვანის ექო ნაჩვენები არ იქნება"
 
-#: grub-core/commands/read.c:96
+#: grub-core/commands/read.c:66 grub-core/commands/read.c:71
+#: grub-core/fs/ext2.c:771 grub-core/kern/buffer.c:111
+#: grub-core/kern/misc.c:514 grub-core/kern/misc.c:572 grub-core/kern/mm.c:568
+#: grub-core/lib/arg.c:224 grub-core/lib/arg.c:471
+#: grub-core/loader/i386/pc/linux.c:225 grub-core/loader/linux.c:152
+#: grub-core/loader/linux.c:261 grub-core/script/lexer.c:179
+#: grub-core/video/bitmap.c:145 grub-core/video/readers/png.c:327
+#: grub-core/video/readers/png.c:332 include/grub/buffer.h:79
+#: include/grub/buffer.h:117 include/grub/misc.h:354 include/grub/misc.h:363
+msgid "overflow is detected"
+msgstr "ნაპოვნია გადავსება"
+
+#: grub-core/commands/read.c:107
 msgid "[-s] [ENVVAR]"
 msgstr "[-s] [გარამოსცვლ]"
 
-#: grub-core/commands/read.c:97
+#: grub-core/commands/read.c:108
 msgid "Set variable with user input."
 msgstr ""
 
@@ -1924,7 +2064,7 @@ msgstr "რეგგამოსახულების სტრიქონ�
 msgid "Test if REGEXP matches STRING."
 msgstr "REGEXP-ის სტრიქონთან შედარება."
 
-#: grub-core/commands/search.c:344
+#: grub-core/commands/search.c:399
 msgid "NAME [VARIABLE] [HINTS]"
 msgstr "სახელი [ცვლადი] [მინიშნებები]"
 
@@ -1964,41 +2104,45 @@ msgstr "დისკეტები ნაპოვნი არაა."
 msgid "Only probe EFI disks."
 msgstr "მხოლოდ EFI დისკების ძებნა."
 
-#: grub-core/commands/search_wrap.c:45
+#: grub-core/commands/search_wrap.c:44
+msgid "Only probe encrypted disks."
+msgstr "მხოლოდ დაშიფრული დისკების ძებნა."
+
+#: grub-core/commands/search_wrap.c:46
 msgid "First try the device HINT. If HINT ends in comma, also try subpartitions"
 msgstr ""
 
-#: grub-core/commands/search_wrap.c:46 grub-core/commands/search_wrap.c:50
-#: grub-core/commands/search_wrap.c:54 grub-core/commands/search_wrap.c:58
-#: grub-core/commands/search_wrap.c:62 grub-core/commands/search_wrap.c:66
+#: grub-core/commands/search_wrap.c:47 grub-core/commands/search_wrap.c:51
+#: grub-core/commands/search_wrap.c:55 grub-core/commands/search_wrap.c:59
+#: grub-core/commands/search_wrap.c:63 grub-core/commands/search_wrap.c:67
 msgid "HINT"
 msgstr "მინიშნება"
 
-#: grub-core/commands/search_wrap.c:48
+#: grub-core/commands/search_wrap.c:49
 msgid "First try the device HINT if currently running on IEEE1275. If HINT ends in comma, also try subpartitions"
 msgstr ""
 
-#: grub-core/commands/search_wrap.c:52
+#: grub-core/commands/search_wrap.c:53
 msgid "First try the device HINT if currently running on BIOS. If HINT ends in comma, also try subpartitions"
 msgstr ""
 
-#: grub-core/commands/search_wrap.c:56
+#: grub-core/commands/search_wrap.c:57
 msgid "First try the device HINT if direct hardware access is supported. If HINT ends in comma, also try subpartitions"
 msgstr ""
 
-#: grub-core/commands/search_wrap.c:60
+#: grub-core/commands/search_wrap.c:61
 msgid "First try the device HINT if currently running on EFI. If HINT ends in comma, also try subpartitions"
 msgstr ""
 
-#: grub-core/commands/search_wrap.c:64
+#: grub-core/commands/search_wrap.c:65
 msgid "First try the device HINT if currently running on ARC. If HINT ends in comma, also try subpartitions"
 msgstr ""
 
-#: grub-core/commands/search_wrap.c:213
-msgid "[-f|-l|-u|-s|-n] [--hint HINT [--hint HINT] ...] NAME"
-msgstr "[-f|-l|-u|-s|-n] [--hint მინიშნება [--hint მინიშნება] ...] სახელი"
+#: grub-core/commands/search_wrap.c:218
+msgid "[-f|-l|-u|-s|-n] [--cryptodisk-only] [--hint HINT [--hint HINT] ...] NAME"
+msgstr "[-f|-l|-u|-s|-n] [--cryptodisk-only] [--hint მინიშნება [--hint მინიშნება] ...] სახელი"
 
-#: grub-core/commands/search_wrap.c:215
+#: grub-core/commands/search_wrap.c:220
 msgid "Search devices by file, filesystem label or filesystem UUID. If --set is specified, the first device found is set to a variable. If no variable name is specified, `root' is used."
 msgstr ""
 
@@ -2083,15 +2227,15 @@ msgid "Get the string specified at the given offset."
 msgstr "მითითებულ წანაცვლებაზე არსებული სტრიქონის მიღება."
 
 #: grub-core/commands/smbios.c:213
-#, fuzzy
 msgid "Get the UUID's value at the given offset."
 msgstr "მითითებულ წანაცვლებაზე არსებული UUID-ის მნიშვნელობის მიღება."
 
-#: grub-core/commands/smbios.c:215
+#: grub-core/commands/smbios.c:215 grub-core/loader/efi/fdt.c:44
 msgid "Store the value in the given variable name."
 msgstr "მნიშვნელობის შენახვა მითითებულ ცვლადის სახელში."
 
 #: grub-core/commands/smbios.c:216 grub-core/commands/smbios.c:218
+#: grub-core/loader/efi/fdt.c:45
 msgid "variable"
 msgstr "ცვლადი"
 
@@ -2222,15 +2366,19 @@ msgstr "შეტანის ტერმინალის ჩვენებ�
 msgid "List or select an output terminal."
 msgstr "გამოტანის ტერმინალის ჩვენება ან არჩევა."
 
-#: grub-core/commands/test.c:444
+#: grub-core/commands/test.c:405
+msgid "max recursion depth exceeded"
+msgstr ""
+
+#: grub-core/commands/test.c:459
 msgid "EXPRESSION ]"
 msgstr "გამოსახულება ]"
 
-#: grub-core/commands/test.c:444 grub-core/commands/test.c:447
+#: grub-core/commands/test.c:459 grub-core/commands/test.c:462
 msgid "Evaluate an expression."
 msgstr "გამოსახულების შემოწმება."
 
-#: grub-core/commands/test.c:447
+#: grub-core/commands/test.c:462
 msgid "EXPRESSION"
 msgstr "გამოსახულება"
 
@@ -2269,7 +2417,7 @@ msgstr "[-s ზომა] ფაილისსახელი"
 msgid "Test file read speed."
 msgstr "ფაილის კითხვის სიჩქარის გაზომვა."
 
-#: grub-core/commands/time.c:38 grub-core/script/execute.c:979
+#: grub-core/commands/time.c:38 grub-core/script/execute.c:999
 msgid "no command is specified"
 msgstr "ბრძანება მითითებული არაა"
 
@@ -2285,6 +2433,200 @@ msgstr "ბრძანება [არგუმენტები]"
 #: grub-core/commands/time.c:62
 msgid "Measure time used by COMMAND"
 msgstr "ბრძანების მიერ გამოყენებული დროის გაზომვა"
+
+#: grub-core/commands/tpm2_key_protector/args.c:44
+msgid "empty entry in PCR list"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/args.c:50
+#, c-format
+msgid "entry '%s' in PCR list is not a number"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/args.c:53
+#, c-format
+msgid "entry %llu in PCR list is too large to be a PCR number, PCR numbers range from 0 to %u"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/args.c:63
+msgid "trailing comma at the end of PCR list"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/args.c:67
+#, c-format
+msgid "too many PCRs in PCR list, the maximum number of PCRs is %u"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/args.c:89
+#, c-format
+msgid "value '%s' is not a valid asymmetric key type"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/args.c:106
+#, c-format
+msgid "value '%s' is not a valid PCR bank"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/args.c:119
+#, c-format
+msgid "TPM handle value '%s' is not a number"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/args.c:122
+#, c-format
+msgid "value %llu is too large to be a TPM handle, TPM handles are unsigned 32-bit integers"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:84
+msgid "Unseal key using SRK ('srk') (default) or retrieve it from an NV Index ('nv')."
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:94
+msgid "Comma-separated list of PCRs used to authorize key release e.g., '7,11'. (default: 7)"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:104
+msgid "Bank of PCRs used to authorize key release: SHA1, SHA256, SHA384 or SHA512. (default: SHA256)"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:114
+msgid "Comma-separated list of PCRs to be capped after key release e.g., '7,11'."
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:125
+msgid "In SRK mode, path to the key file in the TPM 2.0 Key File format to unseal using the TPM (e.g., (hd0,gpt1)/boot/grub2/sealed.tpm)."
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:135
+msgid "In SRK mode, path to the key file in the raw format to unseal using the TPM (e.g., (hd0,gpt1)/boot/grub2/sealed.key). (Mainly for backward compatibility. Please use '--tpm2key'.)"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:146
+msgid "In SRK mode, the SRK handle if the SRK is persistent."
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:155
+msgid "In SRK mode, the type of SRK: RSA (RSA2048) and ECC (ECC_NIST_P256)(default: ECC)"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:166
+msgid "Required in NV Index mode, the NV handle to read which must readily exist on the TPM and which contains the key."
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:199
+#, c-format
+msgid "could not open file: %s"
+msgstr "შეუძლებელია ფაილის გახსნა: %s"
+
+#: grub-core/commands/tpm2_key_protector/module.c:206
+#, c-format
+msgid "could not read file size: %s"
+msgstr "ფაილის ზომის წაკითხვა შეუძლებელია: %s"
+
+#: grub-core/commands/tpm2_key_protector/module.c:213
+#, c-format
+msgid "could not allocate buffer for %s"
+msgstr "%s-ისთვის ბუფერის გამოყოფა შეუძლებელია"
+
+#: grub-core/commands/tpm2_key_protector/module.c:221
+#, c-format
+msgid "could not retrieve file contents: %s"
+msgstr "ფაილის შემცველობის მიღება შეუძლებელია: %s"
+
+#: grub-core/commands/tpm2_key_protector/module.c:287
+#: grub-core/commands/tpm2_key_protector/module.c:390
+#, c-format
+msgid "sealed key larger than %llu bytes"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:296
+msgid "malformed TPM wire key file"
+msgstr "არასწორი TPM-ის მავთულის გასაღების ფაილი"
+
+#: grub-core/commands/tpm2_key_protector/module.c:404
+msgid "malformed TPM 2.0 key file"
+msgstr "არასწორი TPM 2.0-ის გასაღების ფაილი"
+
+#: grub-core/commands/tpm2_key_protector/module.c:902
+msgid "no memory left to allocate unlock key buffer"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1142
+msgid "key file not specified"
+msgstr "გასაღების ფაილი მითითებული არაა"
+
+#: grub-core/commands/tpm2_key_protector/module.c:1260
+msgid "Unknown Mode"
+msgstr "უცნობი რეჟიმი"
+
+#: grub-core/commands/tpm2_key_protector/module.c:1275
+msgid "cannot use TPM2 key protector without initializing it, call tpm2_protector_init first"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1292
+msgid "in SRK mode, a key file must be specified: --tpm2key/-T or --keyfile/-k"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1296
+msgid "in SRK mode, please specify a key file with only --tpm2key/-T or --keyfile/-k"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1299
+msgid "in SRK mode, an NV Index cannot be specified"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1303
+msgid "in NV Index mode, an NV Index must be specified: --nvindex or -n"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1307
+msgid "a key file cannot be specified when using NV index mode"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1311
+msgid "an SRK cannot be specified when using NV index mode with a persistent handle"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1315
+msgid "an NV index must be either a persistent handle or an NV index handle when using NV index mode"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1352
+msgid "no memory to duplicate file path"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1365
+#, c-format
+msgid "value '%s' is not a valid TPM2 key protector mode"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1378
+msgid "the TPM2 key protector does not accept any non-option arguments (i.e., like -o and/or --option only)"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1468
+msgid "tpm2_key_protector_clear accepts no arguments"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1514
+msgid "[-m mode] [-p pcr_list] [-b pcr_bank] [-c pcr_list] [-T tpm2_key_file_path] [-k sealed_key_file_path] [-s srk_handle] [-a asymmetric_key_type] [-n nv_index]"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1523
+msgid "Initialize the TPM2 key protector."
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1528
+msgid "Clear the TPM2 key protector if previously initialized."
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1533
+msgid "Dump TPM2 PCRs"
+msgstr ""
+
+#: grub-core/commands/tpm2_key_protector/module.c:1534
+msgid "Print all PCRs of the specified TPM 2.0 bank"
+msgstr ""
 
 #: grub-core/commands/tr.c:33
 msgid "Translate to upper case."
@@ -2384,9 +2726,9 @@ msgstr "    არჩეული რეჟიმი: %ux%u\n"
 msgid "    No preferred mode available\n"
 msgstr "    რეჟიმი არ აგირჩევნიატ\n"
 
-#: grub-core/commands/videoinfo.c:146 grub-core/video/video.c:490
-#: grub-core/video/video.c:498 grub-core/video/video.c:509
-#: grub-core/video/video.c:520 grub-core/video/video.c:528
+#: grub-core/commands/videoinfo.c:146 grub-core/video/video.c:511
+#: grub-core/video/video.c:519 grub-core/video/video.c:530
+#: grub-core/video/video.c:541 grub-core/video/video.c:549
 #, c-format
 msgid "invalid video mode specification `%s'"
 msgstr "ეკრანის რეჟიმის არასწორი სპეციფიკაცია: '%s'"
@@ -2408,18 +2750,22 @@ msgstr "ადაპტერი '%s':\n"
 msgid "  No info available"
 msgstr "  ინფორმაცია ხელმიუწვდომელია"
 
-#: grub-core/commands/videoinfo.c:198
+#: grub-core/commands/videoinfo.c:196
+msgid "  A video driver is active, cannot initialize this driver until it is deactivated\n"
+msgstr ""
+
+#: grub-core/commands/videoinfo.c:203
 msgid "  Failed to initialize video adapter"
 msgstr "  ვიდეო ადაპტერის ინიციალიზაციის შეცდომა"
 
 #. TRANSLATORS: "x" has to be entered in,
 #. like an identifier, so please don't
 #. use better Unicode codepoints.
-#: grub-core/commands/videoinfo.c:239 grub-core/commands/videoinfo.c:248
+#: grub-core/commands/videoinfo.c:244 grub-core/commands/videoinfo.c:253
 msgid "[WxH[xD]]"
 msgstr "[WxH[xD]]"
 
-#: grub-core/commands/videoinfo.c:240 grub-core/commands/videoinfo.c:249
+#: grub-core/commands/videoinfo.c:245 grub-core/commands/videoinfo.c:254
 msgid "List available video modes. If resolution is given show only modes matching it."
 msgstr "ხელმისაწვდომი ვიდეორეჟიმების სია. თუ გაფართოება მითითებულია, მხოლოდ იმ რეჟიმების ჩვენება, რომლებიც გაფართოებას ემთხვევა."
 
@@ -2460,73 +2806,82 @@ msgstr ""
 
 #: grub-core/disk/arc/arcdisk.c:248 grub-core/disk/efi/efidisk.c:613
 #: grub-core/disk/i386/pc/biosdisk.c:494 grub-core/disk/i386/pc/biosdisk.c:539
-#: grub-core/disk/ieee1275/nand.c:198 grub-core/disk/ieee1275/obdisk.c:527
-#: grub-core/disk/ieee1275/ofdisk.c:582
+#: grub-core/disk/ieee1275/nand.c:198 grub-core/disk/ieee1275/obdisk.c:564
+#: grub-core/disk/ieee1275/ofdisk.c:621
 #, c-format
 msgid "failure reading sector 0x%llx from `%s'"
 msgstr "სექტორი 0x%llx წაკითხვის შეცდომა `%s'-დან"
 
 #: grub-core/disk/arc/arcdisk.c:284 grub-core/disk/efi/efidisk.c:636
-#: grub-core/disk/i386/pc/biosdisk.c:544 grub-core/disk/ieee1275/ofdisk.c:602
+#: grub-core/disk/i386/pc/biosdisk.c:544 grub-core/disk/ieee1275/ofdisk.c:641
 #, c-format
 msgid "failure writing sector 0x%llx to `%s'"
 msgstr "სექტორის 0x%llx ჩაწერა `%s'-ზე შეუძლებელია"
 
-#: grub-core/disk/cryptodisk.c:52
+#: grub-core/disk/cryptodisk.c:58
 msgid "Mount by UUID."
 msgstr "UUID-ით მიმაგრება."
 
 #. TRANSLATORS: It's still restricted to cryptodisks only.
-#: grub-core/disk/cryptodisk.c:54
+#: grub-core/disk/cryptodisk.c:60
 msgid "Mount all."
 msgstr "ყველას მიმაგრება."
 
-#: grub-core/disk/cryptodisk.c:55
+#: grub-core/disk/cryptodisk.c:61
 msgid "Mount all volumes with `boot' flag set."
 msgstr ""
 
-#: grub-core/disk/cryptodisk.c:56
+#: grub-core/disk/cryptodisk.c:62
 msgid "Password to open volumes."
 msgstr "პაროლი ტომების გასახსნელად."
 
-#: grub-core/disk/cryptodisk.c:57
+#: grub-core/disk/cryptodisk.c:63
 msgid "Key file"
 msgstr "გასაღების ფაილი"
 
-#: grub-core/disk/cryptodisk.c:58
+#: grub-core/disk/cryptodisk.c:64
 msgid "Key file offset (bytes)"
 msgstr "გასაღების ფაილის წანაცვლება (ბაიტებში)"
 
-#: grub-core/disk/cryptodisk.c:59
+#: grub-core/disk/cryptodisk.c:65
 msgid "Key file data size (bytes)"
 msgstr "გასაღების ფაილის მონაცემების ზომა (ბაიტებში)"
 
-#: grub-core/disk/cryptodisk.c:60
+#: grub-core/disk/cryptodisk.c:66
 msgid "Read header from file"
 msgstr "თავისართის ფაილიდან წაკითხვა"
 
+#: grub-core/disk/cryptodisk.c:68
+msgid "Unlock volume(s) using key protector(s)."
+msgstr ""
+
+#: grub-core/disk/cryptodisk.c:69
+msgid "Enable hardware acceleration."
+msgstr ""
+
 #. TRANSLATORS: The first %s is the file being looked at, the second %s is
 #. the error message.
-#: grub-core/disk/cryptodisk.c:730 grub-core/kern/emu/hostdisk.c:152
+#: grub-core/disk/cryptodisk.c:739 grub-core/kern/emu/hostdisk.c:152
 #: grub-core/kern/emu/hostdisk.c:262 grub-core/kern/emu/hostdisk.c:434
-#: grub-core/kern/emu/misc.c:184 grub-core/kern/emu/misc.c:190
-#: grub-core/kern/emu/misc.c:212 grub-core/osdep/bsd/getroot.c:92
+#: grub-core/kern/emu/misc.c:188 grub-core/kern/emu/misc.c:194
+#: grub-core/kern/emu/misc.c:216 grub-core/osdep/bsd/getroot.c:92
 #: grub-core/osdep/bsd/getroot.c:168 grub-core/osdep/hurd/getroot.c:68
-#: grub-core/osdep/linux/blocklist.c:65 grub-core/osdep/linux/getroot.c:147
+#: grub-core/osdep/linux/blocklist.c:65 grub-core/osdep/linux/getroot.c:148
 #: grub-core/osdep/linux/hostdisk.c:152 grub-core/osdep/linux/hostdisk.c:383
 #: grub-core/osdep/linux/ofpath.c:417 grub-core/osdep/linux/ofpath.c:422
 #: grub-core/osdep/linux/ofpath.c:517 grub-core/osdep/linux/ofpath.c:530
 #: grub-core/osdep/sun/getroot.c:110 grub-core/osdep/windows/blocklist.c:98
 #: grub-core/tests/video_checksum.c:279 util/editenv.c:54 util/glue-efi.c:125
-#: util/glue-efi.c:130 util/glue-efi.c:140 util/grub-editenv.c:139
-#: util/grub-editenv.c:198 util/grub-file.c:83 util/grub-fstest.c:128
-#: util/grub-fstest.c:574 util/grub-install-common.c:92
+#: util/glue-efi.c:130 util/glue-efi.c:140 util/grub-editenv.c:222
+#: util/grub-editenv.c:256 util/grub-editenv.c:322 util/grub-editenv.c:388
+#: util/grub-editenv.c:422 util/grub-file.c:83 util/grub-fstest.c:129
+#: util/grub-fstest.c:579 util/grub-install-common.c:92
 #: util/grub-install-common.c:94 util/grub-install-common.c:101
-#: util/grub-install-common.c:699 util/grub-menulst2cfg.c:53
-#: util/grub-menulst2cfg.c:68 util/grub-mkimage.c:307 util/grub-mklayout.c:504
+#: util/grub-install-common.c:745 util/grub-menulst2cfg.c:53
+#: util/grub-menulst2cfg.c:68 util/grub-mkimage.c:333 util/grub-mklayout.c:504
 #: util/grub-mklayout.c:516 util/grub-mknetdir.c:134 util/grub-mknetdir.c:152
-#: util/grub-mkrescue.c:651 util/grub-mkrescue.c:655 util/grub-mkrescue.c:922
-#: util/grub-mkrescue.c:926 util/grub-mkstandalone.c:253 util/grub-mount.c:517
+#: util/grub-mkrescue.c:655 util/grub-mkrescue.c:659 util/grub-mkrescue.c:926
+#: util/grub-mkrescue.c:930 util/grub-mkstandalone.c:274 util/grub-mount.c:518
 #: util/grub-render-label.c:169 util/grub-script-check.c:175
 #: util/grub-syslinux2cfg.c:181 util/grub-syslinux2cfg.c:191
 #: util/grub-syslinux2cfg.c:212 util/grub-syslinux2cfg.c:228 util/misc.c:91
@@ -2536,76 +2891,94 @@ msgstr "თავისართის ფაილიდან წაკით�
 msgid "cannot open `%s': %s"
 msgstr "ფაილის გახსნის შეცდომა \"%s\": %s"
 
-#: grub-core/disk/cryptodisk.c:740
+#: grub-core/disk/cryptodisk.c:749
 #, c-format
 msgid "failed to query size of device `%s': %s"
 msgstr "შეცდომა ზომის გამოთხოვისას მოწყობილობისთვის `%s': %s"
 
-#: grub-core/disk/cryptodisk.c:802 grub-core/disk/cryptodisk.c:846
+#: grub-core/disk/cryptodisk.c:811 grub-core/disk/cryptodisk.c:855
 #: grub-core/kern/emu/hostdisk.c:270 grub-core/kern/emu/hostfs.c:142
-#: grub-core/osdep/linux/hostdisk.c:418 util/grub-editenv.c:144
-#: util/grub-editenv.c:155 util/grub-fstest.c:326 util/misc.c:111
+#: grub-core/osdep/linux/hostdisk.c:418 util/grub-editenv.c:225
+#: util/grub-editenv.c:263 util/grub-editenv.c:327 util/grub-editenv.c:338
+#: util/grub-editenv.c:425 util/grub-fstest.c:327 util/misc.c:111
 #, c-format
 msgid "cannot seek `%s': %s"
 msgstr "%s-ის გადახვევის შეცდომა: %s"
 
-#: grub-core/disk/cryptodisk.c:1039
+#: grub-core/disk/cryptodisk.c:1048
 msgid "header file not found"
 msgstr "თავსართის ფაილი ვერ ვიპოვე"
 
-#: grub-core/disk/cryptodisk.c:1049
+#: grub-core/disk/cryptodisk.c:1058
 msgid "header file too small"
 msgstr "თავსართის ფაილი მეტისმეტად პატარაა"
 
-#: grub-core/disk/cryptodisk.c:1122
+#: grub-core/disk/cryptodisk.c:1184 grub-core/disk/cryptodisk.c:1204
+#: grub-core/disk/cryptodisk.c:1263 grub-core/disk/cryptodisk.c:1847
+#: grub-core/disk/plainmount.c:379
+msgid "UNKNOWN"
+msgstr "უცნობი"
+
+#: grub-core/disk/cryptodisk.c:1202
+#, c-format
+msgid "no key protector provided a usable key for %s%s%s (%s)"
+msgstr ""
+
+#: grub-core/disk/cryptodisk.c:1253
+#, c-format
+msgid "Invalid cryptodisk_passphrase_tries value `%s'. Defaulting to %lu.\n"
+msgstr ""
+
+#: grub-core/disk/cryptodisk.c:1261 grub-core/disk/cryptodisk.c:1845
 #, c-format
 msgid "Enter passphrase for %s%s%s (%s): "
 msgstr "შეიყვანეთ %s%s%s (%s)-ის პაროლი: "
 
-#: grub-core/disk/cryptodisk.c:1124 grub-core/disk/plainmount.c:374
-msgid "UNKNOWN"
-msgstr "უცნობი"
+#: grub-core/disk/cryptodisk.c:1279
+msgid "Invalid passphrase."
+msgstr "არასწორი საკვანძო ფრაზა."
 
-#: grub-core/disk/cryptodisk.c:1292
+#: grub-core/disk/cryptodisk.c:1464
 #, c-format
 msgid "non-numeric or invalid keyfile offset `%s'"
 msgstr ""
 
-#: grub-core/disk/cryptodisk.c:1303
+#: grub-core/disk/cryptodisk.c:1475
 #, c-format
 msgid "non-numeric or invalid keyfile size `%s'"
 msgstr "არარიცხვითი ან არასწორი გასაღების ფაილის ზომა '%s'"
 
-#: grub-core/disk/cryptodisk.c:1307
+#: grub-core/disk/cryptodisk.c:1479
 msgid "key file size is 0"
 msgstr "გასაღების ფაილის ზომა ნულის ტოლია"
 
-#: grub-core/disk/cryptodisk.c:1311
+#: grub-core/disk/cryptodisk.c:1483
 #, c-format
 msgid "key file size exceeds maximum (%d)"
 msgstr "გასაღების ფაილის ზომა მაქსიმალურ დასაშვებს(%d) აჭარბებს"
 
-#: grub-core/disk/cryptodisk.c:1322
-msgid "Keyfile offset, %llu, is greater thankeyfile size, %"
-msgstr ""
+#: grub-core/disk/cryptodisk.c:1494
+#, c-format
+msgid "Keyfile offset, %llu, is greater than keyfile size, %llu"
+msgstr "გასაღების ფაილის წანაცვლება, %llu, მეტია, ვიდრე გასაღების ფაილის ზომა, %llu"
 
-#: grub-core/disk/cryptodisk.c:1333
+#: grub-core/disk/cryptodisk.c:1505
 msgid "keyfile is too small: requested %llu bytes, but the file only has %"
 msgstr ""
 
-#: grub-core/disk/cryptodisk.c:1350
+#: grub-core/disk/cryptodisk.c:1522
 msgid "failed to read key file"
 msgstr "გასაღების ფაილის წაკითხვა ჩავარდა"
 
-#: grub-core/disk/cryptodisk.c:1357
+#: grub-core/disk/cryptodisk.c:1529
 msgid "cannot use UUID lookup with detached header"
 msgstr ""
 
-#: grub-core/disk/cryptodisk.c:1577
-msgid "[ [-p password] | [-k keyfile [-O keyoffset] [-S keysize] ] ] [-H file] <SOURCE|-u UUID|-a|-b>"
-msgstr ""
+#: grub-core/disk/cryptodisk.c:1919
+msgid "[ [-p password] | [-k keyfile [-O keyoffset] [-S keysize] ] ] [-H file] [-P protector [-P protector ...]] | [-A] <SOURCE|-u UUID|-a|-b>"
+msgstr "[ [-p password] | [-k გასაღებისფაილი [-O გასაღებისწანაცვლება] [-S გასაღებისზომა] ] ] [-H ფაილი] [-P დამცავი [-P დამცავი ...]] | [-A] <წყარო|-u UUID|-a|-b>"
 
-#: grub-core/disk/cryptodisk.c:1580
+#: grub-core/disk/cryptodisk.c:1923
 msgid "Mount a crypto device."
 msgstr "კრიპტომოწყობილობების მიმაგრება."
 
@@ -2620,15 +2993,47 @@ msgstr "კრიპტომოწყობილობების მიმ�
 #. in the case of degraded RAID and means that autodetection may
 #. fail to include some of modules. It's an installation time
 #. message, not runtime message.
-#: grub-core/disk/diskfilter.c:351 grub-core/disk/diskfilter.c:403
+#: grub-core/disk/diskfilter.c:366 grub-core/disk/diskfilter.c:418
 #, c-format
 msgid "Couldn't find physical volume `%s'. Some modules may be missing from core image."
 msgstr ""
 
-#: grub-core/disk/diskfilter.c:507
+#: grub-core/disk/diskfilter.c:522
 #, c-format
 msgid "physical volume %s not found"
 msgstr "ფიზიკური ტომი %s ვერ ვიპოვე"
+
+#: grub-core/disk/diskfilter.c:1428
+#, c-format
+msgid "unrecognized option: %s"
+msgstr "უცნობი პარამეტრი: %s"
+
+#: grub-core/disk/diskfilter.c:1432
+msgid "disk name expected"
+msgstr "მოველოდით დისკის სახელს"
+
+#: grub-core/disk/diskfilter.c:1438
+#, c-format
+msgid "invalid disk: %s"
+msgstr "არასწორი დისკი: %s"
+
+#: grub-core/disk/diskfilter.c:1442
+#, c-format
+msgid "unrecognized disk: %s"
+msgstr "უცნობი დისკი: %s"
+
+#: grub-core/disk/diskfilter.c:1447
+#, c-format
+msgid "no such disk: %s"
+msgstr "ასეთი დისკი არ არსებობს: %s"
+
+#: grub-core/disk/diskfilter.c:1484
+msgid "[--quiet] DEVICE"
+msgstr "[--quiet] მოწყობილობა"
+
+#: grub-core/disk/diskfilter.c:1485
+msgid "Check if a logical volume resides on encrypted disks."
+msgstr ""
 
 #: grub-core/disk/efi/efidisk.c:610 grub-core/disk/efi/efidisk.c:633
 #, c-format
@@ -2652,12 +3057,13 @@ msgid "wrong ELI magic or version"
 msgstr "eli-ის არასწორი მაგია ან ვერსია"
 
 #: grub-core/disk/geli.c:435 grub-core/disk/luks.c:158
+#: grub-core/disk/luks2.c:614
 msgid "Attempting to decrypt master key..."
 msgstr "მთავარი გასაღების გაშიფვრის მცდელობა..."
 
 #. TRANSLATORS: It's a cryptographic key slot: one element of an array
 #. where each element is either empty or holds a key.
-#: grub-core/disk/geli.c:519 grub-core/disk/luks.c:267
+#: grub-core/disk/geli.c:517 grub-core/disk/luks.c:267
 #, c-format
 msgid "Slot %d opened\n"
 msgstr "სლოტი %d ღიაა\n"
@@ -2668,13 +3074,37 @@ msgstr "სლოტი %d ღიაა\n"
 msgid "attempt to read or write outside of disk `%s'"
 msgstr "დისკის გარეთ ჩაწერის ან გარედან წაკითხვის შედომა: %s"
 
-#: grub-core/disk/i386/pc/biosdisk.c:487 grub-core/disk/i386/pc/biosdisk.c:607
+#: grub-core/disk/i386/pc/biosdisk.c:487 grub-core/disk/i386/pc/biosdisk.c:610
 #: grub-core/disk/scsi.c:724
 msgid "cannot write to CD-ROM"
 msgstr "cd-rom-ში ჩაწერა შეუძლებელია"
 
-#: grub-core/disk/i386/pc/biosdisk.c:658
+#: grub-core/disk/i386/pc/biosdisk.c:661
 msgid "Native disk drivers are in use. Refusing to use firmware disk interface."
+msgstr ""
+
+#: grub-core/disk/ieee1275/obdisk.c:138
+msgid "overflow detected while obtaining size of device name"
+msgstr ""
+
+#: grub-core/disk/ieee1275/obdisk.c:176
+msgid "overflow detected while obtaining encoding size"
+msgstr ""
+
+#: grub-core/disk/ieee1275/obdisk.c:420
+msgid "overflow detected while obtaining size of canonical name"
+msgstr ""
+
+#: grub-core/disk/ieee1275/ofdisk.c:95 grub-core/disk/ieee1275/ofdisk.c:467
+msgid "overflow detected while obtaining size of device path"
+msgstr ""
+
+#: grub-core/disk/ieee1275/ofdisk.c:111
+msgid "overflow detected while obtaining size of an open path"
+msgstr ""
+
+#: grub-core/disk/ieee1275/ofdisk.c:680
+msgid "overflow detected while obtaining bootpath size"
 msgstr ""
 
 #. TRANSLATORS: it's a partition for embedding,
@@ -2683,235 +3113,238 @@ msgstr ""
 #. usable for bootloaders (called generically
 #. "embedding zone") and this operation is
 #. called "embedding".
-#: grub-core/disk/ldm.c:1074
+#: grub-core/disk/ldm.c:1086
 msgid "your LDM Embedding Partition is too small; embedding won't be possible"
 msgstr ""
 
 #. TRANSLATORS: it's a partition for embedding,
 #. not a partition embed into something.
-#: grub-core/disk/ldm.c:1092
+#: grub-core/disk/ldm.c:1104
 msgid "this LDM has no Embedding Partition; embedding won't be possible"
 msgstr ""
 
 #. TRANSLATORS: The disk is simply removed from the list of available ones,
 #. not wiped, avoid to scare user.
-#: grub-core/disk/loopback.c:45
+#: grub-core/disk/loopback.c:47
 msgid "Delete the specified loopback drive."
 msgstr "მითითებული მარყუჟული დისკის წაშლა."
 
-#: grub-core/disk/loopback.c:46
+#: grub-core/disk/loopback.c:48
 msgid "Transparently decompress backing file."
 msgstr ""
 
-#: grub-core/disk/loopback.c:233
+#: grub-core/disk/loopback.c:251
 msgid "[-d] [-D] DEVICENAME FILE."
 msgstr "[-d] [-D] მოწყსახელი სახელი."
 
 #. TRANSLATORS: The file itself is not destroyed
 #. or transformed into drive.
-#: grub-core/disk/loopback.c:236
+#: grub-core/disk/loopback.c:254
 msgid "Make a virtual drive from a file."
 msgstr "ფაილიდან ვირტუალური დისკის შექმნა."
 
-#: grub-core/disk/luks2.c:388
+#: grub-core/disk/luks2.c:398
 msgid "could not unescape Base64 string"
 msgstr ""
 
-#: grub-core/disk/luks2.c:393
+#: grub-core/disk/luks2.c:403
 msgid "could not decode Base64 string"
 msgstr ""
 
 #. TRANSLATORS: It's a cryptographic key slot: one element of an array
 #. where each element is either empty or holds a key.
 #.
-#: grub-core/disk/luks2.c:754
+#: grub-core/disk/luks2.c:793
 #, c-format
 msgid "Slot \"%s\" opened\n"
 msgstr "სლოტი %s გაიღო\n"
 
 #. TRANSLATORS: It's still restricted to this module only.
-#: grub-core/disk/plainmount.c:49
+#: grub-core/disk/plainmount.c:50
 msgid "Password hash"
 msgstr "პაროლის ჰეში"
 
-#: grub-core/disk/plainmount.c:50
+#: grub-core/disk/plainmount.c:51
 msgid "Password cipher"
 msgstr "პაროლის შიფრი"
 
-#: grub-core/disk/plainmount.c:51
+#: grub-core/disk/plainmount.c:52
 msgid "Key size (in bits)"
 msgstr "გასაღების ზომა (ბიტებში)"
 
-#: grub-core/disk/plainmount.c:52
+#: grub-core/disk/plainmount.c:53
 msgid "Device sector size"
 msgstr "მოწყობილობის სექტორის ზომა"
 
-#: grub-core/disk/plainmount.c:53
+#: grub-core/disk/plainmount.c:54
 msgid "Password (key)"
 msgstr "პაროლი (გასაღები)"
 
-#: grub-core/disk/plainmount.c:54
+#: grub-core/disk/plainmount.c:55
 msgid "Keyfile path"
 msgstr "გასაღების ფაილის ბილიკი"
 
-#: grub-core/disk/plainmount.c:55
+#: grub-core/disk/plainmount.c:56
 msgid "Keyfile offset"
 msgstr "გასაღების ფაილის წანაცვლება"
 
-#: grub-core/disk/plainmount.c:56
+#: grub-core/disk/plainmount.c:57
 msgid "Set device UUID"
 msgstr "მოწყობილობის UUID-ის დაყენება"
 
-#: grub-core/disk/plainmount.c:69
+#: grub-core/disk/plainmount.c:70
 msgid "cannot set specified key"
 msgstr "მითითებული გასაღების დაყენება შეუძლებელია"
 
-#: grub-core/disk/plainmount.c:102
+#: grub-core/disk/plainmount.c:103
 #, c-format
 msgid "cannot determine disk %s size"
 msgstr "დისკის (%s) ზომის დადგენა შეუძლებელია"
 
-#: grub-core/disk/plainmount.c:112
+#: grub-core/disk/plainmount.c:113
 #, c-format
 msgid "cannot set specified sector size on disk %s"
 msgstr "დისკზე %s მითითებული სექტორის ზომის დაყენება შეუძლებელია"
 
-#: grub-core/disk/plainmount.c:188
+#: grub-core/disk/plainmount.c:151
+msgid "overflow detected while allocating size of password buffer"
+msgstr ""
+
+#: grub-core/disk/plainmount.c:193
 #, c-format
 msgid "cannot open keyfile %s"
 msgstr "გასაღების ფაილის %s გახსნა შეუძლებელია"
 
-#: grub-core/disk/plainmount.c:193
+#: grub-core/disk/plainmount.c:198
 msgid "cannot seek keyfile at offset %"
 msgstr "გასაღების ფაილის წანაცვლებაზე %s გადახვევა შეუძლებელია"
 
-#: grub-core/disk/plainmount.c:197
+#: grub-core/disk/plainmount.c:202
 msgid "Specified key size (%"
 msgstr "მითითებული ფაილის ზომა (%"
 
-#: grub-core/disk/plainmount.c:203
+#: grub-core/disk/plainmount.c:208
 msgid "error reading key file"
 msgstr "გასაღების ფაილის წაკითხვის შეცდომა"
 
-#: grub-core/disk/plainmount.c:222
+#: grub-core/disk/plainmount.c:227
 msgid "device name required"
 msgstr "მოწყობილობის სახელი აუცილებელია"
 
-#: grub-core/disk/plainmount.c:235
+#: grub-core/disk/plainmount.c:240
 #, c-format
 msgid "couldn't load hash %s"
 msgstr "ჰეშის %s ჩატვირთვა შეუძლებელია"
 
-#: grub-core/disk/plainmount.c:240
+#: grub-core/disk/plainmount.c:245
 msgid "hash length %"
 msgstr "ჰეშის სიგრძის %"
 
-#: grub-core/disk/plainmount.c:248
+#: grub-core/disk/plainmount.c:253
 msgid "invalid cipher mode, must be of format cipher-mode"
 msgstr ""
 
-#: grub-core/disk/plainmount.c:254
+#: grub-core/disk/plainmount.c:259
 msgid "password exceeds maximium size"
 msgstr "პაროლი მაქსიმალურ ზომაზე დიდია"
 
-#: grub-core/disk/plainmount.c:260
+#: grub-core/disk/plainmount.c:265
 msgid "specified UUID exceeds maximum size"
 msgstr "მითითებული UUID დასაშვებ ზომას აჭარბებს"
 
-#: grub-core/disk/plainmount.c:262
+#: grub-core/disk/plainmount.c:267
 msgid "specified UUID too short"
 msgstr "მითითებული UUID მეტისმეტად მოკლეა"
 
-#: grub-core/disk/plainmount.c:271
+#: grub-core/disk/plainmount.c:276
 msgid "unrecognized keyfile offset"
 msgstr "უცნობი გასაღების ფაილის წანაცვლება"
 
-#: grub-core/disk/plainmount.c:278
+#: grub-core/disk/plainmount.c:283
 msgid "unrecognized sector size"
 msgstr "უცნობი სექტორის ზომა"
 
-#: grub-core/disk/plainmount.c:284
+#: grub-core/disk/plainmount.c:289
 msgid "unrecognized key size"
 msgstr "უცნობი გასაღების ზომა"
 
-#: grub-core/disk/plainmount.c:287
+#: grub-core/disk/plainmount.c:292
 #, c-format
 msgid "key size is not multiple of %d bits"
 msgstr "გასაღების ფაილი %d ბიტის ნამრავლი არაა"
 
-#: grub-core/disk/plainmount.c:291
+#: grub-core/disk/plainmount.c:296
 msgid "key size %"
 msgstr "გასაღების ზომაა %s"
 
-#: grub-core/disk/plainmount.c:298
+#: grub-core/disk/plainmount.c:303
 #, c-format
 msgid "sector size -S must be at least %d"
 msgstr ""
 
-#: grub-core/disk/plainmount.c:302
+#: grub-core/disk/plainmount.c:307
 msgid "sector size -S %"
 msgstr "სექტორის ზომა -S %"
 
-#: grub-core/disk/plainmount.c:341
+#: grub-core/disk/plainmount.c:346
 #, c-format
 msgid "invalid cipher %s"
 msgstr "არასწორი შიფრი: %s"
 
-#: grub-core/disk/plainmount.c:343
+#: grub-core/disk/plainmount.c:348
 #, c-format
 msgid "invalid mode %s"
 msgstr "არასწორი რეჟიმი: %s"
 
-#: grub-core/disk/plainmount.c:345
+#: grub-core/disk/plainmount.c:350
 #, c-format
 msgid "invalid cipher %s or mode %s"
 msgstr "არასწორი შიფრი %s ან რეჟიმი %s"
 
-#: grub-core/disk/plainmount.c:364
+#: grub-core/disk/plainmount.c:369
 #, c-format
 msgid "cannot open disk %s"
 msgstr "დისკის (%s) გახსნა შეუძლებელია"
 
-#: grub-core/disk/plainmount.c:372
+#: grub-core/disk/plainmount.c:377
 #, c-format
 msgid "Enter passphrase for %s%s%s: "
 msgstr "შეიყვანეთ %s%s%s-ის პაროლი: "
 
-#: grub-core/disk/plainmount.c:379
+#: grub-core/disk/plainmount.c:384
 msgid "error reading password"
 msgstr "პაროლის წაკითხვის შეცდომა"
 
-#: grub-core/disk/plainmount.c:391
+#: grub-core/disk/plainmount.c:396
 msgid "warning: hash is ignored if keyfile is specified\n"
 msgstr ""
 
-#: grub-core/disk/plainmount.c:395
+#: grub-core/disk/plainmount.c:400
 msgid "warning: password specified with -p option is ignored if keyfile is provided\n"
 msgstr ""
 
-#: grub-core/disk/plainmount.c:400
+#: grub-core/disk/plainmount.c:405
 msgid "warning: keyfile offset option -O specified without keyfile option -d\n"
 msgstr ""
 
-#: grub-core/disk/plainmount.c:448
+#: grub-core/disk/plainmount.c:453
 msgid "-c cipher -s key-size [-h hash] [-S sector-size] [-o offset] [-p password] [-u uuid]  [[-d keyfile] [-O keyfile offset]] <SOURCE>"
-msgstr ""
+msgstr "-c შიფრი -s გასაღებისზომა [-h ჰეში] [-S სექტორისზომა] [-o წანაცვლება] [-p პაროლი] [-u uuid]  [[-d გასაღებისფაილი] [-O გასაღებისფაილი წანაცვლება]] <წყარო>"
 
-#: grub-core/disk/plainmount.c:451
-#, fuzzy
+#: grub-core/disk/plainmount.c:456
 msgid "Open partition encrypted in plain mode."
 msgstr "უბრალო რეჟიმში დაშიფრული დანაყოფის გახსნა."
 
 #: grub-core/efiemu/i386/loadcore32.c:111 grub-core/kern/arm/dl.c:256
 #: grub-core/kern/i386/dl.c:75 grub-core/kern/mips/dl.c:258
-#: grub-core/kern/powerpc/dl.c:163 util/grub-mkimagexx.c:757
-#: util/grub-mkimagexx.c:884 util/grub-mkimagexx.c:948
-#: util/grub-mkimagexx.c:1029 util/grub-mkimagexx.c:1123
-#: util/grub-mkimagexx.c:1188 util/grub-mkimagexx.c:1290
-#: util/grub-mkimagexx.c:1482 util/grub-mkimagexx.c:1697
-#: util/grub-mkimagexx.c:1735 util/grub-mkimagexx.c:1793
-#: util/grub-mkimagexx.c:1825 util/grub-mkimagexx.c:1896
-#: util/grub-mkimagexx.c:1926
+#: grub-core/kern/powerpc/dl.c:163 util/grub-mkimagexx.c:839
+#: util/grub-mkimagexx.c:966 util/grub-mkimagexx.c:1030
+#: util/grub-mkimagexx.c:1111 util/grub-mkimagexx.c:1205
+#: util/grub-mkimagexx.c:1270 util/grub-mkimagexx.c:1372
+#: util/grub-mkimagexx.c:1564 util/grub-mkimagexx.c:1779
+#: util/grub-mkimagexx.c:1817 util/grub-mkimagexx.c:1875
+#: util/grub-mkimagexx.c:1907 util/grub-mkimagexx.c:1978
+#: util/grub-mkimagexx.c:2008
 #, c-format
 msgid "relocation 0x%x is not implemented yet"
 msgstr "0x%x -ის გადაადგილება ჯერ მხარდაუჭერელია"
@@ -2925,14 +3358,14 @@ msgid "relocation 0x%s is not implemented yet"
 msgstr "0x%s -ის გადაადგილება ჯერ მხარდაუჭერელია"
 
 #: grub-core/efiemu/loadcore.c:200 grub-core/efiemu/loadcore.c:237
-#: grub-core/loader/i386/bsdXX.c:335 util/grub-mkimagexx.c:2487
+#: grub-core/loader/i386/bsdXX.c:339 util/grub-mkimagexx.c:2587
 msgid "no symbol table"
 msgstr "სიმბოლოების ცხრილი არ არსებობს"
 
-#: grub-core/efiemu/loadcore.c:346 grub-core/kern/dl.c:629
+#: grub-core/efiemu/loadcore.c:346 grub-core/kern/dl.c:751
 #: grub-core/loader/ia64/efi/linux.c:345 grub-core/loader/mips/linux.c:248
 #: grub-core/loader/multiboot_elfxx.c:89
-#: grub-core/loader/powerpc/ieee1275/linux.c:266
+#: grub-core/loader/powerpc/ieee1275/linux.c:291
 #: grub-core/loader/sparc64/ieee1275/linux.c:320
 msgid "this ELF file is not of the right type"
 msgstr "ეს ELF ფაილი სწორი ტიპის არაა"
@@ -2949,7 +3382,7 @@ msgstr "EFI ემულატორის ჩატვირთვის და
 msgid "Unload EFI emulator."
 msgstr "EFI ემულატორის გამოტვირთვა."
 
-#: grub-core/efiemu/symbols.c:92 grub-core/kern/dl.c:379
+#: grub-core/efiemu/symbols.c:92 grub-core/kern/dl.c:404
 #, c-format
 msgid "symbol `%s' not found"
 msgstr "სიმბოლო '%s' არ არსებობს"
@@ -2970,63 +3403,139 @@ msgstr "მიუთითეთ ერთი ან მეტი ფონტ�
 msgid "List the loaded fonts."
 msgstr "ჩატვირთული ფონტების სია."
 
-#: grub-core/fs/archelp.c:216 grub-core/fs/archelp.c:278
-#: grub-core/fs/btrfs.c:1944 grub-core/fs/fshelp.c:227 grub-core/fs/jfs.c:747
-#: grub-core/fs/minix.c:371 grub-core/fs/ufs.c:454
-msgid "too deep nesting of symlinks"
-msgstr "ერთმანეთში მეტისმეტად ღრმად ჩალაგებული სიმბმულები"
+#: grub-core/fs/archelp.c:106
+msgid "link target length overflow"
+msgstr ""
 
-#: grub-core/fs/bfs.c:228 grub-core/fs/fshelp.c:380 grub-core/fs/minix.c:272
-#: grub-core/kern/file.c:161
-msgid "attempt to read past the end of file"
-msgstr "ფაილის ბოლოს შემდეგ კითხვის მცდელობა"
-
-#: grub-core/fs/btrfs.c:1827 grub-core/fs/btrfs.c:2092
-#: grub-core/fs/fshelp.c:189 grub-core/fs/fshelp.c:309 grub-core/fs/jfs.c:442
-#: grub-core/fs/minix.c:418 grub-core/fs/minix.c:580
-#: grub-core/fs/reiserfs.c:732 grub-core/fs/ufs.c:531 grub-core/fs/ufs.c:671
-#: grub-core/fs/zfs/zfs.c:2844 grub-core/fs/zfs/zfs.c:4290
+#: grub-core/fs/archelp.c:193 grub-core/fs/btrfs.c:1833
+#: grub-core/fs/btrfs.c:2113 grub-core/fs/fshelp.c:189
+#: grub-core/fs/fshelp.c:312 grub-core/fs/jfs.c:469 grub-core/fs/minix.c:419
+#: grub-core/fs/minix.c:581 grub-core/fs/reiserfs.c:733 grub-core/fs/ufs.c:532
+#: grub-core/fs/ufs.c:672 grub-core/fs/zfs/zfs.c:2927
+#: grub-core/fs/zfs/zfs.c:4447
 msgid "not a directory"
 msgstr "არ წარმოადგეს საქაღალდეს"
 
-#: grub-core/fs/btrfs.c:2223 grub-core/fs/fshelp.c:307 grub-core/fs/jfs.c:846
-#: grub-core/fs/zfs/zfs.c:3835
+#: grub-core/fs/archelp.c:231 grub-core/fs/archelp.c:293
+#: grub-core/fs/btrfs.c:1956 grub-core/fs/fshelp.c:227 grub-core/fs/jfs.c:789
+#: grub-core/fs/minix.c:372 grub-core/fs/ufs.c:455
+msgid "too deep nesting of symlinks"
+msgstr "ერთმანეთში მეტისმეტად ღრმად ჩალაგებული სიმბმულები"
+
+#: grub-core/fs/bfs.c:229 grub-core/fs/fshelp.c:383 grub-core/fs/minix.c:273
+#: grub-core/kern/file.c:168
+msgid "attempt to read past the end of file"
+msgstr "ფაილის ბოლოს შემდეგ კითხვის მცდელობა"
+
+#: grub-core/fs/btrfs.c:1903
+msgid "directory item size overflow"
+msgstr ""
+
+#: grub-core/fs/btrfs.c:1975 grub-core/fs/zfs/zfs.c:2509
+msgid "buffer size overflow"
+msgstr ""
+
+#: grub-core/fs/btrfs.c:2145
+msgid "directory element size overflow"
+msgstr ""
+
+#: grub-core/fs/btrfs.c:2251 grub-core/fs/fshelp.c:310 grub-core/fs/jfs.c:888
+#: grub-core/fs/zfs/zfs.c:3965
 msgid "not a regular file"
 msgstr "არ წარმოადგენს ჩვეულებრივ ფაილს"
 
-#: grub-core/fs/btrfs.c:2373 grub-core/fs/zfs/zfs.c:4376
+#: grub-core/fs/btrfs.c:2410 grub-core/fs/zfs/zfs.c:4535
 #: grub-core/partmap/msdos.c:404
 msgid "your core.img is unusually large.  It won't fit in the embedding area"
 msgstr "თქვენი core.img ფაილი უჩვეულოდ დიდია   ჩაშენებულ ფართობში არ ჩაეტევა"
 
-#: grub-core/fs/ext2.c:750 grub-core/fs/squash4.c:467
-#: grub-core/kern/buffer.c:111 grub-core/kern/misc.c:420
-#: grub-core/kern/misc.c:478 grub-core/kern/mm.c:568 grub-core/lib/arg.c:224
-#: grub-core/lib/arg.c:471 grub-core/loader/i386/pc/linux.c:225
-#: grub-core/loader/linux.c:152 grub-core/loader/linux.c:261
-#: grub-core/script/lexer.c:179 grub-core/video/bitmap.c:145
-#: grub-core/video/readers/png.c:327 grub-core/video/readers/png.c:332
-#: include/grub/buffer.h:79 include/grub/buffer.h:117 include/grub/misc.h:318
-#: include/grub/misc.h:327
-msgid "overflow is detected"
-msgstr "ნაპოვნია გადავსება"
+#: grub-core/fs/cpio_common.c:67 grub-core/fs/tar.c:180
+msgid "data size overflow"
+msgstr ""
 
-#: grub-core/fs/fshelp.c:281 grub-core/fs/minix.c:648 grub-core/fs/ufs.c:661
-#: grub-core/fs/ufs.c:757 grub-core/kern/fs.c:172 grub-core/kern/fs.c:188
-#, c-format
-msgid "invalid file name `%s'"
-msgstr "ფაილის სახელი არასწორია: %s"
+#: grub-core/fs/cpio_common.c:72 grub-core/fs/tar.c:188
+msgid "mtime overflow"
+msgstr ""
 
-#: grub-core/fs/fshelp.c:373
+#: grub-core/fs/cpio_common.c:76 grub-core/fs/tar.c:193
+msgid "mode overflow"
+msgstr ""
+
+#: grub-core/fs/cpio_common.c:79
+msgid "namesize overflow"
+msgstr ""
+
+#: grub-core/fs/cpio_common.c:92
+msgid "file name size overflow"
+msgstr ""
+
+#: grub-core/fs/cpio_common.c:135
+msgid "target data size overflow"
+msgstr ""
+
+#: grub-core/fs/erofs.c:704 grub-core/fs/f2fs.c:975 grub-core/fs/xfs.c:760
+msgid "symlink size overflow"
+msgstr ""
+
+#: grub-core/fs/f2fs.c:1023
+msgid "directory entry name length overflow"
+msgstr ""
+
+#: grub-core/fs/fshelp.c:376
 msgid "blocksize too large"
 msgstr "ბლოკის ზომა ძალიან დიდია"
 
-#: grub-core/fs/zfs/zfs.c:457
+#: grub-core/fs/jfs.c:486
+msgid "invalid JFS inode"
+msgstr "არასწორი JFS-ის inode"
+
+#: grub-core/fs/jfs.c:507
+msgid "invalid directory slot index"
+msgstr "არასწორი საქაღალდის სლოტის ინდექსი"
+
+#: grub-core/fs/ntfscomp.c:356
+msgid "compression buffer size overflow"
+msgstr ""
+
+#: grub-core/fs/squash4.c:467
+msgid "symlink name length overflow"
+msgstr ""
+
+#: grub-core/fs/squash4.c:601 grub-core/fs/zfs/zfs.c:4353
+#: grub-core/net/dns.c:234
+msgid "name length overflow"
+msgstr ""
+
+#: grub-core/fs/tar.c:106
+msgid "name size overflow"
+msgstr ""
+
+#: grub-core/fs/tar.c:131
+msgid "link size overflow"
+msgstr ""
+
+#: grub-core/fs/tar.c:166
+msgid "long name size overflow"
+msgstr ""
+
+#: grub-core/fs/xfs.c:817
+msgid "directory data size overflow"
+msgstr ""
+
+#: grub-core/fs/zfs/zfs.c:499
 msgid "checksum verification failed"
 msgstr "საკონტროლო რიცხვის შემოწმების შეცდომა"
 
-#: grub-core/fs/zfs/zfs.c:1472
+#: grub-core/fs/zfs/zfs.c:1528
 msgid "couldn't find a necessary member device of multi-device filesystem"
+msgstr ""
+
+#: grub-core/fs/zfs/zfs.c:3010 grub-core/fs/zfs/zfs.c:3093
+msgid "path buffer size overflow"
+msgstr ""
+
+#: grub-core/fs/zfs/zfs.c:3720
+msgid "elemsize overflow"
 msgstr ""
 
 #: grub-core/fs/zfs/zfscrypt.c:297
@@ -3049,7 +3558,7 @@ msgstr "ჩავთვალოთ, რომ შემოტანა თე�
 msgid "Assume input is passphrase."
 msgstr "ჩავთვალოთ, რომ შემოტანა პაროლია."
 
-#: grub-core/fs/zfs/zfscrypt.c:442 util/grub-fstest.c:559 util/grub-mount.c:502
+#: grub-core/fs/zfs/zfscrypt.c:442 util/grub-fstest.c:564 util/grub-mount.c:503
 msgid "Enter ZFS password: "
 msgstr "შეიყვანეთ ZFS-ის პაროლი: "
 
@@ -3231,15 +3740,15 @@ msgstr "პულის მდგომარეობა უცნობია"
 msgid "No virtual device tree available"
 msgstr "ვირტუალური მოწყობილობებს ხე მიუწვდომელია"
 
-#: grub-core/fs/zfs/zfsinfo.c:431
+#: grub-core/fs/zfs/zfsinfo.c:434
 msgid "Print ZFS info about DEVICE."
 msgstr "ZFS-ის ინფორმაცია მითითებული მოწყობილობის შესახებ."
 
-#: grub-core/fs/zfs/zfsinfo.c:433
+#: grub-core/fs/zfs/zfsinfo.c:436
 msgid "FILESYSTEM [VARIABLE]"
 msgstr "ფაილურისისტემა [ცვლადი]"
 
-#: grub-core/fs/zfs/zfsinfo.c:434
+#: grub-core/fs/zfs/zfsinfo.c:437
 msgid "Print ZFS-BOOTFSOBJ or store it into VARIABLE"
 msgstr ""
 
@@ -3270,7 +3779,7 @@ msgstr "GDB-ში შეჭრა"
 msgid "Stop GDB stub"
 msgstr "GDB-ის სტაბის შეჩერება"
 
-#: grub-core/gettext/gettext.c:85
+#: grub-core/gettext/gettext.c:86
 msgid "premature end of file"
 msgstr "ფაილის მოულოდნელი დასასრული"
 
@@ -3278,15 +3787,15 @@ msgstr "ფაილის მოულოდნელი დასასრუ�
 #. So it's "translate" in the same meaning as in what you're
 #. doing now.
 #.
-#: grub-core/gettext/gettext.c:525
+#: grub-core/gettext/gettext.c:530
 msgid "Translates the string with the current settings."
 msgstr ""
 
-#: grub-core/gfxmenu/gui_label.c:186 grub-core/normal/menu_text.c:184
+#: grub-core/gfxmenu/gui_label.c:186 grub-core/normal/menu_text.c:186
 msgid "Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line. ESC to return previous menu."
 msgstr "დააწექით enter-ს მონიშნული სისტემის ჩასატვირთად. 'e'-ს, თუ ბრძანებების ჩატვირთვამდე ჩასწორება გნებავთ ან 'c'-ს, ბრძანების მენიუსთვის. ESC წინა მენიუში დაგაბრუნებთ."
 
-#: grub-core/gfxmenu/gui_label.c:190 grub-core/normal/menu_text.c:192
+#: grub-core/gfxmenu/gui_label.c:190 grub-core/normal/menu_text.c:194
 msgid "Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line."
 msgstr "დააწექით enter-ს მონიშნული სისტემის ჩასატვირთად. 'e'-ს, თუ ბრძანებების ჩატვირთვამდე ჩასწორება გნებავთ ან 'c'-ს, ბრძანების მენიუსთვის."
 
@@ -3294,7 +3803,7 @@ msgstr "დააწექით enter-ს მონიშნული სის
 msgid "enter: boot, `e': options, `c': cmd-line"
 msgstr "enter: ჩატვირთვა, 'e': პარამეტრები, 'c': ბრძანების სტრიქონი"
 
-#: grub-core/gfxmenu/gui_progress_bar.c:339 grub-core/normal/menu_text.c:446
+#: grub-core/gfxmenu/gui_progress_bar.c:339 grub-core/normal/menu_text.c:449
 #, c-format
 msgid "The highlighted entry will be executed automatically in %ds."
 msgstr "გამოკვეთილი პუნქტი ავტომატურად შესრულდება %d წამში."
@@ -3310,8 +3819,8 @@ msgstr "დარჩენილია %d წმ."
 #. TRANSLATORS:  's' stands for seconds.
 #. It's a standalone timeout notification.
 #. Please use the shortest form available in you language.
-#: grub-core/gfxmenu/gui_progress_bar.c:349 grub-core/normal/menu_text.c:444
-#: grub-core/normal/menu_text.c:462
+#: grub-core/gfxmenu/gui_progress_bar.c:349 grub-core/normal/menu_text.c:447
+#: grub-core/normal/menu_text.c:465
 #, c-format
 msgid "%ds"
 msgstr "%dწმ"
@@ -3328,13 +3837,13 @@ msgstr "გამარჯობა კინო"
 msgid "Say `Hello World'."
 msgstr "თქვი: \"გამარჯობა, კინო\"."
 
-#: grub-core/io/gzio.c:409 grub-core/kern/file.c:215
+#: grub-core/io/gzio.c:426 grub-core/kern/file.c:225
 msgid "attempt to seek outside of the file"
 msgstr "ფაილის საზღვრებს გარეთ ძებნის მცდელობა"
 
 #. TRANSLATORS: It's about given file having some strange format, not
 #. complete lack of gzip support.
-#: grub-core/io/gzio.c:1265 grub-core/io/gzio.c:1274 grub-core/io/gzio.c:1281
+#: grub-core/io/gzio.c:1282 grub-core/io/gzio.c:1291 grub-core/io/gzio.c:1298
 msgid "unsupported gzip format"
 msgstr "gzip-ის მხარდაუჭერელი ფორმატი"
 
@@ -3344,17 +3853,21 @@ msgstr "lzop-ის ფაილი დაზიანებულია"
 
 #: grub-core/io/xzio.c:278
 msgid "xz file corrupted or unsupported block options"
-msgstr "xz ფაილის დაზიანებული ან მხარდაუჭერელი ბლოკის პარამეტრებ"
+msgstr "xz ფაილის დაზიანებული ან მხარდაუჭერელი ბლოკის პარამეტრები"
+
+#: grub-core/io/zstdio.c:185
+msgid "zstd file corrupted or unsupported block options"
+msgstr "zstd ფაილის დაზიანებული ან მხარდაუჭერელი ბლოკის პარამეტრები"
 
 #: grub-core/kern/arm/dl.c:277 grub-core/kern/arm64/dl.c:44
 #: grub-core/kern/i386/dl.c:36 grub-core/kern/ia64/dl.c:41
 #: grub-core/kern/loongarch64/dl.c:37 grub-core/kern/mips/dl.c:48
 #: grub-core/kern/powerpc/dl.c:36 grub-core/kern/riscv/dl.c:47
 #: grub-core/kern/sparc64/dl.c:36 grub-core/kern/x86_64/dl.c:36
-#: grub-core/loader/i386/bsd.c:1451 grub-core/loader/i386/bsdXX.c:52
+#: grub-core/loader/i386/bsd.c:1457 grub-core/loader/i386/bsdXX.c:52
 #: grub-core/loader/ia64/efi/linux.c:341 grub-core/loader/mips/linux.c:298
 #: grub-core/loader/multiboot.c:232 grub-core/loader/multiboot_elfxx.c:86
-#: grub-core/loader/powerpc/ieee1275/linux.c:280
+#: grub-core/loader/powerpc/ieee1275/linux.c:305
 #: grub-core/loader/sparc64/ieee1275/linux.c:331
 msgid "invalid arch-dependent ELF magic"
 msgstr "elf-ის არქიტექტურაზე დამოკიდებული თავსართების შეცდომა"
@@ -3395,7 +3908,7 @@ msgstr "მოწყობლობების ან ფაილის სი
 msgid "Insert a module."
 msgstr "ფაილის ჩასმა."
 
-#: grub-core/kern/disk.c:236 grub-core/net/net.c:1522
+#: grub-core/kern/disk.c:240 grub-core/net/net.c:1580
 #, c-format
 msgid "disk `%s' not found"
 msgstr "დისკი %s  არ არსებობს"
@@ -3404,7 +3917,7 @@ msgstr "დისკი %s  არ არსებობს"
 msgid "attempt to read or write outside of partition"
 msgstr "დანაყოფის გარეთ ჩაწერის ან გარედან წაკითხვის შედომა: %s"
 
-#: grub-core/kern/dl.c:212 grub-core/kern/elf.c:61 grub-core/kern/elf.c:79
+#: grub-core/kern/dl.c:221 grub-core/kern/elf.c:61 grub-core/kern/elf.c:79
 #: grub-core/loader/i386/bsdXX.c:49 grub-core/loader/ia64/efi/linux.c:335
 #: grub-core/loader/multiboot_elfxx.c:82
 msgid "invalid arch-independent ELF magic"
@@ -3414,22 +3927,26 @@ msgstr "elf-ის არქიტექტურისგან დამოუ
 msgid "Print infomation useful for GDB debugging"
 msgstr ""
 
-#: grub-core/kern/efi/mm.c:135
+#: grub-core/kern/efi/mm.c:137
 #, c-format
 msgid "invalid memory address (0x%s > 0x%s)"
 msgstr "მეხსიერების არასწორი მისამართი (0x%s > 0x%s)"
 
-#: grub-core/kern/efi/sb.c:171
+#: grub-core/kern/efi/sb.c:175
 msgid "prohibited by secure boot policy"
 msgstr ""
 
-#: grub-core/kern/efi/sb.c:181
-msgid "shim_lock protocol not found"
-msgstr "პროტოკოლი shim_lock არ არსებობს"
+#: grub-core/kern/efi/sb.c:198
+msgid "bad shim loader signature"
+msgstr "არასწორი shim-ის ჩამტვირთავის ხელმოწერა"
 
-#: grub-core/kern/efi/sb.c:184
-msgid "bad shim signature"
-msgstr "shim-ის არასწორი ხელმოწერა"
+#: grub-core/kern/efi/sb.c:210
+msgid "bad shim lock signature"
+msgstr "არასწორი shim-ის დაბლოკვის ხელმოწერა"
+
+#: grub-core/kern/efi/sb.c:214
+msgid "shim protocols not found"
+msgstr "shim პროტოკოლები აღმოჩენილი არაა"
 
 #: grub-core/kern/elfXX.c:215
 msgid "NULL pointer passed for shnum"
@@ -3486,9 +4003,9 @@ msgstr ""
 msgid "device count exceeds limit"
 msgstr "მოწყობილობების რაოდენობის ლიმიტი გადაჭარბებულია"
 
-#: grub-core/kern/emu/hostdisk.c:342 util/editenv.c:66 util/grub-editenv.c:203
-#: util/grub-fstest.c:191 util/grub-mkfont.c:841 util/misc.c:114
-#: util/misc.c:129 util/setup.c:791
+#: grub-core/kern/emu/hostdisk.c:342 util/editenv.c:66 util/grub-editenv.c:266
+#: util/grub-editenv.c:393 util/grub-editenv.c:428 util/grub-fstest.c:192
+#: util/grub-mkfont.c:841 util/misc.c:114 util/misc.c:129 util/setup.c:791
 #, c-format
 msgid "cannot write to `%s': %s"
 msgstr "%s-ში ჩაწერის შეცდომა: %s"
@@ -3522,12 +4039,12 @@ msgstr ""
 msgid "can't open `%s': %s"
 msgstr "'%s'-ის გახსნის შეცდომა: %s"
 
-#: grub-core/kern/emu/main.c:99 util/grub-fstest.c:522 util/grub-mount.c:471
+#: grub-core/kern/emu/main.c:99 util/grub-fstest.c:527 util/grub-mount.c:472
 msgid "DEVICE_NAME"
 msgstr "მოწყობილობის_სახელი"
 
 #: grub-core/kern/emu/main.c:99 grub-core/loader/i386/bsd.c:137
-#: grub-core/loader/i386/bsd.c:170 util/grub-fstest.c:522 util/grub-mount.c:471
+#: grub-core/loader/i386/bsd.c:170 util/grub-fstest.c:527 util/grub-mount.c:472
 msgid "Set root device."
 msgstr "Root მოწყობილობის დაყენება."
 
@@ -3547,10 +4064,10 @@ msgstr "მითითებული ფაილის მემდისკ�
 msgid "use GRUB files in the directory DIR [default=%s]"
 msgstr ""
 
-#: grub-core/kern/emu/main.c:108 include/grub/util/install.h:71
-#: util/grub-editenv.c:58 util/grub-fstest.c:531 util/grub-glue-efi.c:58
-#: util/grub-macbless.c:104 util/grub-mkfont.c:1008 util/grub-mkimage.c:86
-#: util/grub-mklayout.c:56 util/grub-mount.c:477 util/grub-render-label.c:74
+#: grub-core/kern/emu/main.c:108 include/grub/util/install.h:77
+#: util/grub-editenv.c:61 util/grub-fstest.c:536 util/grub-glue-efi.c:58
+#: util/grub-macbless.c:104 util/grub-mkfont.c:1008 util/grub-mkimage.c:89
+#: util/grub-mklayout.c:56 util/grub-mount.c:478 util/grub-render-label.c:74
 #: util/grub-script-check.c:52 util/grub-setup.c:90 util/grub-syslinux2cfg.c:78
 msgid "print verbose messages."
 msgstr "დამატებითი შეტყობინებების დაბეჭდვა."
@@ -3567,20 +4084,28 @@ msgstr "მოცდა, სანამ გამმართველი მ�
 msgid "use kexec to boot Linux kernels via systemctl (pass twice to enable dangerous fallback to non-systemctl)."
 msgstr ""
 
-#: grub-core/kern/emu/main.c:175 util/grub-macbless.c:143
+#: grub-core/kern/emu/main.c:111
+msgid "DEV"
+msgstr "DEV"
+
+#: grub-core/kern/emu/main.c:111
+msgid "set TPM device."
+msgstr "TPM მოწყობილობის დაყენება."
+
+#: grub-core/kern/emu/main.c:180 util/grub-macbless.c:143
 #: util/grub-mkrelpath.c:61 util/grub-probe.c:875 util/grub-script-check.c:75
 #: util/grub-setup.c:203
 #, c-format
 msgid "Unknown extra argument `%s'."
 msgstr "არასწორი დამატებითი არგუმენტი '%s'."
 
-#: grub-core/kern/emu/main.c:189
+#: grub-core/kern/emu/main.c:194
 msgid "GRUB emulator."
 msgstr "GRUB-ის ემულატორი."
 
-#: grub-core/kern/emu/main.c:217 util/grub-editenv.c:268
+#: grub-core/kern/emu/main.c:222 util/grub-editenv.c:664
 #: util/grub-glue-efi.c:110 util/grub-macbless.c:173 util/grub-mkfont.c:1223
-#: util/grub-mkimage.c:281 util/grub-mklayout.c:494
+#: util/grub-mkimage.c:307 util/grub-mklayout.c:494
 #: util/grub-mkpasswd-pbkdf2.c:132 util/grub-mkrelpath.c:96
 #: util/grub-probe.c:864 util/grub-render-label.c:152
 #: util/grub-script-check.c:160 util/grub-setup.c:262
@@ -3589,35 +4114,59 @@ msgid "Error in parsing command line arguments\n"
 msgstr "ბრძანების სტრიქონიდან ჩაწოდებული არგუმენტების შეცდომა\n"
 
 #. TRANSLATORS: In this case GRUB tells user what he has to do.
-#: grub-core/kern/emu/main.c:252
+#: grub-core/kern/emu/main.c:257
 #, c-format
 msgid "Run `gdb %s %d', and set ARGS.HOLD to zero.\n"
 msgstr ""
 
-#: grub-core/kern/emu/misc.c:49
+#: grub-core/kern/emu/misc.c:53
 #, c-format
 msgid "%s: warning:"
 msgstr "%s: გაფრთხილება:"
 
-#: grub-core/kern/emu/misc.c:65
+#: grub-core/kern/emu/misc.c:69
 #, c-format
 msgid "%s: info:"
 msgstr "%s: ინფორმაცია:"
 
-#: grub-core/kern/emu/misc.c:80 util/grub-fstest.c:573 util/grub-fstest.c:582
-#: util/grub-mount.c:516 util/grub-mount.c:524
+#: grub-core/kern/emu/misc.c:84 util/grub-fstest.c:578 util/grub-fstest.c:587
+#: util/grub-mount.c:517 util/grub-mount.c:525
 #, c-format
 msgid "%s: error:"
 msgstr "%s: შეცდომა:"
 
-#: grub-core/kern/emu/misc.c:192
+#: grub-core/kern/emu/misc.c:196
 #, c-format
 msgid "file `%s' is too big"
 msgstr "ფაილი მეტისმეტად დიდია: %s"
 
+#: grub-core/kern/emu/misc.c:246
+#, c-format
+msgid "cannot open TPM device '%s': %s"
+msgstr "TPM მოწყობილობის '%s' გახსნის შეცდომა: %s"
+
+#: grub-core/kern/emu/misc.c:261
+#, c-format
+msgid "cannot close TPM device: %s"
+msgstr "TPM მოწყობილობის დახურვის შეცდომა: %s"
+
 #: grub-core/kern/fs.c:122
 msgid "unknown filesystem"
 msgstr "უცნობი ფაილური სისტემა"
+
+#: grub-core/kern/ieee1275/init.c:293
+#, c-format
+msgid "Error: ibm,kernel-dump has an unexpected format version '%u'\n"
+msgstr ""
+
+#: grub-core/kern/ieee1275/init.c:300
+#, c-format
+msgid "Error: Too many kernel dump sections: %d\n"
+msgstr ""
+
+#: grub-core/kern/ieee1275/init.c:313
+msgid "Error: 'kds' address beyond last available section\n"
+msgstr ""
 
 #: grub-core/kern/mips/arc/init.c:273 grub-core/kern/mips/loongson/init.c:301
 msgid "Shutdown failed"
@@ -3627,16 +4176,20 @@ msgstr "გამორთვის შეცდომა"
 msgid "Exit failed"
 msgstr "გასვლის შეცდომა"
 
-#: grub-core/kern/misc.c:1342
+#: grub-core/kern/misc.c:1460
 msgid "string too long"
 msgstr "სტრიქონი მეტისმეტად გრძელია"
 
-#: grub-core/kern/partition.c:51 grub-core/partmap/bsdlabel.c:108
+#: grub-core/kern/partition.c:54 grub-core/partmap/bsdlabel.c:108
 #, c-format
 msgid "Discarding improperly nested partition (%s,%s,%s%d)"
 msgstr ""
 
-#: grub-core/kern/rescue_parser.c:79 util/grub-editenv.c:298
+#: grub-core/kern/partition.c:139
+msgid "invalid partition number"
+msgstr "არასწორი დანაყოფის ნომერი"
+
+#: grub-core/kern/rescue_parser.c:79 util/grub-editenv.c:697
 #, c-format
 msgid "Unknown command `%s'.\n"
 msgstr "უცნობი ბრძანება: %s\n"
@@ -3677,33 +4230,38 @@ msgstr ""
 msgid "Print backtrace."
 msgstr "უკუტრეისის დაბეჭდვა."
 
-#: grub-core/lib/datetime.c:27
+#: grub-core/lib/datetime.c:32
 msgid "Sunday"
 msgstr "კვირა"
 
-#: grub-core/lib/datetime.c:28
+#: grub-core/lib/datetime.c:33
 msgid "Monday"
 msgstr "ორშაბათი"
 
-#: grub-core/lib/datetime.c:29
+#: grub-core/lib/datetime.c:34
 msgid "Tuesday"
 msgstr "სამშაბათი"
 
-#: grub-core/lib/datetime.c:30
+#: grub-core/lib/datetime.c:35
 msgid "Wednesday"
 msgstr "ოთხშაბათი"
 
-#: grub-core/lib/datetime.c:31
+#: grub-core/lib/datetime.c:36
 msgid "Thursday"
 msgstr "ხუთშაბათი"
 
-#: grub-core/lib/datetime.c:32
+#: grub-core/lib/datetime.c:37
 msgid "Friday"
 msgstr "პარასკევი"
 
-#: grub-core/lib/datetime.c:33
+#: grub-core/lib/datetime.c:38
 msgid "Saturday"
 msgstr "შაბათი"
+
+#: grub-core/lib/efi/tcg2.c:180 grub-core/lib/tss2/tcg2_emu.c:66
+#, c-format
+msgid "cannot cap PCR %u"
+msgstr "PCR %u-ის შეზღუდვა შეუძლებელია"
 
 #: grub-core/lib/i386/halt.c:77
 msgid "GRUB doesn't know how to halt this machine yet!"
@@ -3762,31 +4320,31 @@ msgstr "საჭიროა მოწყობილობების ხი�
 msgid "invalid zImage"
 msgstr "არასწორი zImage"
 
-#: grub-core/loader/arm/linux.c:451 grub-core/loader/efi/fdt.c:151
+#: grub-core/loader/arm/linux.c:451 grub-core/loader/efi/fdt.c:161
 msgid "invalid device tree"
 msgstr "მოწყობილობების არასწორი ხე"
 
-#: grub-core/loader/arm/linux.c:494 grub-core/loader/efi/linux.c:580
-#: grub-core/loader/emu/linux.c:172 grub-core/loader/i386/linux.c:1145
-#: grub-core/loader/i386/pc/linux.c:483 grub-core/loader/i386/xen.c:969
-#: grub-core/loader/i386/xen.c:971 grub-core/loader/ia64/efi/linux.c:591
+#: grub-core/loader/arm/linux.c:494 grub-core/loader/efi/linux.c:604
+#: grub-core/loader/emu/linux.c:172 grub-core/loader/i386/linux.c:1174
+#: grub-core/loader/i386/pc/linux.c:483 grub-core/loader/i386/xen.c:968
+#: grub-core/loader/i386/xen.c:970 grub-core/loader/ia64/efi/linux.c:592
 #: grub-core/loader/mips/linux.c:498
-#: grub-core/loader/powerpc/ieee1275/linux.c:369
+#: grub-core/loader/powerpc/ieee1275/linux.c:406
 #: grub-core/loader/sparc64/ieee1275/linux.c:511
 msgid "Load Linux."
 msgstr "ლინუქსის ჩატვირთვა."
 
-#: grub-core/loader/arm/linux.c:496 grub-core/loader/efi/linux.c:582
-#: grub-core/loader/emu/linux.c:174 grub-core/loader/i386/linux.c:1147
-#: grub-core/loader/i386/pc/linux.c:486 grub-core/loader/i386/xen.c:973
-#: grub-core/loader/ia64/efi/linux.c:594 grub-core/loader/mips/linux.c:500
-#: grub-core/loader/powerpc/ieee1275/linux.c:371
+#: grub-core/loader/arm/linux.c:496 grub-core/loader/efi/linux.c:606
+#: grub-core/loader/emu/linux.c:174 grub-core/loader/i386/linux.c:1176
+#: grub-core/loader/i386/pc/linux.c:486 grub-core/loader/i386/xen.c:972
+#: grub-core/loader/ia64/efi/linux.c:595 grub-core/loader/mips/linux.c:500
+#: grub-core/loader/powerpc/ieee1275/linux.c:408
 #: grub-core/loader/sparc64/ieee1275/linux.c:513
 msgid "Load initrd."
 msgstr "გასაშვები დროებითი დისკის ჩატვირთვა."
 
 #. TRANSLATORS: DTB stands for device tree blob.
-#: grub-core/loader/arm/linux.c:499 grub-core/loader/efi/fdt.c:176
+#: grub-core/loader/arm/linux.c:499 grub-core/loader/efi/fdt.c:221
 msgid "Load DTB file."
 msgstr "DTB ფაილის ცატვირთვა."
 
@@ -3794,15 +4352,15 @@ msgstr "DTB ფაილის ცატვირთვა."
 msgid "failed to get FDT"
 msgstr "fdt-ის მიღების შეცდომა"
 
-#: grub-core/loader/arm64/xen_boot.c:404
+#: grub-core/loader/arm64/xen_boot.c:408
 msgid "you need to load the Xen Hypervisor first"
 msgstr "ჯერ ჩატვირთეთ Xen Hypervisor-ის ბირთვი"
 
-#: grub-core/loader/arm64/xen_boot.c:500
+#: grub-core/loader/arm64/xen_boot.c:504
 msgid "Load a xen hypervisor."
 msgstr "Xen Hypervisor-ის ბირთვის ჩატვირთვა."
 
-#: grub-core/loader/arm64/xen_boot.c:503
+#: grub-core/loader/arm64/xen_boot.c:507
 msgid "Load a xen module."
 msgstr "Xen-ის მოდულის ჩატვირთვა."
 
@@ -3817,16 +4375,40 @@ msgstr "[პარამეტრები]"
 msgid "Boot BIOS-based system."
 msgstr "BIOS-ის რეჟიმში მყოფი სისტემის ჩატვირთვა."
 
-#: grub-core/loader/efi/chainloader.c:437
+#: grub-core/loader/efi/chainloader.c:435
 #: grub-core/loader/i386/pc/chainloader.c:303
 msgid "Load another boot loader."
 msgstr "სხვა ჩამტვირთავის ჩატვირთვა."
 
-#: grub-core/loader/efi/linux.c:100
+#: grub-core/loader/efi/fdt.c:43
+msgid "Get property."
+msgstr ""
+
+#: grub-core/loader/efi/fdt.c:43
+msgid "prop"
+msgstr ""
+
+#: grub-core/loader/efi/fdt.c:192
+msgid "No device tree found"
+msgstr "მოწყობილობების ხე აღმოჩენილი არაა"
+
+#: grub-core/loader/efi/fdt.c:199
+msgid "failed to retrieve the prop field"
+msgstr "ველის prop მიღება ჩავარდა"
+
+#: grub-core/loader/efi/fdt.c:216
+msgid "[-p] [--set variable]"
+msgstr "[-p] [--set ცვლადი]"
+
+#: grub-core/loader/efi/fdt.c:217
+msgid "Retrieve device tree information."
+msgstr "მოწყობილობების ხის ინფორმაციის გამოთხოვა."
+
+#: grub-core/loader/efi/linux.c:108
 msgid "plain image kernel not supported - rebuild with CONFIG_(U)EFI_STUB enabled"
 msgstr ""
 
-#: grub-core/loader/efi/linux.c:413
+#: grub-core/loader/efi/linux.c:437
 msgid "failed to install protocols"
 msgstr "პროტოკოლების დაყენების შეცდომა"
 
@@ -3835,8 +4417,9 @@ msgid "error trying to perform kexec load operation"
 msgstr ""
 
 #: grub-core/loader/emu/linux.c:71
-msgid "use '"
-msgstr "გამოიყენეთ '"
+#, c-format
+msgid "use '%s %s' to force a system restart"
+msgstr ""
 
 #: grub-core/loader/emu/linux.c:82
 #, c-format
@@ -3964,46 +4547,46 @@ msgstr "მისამართი"
 msgid "size"
 msgstr "ზომა"
 
-#: grub-core/loader/i386/bsd.c:1153 grub-core/loader/i386/linux.c:467
+#: grub-core/loader/i386/bsd.c:1153 grub-core/loader/i386/linux.c:483
 #: grub-core/loader/i386/xnu.c:1025
 msgid "Booting in blind mode"
 msgstr "ბრმა რეჟიმში ჩატვირთვა"
 
-#: grub-core/loader/i386/bsd.c:2144
+#: grub-core/loader/i386/bsd.c:2148
 msgid "Load kernel of FreeBSD."
 msgstr "FreeBSD-ის ბირთვის წაკითხვა."
 
-#: grub-core/loader/i386/bsd.c:2147
+#: grub-core/loader/i386/bsd.c:2151
 msgid "Load kernel of OpenBSD."
 msgstr "OpenBSD-ის ბირთვის წაკითხვა."
 
-#: grub-core/loader/i386/bsd.c:2150
+#: grub-core/loader/i386/bsd.c:2154
 msgid "Load kernel of NetBSD."
 msgstr "NetBSD-ის ბირთვის წაკითხვა."
 
-#: grub-core/loader/i386/bsd.c:2154
+#: grub-core/loader/i386/bsd.c:2158
 msgid "Load FreeBSD env."
 msgstr "FreeBSD-ის გარემოს წაკითხვა."
 
-#: grub-core/loader/i386/bsd.c:2157
+#: grub-core/loader/i386/bsd.c:2161
 msgid "Load FreeBSD kernel module."
 msgstr "FreeBSD-ის ბირთვის მოდულის წაკითხვა."
 
-#: grub-core/loader/i386/bsd.c:2160
+#: grub-core/loader/i386/bsd.c:2164
 msgid "Load NetBSD kernel module."
 msgstr "NetBSD-ის ბირთვის მოდულის წაკითხვა."
 
-#: grub-core/loader/i386/bsd.c:2163
+#: grub-core/loader/i386/bsd.c:2167
 msgid "Load NetBSD kernel module (ELF)."
 msgstr "NetBSD-ის ბირთვის მოდულის წაკითხვა (ELF)."
 
-#: grub-core/loader/i386/bsd.c:2166
+#: grub-core/loader/i386/bsd.c:2170
 msgid "Load FreeBSD kernel module (ELF)."
 msgstr "FreeBSD-ის ბირთვის მოდულის წაკითხვა (ELF)."
 
 #. TRANSLATORS: ramdisk isn't identifier,
 #. it can be translated.
-#: grub-core/loader/i386/bsd.c:2172
+#: grub-core/loader/i386/bsd.c:2176
 msgid "Load kOpenBSD ramdisk."
 msgstr "KOpenBSD-ის RAMDisk-ის წაკითხვა."
 
@@ -4015,24 +4598,24 @@ msgstr "KOpenBSD-ის RAMDisk-ის წაკითხვა."
 msgid "Load another coreboot payload"
 msgstr "Coreboot-ის მორიგი ტვირთის ჩატვირთვა"
 
-#: grub-core/loader/i386/linux.c:882
+#: grub-core/loader/i386/linux.c:911
 msgid "Legacy `ask' parameter no longer supported."
 msgstr ""
 
-#: grub-core/loader/i386/linux.c:898 grub-core/loader/i386/linux.c:908
-#: grub-core/loader/i386/linux.c:938
+#: grub-core/loader/i386/linux.c:927 grub-core/loader/i386/linux.c:937
+#: grub-core/loader/i386/linux.c:967
 #, c-format
 msgid "%s is deprecated. Use set gfxpayload=%s before linux command instead.\n"
 msgstr "%s მოძველებულია. გამოიყენეთ set gfxpayload=%s ლინუქსის ბრძანებამდე.\n"
 
 #. TRANSLATORS: "x" has to be entered in, like an identifier,
 #. so please don't use better Unicode codepoints.
-#: grub-core/loader/i386/linux.c:921
+#: grub-core/loader/i386/linux.c:950
 #, c-format
 msgid "%s is deprecated. VGA mode %d isn't recognized. Use set gfxpayload=WIDTHxHEIGHT[xDEPTH] before linux command instead.\n"
 msgstr ""
 
-#: grub-core/loader/i386/linux.c:1092
+#: grub-core/loader/i386/linux.c:1121
 msgid "the size of initrd is bigger than addr_max"
 msgstr ""
 
@@ -4083,11 +4666,11 @@ msgstr "PXE გამოსახეულების წაკითხვა.
 msgid "Load Truecrypt ISO."
 msgstr "Truecrypt-ის ISO-ის წაკითხვა."
 
-#: grub-core/loader/i386/xen.c:789 grub-core/loader/i386/xen.c:872
+#: grub-core/loader/i386/xen.c:788 grub-core/loader/i386/xen.c:871
 msgid "initrd already loaded"
 msgstr "initrd უკვე წაკითხულია"
 
-#: grub-core/loader/i386/xen.c:975
+#: grub-core/loader/i386/xen.c:974
 msgid "Load module."
 msgstr "მოდულის წაკითხვა."
 
@@ -4110,20 +4693,20 @@ msgstr "FPSWA-ის დრაივერი არ არსებობს"
 msgid "FPSWA protocol wasn't able to find the interface"
 msgstr "FPSWA პროტოკოლმა ინტერფეისი ვერ იპოვა"
 
-#: grub-core/loader/ia64/efi/linux.c:580
+#: grub-core/loader/ia64/efi/linux.c:581
 msgid "No FPSWA found"
 msgstr "FPSWA არ არსებობს"
 
-#: grub-core/loader/ia64/efi/linux.c:582
+#: grub-core/loader/ia64/efi/linux.c:583
 #, c-format
 msgid "FPSWA revision: %x\n"
 msgstr "FPSWA-ის რევიზია: %x\n"
 
-#: grub-core/loader/ia64/efi/linux.c:591
+#: grub-core/loader/ia64/efi/linux.c:592
 msgid "FILE [ARGS...]"
 msgstr "ფაილი [არგუმენტები...]"
 
-#: grub-core/loader/ia64/efi/linux.c:597
+#: grub-core/loader/ia64/efi/linux.c:598
 msgid "Display FPSWA version."
 msgstr "FPSWA-ის ვერსიის ჩვენება."
 
@@ -4131,19 +4714,19 @@ msgstr "FPSWA-ის ვერსიის ჩვენება."
 msgid "WARNING: no console will be available to OS"
 msgstr "გაფრთხილება: ოს-მდე კონსოლი ხელმისაწვდომი არ იქნება"
 
-#: grub-core/loader/multiboot.c:450
+#: grub-core/loader/multiboot.c:444
 msgid "Load a multiboot 2 kernel."
 msgstr "Multiboot 2 ბირთვის ჩატვირთვა."
 
-#: grub-core/loader/multiboot.c:453
+#: grub-core/loader/multiboot.c:447
 msgid "Load a multiboot 2 module."
 msgstr "Multiboot 2 მოდულის ჩატვირთვა."
 
-#: grub-core/loader/multiboot.c:456
+#: grub-core/loader/multiboot.c:450
 msgid "Load a multiboot kernel."
 msgstr "Multiboot ბირთვის ჩატვირთვა."
 
-#: grub-core/loader/multiboot.c:459
+#: grub-core/loader/multiboot.c:453
 msgid "Load a multiboot module."
 msgstr "Multboot მოდულის ჩატვირთვა."
 
@@ -4159,7 +4742,7 @@ msgstr ""
 msgid "missing p-list filename"
 msgstr "p-list -ის ფაილის სახელი არ მიგითითებიათ"
 
-#: grub-core/loader/xnu.c:1435 grub-core/term/gfxterm_background.c:45
+#: grub-core/loader/xnu.c:1436 grub-core/term/gfxterm_background.c:45
 msgid "Background image mode."
 msgstr "ფონური გამოსახულების რეჟიმი."
 
@@ -4172,23 +4755,23 @@ msgstr "ფონური გამოსახულების რეჟი�
 #. may not know the word stretch or normal I recommend
 #. putting the translation either here or in "Background image mode."
 #. string.
-#: grub-core/loader/xnu.c:1435 grub-core/term/gfxterm_background.c:55
+#: grub-core/loader/xnu.c:1436 grub-core/term/gfxterm_background.c:55
 msgid "stretch|normal"
 msgstr "გაწელვა|ნორმალური"
 
-#: grub-core/loader/xnu.c:1501
+#: grub-core/loader/xnu.c:1502
 msgid "Load XNU image."
 msgstr "XNU გამოსახულების ჩატვირთვა."
 
-#: grub-core/loader/xnu.c:1503
+#: grub-core/loader/xnu.c:1504
 msgid "Load 64-bit XNU image."
 msgstr "64-ბიტიანი XNU გამოსახულების ჩატვირთვა."
 
-#: grub-core/loader/xnu.c:1505
+#: grub-core/loader/xnu.c:1506
 msgid "Load XNU extension package."
 msgstr "XNU-ის გაფართოებების პაკეტის ჩატვირთვა."
 
-#: grub-core/loader/xnu.c:1507
+#: grub-core/loader/xnu.c:1508
 msgid "Load XNU extension."
 msgstr "XNU-ის გაფართოების ჩატვირთვა."
 
@@ -4197,27 +4780,27 @@ msgstr "XNU-ის გაფართოების ჩატვირთვა
 #. manifests. It behaves mostly like
 #. GNU/Linux runlevels.
 #.
-#: grub-core/loader/xnu.c:1515
+#: grub-core/loader/xnu.c:1516
 msgid "DIRECTORY [OSBundleRequired]"
 msgstr "საქაღალდე [OSBundleRequired]"
 
 #. TRANSLATORS: There are many extensions
 #. in extension directory.
 #.
-#: grub-core/loader/xnu.c:1520
+#: grub-core/loader/xnu.c:1521
 msgid "Load XNU extension directory."
 msgstr "XNU-ის გაფართოებების საქაღალდის ჩატვირთვა."
 
 #. TRANSLATORS: ramdisk here isn't identifier. It can be translated.
-#: grub-core/loader/xnu.c:1523
+#: grub-core/loader/xnu.c:1524
 msgid "Load XNU ramdisk. It will be available in OS as md0."
 msgstr "XNU ramdisk-ის ჩატვირთვა. სისტემაში წვდომადი იქნება, როგორც md0."
 
-#: grub-core/loader/xnu.c:1527
+#: grub-core/loader/xnu.c:1528
 msgid "Load a splash image for XNU."
 msgstr "XNU-ის გაშვების სურათის ჩატვრთვა."
 
-#: grub-core/loader/xnu.c:1532
+#: grub-core/loader/xnu.c:1533
 msgid "Load an image of hibernated XNU."
 msgstr "გაჩერებისას XNU-ის გაშვების სურათის ჩატვრთვა."
 
@@ -4237,119 +4820,123 @@ msgstr "FROM[K|M|G] TO[K|M|G]"
 msgid "Remove any memory regions in specified range."
 msgstr "მითითებულ დიაპაზონში არსებული ყველა რეგიონის წაშლა."
 
-#: grub-core/net/bootp.c:692
+#: grub-core/net/bootp.c:694
 msgid "four arguments expected"
 msgstr "მოსალოდნელი იყო ოთხი პარამეტრი"
 
-#: grub-core/net/bootp.c:700 grub-core/net/net.c:1184
+#: grub-core/net/bootp.c:702 grub-core/net/net.c:1236
 #, c-format
 msgid "unrecognised network interface `%s'"
 msgstr "ქსელის უცნობი ინტერფეისი: %s"
 
-#: grub-core/net/bootp.c:703
+#: grub-core/net/bootp.c:705
 msgid "no DHCP info found"
 msgstr "dhcp-ის ინფორმაციის პოვნის შეცდომა"
 
-#: grub-core/net/bootp.c:713
+#: grub-core/net/bootp.c:715
 msgid "no DHCP options found"
 msgstr "dhcp-ის პარამეტრები მითითებული არაა"
 
-#: grub-core/net/bootp.c:721
+#: grub-core/net/bootp.c:723
 msgid "invalid DHCP option code"
 msgstr "dhcp-ის პარამეტრის არასწორი კოდი"
 
-#: grub-core/net/bootp.c:725
+#: grub-core/net/bootp.c:727
 #, c-format
 msgid "no DHCP option %u found"
 msgstr "dhcp-ის პარამეტრი ნაპოვნი არაა: %u"
 
-#: grub-core/net/bootp.c:782
+#: grub-core/net/bootp.c:735 grub-core/net/bootp.c:773
+msgid "tag length overflow"
+msgstr ""
+
+#: grub-core/net/bootp.c:794
 #, c-format
 msgid "unrecognised DHCP option format specification `%s'"
 msgstr ""
 
-#: grub-core/net/bootp.c:806
+#: grub-core/net/bootp.c:818
 msgid "no network card found"
 msgstr "ქსელის ბარათი ნაპოვნი არაა"
 
-#: grub-core/net/bootp.c:898 grub-core/net/net.c:395
+#: grub-core/net/bootp.c:912 grub-core/net/net.c:415
 #, c-format
 msgid "couldn't autoconfigure %s"
 msgstr "%s-ის ავტოკონფიგურაცია შეუძლებელია"
 
-#: grub-core/net/bootp.c:912 grub-core/net/bootp.c:915
+#: grub-core/net/bootp.c:927 grub-core/net/bootp.c:930
 msgid "[CARD]"
 msgstr "[ბარათი]"
 
-#: grub-core/net/bootp.c:913
+#: grub-core/net/bootp.c:928
 msgid "perform a bootp autoconfiguration"
 msgstr "bootp-ის ავტოკონფიგურაცია"
 
-#: grub-core/net/bootp.c:916
+#: grub-core/net/bootp.c:931
 msgid "perform a DHCP autoconfiguration"
 msgstr "dhcp ავტოკონფიგურაცია"
 
-#: grub-core/net/bootp.c:918
+#: grub-core/net/bootp.c:933
 msgid "VAR INTERFACE NUMBER DESCRIPTION"
 msgstr "ცვლდ ინტერფეისი ნომერი აღწერა"
 
-#: grub-core/net/bootp.c:919
+#: grub-core/net/bootp.c:934
 msgid "retrieve DHCP option and save it into VAR. If VAR is - then print the value."
 msgstr ""
 
-#: grub-core/net/dns.c:455
+#: grub-core/net/dns.c:465
 msgid "no DNS servers configured"
 msgstr "dns სერვერები მითითებული არაა"
 
-#: grub-core/net/dns.c:518
+#: grub-core/net/dns.c:528
 msgid "domain name component is too long"
 msgstr "დომენის სახელის კომპონენტი მეტისმეტად გრძელია"
 
-#: grub-core/net/dns.c:614 grub-core/net/dns.c:664
+#: grub-core/net/dns.c:624 grub-core/net/dns.c:674
 msgid "no DNS record found"
 msgstr "dns ჩანაწერი არ არსებობს"
 
-#: grub-core/net/dns.c:622
+#: grub-core/net/dns.c:632
 msgid "no DNS reply received"
 msgstr "dns-ის პასუხი არ დაბრუნებულა"
 
-#: grub-core/net/dns.c:680
+#: grub-core/net/dns.c:690
 msgid "only ipv4"
 msgstr "მხოლოდ ipv4"
 
-#: grub-core/net/dns.c:684
+#: grub-core/net/dns.c:694
 msgid "only ipv6"
 msgstr "მხოლოდ ipv6"
 
-#: grub-core/net/dns.c:688
+#: grub-core/net/dns.c:698
 msgid "prefer ipv4"
 msgstr "ipv4-ის უპირატესობა"
 
-#: grub-core/net/dns.c:692
+#: grub-core/net/dns.c:702
 msgid "prefer ipv6"
 msgstr "ipv6-ის უპირატესობა"
 
-#: grub-core/net/dns.c:760
+#: grub-core/net/dns.c:770
 msgid "ADDRESS DNSSERVER"
 msgstr "მისამარტი დნსსერვერი"
 
-#: grub-core/net/dns.c:761
+#: grub-core/net/dns.c:771
 msgid "Perform a DNS lookup"
 msgstr "DNS მოთხოვნის გაგზავნა"
 
-#: grub-core/net/dns.c:763 grub-core/net/dns.c:766
+#: grub-core/net/dns.c:773 grub-core/net/dns.c:776
 msgid "DNSSERVER"
 msgstr "დნსსერვერი"
 
-#: grub-core/net/dns.c:764
+#: grub-core/net/dns.c:774
 msgid "Add a DNS server"
 msgstr "DNS სერვერის დამატება"
 
-#: grub-core/net/dns.c:767
+#: grub-core/net/dns.c:777
 msgid "Remove a DNS server"
 msgstr "DNS სერვერის წაშლა"
 
-#: grub-core/net/dns.c:769
+#: grub-core/net/dns.c:779
 msgid "List DNS servers"
 msgstr "DNS სერვერების სია"
 
@@ -4360,207 +4947,220 @@ msgstr ""
 #: grub-core/net/drivers/efi/efinet.c:52 grub-core/net/drivers/efi/efinet.c:68
 #: grub-core/net/drivers/efi/efinet.c:80 grub-core/net/drivers/emu/emunet.c:62
 #: grub-core/net/drivers/i386/pc/pxe.c:273
-#: grub-core/net/drivers/ieee1275/ofnet.c:75
+#: grub-core/net/drivers/ieee1275/ofnet.c:76
 #: grub-core/net/drivers/uboot/ubootnet.c:62
 msgid "couldn't send network packet"
 msgstr "ქსელის პაკეტის გაგზავნის შეცდომა"
 
-#: grub-core/net/drivers/ieee1275/ofnet.c:329
+#: grub-core/net/drivers/ieee1275/ofnet.c:326
 msgid "alloc-mem failed"
 msgstr "მეხსიერების გამოყოფის შეცდომა"
 
-#: grub-core/net/drivers/ieee1275/ofnet.c:357
+#: grub-core/net/drivers/ieee1275/ofnet.c:354
 msgid "free-mem failed"
 msgstr "მეხსირების გამოთავისუფლების შეცდომა"
 
-#: grub-core/net/http.c:75
+#: grub-core/net/drivers/ieee1275/ofnet.c:452
+#: grub-core/net/drivers/ieee1275/ofnet.c:461
+msgid "overflow detected while obatining size of ofdata path"
+msgstr ""
+
+#: grub-core/net/http.c:71
 msgid "invalid HTTP header - LF without CR"
 msgstr "არასწორი HTTP თავსართი - LF CR-ის მაგიერ"
 
-#: grub-core/net/http.c:113
+#: grub-core/net/http.c:109
 msgid "unsupported HTTP response"
 msgstr "მხარდაუჭერელი HTTP პასუხი"
 
 #. TRANSLATORS: GRUB HTTP code is pretty young. So even perfectly
 #. valid answers like 403 will trigger this very generic message.
-#: grub-core/net/http.c:134
+#: grub-core/net/http.c:130
 #, c-format
 msgid "unsupported HTTP error %d: %s"
 msgstr "მხარდაუჭერელი HTTP შეცდომა %d: %s"
 
-#: grub-core/net/http.c:446 grub-core/net/tftp.c:400
+#: grub-core/net/http.c:442 grub-core/net/tftp.c:410
 #, c-format
 msgid "time out opening `%s'"
 msgstr "'%s-ის გახსნის ვადა გავიდა"
 
-#: grub-core/net/net.c:184
+#: grub-core/net/net.c:185
 msgid "timeout: could not resolve hardware address"
 msgstr "მოლოდინის ვადა ამოიწურა: აპარატურული მისამართის ამოხსნა შეუძლებელია"
 
-#: grub-core/net/net.c:563
+#: grub-core/net/net.c:583
 #, c-format
 msgid "unresolvable address %s"
 msgstr "გადაუწყვეტადი მისამართი %s"
 
-#: grub-core/net/net.c:609
+#: grub-core/net/net.c:629
 #, c-format
 msgid "unrecognised network address `%s'"
 msgstr "ქსელის უცნობი მისამართი: %s"
 
-#: grub-core/net/net.c:676
+#: grub-core/net/net.c:696
 msgid "destination unreachable"
 msgstr "დანიშნულება მიუწვდომელია"
 
 #. TRANSLATORS: route loop is a condition when e.g.
 #. to contact server A you need to go through B
 #. and to contact B you need to go through A.
-#: grub-core/net/net.c:699
+#: grub-core/net/net.c:719
 msgid "route loop detected"
 msgstr "აღმოჩენილია რაუტების მარყუჟი"
 
-#: grub-core/net/net.c:715
+#: grub-core/net/net.c:735
 msgid "address not found"
 msgstr "მისამართი აღმოჩენილი არაა"
 
-#: grub-core/net/net.c:719
+#: grub-core/net/net.c:739
 msgid "you can't delete this address"
 msgstr "ამ მისამართის წაშლა არ შეგიძლიათ"
 
-#: grub-core/net/net.c:791 grub-core/net/net.c:821
+#: grub-core/net/net.c:811 grub-core/net/net.c:841
 #, c-format
 msgid "Unsupported hw address type %d\n"
 msgstr "აპარატურული მისამართის არასწორი ტიპი: %d\n"
 
-#: grub-core/net/net.c:842
+#: grub-core/net/net.c:862
 #, c-format
 msgid "Unsupported address type %d\n"
 msgstr "მისამართის არასწორი ტიპი: %d\n"
 
-#: grub-core/net/net.c:1046 grub-core/net/net.c:1160
+#: grub-core/net/net.c:1098 grub-core/net/net.c:1212
 msgid "three arguments expected"
 msgstr "მოსალოდნელი იყო სამი პარამეტრი"
 
-#: grub-core/net/net.c:1052
+#: grub-core/net/net.c:1104
 msgid "card not found"
 msgstr "ბარათი ნაპოვნი არაა"
 
-#: grub-core/net/net.c:1205
+#: grub-core/net/net.c:1257
 #, c-format
 msgid "non-numeric or invalid number `%s'"
 msgstr "არარიცხვითი ან არასწორი რიცხვი '%s'"
 
-#: grub-core/net/net.c:1209
+#: grub-core/net/net.c:1261
 #, c-format
 msgid "vlan id `%s' not in the valid range of 0-4094"
 msgstr "vlan id `%s' 0-4094 შუალედიდან არაა"
 
-#: grub-core/net/net.c:1222
+#: grub-core/net/net.c:1274
 msgid "network interface not found"
 msgstr "ქსელის ინტერფეისი ვერ ვიპოვე"
 
 #. TRANSLATORS: it refers to the network address.
-#: grub-core/net/net.c:1232
+#: grub-core/net/net.c:1284
 msgid "temporary"
 msgstr "დროებითი"
 
-#: grub-core/net/net.c:1255
+#: grub-core/net/net.c:1307
 #, c-format
 msgid "Unknown address type %d\n"
 msgstr "მისამართის არასწორი ტიპი: %d\n"
 
-#: grub-core/net/net.c:1368
+#: grub-core/net/net.c:1420
 msgid "no server is specified"
 msgstr "სერვერი მითითებული არაა"
 
-#: grub-core/net/net.c:1383
+#: grub-core/net/net.c:1435
 msgid "mismatched [ in address"
 msgstr "მისამართში [ არ ემთხვევა"
 
-#: grub-core/net/net.c:1393 grub-core/net/net.c:1422
+#: grub-core/net/net.c:1445 grub-core/net/net.c:1480
 msgid "bad port number"
 msgstr "არასწორი პორტის ნომერი"
 
-#: grub-core/net/net.c:1772
+#: grub-core/net/net.c:1462
+msgid "overflow detected while obtaining length of host"
+msgstr ""
+
+#: grub-core/net/net.c:1836
 #, c-format
 msgid "timeout reading `%s'"
 msgstr "კითხვის მოლოდინის დროს გავიდა '%s'"
 
 #. TRANSLATORS: HWADDRESS stands for
 #. "hardware address".
-#: grub-core/net/net.c:2035
+#: grub-core/net/net.c:2100
 msgid "SHORTNAME CARD ADDRESS [HWADDRESS]"
 msgstr "მოკლსახელი ბარათის მისამართი [აპარატმისამართი]"
 
-#: grub-core/net/net.c:2036
+#: grub-core/net/net.c:2101
 msgid "Add a network address."
 msgstr "ქსელური მისამართის დაყენება."
 
-#: grub-core/net/net.c:2039
+#: grub-core/net/net.c:2104
 msgid "[CARD [HWADDRESS]]"
 msgstr "[ბარათი [აპარატმისამართი]]"
 
-#: grub-core/net/net.c:2040
+#: grub-core/net/net.c:2105
 msgid "Perform an IPV6 autoconfiguration"
 msgstr "IPV6-ის ავტოკონფიგურაციის ჩატარება"
 
-#: grub-core/net/net.c:2043 grub-core/net/net.c:2050
+#: grub-core/net/net.c:2108 grub-core/net/net.c:2115
 msgid "SHORTNAME"
 msgstr "მოკლესახელი"
 
-#: grub-core/net/net.c:2044
+#: grub-core/net/net.c:2109
 msgid "Delete a network address."
 msgstr "ქსელური მისამართის წაშლა."
 
 #. TRANSLATORS: "gw" is a keyword.
-#: grub-core/net/net.c:2047
+#: grub-core/net/net.c:2112
 msgid "SHORTNAME NET [INTERFACE| gw GATEWAY]"
 msgstr "მოკლსახელი ქსელი [ინტერფეისი] gw ნაგულისხმები_რაუტერი]"
 
-#: grub-core/net/net.c:2048
+#: grub-core/net/net.c:2113
 msgid "Add a network route."
 msgstr "რაუტის დამატება."
 
-#: grub-core/net/net.c:2051
+#: grub-core/net/net.c:2116
 msgid "Delete a network route."
 msgstr "რაუტის წაშლა."
 
-#: grub-core/net/net.c:2053
+#: grub-core/net/net.c:2118
 msgid "SHORTNAME VLANID"
 msgstr "მოკლესახელი VLANID"
 
-#: grub-core/net/net.c:2054
+#: grub-core/net/net.c:2119
 msgid "Set an interface's vlan id."
 msgstr "ინტერფეისის VLAN ID-ის დაყენება."
 
-#: grub-core/net/net.c:2056
+#: grub-core/net/net.c:2121
 msgid "list network routes"
 msgstr "ქსელურ რაუტების სია"
 
-#: grub-core/net/net.c:2058
+#: grub-core/net/net.c:2123
 msgid "list network cards"
 msgstr "ქსელური ინტერფეისების სია"
 
-#: grub-core/net/net.c:2060
+#: grub-core/net/net.c:2125
 msgid "list network addresses"
 msgstr "ქსელის მისამართების სია"
 
-#: grub-core/net/tcp.c:686
+#: grub-core/net/tcp.c:723
 msgid "connection refused"
 msgstr "დაკავშირება უარყოფილია"
 
-#: grub-core/net/tcp.c:689
+#: grub-core/net/tcp.c:726
 msgid "connection timeout"
 msgstr "ქსელის მოლოდინის ვადა გავიდა"
 
-#: grub-core/normal/auth.c:220
+#: grub-core/net/tftp.c:343
+msgid "filename too long"
+msgstr "ფაილის სახელი ძალიან გრძელია"
+
+#: grub-core/normal/auth.c:253
 msgid "Enter username: "
 msgstr "შეყვანეთ მომხმარებლის სახელი: "
 
-#: grub-core/normal/auth.c:269
+#: grub-core/normal/auth.c:302
 msgid "[USERLIST]"
 msgstr "[მომხმსია]"
 
-#: grub-core/normal/auth.c:270
+#: grub-core/normal/auth.c:303
 msgid "Check whether user is in USERLIST."
 msgstr "შემოწმება, მომხმარებელი მომხმარებელთა სიაში არსებობს თუ არა."
 
@@ -4620,57 +5220,57 @@ msgstr "ცვლადების გატანა."
 msgid "module isn't loaded"
 msgstr "მოდულები ჩატვირთული არაა"
 
-#: grub-core/normal/main.c:212
+#: grub-core/normal/main.c:218
 #, c-format
 msgid "GNU GRUB  version %s"
 msgstr "GNU GRUB-ის ვერსია %s"
 
-#: grub-core/normal/main.c:378
+#: grub-core/normal/main.c:384
 msgid "ESC at any time exits."
 msgstr "გასასვლელად ნებისმიერ დროს დააწექით ESC-ს."
 
-#: grub-core/normal/main.c:381
+#: grub-core/normal/main.c:387
 #, c-format
 msgid "Minimal BASH-like line editing is supported. For the first word, TAB lists possible command completions. Anywhere else TAB lists possible device or file completions. To enable less(1)-like paging, \"set pager=1\". %s"
 msgstr "მხარდაჭერილია სტრიქონის ჩასწორების BASH-ის მსგავსი მინიმალური ხერხები. პირველი სიტყვისთვის ტაბულაციის ღილაკი ბრძანების დასრულების ყველა შესაძლო ვარიანტს გაჩვენებთ. ყველა დანარჩენგან ტაბულაცია მოწყობილობის ან ფაილის სახელს ასრულებს. less(1)-ის მსგავსი გადაფურცვლისთვის გამოიყენეთ 'set pager=1'. %s"
 
 #. TRANSLATORS: it's command line prompt.
-#: grub-core/normal/main.c:414
+#: grub-core/normal/main.c:420
 msgid ">"
 msgstr ">"
 
 #. TRANSLATORS: it's command line prompt.
-#: grub-core/normal/main.c:417
+#: grub-core/normal/main.c:423
 msgid "grub>"
 msgstr "grub>"
 
-#: grub-core/normal/main.c:537
+#: grub-core/normal/main.c:549
 msgid "Clear the screen."
 msgstr "ეკრანის გასუფთავება."
 
-#: grub-core/normal/main.c:546
+#: grub-core/normal/main.c:558
 msgid "Enter normal mode."
 msgstr "ნორმალურ რეჟიმში გადასვლა."
 
-#: grub-core/normal/main.c:548
+#: grub-core/normal/main.c:560
 msgid "Exit from normal mode."
 msgstr "ნორმალური რეჟიმიდან გამოსვლა."
 
-#: grub-core/normal/menu.c:66 grub-core/normal/menu_entry.c:1458
+#: grub-core/normal/menu.c:67 grub-core/normal/menu_entry.c:1462
 msgid "Press any key to continue..."
 msgstr "გასაგრძელებლად დააჭირეთ ნებისმიერ ღილაკს..."
 
-#: grub-core/normal/menu.c:824
+#: grub-core/normal/menu.c:823
 #, c-format
 msgid "Booting `%s'"
 msgstr "'%s'-ის ჩატვირთვა"
 
-#: grub-core/normal/menu.c:837
+#: grub-core/normal/menu.c:836
 #, c-format
 msgid "Falling back to `%s'"
 msgstr "'%s'-ზე გადართვა"
 
-#: grub-core/normal/menu.c:853
+#: grub-core/normal/menu.c:852
 msgid "Failed to boot both default and fallback entries.\n"
 msgstr ""
 
@@ -4908,17 +5508,9 @@ msgstr ""
 msgid "can't get cipher from dm-crypt parameters `%s'"
 msgstr ""
 
-#: grub-core/osdep/devmapper/getroot.c:265
-msgid "could not strndup cipher of length `%"
-msgstr ""
-
 #: grub-core/osdep/devmapper/getroot.c:272
 #, c-format
 msgid "can't get cipher mode from dm-crypt parameters `%s'"
-msgstr ""
-
-#: grub-core/osdep/devmapper/getroot.c:276
-msgid "could not strndup cipher_mode of length `%"
 msgstr ""
 
 #: grub-core/osdep/devmapper/getroot.c:283
@@ -4957,22 +5549,22 @@ msgstr ""
 msgid "unaligned device size"
 msgstr "მოწყობილობის გაუსწორებელი ზომა"
 
-#: grub-core/osdep/generic/blocklist.c:56
+#: grub-core/osdep/generic/blocklist.c:80
 #, c-format
 msgid "attempting to read the core image `%s' from GRUB"
 msgstr ""
 
-#: grub-core/osdep/generic/blocklist.c:57
+#: grub-core/osdep/generic/blocklist.c:81
 #, c-format
 msgid "attempting to read the core image `%s' from GRUB again"
 msgstr ""
 
-#: grub-core/osdep/generic/blocklist.c:115
+#: grub-core/osdep/generic/blocklist.c:139
 #, c-format
 msgid "cannot read `%s' correctly"
 msgstr "'%s'"
 
-#: grub-core/osdep/generic/blocklist.c:126
+#: grub-core/osdep/generic/blocklist.c:150
 msgid "failed to read the sectors of the core image"
 msgstr ""
 
@@ -5041,34 +5633,34 @@ msgstr "ნულოვანი ბლოკის არასწორი ზ
 msgid "can't retrieve blocklists"
 msgstr "ბლოკების სიის მიღების შეცდოა"
 
-#: grub-core/osdep/linux/getroot.c:151
+#: grub-core/osdep/linux/getroot.c:152
 #, c-format
 msgid "ioctl RAID_VERSION error: %s"
 msgstr "ioctl RAID_VERSION-ის შეცდომა: %s"
 
-#: grub-core/osdep/linux/getroot.c:157 grub-core/osdep/linux/getroot.c:161
+#: grub-core/osdep/linux/getroot.c:158 grub-core/osdep/linux/getroot.c:162
 #, c-format
 msgid "unsupported RAID version: %d.%d"
 msgstr "raid-ის მხარდაუჭერელი ვერსია: %d. %d"
 
-#: grub-core/osdep/linux/getroot.c:166
+#: grub-core/osdep/linux/getroot.c:167
 #, c-format
 msgid "ioctl GET_ARRAY_INFO error: %s"
 msgstr "ioctl GET_ARRAY_INFO-ის შეცდომა: %s"
 
-#: grub-core/osdep/linux/getroot.c:176
+#: grub-core/osdep/linux/getroot.c:177
 #, c-format
 msgid "ioctl GET_DISK_INFO error: %s"
 msgstr "ioctl GET_DISK_INFO-ის შეცდომა: %s"
 
-#: grub-core/osdep/linux/getroot.c:605 grub-core/osdep/linux/getroot.c:675
+#: grub-core/osdep/linux/getroot.c:611 grub-core/osdep/linux/getroot.c:682
 #: grub-core/osdep/unix/getroot.c:249 grub-core/osdep/unix/getroot.c:638
 #: grub-core/osdep/unix/platform.c:92 grub-core/osdep/unix/platform.c:100
 #, c-format
 msgid "Unable to open stream from %s: %s"
 msgstr "%s-დან ნაკადის გახსნის შეცდომა: %s"
 
-#: grub-core/osdep/linux/getroot.c:1043
+#: grub-core/osdep/linux/getroot.c:1058
 #, c-format
 msgid "unknown kind of RAID device `%s'"
 msgstr "raid მოწყობილობის უცნობი ტიპი: %s"
@@ -5080,7 +5672,7 @@ msgstr ""
 
 #: grub-core/osdep/linux/ofpath.c:222 grub-core/osdep/unix/getroot.c:501
 #: grub-core/osdep/unix/getroot.c:525 grub-core/osdep/unix/relpath.c:49
-#: util/grub-install.c:1010 util/grub-install.c:1383 util/grub-probe.c:323
+#: util/grub-install.c:1010 util/grub-install.c:1406 util/grub-probe.c:323
 #, c-format
 msgid "failed to get canonical path of `%s'"
 msgstr ""
@@ -5116,7 +5708,7 @@ msgid "cannot restore the original directory"
 msgstr "საწყისი საქაღალდის აღდგენა შეუძლებელია"
 
 #. TRANSLATORS: "stat" comes from the name of POSIX function.
-#: grub-core/osdep/unix/getroot.c:547 grub-core/osdep/unix/hostdisk.c:61
+#: grub-core/osdep/unix/getroot.c:546 grub-core/osdep/unix/hostdisk.c:61
 #: grub-core/osdep/unix/relpath.c:73 grub-core/osdep/unix/relpath.c:97
 #: util/getroot.c:160 util/getroot.c:162 util/grub-install.c:785
 #: util/grub-macbless.c:70
@@ -5124,12 +5716,12 @@ msgstr "საწყისი საქაღალდის აღდგენ�
 msgid "cannot stat `%s': %s"
 msgstr "%s-ის აღმოჩენის შეცდომა: %s"
 
-#: grub-core/osdep/unix/hostdisk.c:296
+#: grub-core/osdep/unix/hostdisk.c:302
 #, c-format
 msgid "cannot make temporary file: %s"
 msgstr "დროებითი ფაილის შექმნის შეცდომა: %s"
 
-#: grub-core/osdep/unix/hostdisk.c:314
+#: grub-core/osdep/unix/hostdisk.c:320
 #, c-format
 msgid "cannot make temporary directory: %s"
 msgstr "შეცდომა დროებითი საქაღალდის შექნისას: %s"
@@ -5269,7 +5861,7 @@ msgstr "დანაყოფის ტიპის 0x%x -ზე დაყენ
 #. TRANSLATORS: 0 is a quantifier. "break" (similar to bash)
 #. can be used e.g. to break 3 loops at once.
 #. But asking it to break 0 loops makes no sense.
-#: grub-core/script/execute.c:143
+#: grub-core/script/execute.c:151
 msgid "can't break 0 loops"
 msgstr ""
 
@@ -5277,16 +5869,20 @@ msgstr ""
 #. inside a function. "return" can be used only
 #. in a function and this error occurs if it's used
 #. anywhere else.
-#: grub-core/script/execute.c:227
+#: grub-core/script/execute.c:235
 msgid "not in function body"
 msgstr "არა ფუნქციის ტანში"
 
-#: grub-core/script/execute.c:371
+#: grub-core/script/execute.c:379
 #, c-format
 msgid "invalid variable name `%s'"
 msgstr "ცვლადის არასწორი სახელი: %s"
 
-#: grub-core/script/execute.c:958
+#: grub-core/script/execute.c:833
+msgid "maximum recursion depth exceeded"
+msgstr ""
+
+#: grub-core/script/execute.c:978
 msgid "cannot allocate command buffer"
 msgstr "ბრძანების ბუფერის გამოყოფის შეცდომა"
 
@@ -5294,7 +5890,7 @@ msgstr "ბრძანების ბუფერის გამოყოფ�
 msgid "attempt to redefine a function being executed"
 msgstr ""
 
-#: grub-core/script/lexer.c:149 util/grub-fstest.c:336
+#: grub-core/script/lexer.c:149 util/grub-fstest.c:337
 msgid "unexpected end of file"
 msgstr "ფაილის მოულოდნელი დასასრული"
 
@@ -5396,20 +5992,20 @@ msgstr "არასწორი MMIO მისამართის სინ�
 msgid "incorrect MMIO access size"
 msgstr "არასწორი MMIO წვდომის ზომა"
 
-#: grub-core/term/serial.c:276
+#: grub-core/term/serial.c:279
 #, c-format
 msgid "serial port `%s' isn't found"
 msgstr "სერიული პორტი %s არ არსებობს"
 
-#: grub-core/term/serial.c:312
+#: grub-core/term/serial.c:315
 msgid "unsupported serial port flow control"
 msgstr "სერიული პორტის მხარდაუჭერელი დინების კონტროლი"
 
-#: grub-core/term/serial.c:487
+#: grub-core/term/serial.c:490
 msgid "[OPTIONS...]"
 msgstr "[პარამეტრები...]"
 
-#: grub-core/term/serial.c:488
+#: grub-core/term/serial.c:491
 msgid "Configure serial port."
 msgstr "სერიული პორტის მორგება."
 
@@ -5504,7 +6100,7 @@ msgstr ""
 msgid "              total memory: %d KiB\n"
 msgstr "            მეხსიერება ჯამში: %d კიბ\n"
 
-#: grub-core/video/video.c:596 grub-core/video/video.c:762
+#: grub-core/video/video.c:617 grub-core/video/video.c:783
 msgid "no suitable video mode found"
 msgstr "შესაბამისი ვიდეორეჟიმი ნაპოვნი არაა"
 
@@ -5512,7 +6108,7 @@ msgstr "შესაბამისი ვიდეორეჟიმი ნა�
 msgid "peek out of range"
 msgstr "დაიაპაზონს გარეთ გახედვა"
 
-#: include/grub/crypto.h:402
+#: include/grub/crypto.h:607
 msgid "access denied"
 msgstr "წვდომა აკრძალულია"
 
@@ -5562,7 +6158,7 @@ msgstr ""
 msgid "compress GRUB files [optional]"
 msgstr "GRUB-ის ფაილების შეკუმშვა [არასავალდებულო]"
 
-#: include/grub/util/install.h:48 util/grub-mkimage.c:83
+#: include/grub/util/install.h:48 util/grub-mkimage.c:84
 msgid "choose the compression to use for core image"
 msgstr ""
 
@@ -5583,20 +6179,32 @@ msgstr ""
 msgid "use themes under DIR [default=%s]"
 msgstr ""
 
-#: include/grub/util/install.h:65 util/grub-mkimage.c:78
+#: include/grub/util/install.h:65
 msgid "embed FILE as public key for signature checking"
 msgstr ""
 
-#: include/grub/util/install.h:67 util/grub-mkimage.c:84
+#: include/grub/util/install.h:67 util/grub-mkimage.c:85
 msgid "SBAT metadata"
 msgstr "SBAT მეტამონაცემები"
 
-#: include/grub/util/install.h:69 util/grub-mkimage.c:85
+#: include/grub/util/install.h:69 util/grub-mkimage.c:86
 msgid "disable shim_lock verifier"
 msgstr "shim_lock-ის გადამმოწმებლის გათიშვა"
 
-#: util/editenv.c:71 util/grub-editenv.c:207 util/grub-install-common.c:705
-#: util/grub-mkimage.c:331 util/setup.c:794
+#: include/grub/util/install.h:71
+msgid "disabled command line interface access"
+msgstr ""
+
+#: include/grub/util/install.h:73 util/grub-mkimage.c:79
+msgid "embed FILE as an x509 certificate for appended signature checking"
+msgstr ""
+
+#: include/grub/util/install.h:75 util/grub-mkimage.c:88
+msgid "Add a note segment reserving SIZE bytes for an appended signature"
+msgstr ""
+
+#: util/editenv.c:71 util/grub-editenv.c:397 util/grub-install-common.c:751
+#: util/grub-mkimage.c:360 util/setup.c:794
 #, c-format
 msgid "cannot sync `%s': %s"
 msgstr "`%s'-ის სინქრონიზაციის შეცდომა: %s"
@@ -5608,61 +6216,61 @@ msgstr ""
 
 #: util/editenv.c:94 util/editenv.c:131
 #, c-format
-msgid "cannot rename the file %s to %s: %m"
-msgstr ""
+msgid "cannot rename the file %s to %s: %s"
+msgstr "ფაილის სახელის გადარქმევა %s-დან %s-ზე შეუძლებელია: %s"
 
 #: util/getroot.c:402
 #, c-format
 msgid "disk does not exist, so falling back to partition device %s"
 msgstr ""
 
-#: util/grub-editenv.c:45 util/grub-fstest.c:512
+#: util/grub-editenv.c:48 util/grub-fstest.c:516
 msgid "Commands:"
 msgstr "ბრძანებები:"
 
-#: util/grub-editenv.c:47
+#: util/grub-editenv.c:50
 msgid "Create a blank environment block file."
 msgstr ""
 
-#: util/grub-editenv.c:49
+#: util/grub-editenv.c:52
 msgid "List the current variables."
 msgstr "მიმდინარე ცვლადების სია."
 
 #. TRANSLATORS: "set" is a keyword. It's a summary of "set" subcommand.
-#: util/grub-editenv.c:51
+#: util/grub-editenv.c:54
 msgid "set [NAME=VALUE ...]"
 msgstr "set [სახელი=მნიშვნელობა...]"
 
-#: util/grub-editenv.c:52
+#: util/grub-editenv.c:55
 msgid "Set variables."
 msgstr "ცვლადების დაყენება."
 
 #. TRANSLATORS: "unset" is a keyword. It's a summary of "unset" subcommand.
-#: util/grub-editenv.c:54
+#: util/grub-editenv.c:57
 msgid "unset [NAME ...]"
 msgstr "unset [სახელი ...]"
 
-#: util/grub-editenv.c:55
+#: util/grub-editenv.c:58
 msgid "Delete variables."
 msgstr "ცვლადების წაშლა."
 
-#: util/grub-editenv.c:57
+#: util/grub-editenv.c:60
 msgid "Options:"
 msgstr "პარამეტრები:"
 
-#: util/grub-editenv.c:84
+#: util/grub-editenv.c:87
 msgid "You need to specify at least one command.\n"
 msgstr "საჭიროა მიუთითოთ ერთი ბრძანება მაინც.\n"
 
-#: util/grub-editenv.c:113
+#: util/grub-editenv.c:116
 msgid "FILENAME COMMAND"
 msgstr "ფაილის სახელი ბრძანება"
 
-#: util/grub-editenv.c:114
+#: util/grub-editenv.c:117
 msgid "Tool to edit environment block."
 msgstr "გარემოს ბლოკის ჩასწორების ხელსაწყო."
 
-#: util/grub-editenv.c:116
+#: util/grub-editenv.c:119
 #, c-format
 msgid ""
 "If FILENAME is `-', the default value %s is used.\n"
@@ -5671,207 +6279,244 @@ msgid ""
 "block, use `rm %s'."
 msgstr ""
 
-#: util/grub-editenv.c:149
+#: util/grub-editenv.c:299 util/grub-editenv.c:417 util/grub-editenv.c:476
+#: util/grub-editenv.c:487
+msgid "environment block too small"
+msgstr "გარემოს ბლოკი მეტისმეტად პატარაა"
+
+#: util/grub-editenv.c:332
 #, c-format
 msgid "cannot get file location `%s': %s"
 msgstr "ფაილის მდებარეობის მიღების შეცდომა `%s': %s"
 
-#: util/grub-editenv.c:168
+#: util/grub-editenv.c:351
 msgid "invalid environment block"
 msgstr "გარემოს არასწორი ბლოკი"
 
-#: util/grub-editenv.c:223
+#: util/grub-editenv.c:469
 #, c-format
 msgid "invalid parameter %s"
 msgstr "არასწორი პარამეტრი: %s"
 
-#: util/grub-editenv.c:228
-msgid "environment block too small"
-msgstr "გარემოს ბლოკი მეტისმეტად პატარაა"
+#: util/grub-editenv.c:482
+msgid "can't set env_block as it's read-only"
+msgstr ""
 
-#: util/grub-fstest.c:107
+#: util/grub-editenv.c:588 util/grub-install.c:1101 util/grub-install.c:1261
+#: util/grub-install.c:1299 util/grub-macbless.c:76 util/grub-probe.c:329
+#: util/setup.c:320
+#, c-format
+msgid "cannot find a device for %s (is /dev mounted?)"
+msgstr ""
+
+#: util/grub-editenv.c:603 util/grub-install.c:1110 util/grub-install.c:1269
+#: util/grub-install.c:1315 util/grub-install.c:1387 util/grub-macbless.c:80
+#: util/grub-probe.c:372
+#, c-format
+msgid "cannot find a GRUB drive for %s.  Check your device.map"
+msgstr ""
+
+#: util/grub-editenv.c:613
+#, c-format
+msgid "cannot open device %s: %s"
+msgstr "მოწყობილობის %s გახსნის შეცდომა: %s"
+
+#: util/grub-editenv.c:621
+#, c-format
+msgid "cannot probe fs for %s: %s"
+msgstr "ფაილური სისტემის ზონდირება შეუძლებელია %s-ისთვის: %s"
+
+#: util/grub-fstest.c:108
 #, c-format
 msgid "disk read fails at offset %lld, length %lld"
 msgstr "დისკის წაკითხვის შეცდომის წანაცვლება %lld, სიგრძე %lld"
 
-#: util/grub-fstest.c:138
+#: util/grub-fstest.c:139
 #, c-format
 msgid "invalid skip value %lld"
 msgstr "გამოტოვების არასწორი მნიშვნელობა %lld"
 
-#: util/grub-fstest.c:160 util/grub-fstest.c:246
+#: util/grub-fstest.c:161 util/grub-fstest.c:247
 #, c-format
 msgid "read error at offset %llu: %s"
 msgstr "წაკითხვის შეცდომა წანაცვლებისას %llu: %s"
 
-#: util/grub-fstest.c:210
+#: util/grub-fstest.c:211
 #, c-format
 msgid "cannot open OS file `%s': %s"
 msgstr "ოს-ის ფაილის გახსნის შეცდომა %s: %s"
 
-#: util/grub-fstest.c:225 util/misc.c:126
+#: util/grub-fstest.c:226 util/misc.c:126
 #, c-format
 msgid "cannot write to the stdout: %s"
 msgstr "stdout-ში ჩაწერის შეცდომა: %s"
 
-#: util/grub-fstest.c:259
+#: util/grub-fstest.c:260
 #, c-format
 msgid "compare fail at offset %llu"
 msgstr ""
 
-#: util/grub-fstest.c:280 util/grub-fstest.c:320
+#: util/grub-fstest.c:281 util/grub-fstest.c:321
 #, c-format
 msgid "OS file %s open error: %s"
 msgstr "ოს-ის ფაილის (%s) გახსნის შეცდომა: %s"
 
-#: util/grub-fstest.c:408 util/grub-mount.c:411
+#: util/grub-fstest.c:409 util/grub-mount.c:412
 #, c-format
 msgid "`loopback' command fails: %s"
 msgstr "`loopback' ბრძანების შეცდომა: %s"
 
-#: util/grub-fstest.c:419 util/grub-mount.c:421
+#: util/grub-fstest.c:420 util/grub-mount.c:422
 #, c-format
 msgid "`cryptomount' command fails: %s"
 msgstr "`cryptomount' ბრძანების შეცდომა: %s"
 
-#: util/grub-fstest.c:480 util/grub-fstest.c:484
+#: util/grub-fstest.c:484 util/grub-fstest.c:488
 msgid "couldn't retrieve UUID"
 msgstr "uuid-ის მიღების შეცდომა"
 
-#: util/grub-fstest.c:513
+#: util/grub-fstest.c:517
 msgid "ls PATH"
 msgstr "ls ბილიკი"
 
-#: util/grub-fstest.c:513
+#: util/grub-fstest.c:517
 msgid "List files in PATH."
 msgstr "ბილიკზე ფაილების სიის გამოტანა."
 
-#: util/grub-fstest.c:514
+#: util/grub-fstest.c:518
 msgid "cp FILE LOCAL"
 msgstr "cp ფაილი ლოკალი"
 
-#: util/grub-fstest.c:514
+#: util/grub-fstest.c:518
 msgid "Copy FILE to local file LOCAL."
 msgstr "ფაილის ლოკალურ ფაილში კოპირება."
 
-#: util/grub-fstest.c:515
+#: util/grub-fstest.c:519
 msgid "cat FILE"
 msgstr "cat ფაილი"
 
-#: util/grub-fstest.c:515
+#: util/grub-fstest.c:519
 msgid "Copy FILE to standard output."
 msgstr "ფაილის სტანდარტულ ტერმინალზე გამოტანა."
 
-#: util/grub-fstest.c:516
+#: util/grub-fstest.c:520
 msgid "cmp FILE LOCAL"
 msgstr "cmp ფაილი ლოკალი"
 
-#: util/grub-fstest.c:516
+#: util/grub-fstest.c:520
 msgid "Compare FILE with local file LOCAL."
 msgstr "ფაილის ლოკალურ ფაილთან შედარება."
 
-#: util/grub-fstest.c:517
+#: util/grub-fstest.c:521
 msgid "hex FILE"
 msgstr "hex ფაილი"
 
-#: util/grub-fstest.c:517
+#: util/grub-fstest.c:521
 msgid "Show contents of FILE in hex."
 msgstr "ფაილის შემცველობის თექვსმეტობითში ჩვენება."
 
-#: util/grub-fstest.c:518
+#: util/grub-fstest.c:522
 msgid "crc FILE"
 msgstr "crc ფაილი"
 
-#: util/grub-fstest.c:518
+#: util/grub-fstest.c:522
 msgid "Get crc32 checksum of FILE."
 msgstr "ფაილის crc32 საკონტროლო ჯამის მიღება."
 
-#: util/grub-fstest.c:519
+#: util/grub-fstest.c:523
 msgid "blocklist FILE"
 msgstr "blocklist ფაილი"
 
-#: util/grub-fstest.c:519
+#: util/grub-fstest.c:523
 msgid "Display blocklist of FILE."
 msgstr "ფაილის ბლოკების სიის გამოტანა."
 
-#: util/grub-fstest.c:520
+#: util/grub-fstest.c:524
 msgid "xnu_uuid DEVICE"
 msgstr "xnu_uuid მოწყობილობა"
 
-#: util/grub-fstest.c:520
+#: util/grub-fstest.c:524
 msgid "Compute XNU UUID of the device."
 msgstr "მოწყობილობის XNU UUID-ის გამოთვლა."
 
+#: util/grub-fstest.c:525
+msgid "zfs-bootfs ZFS_DATASET"
+msgstr ""
+
+#: util/grub-fstest.c:525
+msgid "Compute ZFS dataset bootpath."
+msgstr ""
+
 #. TRANSLATORS: bitmaps are images like e.g. in JPEG.
-#: util/grub-fstest.c:523 util/grub-fstest.c:524 util/grub-fstest.c:525
+#: util/grub-fstest.c:528 util/grub-fstest.c:529 util/grub-fstest.c:530
 #: util/grub-mkfont.c:984 util/grub-mkfont.c:997 util/grub-mkfont.c:998
 #: util/grub-mkpasswd-pbkdf2.c:46 util/grub-mkpasswd-pbkdf2.c:47
 #: util/grub-mkpasswd-pbkdf2.c:48
 msgid "NUM"
 msgstr "რიცხვი"
 
-#: util/grub-fstest.c:523
+#: util/grub-fstest.c:528
 msgid "Skip N bytes from output file."
 msgstr "გამოტანის ფაილიდან N რაოდენობის ბაიტების გამოტოვება."
 
-#: util/grub-fstest.c:524
+#: util/grub-fstest.c:529
 msgid "Handle N bytes in output file."
 msgstr "გამოტანილს ფაილში N რაოდენობის ბაიტის გამოტანა."
 
-#: util/grub-fstest.c:525
+#: util/grub-fstest.c:530
 msgid "Specify the number of input files."
 msgstr "მიუთითეთ შეყვანის ფაილების რაოდენობა."
 
-#: util/grub-fstest.c:526 util/grub-mount.c:472
+#: util/grub-fstest.c:531 util/grub-mount.c:473
 msgid "Set debug environment variable."
 msgstr "პროგრამის გამართვის გარემოს ცვლადის დაყენება."
 
-#: util/grub-fstest.c:527 util/grub-mount.c:473
+#: util/grub-fstest.c:532 util/grub-mount.c:474
 msgid "Mount crypto devices."
 msgstr "კრიპტომოწყობილობების მიმაგრება."
 
 #. TRANSLATORS: "prompt" is a keyword.
-#: util/grub-fstest.c:530 util/grub-mount.c:476
+#: util/grub-fstest.c:535 util/grub-mount.c:477
 msgid "FILE|prompt"
 msgstr "ფაილი|ბრძსტრიქ"
 
-#: util/grub-fstest.c:530 util/grub-mount.c:476
+#: util/grub-fstest.c:535 util/grub-mount.c:477
 msgid "Load zfs crypto key."
 msgstr "ZFS-ის კრიპტო გასაღების ჩატვირთვა."
 
-#: util/grub-fstest.c:532
+#: util/grub-fstest.c:537
 msgid "Uncompress data."
 msgstr "მონაცემების განშლა."
 
-#: util/grub-fstest.c:611
+#: util/grub-fstest.c:616
 msgid "Invalid disk count.\n"
 msgstr "დისკების არასწორი რაოდენობა.\n"
 
 #. TRANSLATORS: disk count is optional but if it's there it must
 #. be before disk list. So please don't imply disk count as mandatory.
 #.
-#: util/grub-fstest.c:619
+#: util/grub-fstest.c:624
 msgid "Disk count must precede disks list.\n"
 msgstr "ჯერ მითითებული უნდა იყოს დისკების რაოდენობა.\n"
 
-#: util/grub-fstest.c:639
+#: util/grub-fstest.c:644
 msgid "No command is specified.\n"
 msgstr "ბრძანება მითითებული არაა.\n"
 
-#: util/grub-fstest.c:644
+#: util/grub-fstest.c:649
 msgid "Not enough parameters to command.\n"
 msgstr "ბრძანების არასაკმარისი პარამეტრები.\n"
 
-#: util/grub-fstest.c:717
+#: util/grub-fstest.c:727
 #, c-format
 msgid "Invalid command %s.\n"
 msgstr "ბრძანება არასწორია: %s.\n"
 
-#: util/grub-fstest.c:730
+#: util/grub-fstest.c:740
 msgid "IMAGE_PATH COMMANDS"
 msgstr "გამოსახულების_ბილიკი ბრძანებები"
 
-#: util/grub-fstest.c:731 util/grub-mount.c:572
+#: util/grub-fstest.c:741 util/grub-mount.c:575
 msgid "Debug tool for filesystem driver."
 msgstr "ფაილური სისტემის დრაივერის გამართვის ხელსაწყო."
 
@@ -5915,8 +6560,8 @@ msgstr "'%s'-ის '%s'-ში შეკუმშვის შეცდომ�
 msgid "failed to make directory: '%s'"
 msgstr "საქაღალდის შექმნის შეცდომა: '%s'"
 
-#: util/grub-install-common.c:239 util/grub-install-common.c:722
-#: util/grub-install-common.c:749 util/grub-install-common.c:794
+#: util/grub-install-common.c:239 util/grub-install-common.c:768
+#: util/grub-install-common.c:795 util/grub-install-common.c:840
 #, c-format
 msgid "cannot open directory `%s': %s"
 msgstr "საქაღალდის გახსნის შეცდომა \"%s\": %s"
@@ -5936,41 +6581,51 @@ msgstr "'%s'-ის აღდგენის შეცდომა: %s"
 msgid "cannot delete `%s': %s"
 msgstr "'%s'-ის წაშლის შეცდომა: %s"
 
-#: util/grub-install-common.c:482 util/grub-mkimage.c:213
+#: util/grub-install-common.c:488 util/grub-mkimage.c:235
 msgid "grub-mkimage is compiled without XZ support"
 msgstr "grub-mkimage აგებულია XZ-ის მხარდაჭერის გარეშე"
 
-#: util/grub-install-common.c:490 util/grub-mkimage.c:221
+#: util/grub-install-common.c:496 util/grub-mkimage.c:243
 #, c-format
 msgid "Unknown compression format %s"
 msgstr "შეკუმშვის უცნობი ალგორითმი %s"
 
-#: util/grub-install-common.c:567
+#: util/grub-install-common.c:580
 #, c-format
 msgid "Unrecognized compression `%s'"
 msgstr "შეკუმშვის უცხო ალგორითმი %s"
 
-#: util/grub-install-common.c:678
+#: util/grub-install-common.c:586 util/grub-mkimage.c:184
+#, c-format
+msgid "non-numeric or invalid appended signature size `%s'"
+msgstr "არარიცხვითი ან არასწორი ბოლოში მიწერილი ხელმოწერის ზომა '%s'"
+
+#: util/grub-install-common.c:588 util/grub-mkimage.c:186
+#, c-format
+msgid "appended signature size `%s', and it should not be zero"
+msgstr ""
+
+#: util/grub-install-common.c:724
 #, c-format
 msgid "unknown target format %s"
 msgstr "სამიზნის უცნობი ფორმატი %s"
 
-#: util/grub-install-common.c:873
+#: util/grub-install-common.c:919
 #, c-format
 msgid "cannot find locale `%s'"
 msgstr "ენა ნაპოვნი არაა: '%s'"
 
-#: util/grub-install-common.c:1113
+#: util/grub-install-common.c:1159
 #, c-format
 msgid "%s doesn't exist. Please specify --target or --directory"
 msgstr "%s არ არსებობს. მიუთეთ --target ან --directory"
 
-#: util/grub-install-common.c:1122 util/grub-install-common.c:1125
+#: util/grub-install-common.c:1168 util/grub-install-common.c:1171
 #, c-format
 msgid "invalid modinfo file `%s'"
 msgstr "არასწორი modinfo ფაილი `%s'"
 
-#: util/grub-install-common.c:1140
+#: util/grub-install-common.c:1186
 #, c-format
 msgid "Unknown platform `%s-%s'"
 msgstr "უცნობი პლატფორმა `%s-%s'"
@@ -6112,18 +6767,6 @@ msgstr "დასაყენებელი მოწყობილობა �
 msgid "cannot find EFI directory"
 msgstr "efi საქაღალდე არ არსებობს"
 
-#: util/grub-install.c:1101 util/grub-install.c:1261 util/grub-install.c:1306
-#: util/grub-macbless.c:76 util/grub-probe.c:329 util/setup.c:320
-#, c-format
-msgid "cannot find a device for %s (is /dev mounted?)"
-msgstr ""
-
-#: util/grub-install.c:1110 util/grub-install.c:1269 util/grub-install.c:1322
-#: util/grub-install.c:1417 util/grub-macbless.c:80 util/grub-probe.c:372
-#, c-format
-msgid "cannot find a GRUB drive for %s.  Check your device.map"
-msgstr ""
-
 #: util/grub-install.c:1130
 #, c-format
 msgid "%s doesn't look like an EFI partition, system may not boot"
@@ -6134,7 +6777,7 @@ msgstr "%s EFI დანაყოფს არ ჰგავს. სისტე�
 msgid "%s doesn't look like an EFI partition"
 msgstr "%s EFI დანაყოფს არ ჰგავს"
 
-#: util/grub-install.c:1178 util/grub-install.c:1668
+#: util/grub-install.c:1178 util/grub-install.c:1670
 msgid "You've found a bug"
 msgstr "თქვენ იპოვეთ შეცდომა"
 
@@ -6143,53 +6786,53 @@ msgstr "თქვენ იპოვეთ შეცდომა"
 msgid "filesystem on %s is neither HFS nor HFS+"
 msgstr "ფაილური სისტემა %s-ზე არც HFS-ია, არც HFS+"
 
-#: util/grub-install.c:1351
+#: util/grub-install.c:1344
 #, c-format
 msgid "attempt to install to encrypted disk without cryptodisk enabled. Set `%s' in file `%s'"
 msgstr ""
 
-#: util/grub-install.c:1462 util/grub-install.c:1838 util/grub-install.c:1943
+#: util/grub-install.c:1464 util/grub-install.c:1840 util/grub-install.c:1945
 #, c-format
 msgid "Can't create file: %s"
 msgstr "ფაილის შექმნა შეუძლებელია: %s"
 
-#: util/grub-install.c:1544
+#: util/grub-install.c:1546
 msgid "no hints available for your platform. Expect reduced performance"
 msgstr ""
 
 #. TRANSLATORS: This is a prefix in the log to indicate that usually
 #. a command would be executed but due to an option was skipped.
-#: util/grub-install.c:1757
+#: util/grub-install.c:1759
 msgid "NOT RUNNING: "
 msgstr "გაშვებული არაა: "
 
-#: util/grub-install.c:1874
+#: util/grub-install.c:1876
 msgid "the chosen partition is not a PReP partition"
 msgstr "არჩეული დანაყოფი PReP-ის ტიპი არაა"
 
-#: util/grub-install.c:1879
+#: util/grub-install.c:1881
 msgid "failed to copy Grub to the PReP partition"
 msgstr "grubის PReP დანაყოფზე კოპირების შეცდომა"
 
-#: util/grub-install.c:1885
+#: util/grub-install.c:1887
 #, c-format
 msgid "the PReP partition is not empty. If you are sure you want to use it, run dd to clear it: `%s'"
 msgstr ""
 
-#: util/grub-install.c:1961 util/grub-install.c:2009
+#: util/grub-install.c:1963 util/grub-install.c:2011
 #, c-format
 msgid "efibootmgr failed to register the boot entry: %s"
 msgstr ""
 
-#: util/grub-install.c:1993
+#: util/grub-install.c:1995
 msgid "EFI bootloader id isn't specified."
 msgstr "EFI ჩამტვირთავის id მითითებული არაა."
 
-#: util/grub-install.c:2027
+#: util/grub-install.c:2029
 msgid "WARNING: no platform-specific install was performed"
 msgstr "გაფრთხილება: დაყენება პლატფორმისთვის სპეციფიური გზით არ მომხდარა"
 
-#: util/grub-install.c:2042
+#: util/grub-install.c:2044
 msgid "Installation finished. No error reported."
 msgstr "დაყენება დასრულებულია. შეცდომების გარეშე."
 
@@ -6278,7 +6921,7 @@ msgstr "ჩანაცვლების მხარდაუჭერელ�
 msgid "WARNING: unsupported font feature parameters: %x\n"
 msgstr ""
 
-#: util/grub-mkfont.c:982 util/grub-mkrescue.c:98 util/grub-mkstandalone.c:48
+#: util/grub-mkfont.c:982 util/grub-mkrescue.c:98 util/grub-mkstandalone.c:51
 #: util/grub-kbdcomp.in:29
 msgid "save output in FILE [required]"
 msgstr ""
@@ -6309,7 +6952,7 @@ msgstr "სახელი"
 msgid "set font family name"
 msgstr "ფონტების ოჯახის სახელის დაყენება"
 
-#: util/grub-mkfont.c:996
+#: util/grub-mkfont.c:996 util/grub-mkimage.c:88
 msgid "SIZE"
 msgstr "ზომა"
 
@@ -6353,8 +6996,8 @@ msgstr "[პარამეტრები] ფონტის_ფაილე�
 msgid "Convert common font file formats into PF2"
 msgstr ""
 
-#: util/grub-mkfont.c:1228 util/grub-mkrescue.c:503
-#: util/grub-mkstandalone.c:306 util/grub-kbdcomp.in:70
+#: util/grub-mkfont.c:1228 util/grub-mkrescue.c:507
+#: util/grub-mkstandalone.c:327 util/grub-kbdcomp.in:70
 msgid "output file must be specified"
 msgstr "გამოტანის ფაილის მითითება აუცილებელია"
 
@@ -6392,54 +7035,62 @@ msgstr ""
 msgid "embed FILE as an early config"
 msgstr ""
 
+#: util/grub-mkimage.c:78
+msgid "embed FILE as public key for PGP signature checking"
+msgstr ""
+
 #. TRANSLATORS: NOTE is a name of segment.
-#: util/grub-mkimage.c:80
+#: util/grub-mkimage.c:81
 msgid "add NOTE segment for CHRP IEEE1275"
 msgstr ""
 
-#: util/grub-mkimage.c:81
+#: util/grub-mkimage.c:82
 msgid "output a generated image to FILE [default=stdout]"
 msgstr ""
 
-#: util/grub-mkimage.c:82
+#: util/grub-mkimage.c:83
 msgid "FORMAT"
 msgstr "ფორმატი"
 
-#: util/grub-mkimage.c:102 util/grub-mkstandalone.c:62
+#: util/grub-mkimage.c:87
+msgid "disable command line interface access"
+msgstr ""
+
+#: util/grub-mkimage.c:105 util/grub-mkstandalone.c:65
 msgid "generate an image in FORMAT"
 msgstr "ასლის მითითებულ ფორმატში გენერაცია"
 
-#: util/grub-mkimage.c:103 util/grub-mkstandalone.c:63
+#: util/grub-mkimage.c:106 util/grub-mkstandalone.c:66
 msgid "available formats:"
 msgstr "ხელმისაწვდომი ფორმატები:"
 
-#: util/grub-mkimage.c:156 util/grub-mkstandalone.c:96
+#: util/grub-mkimage.c:164 util/grub-mkstandalone.c:99
 #, c-format
 msgid "unknown target format %s\n"
 msgstr "სამიზნის უცნობი ფორმატი %s\n"
 
-#: util/grub-mkimage.c:257
+#: util/grub-mkimage.c:283
 msgid "[OPTION]... [MODULES]"
 msgstr "[პარამეტრი]... [მოდულები]"
 
-#: util/grub-mkimage.c:258
+#: util/grub-mkimage.c:284
 msgid "Make a bootable image of GRUB."
 msgstr "GRUB-ის ჩამტვირთავი გამოსახულების შექმნა."
 
-#: util/grub-mkimage.c:288 util/grub-mkstandalone.c:309
+#: util/grub-mkimage.c:314 util/grub-mkstandalone.c:330
 msgid "Target format not specified (use the -O option)."
 msgstr "სამიზნე ფორმატი მითითებული არაა (გამოიყენეთ -O პარამეტრი)"
 
-#: util/grub-mkimage.c:297
+#: util/grub-mkimage.c:323
 msgid "Prefix not specified (use the -p option)."
 msgstr "პრეფიქსი მითითებული არაა (გამოიყენეთ -p პარამეტრი."
 
-#: util/grub-mkimage.c:334 util/setup.c:796
+#: util/grub-mkimage.c:363 util/setup.c:796
 #, c-format
 msgid "cannot close `%s': %s"
 msgstr "\"%s\"-ის დახურვის შეცდომა: %s"
 
-#: util/grub-mkimagexx.c:2320
+#: util/grub-mkimagexx.c:2402
 #, c-format
 msgid "`%s' is miscompiled: its start address is 0x%llx instead of 0x%llx: ld.gold bug?"
 msgstr ""
@@ -6510,28 +7161,28 @@ msgstr "მარილის სიგრძე"
 msgid "Generate PBKDF2 password hash."
 msgstr ""
 
-#: util/grub-mkpasswd-pbkdf2.c:144 util/grub-mkpasswd-pbkdf2.c:151
+#: util/grub-mkpasswd-pbkdf2.c:138 util/grub-mkpasswd-pbkdf2.c:141
 msgid "failure to read password"
 msgstr "პაროლის წაკითხვის შეცდომა"
 
-#: util/grub-mkpasswd-pbkdf2.c:146
+#: util/grub-mkpasswd-pbkdf2.c:139
 msgid "Reenter password: "
 msgstr "თავიდან შეიყვანეთ პაროლი: "
 
-#: util/grub-mkpasswd-pbkdf2.c:160
+#: util/grub-mkpasswd-pbkdf2.c:147
 msgid "passwords don't match"
 msgstr "პაროლები არ ემთხვევა"
 
-#: util/grub-mkpasswd-pbkdf2.c:169
+#: util/grub-mkpasswd-pbkdf2.c:159
 msgid "couldn't retrieve random data for salt"
 msgstr "მარილისთვის შემთხვევითი მონაცემების მიღების შეცდომა"
 
-#: util/grub-mkpasswd-pbkdf2.c:184
+#: util/grub-mkpasswd-pbkdf2.c:174
 #, c-format
 msgid "cryptographic error number %d"
 msgstr "კრიპტოგრაფიული შეცდომის ნომერი %d"
 
-#: util/grub-mkpasswd-pbkdf2.c:203
+#: util/grub-mkpasswd-pbkdf2.c:193
 #, c-format
 msgid "PBKDF2 hash of your password is %s\n"
 msgstr ""
@@ -6587,40 +7238,49 @@ msgstr ""
 msgid "Mail xorriso support requests to <bug-xorriso@gnu.org>."
 msgstr ""
 
-#: util/grub-mkrescue.c:221 util/grub-mkstandalone.c:114
+#: util/grub-mkrescue.c:221 util/grub-mkstandalone.c:117
 msgid "[OPTION] SOURCE..."
 msgstr "[პარამეტრი] წყარო..."
 
-#: util/grub-mkrescue.c:258 util/grub-mkrescue.c:320 util/grub-mkrescue.c:612
+#: util/grub-mkrescue.c:258 util/grub-mkrescue.c:320 util/grub-mkrescue.c:616
 #, c-format
 msgid "enabling %s support ..."
 msgstr "%s-ის მხარდაჭერის ჩართვა ..."
 
-#: util/grub-mkrescue.c:506
+#: util/grub-mkrescue.c:481 util/grub-mkrescue.c:491
+msgid "option requires an argument"
+msgstr ""
+
+#: util/grub-mkrescue.c:510
 msgid "xorriso not found"
 msgstr "xorriso ნაპოვნი არაა"
 
-#: util/grub-mkrescue.c:647
+#: util/grub-mkrescue.c:651
 msgid "Your xorriso doesn't support `--grub2-boot-info'. Some features are disabled. Please use xorriso 1.2.9 or later."
 msgstr ""
 
-#: util/grub-mkrescue.c:674
+#: util/grub-mkrescue.c:678
 msgid "Your xorriso doesn't support `--grub2-boot-info'. Your core image is too big. Boot as disk is disabled. Please use xorriso 1.2.9 or later."
 msgstr ""
 
-#: util/grub-mkstandalone.c:115
+#: util/grub-mkstandalone.c:118
 msgid "Generate a standalone image (containing all modules) in the selected format"
 msgstr ""
 
-#: util/grub-mkstandalone.c:115
+#: util/grub-mkstandalone.c:118
 msgid "Graft point syntax (E.g. /boot/grub/grub.cfg=./grub.cfg) is accepted"
 msgstr ""
 
-#: util/grub-mount.c:571
+#: util/grub-mount.c:567
+#, c-format
+msgid "cannot find `%s': %s"
+msgstr "'%s' ვერ ვიპოვე: %s"
+
+#: util/grub-mount.c:574
 msgid "IMAGE1 [IMAGE2 ...] MOUNTPOINT"
 msgstr "ასლი1 [ასლი2 ...] მიმაგრების წერტილი"
 
-#: util/grub-mount.c:594
+#: util/grub-mount.c:597
 msgid "need an image and mountpoint"
 msgstr "ასლისა და მიმაგრების წერტილის მითითება აუცილებელია"
 
@@ -6655,6 +7315,303 @@ msgstr "[პარამეტრი]... [ბილიკი|მოწყობ�
 
 #: util/grub-probe.c:841
 msgid "Probe device information for a given path (or device, if the -d option is given)."
+msgstr ""
+
+#: util/grub-protect.c:128
+msgid "Add or remove a key protector to or from a key."
+msgstr ""
+
+#: util/grub-protect.c:137
+msgid "Set key protector to use (only tpm2 is currently supported)."
+msgstr ""
+
+#: util/grub-protect.c:147
+msgid "Set the path to the TPM2 device. (default: /dev/tpm0)"
+msgstr ""
+
+#: util/grub-protect.c:156
+msgid "Set a comma-separated list of PCRs used to authorize key release e.g., '7,11'. Please be aware that PCR 0~7 are used by the firmware and the measurement result may change after a firmware update (for baremetal systems) or a package (OVMF/SLOF) update in the VM host. This may lead to the failure of key unsealing. (default: 7)"
+msgstr ""
+
+#: util/grub-protect.c:170
+msgid "Set the bank of PCRs used to authorize key release: SHA1, SHA256, SHA384, or SHA512. (default: SHA256)"
+msgstr ""
+
+#: util/grub-protect.c:180
+msgid "Set the path to a file that contains the cleartext key to protect."
+msgstr ""
+
+#: util/grub-protect.c:189
+msgid "Set the path to the file that will contain the key after sealing (must be accessible to GRUB during boot)."
+msgstr ""
+
+#: util/grub-protect.c:199
+msgid "Set the SRK handle if the SRK is to be made persistent."
+msgstr ""
+
+#: util/grub-protect.c:208
+msgid "Set the type of SRK: RSA (RSA2048) and ECC (ECC_NIST_P256).(default: ECC)"
+msgstr ""
+
+#: util/grub-protect.c:218
+msgid "Evict a previously persisted SRK from the TPM, if any."
+msgstr ""
+
+#: util/grub-protect.c:227
+msgid "Use TPM 2.0 Key File format."
+msgstr ""
+
+#: util/grub-protect.c:236
+msgid "Store the sealed key in a persistent or NV index handle."
+msgstr ""
+
+#: util/grub-protect.c:256
+#, c-format
+msgid "Could not open file: %s\n"
+msgstr "შეუძლებელია ფაილის გახსნა: %s\n"
+
+#: util/grub-protect.c:262
+#, c-format
+msgid "Could not seek file: %s\n"
+msgstr "გადახვევის შეცდომა ფაილისთვის: %s\n"
+
+#: util/grub-protect.c:270
+#, c-format
+msgid "Could not get file length: %s\n"
+msgstr "ფაილის სიგრძის მიღების შეცდომა: %s\n"
+
+#: util/grub-protect.c:280
+#, c-format
+msgid "Could not allocate memory for file: %s\n"
+msgstr "მეხსიერების გამოყოფა შეუძლებელია ფაილისთვის: %s\n"
+
+#: util/grub-protect.c:287
+#, c-format
+msgid "Could not read file: %s\n"
+msgstr "წაკითხვის შეცდომა ფაილისთვის: %s\n"
+
+#: util/grub-protect.c:348
+#, c-format
+msgid "Could not send TPM command.\n"
+msgstr ""
+
+#: util/grub-protect.c:354
+#, c-format
+msgid "Could not get TPM response.\n"
+msgstr "TPM-ის პასუხის მიღება შეუძლებელია.\n"
+
+#: util/grub-protect.c:370
+#, c-format
+msgid "Could not open TPM device (%s).\n"
+msgstr "TPM მოწყობილობის '%s' გახსნის შეცდომა.\n"
+
+#: util/grub-protect.c:388
+#, c-format
+msgid "Could not close TPM device (%s).\n"
+msgstr "TPM მოწყობილობის (%s) დახურვა შეუძლებელია.\n"
+
+#: util/grub-protect.c:440
+#, c-format
+msgid "Could not read all the specified PCRs.\n"
+msgstr ""
+
+#: util/grub-protect.c:466
+#, c-format
+msgid "PCR concatenation buffer not big enough.\n"
+msgstr ""
+
+#: util/grub-protect.c:476
+#, c-format
+msgid "Bad PCR value size: expected %llu bytes but got %u bytes.\n"
+msgstr ""
+
+#: util/grub-protect.c:909
+#, c-format
+msgid "Could not allocate memory for the raw format key.\n"
+msgstr ""
+
+#: util/grub-protect.c:965
+#, c-format
+msgid "Invalid tpm2key size for TPM NV buffer\n"
+msgstr ""
+
+#: util/grub-protect.c:1018
+#, c-format
+msgid "Input key size larger than %u bytes.\n"
+msgstr ""
+
+#: util/grub-protect.c:1040
+#, c-format
+msgid "Could not export to TPM 2.0 Key File format\n"
+msgstr ""
+
+#: util/grub-protect.c:1049
+#, c-format
+msgid "Could not export to the raw format\n"
+msgstr ""
+
+#: util/grub-protect.c:1059
+#, c-format
+msgid "Could not write key file (%s).\n"
+msgstr "გასაღების ფაილის (%s) ჩაწერა შეუძლებელია.\n"
+
+#: util/grub-protect.c:1224
+#, c-format
+msgid "--tpm2-evict is invalid when --action is 'add'.\n"
+msgstr ""
+
+#: util/grub-protect.c:1230
+#, c-format
+msgid "--tpm2-keyfile must be specified.\n"
+msgstr "პარამეტრის --tpm2-keyfile მითითება აუცილებელია.\n"
+
+#: util/grub-protect.c:1236
+#, c-format
+msgid "--tpm2-outfile or --tpm2-nvindex must be specified.\n"
+msgstr "პარამეტრის --tpm2-outfile ან --tpm2-nvindex მითითება აუცილებელია.\n"
+
+#: util/grub-protect.c:1244
+#, c-format
+msgid "Persistent handle does not support TPM 2.0 Key File format.\n"
+msgstr ""
+
+#: util/grub-protect.c:1250
+#, c-format
+msgid "--tpm2-nvindex must be a persistent or NV index handle.\n"
+msgstr ""
+
+#: util/grub-protect.c:1256
+#, c-format
+msgid "--tpm2-nvindex and --tpm2-srk must be different.\n"
+msgstr ""
+
+#: util/grub-protect.c:1263
+#, c-format
+msgid "--tpm2-srk must be a persistent handle, e.g. 0x81000000.\n"
+msgstr ""
+
+#: util/grub-protect.c:1287
+#, c-format
+msgid "--tpm2-asymmetric is invalid when --action is 'remove'.\n"
+msgstr ""
+
+#: util/grub-protect.c:1293
+#, c-format
+msgid "--tpm2-bank is invalid when --action is 'remove'.\n"
+msgstr ""
+
+#: util/grub-protect.c:1299
+#, c-format
+msgid "--tpm2-keyfile is invalid when --action is 'remove'.\n"
+msgstr ""
+
+#: util/grub-protect.c:1305
+#, c-format
+msgid "--tpm2-outfile is invalid when --action is 'remove'.\n"
+msgstr ""
+
+#: util/grub-protect.c:1311
+#, c-format
+msgid "--tpm2-pcrs is invalid when --action is 'remove'.\n"
+msgstr ""
+
+#: util/grub-protect.c:1317
+#, c-format
+msgid "missing --tpm2-srk or --tpm2-nvindex for --action 'remove'.\n"
+msgstr ""
+
+#: util/grub-protect.c:1324
+#, c-format
+msgid "The TPM2 key protector only supports the following actions: add, remove.\n"
+msgstr ""
+
+#: util/grub-protect.c:1342
+#, c-format
+msgid "--action|-a can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1352
+#, c-format
+msgid "'%s' is not a valid action.\n"
+msgstr "'%s' სწორი ქმედება არაა.\n"
+
+#: util/grub-protect.c:1362
+#, c-format
+msgid "--protector|-p can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1370
+#, c-format
+msgid "'%s' is not a valid protector.\n"
+msgstr ""
+
+#: util/grub-protect.c:1380
+#, c-format
+msgid "--tpm2-device can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1391
+#, c-format
+msgid "--tpm2-pcrs can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1410
+#, c-format
+msgid "--tpm2-srk can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1428
+#, c-format
+msgid "--tpm2-asymmetric can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1446
+#, c-format
+msgid "--tpm2-bank can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1464
+#, c-format
+msgid "--tpm2-keyfile can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1475
+#, c-format
+msgid "--tpm2-outfile can only be specified once.\n"
+msgstr "პარამეტრის --tpm2-outfile მითითება, მხოლოდ, ერთხელ შეგიძლიათ, მიუთითოთ.\n"
+
+#: util/grub-protect.c:1486
+#, c-format
+msgid "--tpm2-evict can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1497
+#, c-format
+msgid "--tpm2-tpm2key can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1508
+#, c-format
+msgid "--tpm2-nvindex can only be specified once.\n"
+msgstr ""
+
+#: util/grub-protect.c:1535
+#, c-format
+msgid "--action is mandatory.\n"
+msgstr ""
+
+#: util/grub-protect.c:1545
+#, c-format
+msgid "--protector is mandatory and only 'tpm2' is currently supported.\n"
+msgstr ""
+
+#: util/grub-protect.c:1604
+msgid "Protect a cleartext key using a GRUB key protector that can retrieve the key during boot to unlock fully-encrypted disks automatically."
+msgstr ""
+
+#: util/grub-protect.c:1619
+#, c-format
+msgid "Could not parse arguments.\n"
 msgstr ""
 
 #: util/grub-render-label.c:60
@@ -6760,7 +7717,7 @@ msgstr ""
 msgid "cannot compress the kernel image"
 msgstr "ბირთვის გამოსახულების შეკუმშვა შეუძლებელია"
 
-#: util/mkimage.c:782 util/mkimage.c:1157
+#: util/mkimage.c:782 util/mkimage.c:1211
 #, c-format
 msgid "unknown compression %d"
 msgstr "შეკუმშვის უცნობი ალგორითმი %d"
@@ -6770,34 +7727,42 @@ msgstr "შეკუმშვის უცნობი ალგორითმ�
 msgid "section name %s length is bigger than %lu"
 msgstr ""
 
-#: util/mkimage.c:946
-msgid ".sbat section can be embedded into EFI images only"
+#: util/mkimage.c:933
+msgid "x509 public key can be support only to appended signature with powerpc-ieee1275 images"
 msgstr ""
 
-#: util/mkimage.c:1168
+#: util/mkimage.c:965
+msgid "SBAT data can be added only to EFI or powerpc-ieee1275 images"
+msgstr ""
+
+#: util/mkimage.c:968
+msgid "appended signature can be support only to powerpc-ieee1275 images"
+msgstr ""
+
+#: util/mkimage.c:1222
 msgid "Decompressor is too big"
 msgstr "გამშლელი მეტისმეტად დიდია"
 
-#: util/mkimage.c:1213
+#: util/mkimage.c:1267
 #, c-format
 msgid "core image is too big (0x%x > 0x%x)"
 msgstr "core ასლი ძალიან დიდია (0x%x > 0x%x)"
 
-#: util/mkimage.c:1220
+#: util/mkimage.c:1274
 #, c-format
 msgid "kernel image is too big (0x%x > 0x%x)"
 msgstr "ბირთვის ასლი ძალიან დიდია (0x%x > 0x%x)"
 
-#: util/mkimage.c:1300 util/mkimage.c:1569
+#: util/mkimage.c:1354 util/mkimage.c:1624
 #, c-format
 msgid "diskboot.img size must be %u bytes"
 msgstr "diskboot.img-ის ზომა %u ბაიტი უნდა იყოს"
 
-#: util/mkimage.c:1639
+#: util/mkimage.c:1694
 msgid "fwstart.img doesn't match the known good version. proceed at your own risk"
 msgstr ""
 
-#: util/mkimage.c:1643 util/mkimage.c:1669
+#: util/mkimage.c:1698 util/mkimage.c:1724
 msgid "firmware image is too big"
 msgstr "მიკროკოდის ასლი ძალიან დიდია"
 
@@ -7052,27 +8017,27 @@ msgstr ""
 msgid "MENU_ENTRY is a number, a menu item title or a menu item identifier."
 msgstr ""
 
-#: util/grub.d/00_header.in:141
+#: util/grub.d/00_header.in:161
 #, c-format
 msgid "Requested serial terminal but GRUB_SERIAL_COMMAND is unspecified. Default parameters will be used."
 msgstr ""
 
-#: util/grub.d/00_header.in:232
+#: util/grub.d/00_header.in:252
 #, c-format
 msgid "Found theme: %s\\n"
 msgstr "ნაპოვნია თემა: %s\\n"
 
-#: util/grub.d/00_header.in:268
+#: util/grub.d/00_header.in:288
 #, c-format
 msgid "Found background: %s\\n"
 msgstr "ნაპოვნია ფონი: %s\\n"
 
-#: util/grub.d/00_header.in:273
+#: util/grub.d/00_header.in:293
 #, c-format
 msgid "Unsupported image format"
 msgstr "გამოსახულების მხარდაუჭერელი ფორმატი"
 
-#: util/grub.d/00_header.in:292
+#: util/grub.d/00_header.in:312
 #, c-format
 msgid "Setting GRUB_TIMEOUT to a non-zero value when GRUB_HIDDEN_TIMEOUT is set is no longer supported."
 msgstr ""
@@ -7087,42 +8052,41 @@ msgstr "ნაპოვნია GNU Mach: %s"
 msgid "Found Hurd module: %s"
 msgstr "ნაპოვნია Hurd-ის მოდული: %s"
 
-#: util/grub.d/10_hurd.in:95
+#: util/grub.d/10_hurd.in:102
 #, c-format
 msgid "Some Hurd stuff found, but not enough to boot."
 msgstr ""
 
-#: util/grub.d/10_hurd.in:109
+#: util/grub.d/10_hurd.in:116
 #, c-format
 msgid "%s, with Hurd %s (recovery mode)"
 msgstr "%s, Hurd %s-ით (აღდგენის რეჟიმი)"
 
-#: util/grub.d/10_hurd.in:112
+#: util/grub.d/10_hurd.in:119
 #, c-format
 msgid "%s, with Hurd %s"
 msgstr "%s, Hurd %s-ით"
 
-#: util/grub.d/10_hurd.in:118 util/grub.d/10_kfreebsd.in:87
-#: util/grub.d/10_linux.in:105 util/grub.d/10_netbsd.in:113
-#: util/grub.d/20_linux_xen.in:131 util/grub.d/30_os-prober.in:293
+#: util/grub.d/10_hurd.in:125 util/grub.d/10_kfreebsd.in:87
+#: util/grub.d/10_netbsd.in:113 util/grub.d/30_os-prober.in:306
 #, c-format
 msgid "Please don't use old title `%s' for GRUB_DEFAULT, use `%s' (for versions before 2.00) or `%s' (for 2.00 or later)"
 msgstr ""
 
-#: util/grub.d/10_hurd.in:130
+#: util/grub.d/10_hurd.in:137
 #, c-format
 msgid "Loading GNU Mach ..."
 msgstr "GNU Mach-ის ჩატვირთვა ..."
 
-#: util/grub.d/10_hurd.in:148
+#: util/grub.d/10_hurd.in:155
 #, c-format
 msgid "Loading the Hurd ..."
 msgstr "Hurd-ის ჩატვირთვა ..."
 
 #. TRANSLATORS: %s is replaced with an OS name
-#: util/grub.d/10_hurd.in:252 util/grub.d/10_kfreebsd.in:243
+#: util/grub.d/10_hurd.in:259 util/grub.d/10_kfreebsd.in:243
 #: util/grub.d/10_linux.in:296 util/grub.d/10_netbsd.in:182
-#: util/grub.d/30_os-prober.in:269
+#: util/grub.d/30_os-prober.in:282
 #, c-format
 msgid "Advanced options for %s"
 msgstr "%s-ის დამატებითი პარამეტრები"
@@ -7157,17 +8121,7 @@ msgstr "ნაპოვნია FreeBSD-ის ბირთვი: %s\\n"
 msgid "Found kernel module directory: %s\\n"
 msgstr "ნაპოვნია ბირთვის მოდულების საქაღალდე: %s\\n"
 
-#: util/grub.d/10_linux.in:97
-#, c-format
-msgid "%s, with Linux %s (recovery mode)"
-msgstr "%s, ლინუქსით %s (აღდგენის რეჟიმი)"
-
-#: util/grub.d/10_linux.in:99
-#, c-format
-msgid "%s, with Linux %s"
-msgstr "%s, ლინუქსით %s"
-
-#: util/grub.d/10_linux.in:143 util/grub.d/20_linux_xen.in:147
+#: util/grub.d/10_linux.in:143
 #, c-format
 msgid "Loading Linux %s ..."
 msgstr "ლინუქსის წაკითხვა: %s ..."
@@ -7232,8 +8186,8 @@ msgstr "(64-ბიტიანი)"
 
 #. TRANSLATORS: it refers on the OS residing on device %s
 #: util/grub.d/10_xnu.in:38 util/grub.d/30_os-prober.in:56
-#: util/grub.d/30_os-prober.in:156 util/grub.d/30_os-prober.in:188
-#: util/grub.d/30_os-prober.in:229 util/grub.d/30_os-prober.in:309
+#: util/grub.d/30_os-prober.in:163 util/grub.d/30_os-prober.in:198
+#: util/grub.d/30_os-prober.in:242 util/grub.d/30_os-prober.in:322
 #, c-format
 msgid "(on %s)"
 msgstr "(%s-ზე)"
@@ -7252,16 +8206,6 @@ msgstr "%s, Xen-ით %s და ლინუქსი %s (აღდგენი
 #, c-format
 msgid "%s, with Xen %s and Linux %s"
 msgstr "%s, Xen-ით %s და ლინუქსი %s"
-
-#: util/grub.d/20_linux_xen.in:135
-#, c-format
-msgid "%s, with Xen hypervisor"
-msgstr "%s, Xen-ის ჰაიპერვაიზორით"
-
-#: util/grub.d/20_linux_xen.in:146
-#, c-format
-msgid "Loading Xen %s ..."
-msgstr "Xen %s-ის ჩატვირთვა ..."
 
 #: util/grub.d/20_linux_xen.in:172
 #, c-format
@@ -7289,13 +8233,18 @@ msgstr ""
 msgid "os-prober will be executed to detect other bootable partitions.\\nIts output will be used to detect bootable binaries on them and create new boot entries."
 msgstr ""
 
-#: util/grub.d/30_os-prober.in:151
+#: util/grub.d/30_os-prober.in:121
+#, c-format
+msgid "GRUB_OS_PROBER_SKIP_LIST contains deprecated <UUID>@/dev/* notation. The @/dev/* suffix is ignored."
+msgstr ""
+
+#: util/grub.d/30_os-prober.in:158
 #, c-format
 msgid "Found %s on %s\\n"
 msgstr "ნაპოვნია %s %s-ზე\\n"
 
 #. TRANSLATORS: %s is replaced by OS name.
-#: util/grub.d/30_os-prober.in:347
+#: util/grub.d/30_os-prober.in:360
 #, c-format
 msgid "%s is not yet supported by grub-mkconfig.\\n"
 msgstr "%s ჯერ მხარდაუჭერელია grub-mkconfig-ის მიერ.\\n"
@@ -7305,11 +8254,30 @@ msgstr "%s ჯერ მხარდაუჭერელია grub-mkconfig-�
 msgid "Adding boot menu entry for UEFI Firmware Settings ...\\n"
 msgstr ""
 
+#~ msgid "unsupported instruction"
+#~ msgstr "მხარდაუჭერელი ინსტრუქცია"
+
+#~ msgid "use '"
+#~ msgstr "გამოიყენეთ '"
+
+#, c-format
+#~ msgid "%s, with Linux %s (recovery mode)"
+#~ msgstr "%s, ლინუქსით %s (აღდგენის რეჟიმი)"
+
+#, c-format
+#~ msgid "%s, with Linux %s"
+#~ msgstr "%s, ლინუქსით %s"
+
+#, c-format
+#~ msgid "%s, with Xen hypervisor"
+#~ msgstr "%s, Xen-ის ჰაიპერვაიზორით"
+
+#, c-format
+#~ msgid "Loading Xen %s ..."
+#~ msgstr "Xen %s-ის ჩატვირთვა ..."
+
 #~ msgid "SOURCE|-u UUID|-a|-b"
 #~ msgstr "წყარო|-u UUID|-a|-b"
 
 #~ msgid "Linux not supported yet"
 #~ msgstr "ლინუქსი ჯერ მხარდაჭერილი არაა"
-
-#~ msgid "interpret is not supported"
-#~ msgstr "ინტერპრეტირება მხარდაუჭერელია"
