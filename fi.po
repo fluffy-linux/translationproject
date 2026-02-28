@@ -348,8 +348,8 @@ msgstr "”"
 msgid "%s: end of file"
 msgstr "%s: tiedoston loppu"
 
-#: lib/randread.c:128 src/du.c:1074 src/md5sum.c:803 src/od.c:954
-#: src/tac.c:251 src/tac.c:357 src/tac.c:515 src/tac.c:596 src/wc.c:824
+#: lib/randread.c:128 src/du.c:1074 src/md5sum.c:803 src/od.c:954 src/tac.c:251
+#: src/tac.c:357 src/tac.c:515 src/tac.c:596 src/wc.c:824
 #, c-format
 msgid "%s: read error"
 msgstr "%s: lukuvirhe"
@@ -854,17 +854,16 @@ msgid "%s%s argument '%s' too large"
 msgstr "%s%s-argumentti ”%s” on liian suuri"
 
 #. This is a proper name. See the gettext manual, section Names.
-#: src/basename.c:29 src/chgrp.c:38 src/chmod.c:39 src/chown.c:37
-#: src/comm.c:39 src/cp.c:48 src/csplit.c:45 src/cut.c:46 src/date.c:40
-#: src/dd.c:45 src/df.c:49 src/dirname.c:32 src/du.c:55 src/env.c:39
-#: src/expand.c:49 src/fold.c:36 src/groups.c:36 src/head.c:47 src/id.c:42
-#: src/install.c:51 src/ln.c:52 src/ls.c:137 src/mkdir.c:39 src/mkfifo.c:36
-#: src/mknod.c:37 src/mv.c:43 src/nice.c:40 src/nl.c:42 src/paste.c:53
-#: src/pathchk.c:32 src/pinky.c:38 src/printenv.c:44 src/printf.c:68
-#: src/rm.c:41 src/rmdir.c:37 src/stty.c:68 src/sum.c:39 src/tac.c:58
-#: src/tail.c:77 src/tee.c:38 src/touch.c:45 src/tty.c:44 src/uname.c:61
-#: src/unexpand.c:50 src/uniq.c:41 src/uptime.c:46 src/users.c:36 src/wc.c:51
-#: src/who.c:51 src/yes.c:32
+#: src/basename.c:29 src/chgrp.c:38 src/chmod.c:39 src/chown.c:37 src/comm.c:39
+#: src/cp.c:48 src/csplit.c:45 src/cut.c:46 src/date.c:40 src/dd.c:45
+#: src/df.c:49 src/dirname.c:32 src/du.c:55 src/env.c:39 src/expand.c:49
+#: src/fold.c:36 src/groups.c:36 src/head.c:47 src/id.c:42 src/install.c:51
+#: src/ln.c:52 src/ls.c:137 src/mkdir.c:39 src/mkfifo.c:36 src/mknod.c:37
+#: src/mv.c:43 src/nice.c:40 src/nl.c:42 src/paste.c:53 src/pathchk.c:32
+#: src/pinky.c:38 src/printenv.c:44 src/printf.c:68 src/rm.c:41 src/rmdir.c:37
+#: src/stty.c:68 src/sum.c:39 src/tac.c:58 src/tail.c:77 src/tee.c:38
+#: src/touch.c:45 src/tty.c:44 src/uname.c:61 src/unexpand.c:50 src/uniq.c:41
+#: src/uptime.c:46 src/users.c:36 src/wc.c:51 src/who.c:51 src/yes.c:32
 msgid "David MacKenzie"
 msgstr "David MacKenzie"
 
@@ -931,9 +930,9 @@ msgstr "operandi puuttuu"
 #: src/hostname.c:111 src/install.c:985 src/join.c:969 src/link.c:84
 #: src/ln.c:593 src/logname.c:70 src/mknod.c:182 src/mv.c:451 src/nproc.c:115
 #: src/od.c:1871 src/ptx.c:2082 src/seq.c:639 src/shuf.c:491 src/sort.c:4596
-#: src/split.c:1554 src/tr.c:1768 src/tsort.c:559 src/tty.c:113
-#: src/uname.c:252 src/uniq.c:520 src/uniq.c:537 src/unlink.c:80
-#: src/uptime.c:252 src/users.c:145 src/wc.c:758 src/who.c:831 src/whoami.c:78
+#: src/split.c:1554 src/tr.c:1768 src/tsort.c:559 src/tty.c:113 src/uname.c:252
+#: src/uniq.c:520 src/uniq.c:537 src/unlink.c:80 src/uptime.c:252
+#: src/users.c:145 src/wc.c:758 src/who.c:831 src/whoami.c:78
 #, c-format
 msgid "extra operand %s"
 msgstr "ylimääräinen operandi %s"
@@ -1130,15 +1129,17 @@ msgstr ""
 "  -s, --squeeze-blank      älä tulosta peräkkäisiä tyhjiä rivejä\n"
 
 #: src/cat.c:107
-msgid ""
-"  -t                       equivalent to -vT\n"
-"  -T, --show-tabs          display TAB characters as ^I\n"
-"  -u                       (ignored)\n"
-"  -v, --show-nonprinting   use ^ and M- notation, except for LFD and TAB\n"
+msgid "  -t                       equivalent to -vT\n"
+msgstr "  -t                       sama kuin -vT\n"
+
+msgid "  -T, --show-tabs          display TAB characters as ^I\n"
+msgstr "  -T, --show-tabs          näytä sarkaimet merkinnällä ^I\n"
+
+msgid "  -u                       (ignored)\n"
+msgstr "  -u                       (ei huomioida)\n"
+
+msgid "  -v, --show-nonprinting   use ^ and M- notation, except for LFD and TAB\n"
 msgstr ""
-"  -t                       sama kuin -vT\n"
-"  -T, --show-tabs          näytä sarkaimet merkinnällä ^I\n"
-"  -u                       (ei huomioida)\n"
 "  -v, --show-nonprinting   käytä merkintöjä ^ ja M- muille kuin rivinvaihdolle\n"
 "                             ja sarkaimelle\n"
 
@@ -1899,8 +1900,8 @@ msgstr "  --output-delimiter=STR erilliset sarakkeet, joissa on STR\n"
 msgid "  --total           output a summary\n"
 msgstr "  --yhteenvedon kokonaistuloste\n"
 
-#: src/comm.c:147 src/cut.c:178 src/head.c:134 src/numfmt.c:945
-#: src/paste.c:452 src/tail.c:312
+#: src/comm.c:147 src/cut.c:178 src/head.c:134 src/numfmt.c:945 src/paste.c:452
+#: src/tail.c:312
 #, fuzzy
 msgid "  -z, --zero-terminated    line delimiter is NUL, not newline\n"
 msgstr "  -z, --zero-terminated     päätä rivit 0-tavuun, ei rivinvaihtoon\n"
@@ -2362,13 +2363,17 @@ msgstr ""
 
 #: src/cp.c:182
 msgid ""
-"  -n, --no-clobber             do not overwrite an existing file (overrides\n"
+"  -n, --no-clobber\n"
+"         do not overwrite an existing file (overrides\n"
 "                                 a previous -i option)\n"
-"  -P, --no-dereference         never follow symbolic links in SOURCE\n"
 msgstr ""
 "  -n, --no-clobber             älä ylikirjoita olemassa olevaa tiedostoa\n"
 "                                 (kumoaa aiemman -i-valitsimen)\n"
-"  -P, --no-dereference         älä koskaan seuraa LÄHTEEN symbolisia linkkejä\n"
+
+msgid ""
+"  -P, --no-dereference\n"
+"         never follow symbolic links in SOURCE\n"
+msgstr "  -P, --no-dereference         älä koskaan seuraa LÄHTEEN symbolisia linkkejä\n"
 
 #: src/cp.c:187
 #, fuzzy
@@ -2386,11 +2391,14 @@ msgstr ""
 
 #: src/cp.c:195
 msgid ""
-"      --no-preserve=ATTR_LIST  don't preserve the specified attributes\n"
-"      --parents                use full source file name under DIRECTORY\n"
-msgstr ""
-"      --no-preserve=OMIN.LUETT älä säilytä annettuja ominaisuuksia\n"
-"      --parents                lisää lähdepolku HAKEMISTOon\n"
+"      --no-preserve=ATTR_LIST\n"
+"         don't preserve the specified attributes\n"
+msgstr "      --no-preserve=OMIN.LUETT älä säilytä annettuja ominaisuuksia\n"
+
+msgid ""
+"      --parents\n"
+"         use full source file name under DIRECTORY\n"
+msgstr "      --parents                lisää lähdepolku HAKEMISTOon\n"
 
 #: src/cp.c:199
 #, fuzzy
@@ -2421,28 +2429,61 @@ msgstr ""
 # parempi suomennos overridelle kuin "kumoa"?
 #: src/cp.c:210
 msgid ""
-"  -s, --symbolic-link          make symbolic links instead of copying\n"
-"  -S, --suffix=SUFFIX          override the usual backup suffix\n"
-"  -t, --target-directory=DIRECTORY  copy all SOURCE arguments into DIRECTORY\n"
-"  -T, --no-target-directory    treat DEST as a normal file\n"
+"  -s, --symbolic-link\n"
+"         make symbolic links instead of copying\n"
+msgstr "  -s, --symbolic-link          tee symbolisia linkkejä kopioinnin sijaan\n"
+
+#, fuzzy
+msgid ""
+"  -S, --suffix=SUFFIX\n"
+"         override the usual backup suffix\n"
 msgstr ""
-"  -s, --symbolic-link          tee symbolisia linkkejä kopioinnin sijaan\n"
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
 "  -S, --suffix=JÄLKILIITE      syrjäytä tavanomainen varmuuskopion jälkiliite\n"
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
+"  -S, --suffix=JÄLKILIITE  kumoa tavanomainen varmuuskopion jälkiliite\n"
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
+"  -S, --suffix=JÄLKILIITE      korvaa tavanomainen varmuuskopioiden jälkiliite\n"
+
+#, fuzzy
+msgid ""
+"  -t, --target-directory=DIRECTORY\n"
+"         copy all SOURCE arguments into DIRECTORY\n"
+msgstr ""
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
 "  -t, --target-directory=HAK   siirrä kaikki LÄHDE-argumentit HAKemistoon\n"
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
+"  -t, --target-directory=HAKEMISTO  kopioi kaikki LÄHDEargumentit HAKEMISTOon\n"
+
+#, fuzzy
+msgid ""
+"  -T, --no-target-directory\n"
+"         treat DEST as a normal file\n"
+msgstr ""
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
 "  -T, --no-target-directory    käsittele KOHDE normaalina tiedostona\n"
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
+"  -T, --no-target-directory  käsittele KOHDEtta normaalina tiedostona\n"
 
 #: src/cp.c:216
 msgid ""
-"  -u, --update                 copy only when the SOURCE file is newer\n"
+"  -u, --update\n"
+"         copy only when the SOURCE file is newer\n"
 "                                 than the destination file or when the\n"
 "                                 destination file is missing\n"
-"  -v, --verbose                explain what is being done\n"
-"  -x, --one-file-system        stay on this file system\n"
 msgstr ""
 "  -u, --update                 kopioi vain jos LÄHDEtiedosto on uudempi kuin\n"
 "                                 kohde, tai jos kohdetiedosto puuttuu\n"
-"  -v, --verbose                selitä mitä tapahtuu\n"
-"  -x, --one-file-system        pysy tässä tiedostojärjestelmässä\n"
+
+msgid ""
+"  -v, --verbose\n"
+"         explain what is being done\n"
+msgstr "  -v, --verbose                selitä mitä tapahtuu\n"
+
+msgid ""
+"  -x, --one-file-system\n"
+"         stay on this file system\n"
+msgstr "  -x, --one-file-system        pysy tässä tiedostojärjestelmässä\n"
 
 #: src/cp.c:223
 #, fuzzy
@@ -2807,25 +2848,35 @@ msgstr ""
 
 #: src/cut.c:158
 msgid ""
-"  -b, --bytes=LIST        select only these bytes\n"
-"  -c, --characters=LIST   select only these characters\n"
-"  -d, --delimiter=DELIM   use DELIM instead of TAB for field delimiter\n"
-msgstr ""
-"  -b, --bytes=LUETTELO    tulosta vain nämä tavut\n"
-"  -c, --characters=LUETTELO  tulosta vain nämä merkit\n"
-"  -d, --delimiter=RAJOIT  käytä RAJOITinta kenttien rajana sarkaimen sijaan\n"
+"  -b, --bytes=LIST\n"
+"         select only these bytes\n"
+msgstr "  -b, --bytes=LUETTELO    tulosta vain nämä tavut\n"
+
+msgid ""
+"  -c, --characters=LIST\n"
+"         select only these characters\n"
+msgstr "  -c, --characters=LUETTELO  tulosta vain nämä merkit\n"
+
+msgid ""
+"  -d, --delimiter=DELIM\n"
+"         use DELIM instead of TAB for field delimiter\n"
+msgstr "  -d, --delimiter=RAJOIT  käytä RAJOITinta kenttien rajana sarkaimen sijaan\n"
 
 #: src/cut.c:163
 msgid ""
-"  -f, --fields=LIST       select only these fields;  also print any line\n"
+"  -f, --fields=LIST\n"
+"         select only these fields;  also print any line\n"
 "                            that contains no delimiter character, unless\n"
 "                            the -s option is specified\n"
-"  -n                      (ignored)\n"
 msgstr ""
 "  -f, --fields=LUETTELO   tulosta vain nämä kentät; tulosta myös rajoitinta\n"
 "                            sisältämättömät rivit ellei valitsinta -s ole\n"
 "                            annettu\n"
-"  -n                      (ei huomioida)\n"
+
+msgid ""
+"  -n\n"
+"         (ignored)\n"
+msgstr "  -n                      (ei huomioida)\n"
 
 #: src/cut.c:169
 #, fuzzy
@@ -2838,11 +2889,15 @@ msgstr ""
 
 #: src/cut.c:173
 msgid ""
-"  -s, --only-delimited    do not print lines not containing delimiters\n"
-"      --output-delimiter=STRING  use STRING as the output delimiter\n"
+"  -s, --only-delimited\n"
+"         do not print lines not containing delimiters\n"
+msgstr "  -s, --only-delimited    älä tulosta rajoitinta sisältämättömiä rivejä\n"
+
+msgid ""
+"      --output-delimiter=STRING\n"
+"         use STRING as the output delimiter\n"
 "                            the default is to use the input delimiter\n"
 msgstr ""
-"  -s, --only-delimited    älä tulosta rajoitinta sisältämättömiä rivejä\n"
 "      --output-delimiter=MERKKIJ  käytä MERKKIJonoa tulosteen rajoittimena\n"
 "                            oletus on käyttää syötteen rajoitinta\n"
 
@@ -3804,15 +3859,24 @@ msgstr ""
 
 #: src/df.c:1529
 msgid ""
-"  -i, --inodes          list inode information instead of block usage\n"
-"  -k                    like --block-size=1K\n"
-"  -l, --local           limit listing to local file systems\n"
-"      --no-sync         do not invoke sync before getting usage info (default)\n"
-msgstr ""
-"  -i, --inodes          näytä i-solmutiedot lohkotietojen sijaan\n"
-"  -k                    kuten --block-size=1K\n"
-"  -l, --local           rajoita listaus paikallisiin tiedostojärjestelmiin\n"
-"      --no-sync         älä kutsu synciä ennen tilatietojen selvittämistä (oletus)\n"
+"  -i, --inodes\n"
+"         list inode information instead of block usage\n"
+msgstr "  -i, --inodes          näytä i-solmutiedot lohkotietojen sijaan\n"
+
+msgid ""
+"  -k\n"
+"         like --block-size=1K\n"
+msgstr "  -k                    kuten --block-size=1K\n"
+
+msgid ""
+"  -l, --local\n"
+"         limit listing to local file systems\n"
+msgstr "  -l, --local           rajoita listaus paikallisiin tiedostojärjestelmiin\n"
+
+msgid ""
+"      --no-sync\n"
+"         do not invoke sync before getting usage info (default)\n"
+msgstr "      --no-sync         älä kutsu synciä ennen tilatietojen selvittämistä (oletus)\n"
 
 #: src/df.c:1536
 #, fuzzy
@@ -3898,16 +3962,21 @@ msgid ""
 "Output commands to set the LS_COLORS environment variable.\n"
 "\n"
 "Determine format of output:\n"
-"  -b, --sh, --bourne-shell    output Bourne shell code to set LS_COLORS\n"
-"  -c, --csh, --c-shell        output C shell code to set LS_COLORS\n"
-"  -p, --print-database        output defaults\n"
 msgstr ""
 "Tulosta komennot LS_COLORS-ympäristömuuttujan asettamiseksi.\n"
 "\n"
 "Tulosteen muodon valinta:\n"
-"  -b, --sh, --bourne-shell    tulosta Bourne shell -tyyppistä koodia\n"
-"  -c, --csh, --c-shell        tulosta C shell -tyyppistä koodia\n"
-"  -p, --print-database        tulosta oletukset\n"
+
+msgid "  -b, --sh, --bourne-shell    output Bourne shell code to set LS_COLORS\n"
+msgstr "  -b, --sh, --bourne-shell    tulosta Bourne shell -tyyppistä koodia\n"
+
+msgid "  -c, --csh, --c-shell        output C shell code to set LS_COLORS\n"
+msgstr "  -c, --csh, --c-shell        tulosta C shell -tyyppistä koodia\n"
+
+msgid ""
+"  -p, --print-database\n"
+"         output defaults\n"
+msgstr "  -p, --print-database        tulosta oletukset\n"
 
 #: src/dircolors.c:110
 msgid ""
@@ -4191,11 +4260,14 @@ msgstr ""
 msgid ""
 "Echo the STRING(s) to standard output.\n"
 "\n"
-"  -n             do not output the trailing newline\n"
 msgstr ""
 "Kaiuta MERKKIJONO(t) vakiotulosteeseen.\n"
 "\n"
-"  -n             älä lisää rivinvaihtoa loppuun\n"
+
+msgid ""
+"  -n\n"
+"         do not output the trailing newline\n"
+msgstr "  -n             älä lisää rivinvaihtoa loppuun\n"
 
 #: src/echo.c:52
 #, fuzzy
@@ -4939,12 +5011,13 @@ msgstr ""
 "                             koko tiedosto lukuun ottamatta N:ää viimeistä riviä\n"
 
 #: src/head.c:130
+msgid "  -q, --quiet, --silent    never print headers giving file names\n"
+msgstr "  -q, --quiet, --silent    älä koskaan tulosta tiedostonimen sisältäviä otsakkeita\n"
+
 msgid ""
-"  -q, --quiet, --silent    never print headers giving file names\n"
-"  -v, --verbose            always print headers giving file names\n"
-msgstr ""
-"  -q, --quiet, --silent    älä koskaan tulosta tiedostonimen sisältäviä otsakkeita\n"
-"  -v, --verbose            tulosta aina tiedostonimen sisältävät otsakkeet\n"
+"  -v, --verbose\n"
+"         always print headers giving file names\n"
+msgstr "  -v, --verbose            tulosta aina tiedostonimen sisältävät otsakkeet\n"
 
 #: src/head.c:139
 #, fuzzy
@@ -5250,22 +5323,47 @@ msgstr ""
 "Neljäs muoto: luo annettujen HAKEMISTOjen kaikki (puuttuvat) ylähakemistot.\n"
 "\n"
 
-#: src/install.c:648
+#: src/install.c:648 src/ln.c:429
+#, fuzzy
 msgid ""
-"      --backup[=CONTROL]  make a backup of each existing destination file\n"
-"  -b                  like --backup but does not accept an argument\n"
-"  -c                  (ignored)\n"
-"  -C, --compare       compare each pair of source and destination files, and\n"
-"                        in some cases, do not modify the destination at all\n"
-"  -d, --directory     treat all arguments as directory names; create all\n"
-"                        components of the specified directories\n"
+"      --backup[=CONTROL]\n"
+"         make a backup of each existing destination file\n"
 msgstr ""
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
 "      --backup[=MENETELMÄ]  varmuuskopioi jokainen olemassaoleva\n"
 "                        kohdetiedosto\n"
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
+"      --backup[=MENETELMÄ]    varmuuskopioi jokainen olemassaoleva\n"
+"                                kohdetiedosto\n"
+
+#, fuzzy
+msgid ""
+"  -b\n"
+"         like --backup but does not accept an argument\n"
+msgstr ""
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
 "  -b                  kuten --backup, mutta ei hyväksy argumenttia\n"
-"  -c                  (ei huomioida)\n"
+"#-#-#-#-#  - (coreutils 8.31.90)  #-#-#-#-#\n"
+"  -b                          kuten --backup, mutta ei hyväksy parametria\n"
+
+msgid ""
+"  -c\n"
+"         (ignored)\n"
+msgstr "  -c                  (ei huomioida)\n"
+
+msgid ""
+"  -C, --compare\n"
+"         compare each pair of source and destination files, and\n"
+"                        in some cases, do not modify the destination at all\n"
+msgstr ""
 "  -C, --compare       vertaile jokaista lähde-kohdetiedostoparia, ja\n"
 "                        älä muuta kohdetta lainkaan joissakin tapauksissa\n"
+
+msgid ""
+"  -d, --directory\n"
+"         treat all arguments as directory names; create all\n"
+"                        components of the specified directories\n"
+msgstr ""
 "  -d, --directory     kohtele kaikkia argumentteja hakemistoniminä; luo\n"
 "                        kaikki annetut hakemistot alihakemistoineen\n"
 
@@ -5288,23 +5386,27 @@ msgstr ""
 
 #: src/install.c:665
 msgid ""
-"  -p, --preserve-timestamps   apply access/modification times of SOURCE files\n"
+"  -p, --preserve-timestamps\n"
+"         apply access/modification times of SOURCE files\n"
 "                        to corresponding destination files\n"
-"  -s, --strip         strip symbol tables\n"
-"      --strip-program=PROGRAM  program used to strip binaries\n"
-"  -S, --suffix=SUFFIX  override the usual backup suffix\n"
-"  -t, --target-directory=DIRECTORY  copy all SOURCE arguments into DIRECTORY\n"
-"  -T, --no-target-directory  treat DEST as a normal file\n"
-"  -v, --verbose       print the name of each directory as it is created\n"
 msgstr ""
 "  -p, --preserve-timestamps   käytä LÄHDEtiedostojen käyttö/muutosaikoja\n"
 "                        vastaaviin kohdetiedostoihin\n"
-"  -s, --strip         riisu symbolitaulut\n"
-"      --strip-program=OHJELMA  binäärien riisumiseen käytettävä ohjelma\n"
-"  -S, --suffix=JÄLKILIITE  kumoa tavanomainen varmuuskopion jälkiliite\n"
-"  -t, --target-directory=HAKEMISTO  kopioi kaikki LÄHDEargumentit HAKEMISTOon\n"
-"  -T, --no-target-directory  käsittele KOHDEtta normaalina tiedostona\n"
-"  -v, --verbose       tulosta kunkin hakemiston nimi luotaessa\n"
+
+msgid ""
+"  -s, --strip\n"
+"         strip symbol tables\n"
+msgstr "  -s, --strip         riisu symbolitaulut\n"
+
+msgid ""
+"      --strip-program=PROGRAM\n"
+"         program used to strip binaries\n"
+msgstr "      --strip-program=OHJELMA  binäärien riisumiseen käytettävä ohjelma\n"
+
+msgid ""
+"  -v, --verbose\n"
+"         print the name of each directory as it is created\n"
+msgstr "  -v, --verbose       tulosta kunkin hakemiston nimi luotaessa\n"
 
 #: src/install.c:675
 #, fuzzy
@@ -5690,23 +5792,20 @@ msgstr ""
 "kovia linkkejä.\n"
 "\n"
 
-#: src/ln.c:429
 msgid ""
-"      --backup[=CONTROL]      make a backup of each existing destination file\n"
-"  -b                          like --backup but does not accept an argument\n"
 "  -d, -F, --directory         allow the superuser to attempt to hard link\n"
 "                                directories (note: will probably fail due to\n"
 "                                system restrictions, even for the superuser)\n"
-"  -f, --force                 remove existing destination files\n"
 msgstr ""
-"      --backup[=MENETELMÄ]    varmuuskopioi jokainen olemassaoleva\n"
-"                                kohdetiedosto\n"
-"  -b                          kuten --backup, mutta ei hyväksy parametria\n"
 "  -d, -F, --directory         salli pääkäyttäjän yrittää hakemistojen\n"
 "                                kovalinkitystä (huom: todennäköisesti\n"
 "                                epäonnistuu järjestelmän rajoitusten vuoksi\n"
 "                                myös pääkäyttäjältä)\n"
-"  -f, --force                 poista olemassaolevat kohdetiedostot\n"
+
+msgid ""
+"  -f, --force\n"
+"         remove existing destination files\n"
+msgstr "  -f, --force                 poista olemassaolevat kohdetiedostot\n"
 
 #: src/ln.c:437
 #, fuzzy
@@ -6067,16 +6166,24 @@ msgstr ""
 
 #: src/ls.c:5427
 msgid ""
-"  -l                         use a long listing format\n"
-"  -L, --dereference          when showing file information for a symbolic\n"
+"  -l\n"
+"         use a long listing format\n"
+msgstr "  -l                         käytä pitkää luettelumuotoa\n"
+
+msgid ""
+"  -L, --dereference\n"
+"         when showing file information for a symbolic\n"
 "                               link, show information for the file the link\n"
 "                               references rather than for the link itself\n"
-"  -m                         fill width with a comma separated list of entries\n"
 msgstr ""
-"  -l                         käytä pitkää luettelumuotoa\n"
 "  -L, --dereference          näytettäessä symbolisen linkin tietoja,\n"
 "                               näytä linkin kohteen tiedot, ei linkin\n"
 "                               itsensä tietoja\n"
+
+msgid ""
+"  -m\n"
+"         fill width with a comma separated list of entries\n"
+msgstr ""
 "  -m                         näytä tiedostonimet pilkuilla erotettuna\n"
 "                               luettelona\n"
 
@@ -6119,13 +6226,19 @@ msgstr ""
 
 #: src/ls.c:5453
 msgid ""
-"  -r, --reverse              reverse order while sorting\n"
-"  -R, --recursive            list subdirectories recursively\n"
-"  -s, --size                 print the allocated size of each file, in blocks\n"
-msgstr ""
-"  -r, --reverse              käännä lajittelun järjestys\n"
-"  -R, --recursive            luettele alihakemistot rekursiivisesti\n"
-"  -s, --size                 tulosta kunkin tiedoston varaama koko lohkoina\n"
+"  -r, --reverse\n"
+"         reverse order while sorting\n"
+msgstr "  -r, --reverse              käännä lajittelun järjestys\n"
+
+msgid ""
+"  -R, --recursive\n"
+"         list subdirectories recursively\n"
+msgstr "  -R, --recursive            luettele alihakemistot rekursiivisesti\n"
+
+msgid ""
+"  -s, --size\n"
+"         print the allocated size of each file, in blocks\n"
+msgstr "  -s, --size                 tulosta kunkin tiedoston varaama koko lohkoina\n"
 
 #: src/ls.c:5458
 #, fuzzy
@@ -6777,13 +6890,12 @@ msgstr ""
 
 #: src/mv.c:313
 msgid ""
-"      --strip-trailing-slashes  remove any trailing slashes from each SOURCE\n"
+"      --strip-trailing-slashes\n"
+"         remove any trailing slashes from each SOURCE\n"
 "                                 argument\n"
-"  -S, --suffix=SUFFIX          override the usual backup suffix\n"
 msgstr ""
 "      --strip-trailing-slashes poista /-merkit jokaisen LÄHDEargumentin\n"
 "                                 perästä\n"
-"  -S, --suffix=JÄLKILIITE      korvaa tavanomainen varmuuskopioiden jälkiliite\n"
 
 #: src/mv.c:318
 #, fuzzy
@@ -7628,19 +7740,34 @@ msgstr ""
 
 #: src/od.c:377
 msgid ""
-"  -f   same as -t fF, select floats\n"
-"  -i   same as -t dI, select decimal ints\n"
-"  -l   same as -t dL, select decimal longs\n"
-"  -o   same as -t o2, select octal 2-byte units\n"
-"  -s   same as -t d2, select decimal 2-byte units\n"
-"  -x   same as -t x2, select hexadecimal 2-byte units\n"
-msgstr ""
-"  -f   sama kuin -t fF, valitse liukuluvut\n"
-"  -i   sama kuin -t dI, valitse 10-kantaiset kokonaisluvut\n"
-"  -l   sama kuin -t dL, valitse 10-kantaiset pitkät kokonaisluvut\n"
-"  -o   sama kuin -t o2, valitse 8-kantaiset 2:n tavun yksiköt\n"
-"  -s   sama kuin -t d2, valitse 10-kantaiset 2:n tavun yksiköt\n"
-"  -x   sama kuin -t x2, valitse 16-kantaiset 2:n tavun yksiköt\n"
+"  -f\n"
+"         same as -t fF, select floats\n"
+msgstr "  -f   sama kuin -t fF, valitse liukuluvut\n"
+
+msgid ""
+"  -i\n"
+"         same as -t dI, select decimal ints\n"
+msgstr "  -i   sama kuin -t dI, valitse 10-kantaiset kokonaisluvut\n"
+
+msgid ""
+"  -l\n"
+"         same as -t dL, select decimal longs\n"
+msgstr "  -l   sama kuin -t dL, valitse 10-kantaiset pitkät kokonaisluvut\n"
+
+msgid ""
+"  -o\n"
+"         same as -t o2, select octal 2-byte units\n"
+msgstr "  -o   sama kuin -t o2, valitse 8-kantaiset 2:n tavun yksiköt\n"
+
+msgid ""
+"  -s\n"
+"         same as -t d2, select decimal 2-byte units\n"
+msgstr "  -s   sama kuin -t d2, valitse 10-kantaiset 2:n tavun yksiköt\n"
+
+msgid ""
+"  -x\n"
+"         same as -t x2, select hexadecimal 2-byte units\n"
+msgstr "  -x   sama kuin -t x2, valitse 16-kantaiset 2:n tavun yksiköt\n"
 
 #: src/od.c:385
 #, fuzzy
@@ -7787,11 +7914,16 @@ msgstr ""
 
 #: src/paste.c:448
 msgid ""
-"  -d, --delimiters=LIST   reuse characters from LIST instead of TABs\n"
-"  -s, --serial            paste one file at a time instead of in parallel\n"
+"  -d, --delimiters=LIST\n"
+"         reuse characters from LIST instead of TABs\n"
 msgstr ""
 "  -d, --delimiters=LUETTELO  käytä uudelleen LUETTELOn merkkejä sarkainten\n"
 "                            sijaan\n"
+
+msgid ""
+"  -s, --serial\n"
+"         paste one file at a time instead of in parallel\n"
+msgstr ""
 "  -s, --serial            liitä yksi tiedosto kerrallaan rinnakkaisuuden\n"
 "                            sijaan\n"
 
@@ -7942,16 +8074,27 @@ msgstr ""
 
 #: src/pinky.c:498
 msgid ""
-"  -f              omit the line of column headings in short format\n"
-"  -w              omit the user's full name in short format\n"
-"  -i              omit the user's full name and remote host in short format\n"
-"  -q              omit the user's full name, remote host and idle time\n"
-"                  in short format\n"
+"  -f\n"
+"         omit the line of column headings in short format\n"
+msgstr "  -f              älä näytä otsakeriviä lyhyessä mallissa\n"
+
+msgid ""
+"  -w\n"
+"         omit the user's full name in short format\n"
+msgstr "  -w              älä näytä käyttäjän koko nimeä lyhyessä mallissa\n"
+
+msgid ""
+"  -i\n"
+"         omit the user's full name and remote host in short format\n"
 msgstr ""
-"  -f              älä näytä otsakeriviä lyhyessä mallissa\n"
-"  -w              älä näytä käyttäjän koko nimeä lyhyessä mallissa\n"
 "  -i              älä näytä käyttäjän koko nimeä ja etäkonetta lyhyessä\n"
 "                  mallissa\n"
+
+msgid ""
+"  -q\n"
+"         omit the user's full name, remote host and idle time\n"
+"                  in short format\n"
+msgstr ""
 "  -q              älä näytä käyttäjän koko nimeä, etäkonetta ja joutenoloaikaa\n"
 "                  lyhyessä mallissa\n"
 
@@ -8076,17 +8219,24 @@ msgstr ""
 
 #: src/pr.c:2757
 msgid ""
-"  -a, --across      print columns across rather than down, used together\n"
+"  -a, --across\n"
+"         print columns across rather than down, used together\n"
 "                    with -COLUMN\n"
-"  -c, --show-control-chars\n"
-"                    use hat notation (^G) and octal backslash notation\n"
-"  -d, --double-space\n"
-"                    double space the output\n"
 msgstr ""
 "  -a, --across      tulosta rivit palstoitettuna vaaka-, ei pystysuunnassa,\n"
 "                    käytetään yhdessä valitsimen -PALSTA kanssa\n"
+
+msgid ""
+"  -c, --show-control-chars\n"
+"                    use hat notation (^G) and octal backslash notation\n"
+msgstr ""
 "  -c, --show-control-chars\n"
 "                    käytä hattumerkintää (^G) ja oktaalista kenoviivamerkintää\n"
+
+msgid ""
+"  -d, --double-space\n"
+"                    double space the output\n"
+msgstr ""
 "  -d, --double-space\n"
 "                    tulosta käyttäen kaksinkertaista riviväliä\n"
 
@@ -8094,17 +8244,23 @@ msgstr ""
 msgid ""
 "  -D, --date-format=FORMAT\n"
 "                    use FORMAT for the header date\n"
+msgstr ""
+"  -D, --date-format=MUOTO\n"
+"                    käytä MUOTOa otsakkeen päiväyksessä\n"
+
+msgid ""
 "  -e[CHAR[WIDTH]], --expand-tabs[=CHAR[WIDTH]]\n"
 "                    expand input CHARs (TABs) to tab WIDTH (8)\n"
+msgstr ""
+"  -e[MERKKI[LEVEYS]], --expand-tabs[=MERKKI[LEVEYS]]\n"
+"                    laajenna syöteMERKIT (sarkaimet) sarkainLEVEYTeen (8)\n"
+
+msgid ""
 "  -F, -f, --form-feed\n"
 "                    use form feeds instead of newlines to separate pages\n"
 "                    (by a 3-line page header with -F or a 5-line header\n"
 "                    and trailer without -F)\n"
 msgstr ""
-"  -D, --date-format=MUOTO\n"
-"                    käytä MUOTOa otsakkeen päiväyksessä\n"
-"  -e[MERKKI[LEVEYS]], --expand-tabs[=MERKKI[LEVEYS]]\n"
-"                    laajenna syöteMERKIT (sarkaimet) sarkainLEVEYTeen (8)\n"
 "  -F, -f, --form-feed\n"
 "                    käytä arkinsyöttöä rivinvaihtojen sijaan sivujen\n"
 "                    erottamiseen (3-rivisellä sivuotsakkeella valitsimen -F\n"
@@ -8466,31 +8622,35 @@ msgstr ""
 
 # Osa on aika hämäriä.
 #: src/ptx.c:1840
-msgid ""
-"  -W, --word-regexp=REGEXP       use REGEXP to match each keyword\n"
-"  -b, --break-file=FILE          word break characters in this FILE\n"
-"  -f, --ignore-case              fold lower case to upper case for sorting\n"
-"  -g, --gap-size=NUMBER          gap size in columns between output fields\n"
-"  -i, --ignore-file=FILE         read ignore word list from FILE\n"
-"  -o, --only-file=FILE           read only word list from this FILE\n"
+msgid "  -W, --word-regexp=REGEXP       use REGEXP to match each keyword\n"
 msgstr ""
 "  -W, --word-regexp=SÄÄNNLAUS    käytä SÄÄNNLAUSetta kunkin avainsanan\n"
 "                                   täsmäämiseen\n"
-"  -b, --break-file=TIEDOSTO      sanankatkaisumerkit tässä TIEDOSTOssa\n"
-"  -f, --ignore-case              älä huomioi kirjainkokoa\n"
-"  -g, --gap-size=MÄÄRÄ           tuloskenttien välin koko sarakkeina\n"
-"  -i, --ignore-file=TIEDOSTO     lue huomioimatta jätettävät sanat TIEDOSTOsta\n"
-"  -o, --only-file=TIEDOSTO       lue ainoiden sanojen luettelo tästä TIEDOSTOsta\n"
+
+msgid "  -b, --break-file=FILE          word break characters in this FILE\n"
+msgstr "  -b, --break-file=TIEDOSTO      sanankatkaisumerkit tässä TIEDOSTOssa\n"
+
+msgid "  -f, --ignore-case              fold lower case to upper case for sorting\n"
+msgstr "  -f, --ignore-case              älä huomioi kirjainkokoa\n"
+
+msgid "  -g, --gap-size=NUMBER          gap size in columns between output fields\n"
+msgstr "  -g, --gap-size=MÄÄRÄ           tuloskenttien välin koko sarakkeina\n"
+
+msgid "  -i, --ignore-file=FILE         read ignore word list from FILE\n"
+msgstr "  -i, --ignore-file=TIEDOSTO     lue huomioimatta jätettävät sanat TIEDOSTOsta\n"
+
+msgid "  -o, --only-file=FILE           read only word list from this FILE\n"
+msgstr "  -o, --only-file=TIEDOSTO       lue ainoiden sanojen luettelo tästä TIEDOSTOsta\n"
 
 #: src/ptx.c:1848
-msgid ""
-"  -r, --references               first field of each line is a reference\n"
-"  -t, --typeset-mode               - not implemented -\n"
-"  -w, --width=NUMBER             output width in columns, reference excluded\n"
-msgstr ""
-"  -r, --references               kunkin rivin ensimmäinen kenttä on viite\n"
-"  -t, --typeset-mode               - ei ole toteutettu -\n"
-"  -w, --width=MÄÄRÄ              tulosteleveys sarakkeina, viite poistettuna\n"
+msgid "  -r, --references               first field of each line is a reference\n"
+msgstr "  -r, --references               kunkin rivin ensimmäinen kenttä on viite\n"
+
+msgid "  -t, --typeset-mode               - not implemented -\n"
+msgstr "  -t, --typeset-mode               - ei ole toteutettu -\n"
+
+msgid "  -w, --width=NUMBER             output width in columns, reference excluded\n"
+msgstr "  -w, --width=MÄÄRÄ              tulosteleveys sarakkeina, viite poistettuna\n"
 
 #: src/ptx.c:1945
 #, fuzzy, c-format
@@ -9904,7 +10064,8 @@ msgstr ""
 
 #: src/split.c:256
 msgid ""
-"      --verbose           print a diagnostic just before each\n"
+"      --verbose\n"
+"         print a diagnostic just before each\n"
 "                            output file is opened\n"
 msgstr ""
 "      --verbose           näytä ilmoitus juuri ennen kunkin\n"
@@ -11917,48 +12078,46 @@ msgstr ""
 "  MERKKIJONO1 != MERKKIJONO2  merkkijonot eivät ole yhteneväiset\n"
 
 #: src/test.c:723
-msgid ""
-"\n"
-"  INTEGER1 -eq INTEGER2   INTEGER1 is equal to INTEGER2\n"
-"  INTEGER1 -ge INTEGER2   INTEGER1 is greater than or equal to INTEGER2\n"
-"  INTEGER1 -gt INTEGER2   INTEGER1 is greater than INTEGER2\n"
-"  INTEGER1 -le INTEGER2   INTEGER1 is less than or equal to INTEGER2\n"
-"  INTEGER1 -lt INTEGER2   INTEGER1 is less than INTEGER2\n"
-"  INTEGER1 -ne INTEGER2   INTEGER1 is not equal to INTEGER2\n"
-msgstr ""
-"\n"
-"  KOK.LUKU1 -eq KOK.LUKU2  KOK.LUKU1 on yhtäsuuri kuin KOK.LUKU2\n"
-"  KOK.LUKU1 -ge KOK.LUKU2  KOK.LUKU1 on suurempi tai yhtäsuuri kuin KOK.LUKU2\n"
-"  KOK.LUKU1 -gt KOK.LUKU2  KOK.LUKU1 on suurempi kuin KOK.LUKU2\n"
-"  KOK.LUKU1 -le KOK.LUKU2  KOK.LUKU1 on pienempi tai yhtäsuuri kuin KOK.LUKU2\n"
-"  KOK.LUKU1 -lt KOK.LUKU2  KOK.LUKU1 on pienempi kuin KOK.LUKU2\n"
-"  KOK.LUKU1 -ne KOK.LUKU2  KOK.LUKU1 on erisuuri kuin KOK.LUKU2\n"
+msgid "  INTEGER1 -eq INTEGER2   INTEGER1 is equal to INTEGER2\n"
+msgstr "  KOK.LUKU1 -eq KOK.LUKU2  KOK.LUKU1 on yhtäsuuri kuin KOK.LUKU2\n"
+
+msgid "  INTEGER1 -ge INTEGER2   INTEGER1 is greater than or equal to INTEGER2\n"
+msgstr "  KOK.LUKU1 -ge KOK.LUKU2  KOK.LUKU1 on suurempi tai yhtäsuuri kuin KOK.LUKU2\n"
+
+msgid "  INTEGER1 -gt INTEGER2   INTEGER1 is greater than INTEGER2\n"
+msgstr "  KOK.LUKU1 -gt KOK.LUKU2  KOK.LUKU1 on suurempi kuin KOK.LUKU2\n"
+
+msgid "  INTEGER1 -le INTEGER2   INTEGER1 is less than or equal to INTEGER2\n"
+msgstr "  KOK.LUKU1 -le KOK.LUKU2  KOK.LUKU1 on pienempi tai yhtäsuuri kuin KOK.LUKU2\n"
+
+msgid "  INTEGER1 -lt INTEGER2   INTEGER1 is less than INTEGER2\n"
+msgstr "  KOK.LUKU1 -lt KOK.LUKU2  KOK.LUKU1 on pienempi kuin KOK.LUKU2\n"
+
+msgid "  INTEGER1 -ne INTEGER2   INTEGER1 is not equal to INTEGER2\n"
+msgstr "  KOK.LUKU1 -ne KOK.LUKU2  KOK.LUKU1 on erisuuri kuin KOK.LUKU2\n"
 
 #: src/test.c:732
-msgid ""
-"\n"
-"  FILE1 -ef FILE2   FILE1 and FILE2 have the same device and inode numbers\n"
-"  FILE1 -nt FILE2   FILE1 is newer (modification date) than FILE2\n"
-"  FILE1 -ot FILE2   FILE1 is older than FILE2\n"
-msgstr ""
-"\n"
-"  TIEDOSTO1 -ef TIEDOSTO2   tiedostoilla on sama laite ja sama inode-numero\n"
-"  TIEDOSTO1 -nt TIEDOSTO2   TIEDOSTO1 on uudempi (muokkauspäiväys) kuin TIEDOSTO2\n"
-"  TIEDOSTO1 -ot TIEDOSTO2   TIEDOSTO1 on vanhempi kuin TIEDOSTO2\n"
+msgid "  FILE1 -ef FILE2   FILE1 and FILE2 have the same device and inode numbers\n"
+msgstr "  TIEDOSTO1 -ef TIEDOSTO2   tiedostoilla on sama laite ja sama inode-numero\n"
+
+msgid "  FILE1 -nt FILE2   FILE1 is newer (modification date) than FILE2\n"
+msgstr "  TIEDOSTO1 -nt TIEDOSTO2   TIEDOSTO1 on uudempi (muokkauspäiväys) kuin TIEDOSTO2\n"
+
+msgid "  FILE1 -ot FILE2   FILE1 is older than FILE2\n"
+msgstr "  TIEDOSTO1 -ot TIEDOSTO2   TIEDOSTO1 on vanhempi kuin TIEDOSTO2\n"
 
 #: src/test.c:738
-msgid ""
-"\n"
-"  -b FILE     FILE exists and is block special\n"
-"  -c FILE     FILE exists and is character special\n"
-"  -d FILE     FILE exists and is a directory\n"
-"  -e FILE     FILE exists\n"
-msgstr ""
-"\n"
-"  -b TIEDOSTO     TIEDOSTO on olemassa ja on lohkolaitetiedosto\n"
-"  -c TIEDOSTO     TIEDOSTO on olemassa ja on merkkilaitetiedosto\n"
-"  -d TIEDOSTO     TIEDOSTO on olemassa ja on hakemisto\n"
-"  -e TIEDOSTO     TIEDOSTO on olemassa\n"
+msgid "  -b FILE     FILE exists and is block special\n"
+msgstr "  -b TIEDOSTO     TIEDOSTO on olemassa ja on lohkolaitetiedosto\n"
+
+msgid "  -c FILE     FILE exists and is character special\n"
+msgstr "  -c TIEDOSTO     TIEDOSTO on olemassa ja on merkkilaitetiedosto\n"
+
+msgid "  -d FILE     FILE exists and is a directory\n"
+msgstr "  -d TIEDOSTO     TIEDOSTO on olemassa ja on hakemisto\n"
+
+msgid "  -e FILE     FILE exists\n"
+msgstr "  -e TIEDOSTO     TIEDOSTO on olemassa\n"
 
 #: src/test.c:745
 #, fuzzy
@@ -12301,21 +12460,32 @@ msgid ""
 "Translate, squeeze, and/or delete characters from standard input,\n"
 "writing to standard output.\n"
 "\n"
-"  -c, -C, --complement    use the complement of SET1\n"
-"  -d, --delete            delete characters in SET1, do not translate\n"
-"  -s, --squeeze-repeats   replace each sequence of a repeated character\n"
-"                            that is listed in the last specified SET,\n"
-"                            with a single occurrence of that character\n"
-"  -t, --truncate-set1     first truncate SET1 to length of SET2\n"
 msgstr ""
 "Vaihda, purista, ja/tai poista merkkejä vakiosyötteestä, kirjoittaen\n"
 "vakiotulosteeseen.\n"
 "\n"
-"  -c, -C, --complement    käytä JOUKKO1:n komplementtia\n"
-"  -d, --delete            poista JOUKKO1:ssä esiintyvät merkit, älä vaihda\n"
+
+msgid "  -c, -C, --complement    use the complement of SET1\n"
+msgstr "  -c, -C, --complement    käytä JOUKKO1:n komplementtia\n"
+
+msgid ""
+"  -d, --delete\n"
+"         delete characters in SET1, do not translate\n"
+msgstr "  -d, --delete            poista JOUKKO1:ssä esiintyvät merkit, älä vaihda\n"
+
+msgid ""
+"  -s, --squeeze-repeats\n"
+"         replace each sequence of a repeated character\n"
+"                            that is listed in the last specified SET,\n"
+"                            with a single occurrence of that character\n"
+msgstr ""
 "  -s, --squeeze-repeats   korvaa JOUKKO1:ssä luetellun merkin toistuvat\n"
 "                            syötesarjat yhdellä kappaleella kyseistä merkkiä\n"
-"  -t, --truncate-set1     typistä ensin JOUKKO1 JOUKKO2:n pituuteen\n"
+
+msgid ""
+"  -t, --truncate-set1\n"
+"         first truncate SET1 to length of SET2\n"
+msgstr "  -t, --truncate-set1     typistä ensin JOUKKO1 JOUKKO2:n pituuteen\n"
 
 #: src/tr.c:304
 msgid ""
@@ -12682,11 +12852,12 @@ msgstr "%s: syöte sisältää silmukan:"
 msgid ""
 "Print the file name of the terminal connected to standard input.\n"
 "\n"
-"  -s, --silent, --quiet   print nothing, only return an exit status\n"
 msgstr ""
 "Tulosta vakiosyötteeseen kytketyn päätteen tiedostonimi.\n"
 "\n"
-"  -s, --silent, --quiet   ei tulostetta, pelkkä poistumisen tilakoodin palautus\n"
+
+msgid "  -s, --silent, --quiet   print nothing, only return an exit status\n"
+msgstr "  -s, --silent, --quiet   ei tulostetta, pelkkä poistumisen tilakoodin palautus\n"
 
 #: src/tty.c:127
 msgid "not a tty"
@@ -12696,20 +12867,26 @@ msgstr "ei ole tty"
 msgid ""
 "Print certain system information.  With no OPTION, same as -s.\n"
 "\n"
-"  -a, --all                print all information, in the following order,\n"
-"                             except omit -p and -i if unknown:\n"
-"  -s, --kernel-name        print the kernel name\n"
-"  -n, --nodename           print the network node hostname\n"
-"  -r, --kernel-release     print the kernel release\n"
 msgstr ""
 "Näytä tiettyjä järjestelmätietoja. Komento ilman VALITSINta on sama\n"
 "kuin -s.\n"
 "\n"
+
+msgid ""
+"  -a, --all                print all information, in the following order,\n"
+"                             except omit -p and -i if unknown:\n"
+msgstr ""
 "  -a, --all                näytä kaikki tiedot seuraavassa järjestyksessä\n"
 "                             (paitsi -p ja -i, jos tuntemattomia):\n"
-"  -s, --kernel-name        näytä ytimen nimi\n"
-"  -n, --nodename           näytä koneen nimi verkossa\n"
-"  -r, --kernel-release     näytä ytimen versionumero\n"
+
+msgid "  -s, --kernel-name        print the kernel name\n"
+msgstr "  -s, --kernel-name        näytä ytimen nimi\n"
+
+msgid "  -n, --nodename           print the network node hostname\n"
+msgstr "  -n, --nodename           näytä koneen nimi verkossa\n"
+
+msgid "  -r, --kernel-release     print the kernel release\n"
+msgstr "  -r, --kernel-release     näytä ytimen versionumero\n"
 
 #: src/uname.c:134
 #, fuzzy
@@ -13111,18 +13288,17 @@ msgid "Print information about users who are currently logged in.\n"
 msgstr "Näytä tietoa kirjautuneina olevista käyttäjistä.\n"
 
 #: src/who.c:648
-msgid ""
-"\n"
-"  -a, --all         same as -b -d --login -p -r -t -T -u\n"
-"  -b, --boot        time of last system boot\n"
-"  -d, --dead        print dead processes\n"
-"  -H, --heading     print line of column headings\n"
-msgstr ""
-"\n"
-"  -a, --all         sama kuin -b -d --login -p -r -t -T -u\n"
-"  -b, --boot        viimeisimmän käynnistyksen aika\n"
-"  -d, --dead        näytä kuolleet prosessit\n"
-"  -H, --heading     näytä otsikkorivi\n"
+msgid "  -a, --all         same as -b -d --login -p -r -t -T -u\n"
+msgstr "  -a, --all         sama kuin -b -d --login -p -r -t -T -u\n"
+
+msgid "  -b, --boot        time of last system boot\n"
+msgstr "  -b, --boot        viimeisimmän käynnistyksen aika\n"
+
+msgid "  -d, --dead        print dead processes\n"
+msgstr "  -d, --dead        näytä kuolleet prosessit\n"
+
+msgid "  -H, --heading     print line of column headings\n"
+msgstr "  -H, --heading     näytä otsikkorivi\n"
 
 #: src/who.c:655
 #, fuzzy
@@ -13140,28 +13316,30 @@ msgstr ""
 "  -p, --process     näytä aktiiviset prosessit, jotka init on käynnistänyt\n"
 
 #: src/who.c:663
-msgid ""
-"  -q, --count       all login names and number of users logged on\n"
-"  -r, --runlevel    print current runlevel\n"
-"  -s, --short       print only name, line, and time (default)\n"
-"  -t, --time        print last system clock change\n"
-msgstr ""
-"  -q, --count       tunnukset ja kirjautuneena olevien käyttäjien määrä\n"
-"  -r, --runlevel    näytä voimassa oleva käyttötaso\n"
-"  -s, --short       näytä vain nimi, yhteys ja aika (oletus)\n"
-"  -t, --time        näytä viimeisin järjestelmäkellon muutosaika\n"
+msgid "  -q, --count       all login names and number of users logged on\n"
+msgstr "  -q, --count       tunnukset ja kirjautuneena olevien käyttäjien määrä\n"
+
+msgid "  -r, --runlevel    print current runlevel\n"
+msgstr "  -r, --runlevel    näytä voimassa oleva käyttötaso\n"
+
+msgid "  -s, --short       print only name, line, and time (default)\n"
+msgstr "  -s, --short       näytä vain nimi, yhteys ja aika (oletus)\n"
+
+msgid "  -t, --time        print last system clock change\n"
+msgstr "  -t, --time        näytä viimeisin järjestelmäkellon muutosaika\n"
 
 #: src/who.c:669
-msgid ""
-"  -T, -w, --mesg    add user's message status as +, - or ?\n"
-"  -u, --users       list users logged in\n"
-"      --message     same as -T\n"
-"      --writable    same as -T\n"
-msgstr ""
-"  -T, -w, --mesg    näytä myös tunnuksen viestitila merkeillä +, - tai ?\n"
-"  -u, --users       luettele kirjautuneet käyttäjät\n"
-"      --message     sama kuin -T\n"
-"      --writable    sama kuin -T\n"
+msgid "  -T, -w, --mesg    add user's message status as +, - or ?\n"
+msgstr "  -T, -w, --mesg    näytä myös tunnuksen viestitila merkeillä +, - tai ?\n"
+
+msgid "  -u, --users       list users logged in\n"
+msgstr "  -u, --users       luettele kirjautuneet käyttäjät\n"
+
+msgid "      --message     same as -T\n"
+msgstr "      --message     sama kuin -T\n"
+
+msgid "      --writable    same as -T\n"
+msgstr "      --writable    sama kuin -T\n"
 
 #: src/who.c:677
 #, fuzzy, c-format

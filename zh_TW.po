@@ -872,13 +872,19 @@ msgstr ""
 
 #: src/basename.c:59
 msgid ""
-"  -a, --multiple       support multiple arguments and treat each as a NAME\n"
-"  -s, --suffix=SUFFIX  remove a trailing SUFFIX; implies -a\n"
-"  -z, --zero           end each output line with NUL, not newline\n"
-msgstr ""
-"  -a, --multiple       支援接受多個引數，並把每個引數都視作指定的 <名稱>\n"
-"  -s, --suffix=SUFFIX  移除後置的 <後綴>；意指啟用 -a 選項\n"
-"  -z, --zero           以 NUL 字元而非換列符來結束每一個輸出列\n"
+"  -a, --multiple\n"
+"         support multiple arguments and treat each as a NAME\n"
+msgstr "  -a, --multiple       支援接受多個引數，並把每個引數都視作指定的 <名稱>\n"
+
+msgid ""
+"  -s, --suffix=SUFFIX\n"
+"         remove a trailing SUFFIX; implies -a\n"
+msgstr "  -s, --suffix=SUFFIX  移除後置的 <後綴>；意指啟用 -a 選項\n"
+
+msgid ""
+"  -z, --zero\n"
+"         end each output line with NUL, not newline\n"
+msgstr "  -z, --zero           以 NUL 字元而非換列符來結束每一個輸出列\n"
 
 #: src/basename.c:66
 #, c-format
@@ -993,7 +999,8 @@ msgstr ""
 
 #: src/basenc.c:145
 msgid ""
-"      --z85             ascii85-like encoding (ZeroMQ spec:32/Z85);\n"
+"      --z85\n"
+"         ascii85-like encoding (ZeroMQ spec:32/Z85);\n"
 "                        when encoding, input length must be a multiple of 4;\n"
 "                        when decoding, input length must be a multiple of 5\n"
 msgstr ""
@@ -1081,34 +1088,36 @@ msgid "Concatenate FILE(s) to standard output.\n"
 msgstr "連結所有指定檔案並將結果寫到標準輸出。\n"
 
 #: src/cat.c:101
-msgid ""
-"\n"
-"  -A, --show-all           equivalent to -vET\n"
-"  -b, --number-nonblank    number nonempty output lines, overrides -n\n"
-"  -e                       equivalent to -vE\n"
-"  -E, --show-ends          display $ at end of each line\n"
-"  -n, --number             number all output lines\n"
-"  -s, --squeeze-blank      suppress repeated empty output lines\n"
-msgstr ""
-"\n"
-"  -A, --show-all           等效於 -vET\n"
-"  -b, --number-nonblank    對非空輸出列編號，同時取消 -n 選項效果\n"
-"  -e                       等效於 -vE\n"
-"  -E, --show-ends          在每列結束處顯示 \"$\"\n"
-"  -n, --number             對輸出的所有列加上編號\n"
-"  -s, --squeeze-blank      不輸出多列空列\n"
+msgid "  -A, --show-all           equivalent to -vET\n"
+msgstr "  -A, --show-all           等效於 -vET\n"
+
+msgid "  -b, --number-nonblank    number nonempty output lines, overrides -n\n"
+msgstr "  -b, --number-nonblank    對非空輸出列編號，同時取消 -n 選項效果\n"
+
+msgid "  -e                       equivalent to -vE\n"
+msgstr "  -e                       等效於 -vE\n"
+
+msgid "  -E, --show-ends          display $ at end of each line\n"
+msgstr "  -E, --show-ends          在每列結束處顯示 \"$\"\n"
+
+msgid "  -n, --number             number all output lines\n"
+msgstr "  -n, --number             對輸出的所有列加上編號\n"
+
+msgid "  -s, --squeeze-blank      suppress repeated empty output lines\n"
+msgstr "  -s, --squeeze-blank      不輸出多列空列\n"
 
 #: src/cat.c:110
-msgid ""
-"  -t                       equivalent to -vT\n"
-"  -T, --show-tabs          display TAB characters as ^I\n"
-"  -u                       (ignored)\n"
-"  -v, --show-nonprinting   use ^ and M- notation, except for LFD and TAB\n"
-msgstr ""
-"  -t                       與 -vT 等效\n"
-"  -T, --show-tabs          將跳格字元顯示為 ^I\n"
-"  -u                       (忽略)\n"
-"  -v, --show-nonprinting   使用 ^ 和 M- 引用，除了 LFD 和 TAB 之外\n"
+msgid "  -t                       equivalent to -vT\n"
+msgstr "  -t                       與 -vT 等效\n"
+
+msgid "  -T, --show-tabs          display TAB characters as ^I\n"
+msgstr "  -T, --show-tabs          將跳格字元顯示為 ^I\n"
+
+msgid "  -u                       (ignored)\n"
+msgstr "  -u                       (忽略)\n"
+
+msgid "  -v, --show-nonprinting   use ^ and M- notation, except for LFD and TAB\n"
+msgstr "  -v, --show-nonprinting   使用 ^ 和 M- 引用，除了 LFD 和 TAB 之外\n"
 
 #: src/cat.c:118
 #, c-format
@@ -1227,34 +1236,51 @@ msgstr ""
 
 #: src/chcon.c:364 src/chgrp.c:123 src/chown.c:93
 msgid ""
-"      --dereference      affect the referent of each symbolic link (this is\n"
+"      --dereference\n"
+"         affect the referent of each symbolic link (this is\n"
 "                         the default), rather than the symbolic link itself\n"
-"  -h, --no-dereference   affect symbolic links instead of any referenced file\n"
 msgstr ""
 "      --dereference      影響每個符號連結的原始引用檔案（這是預設行為），而非\n"
 "                         符號連結本身\n"
-"  -h, --no-dereference   只影響符號連結，而非被引用的任何檔案\n"
+
+msgid ""
+"  -h, --no-dereference\n"
+"         affect symbolic links instead of any referenced file\n"
+msgstr "  -h, --no-dereference   只影響符號連結，而非被引用的任何檔案\n"
 
 #: src/chcon.c:369
 msgid ""
-"  -u, --user=USER        set user USER in the target security context\n"
-"  -r, --role=ROLE        set role ROLE in the target security context\n"
-"  -t, --type=TYPE        set type TYPE in the target security context\n"
-"  -l, --range=RANGE      set range RANGE in the target security context\n"
+"  -u, --user=USER\n"
+"         set user USER in the target security context\n"
+msgstr "  -u, --user=使用者        設定指定<使用者>的目標安全情境\n"
+
+msgid ""
+"  -r, --role=ROLE\n"
+"         set role ROLE in the target security context\n"
+msgstr "  -r, --role=角色        設定指定 <角色> 的目標安全情境\n"
+
+msgid ""
+"  -t, --type=TYPE\n"
+"         set type TYPE in the target security context\n"
+msgstr "  -t, --type=類型        設定指定 <類型> 的目標安全情境\n"
+
+msgid ""
+"  -l, --range=RANGE\n"
+"         set range RANGE in the target security context\n"
 msgstr ""
-"  -u, --user=使用者        設定指定<使用者>的目標安全情境\n"
-"  -r, --role=角色        設定指定 <角色> 的目標安全情境\n"
-"  -t, --type=類型        設定指定 <類型> 的目標安全情境\n"
 "  -l, --range=範圍      設定指定 <範圍> 的目標安全情境\n"
 "\n"
 
 #: src/chcon.c:375 src/chgrp.c:132 src/chmod.c:391 src/chown.c:109
 msgid ""
-"      --no-preserve-root  do not treat '/' specially (the default)\n"
-"      --preserve-root    fail to operate recursively on '/'\n"
-msgstr ""
-"      --no-preserve-root  不特殊對待「/」（預設行為）\n"
-"      --preserve-root    不允許在「/」上遞迴操作\n"
+"      --no-preserve-root\n"
+"         do not treat '/' specially (the default)\n"
+msgstr "      --no-preserve-root  不特殊對待「/」（預設行為）\n"
+
+msgid ""
+"      --preserve-root\n"
+"         fail to operate recursively on '/'\n"
+msgstr "      --preserve-root    不允許在「/」上遞迴操作\n"
 
 #: src/chcon.c:379
 msgid ""
@@ -1277,20 +1303,31 @@ msgid ""
 "option is also specified.  If more than one is specified, only the final\n"
 "one takes effect.\n"
 "\n"
-"  -H                     if a command line argument is a symbolic link\n"
-"                         to a directory, traverse it\n"
-"  -L                     traverse every symbolic link to a directory\n"
-"                         encountered\n"
-"  -P                     do not traverse any symbolic links (default)\n"
-"\n"
 msgstr ""
 "\n"
 "以下選項是在指定了 -R 選項時被用於設定如何遍歷目錄結構體系。\n"
 "如果您指定了多於一個選項，那麼只有最後一個會生效。\n"
 "\n"
+
+msgid ""
+"  -H\n"
+"         if a command line argument is a symbolic link\n"
+"                         to a directory, traverse it\n"
+msgstr ""
 "  -H                     如果命令列引數是一個指向目錄的符號連結，則對其\n"
 "                         進行遍歷\n"
-"  -L                     遍歷每一個遇到的指向目錄的符號連結\n"
+
+msgid ""
+"  -L\n"
+"         traverse every symbolic link to a directory\n"
+"                         encountered\n"
+msgstr "  -L                     遍歷每一個遇到的指向目錄的符號連結\n"
+
+msgid ""
+"  -P\n"
+"         do not traverse any symbolic links (default)\n"
+"\n"
+msgstr ""
 "  -P                     不遍歷任何符號連結（預設）\n"
 "\n"
 
@@ -1354,13 +1391,17 @@ msgstr ""
 
 #: src/chgrp.c:118 src/chmod.c:386 src/chown.c:88
 msgid ""
-"  -c, --changes          like verbose but report only when a change is made\n"
-"  -f, --silent, --quiet  suppress most error messages\n"
-"  -v, --verbose          output a diagnostic for every file processed\n"
-msgstr ""
-"  -c, --changes          類似 verbose 選項，但僅在做出修改時進行報告\n"
-"  -f, --silent, --quiet  不顯示大多數錯誤訊息\n"
-"  -v, --verbose          輸出各個處理的檔案的診斷訊息\n"
+"  -c, --changes\n"
+"         like verbose but report only when a change is made\n"
+msgstr "  -c, --changes          類似 verbose 選項，但僅在做出修改時進行報告\n"
+
+msgid "  -f, --silent, --quiet  suppress most error messages\n"
+msgstr "  -f, --silent, --quiet  不顯示大多數錯誤訊息\n"
+
+msgid ""
+"  -v, --verbose\n"
+"         output a diagnostic for every file processed\n"
+msgstr "  -v, --verbose          輸出各個處理的檔案的診斷訊息\n"
 
 #: src/chgrp.c:128 src/chown.c:98
 msgid ""
@@ -2257,19 +2298,45 @@ msgstr "將指定 <來源檔案> 複製至 <目標檔案>，或將多個 <來源
 
 #: src/cp.c:169
 msgid ""
-"  -a, --archive                same as -dR --preserve=all\n"
-"      --attributes-only        don't copy the file data, just the attributes\n"
-"      --backup[=CONTROL]       make a backup of each existing destination file\n"
-"  -b                           like --backup but does not accept an argument\n"
-"      --copy-contents          copy contents of special files when recursive\n"
-"  -d                           same as --no-dereference --preserve=links\n"
+"  -a, --archive\n"
+"         same as -dR --preserve=all\n"
+msgstr "  -a, --archive                等於 -dR --preserve=all\n"
+
+msgid ""
+"      --attributes-only\n"
+"         don't copy the file data, just the attributes\n"
+msgstr "      --attributes-only        僅複製屬性而不複製資料\n"
+
+#: src/ln.c:428
+#, fuzzy
+msgid ""
+"      --backup[=CONTROL]\n"
+"         make a backup of each existing destination file\n"
 msgstr ""
-"  -a, --archive                等於 -dR --preserve=all\n"
-"      --attributes-only        僅複製屬性而不複製資料\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
 "      --backup[=CONTROL]       為每個已存在的目標檔案建立備份\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
+"      --backup[=CONTROL]      為每個已存在的目標檔案建立備份檔案\n"
+
+#, fuzzy
+msgid ""
+"  -b\n"
+"         like --backup but does not accept an argument\n"
+msgstr ""
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
 "  -b                           類似 --backup 但不接受引數\n"
-"      --copy-contents          遞迴處理時複製特殊檔案的內容\n"
-"  -d                           等於 --no-dereference --preserve=links\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
+"  -b                          類似--backup，但不接受任何引數\n"
+
+msgid ""
+"      --copy-contents\n"
+"         copy contents of special files when recursive\n"
+msgstr "      --copy-contents          遞迴處理時複製特殊檔案的內容\n"
+
+msgid ""
+"  -d\n"
+"         same as --no-dereference --preserve=links\n"
+msgstr "  -d                           等於 --no-dereference --preserve=links\n"
 
 #: src/cp.c:178 src/mv.c:272
 msgid "      --debug                  explain how a file is copied.  Implies -v\n"
@@ -2277,25 +2344,35 @@ msgstr ""
 
 #: src/cp.c:181
 msgid ""
-"  -f, --force                  if an existing destination file cannot be\n"
+"  -f, --force\n"
+"         if an existing destination file cannot be\n"
 "                                 opened, remove it and try again (this option\n"
 "                                 is ignored when the -n option is also used)\n"
-"  -i, --interactive            prompt before overwrite (overrides a previous -n\n"
-"                                  option)\n"
-"  -H                           follow command-line symbolic links in SOURCE\n"
 msgstr ""
 "  -f, --force                  如果有已存在的目標檔案且無法開啟，則將其刪除並重試\n"
 "                                 （該選項在與 -n 選項同時使用時將被忽略）\n"
-"  -i, --interactive            覆蓋前詢問（使前面的 -n 選項失效）\n"
-"  -H                           跟隨來源檔案中的命令列符號連結\n"
+
+msgid ""
+"  -i, --interactive\n"
+"         prompt before overwrite (overrides a previous -n\n"
+"                                  option)\n"
+msgstr "  -i, --interactive            覆蓋前詢問（使前面的 -n 選項失效）\n"
+
+msgid ""
+"  -H\n"
+"         follow command-line symbolic links in SOURCE\n"
+msgstr "  -H                           跟隨來源檔案中的命令列符號連結\n"
 
 #: src/cp.c:190
 msgid ""
-"  -l, --link                   hard link files instead of copying\n"
-"  -L, --dereference            always follow symbolic links in SOURCE\n"
-msgstr ""
-"  -l, --link                   實際連結 (hardlink) 檔案以代替複製\n"
-"  -L, --dereference            總是跟隨來源檔案中的符號連結\n"
+"  -l, --link\n"
+"         hard link files instead of copying\n"
+msgstr "  -l, --link                   實際連結 (hardlink) 檔案以代替複製\n"
+
+msgid ""
+"  -L, --dereference\n"
+"         always follow symbolic links in SOURCE\n"
+msgstr "  -L, --dereference            總是跟隨來源檔案中的符號連結\n"
 
 #: src/cp.c:194
 #, fuzzy
@@ -2328,51 +2405,78 @@ msgstr ""
 
 #: src/cp.c:205
 msgid ""
-"      --no-preserve=ATTR_LIST  don't preserve the specified attributes\n"
-"      --parents                use full source file name under DIRECTORY\n"
-msgstr ""
-"      --sno-preserve=屬性列表  不保留指定的檔案屬性\n"
-"      --parents                複製前在目標目錄建立來源檔案路徑中的所有目錄\n"
+"      --no-preserve=ATTR_LIST\n"
+"         don't preserve the specified attributes\n"
+msgstr "      --sno-preserve=屬性列表  不保留指定的檔案屬性\n"
+
+msgid ""
+"      --parents\n"
+"         use full source file name under DIRECTORY\n"
+msgstr "      --parents                複製前在目標目錄建立來源檔案路徑中的所有目錄\n"
 
 #: src/cp.c:209
+msgid "  -R, -r, --recursive          copy directories recursively\n"
+msgstr "  -R, -r, --recursive          遞迴複製目錄及其子目錄內的所有內容\n"
+
 msgid ""
-"  -R, -r, --recursive          copy directories recursively\n"
-"      --reflink[=WHEN]         control clone/CoW copies. See below\n"
-"      --remove-destination     remove each existing destination file before\n"
+"      --reflink[=WHEN]\n"
+"         control clone/CoW copies. See below\n"
+msgstr "      --reflink[=WHEN]         控制複製/CoW 複本。請參閱下方。\n"
+
+msgid ""
+"      --remove-destination\n"
+"         remove each existing destination file before\n"
 "                                 attempting to open it (contrast with --force)\n"
 msgstr ""
-"  -R, -r, --recursive          遞迴複製目錄及其子目錄內的所有內容\n"
-"      --reflink[=WHEN]         控制複製/CoW 複本。請參閱下方。\n"
 "      --remove-destination     嘗試開啟目標檔案前先刪除已存在的目的地\n"
 "                                 檔案 (相對於 --force 選項)\n"
 
 #: src/cp.c:215
 msgid ""
-"      --sparse=WHEN            control creation of sparse files. See below\n"
-"      --strip-trailing-slashes  remove any trailing slashes from each SOURCE\n"
+"      --sparse=WHEN\n"
+"         control creation of sparse files. See below\n"
+msgstr "      --sparse=WHEN            控制建立稀疏檔案的方式\n"
+
+msgid ""
+"      --strip-trailing-slashes\n"
+"         remove any trailing slashes from each SOURCE\n"
 "                                 argument\n"
-msgstr ""
-"      --sparse=WHEN            控制建立稀疏檔案的方式\n"
-"      --strip-trailing-slashes 刪除引數中所有來源檔案/目錄末端的斜槓\n"
+msgstr "      --strip-trailing-slashes 刪除引數中所有來源檔案/目錄末端的斜槓\n"
 
 #: src/cp.c:220
 msgid ""
-"  -s, --symbolic-link          make symbolic links instead of copying\n"
-"  -S, --suffix=SUFFIX          override the usual backup suffix\n"
-"  -t, --target-directory=DIRECTORY  copy all SOURCE arguments into DIRECTORY\n"
-"  -T, --no-target-directory    treat DEST as a normal file\n"
+"  -s, --symbolic-link\n"
+"         make symbolic links instead of copying\n"
+msgstr "  -s, --symbolic-link          只建立符號連結而不複製檔案\n"
+
+#: src/ln.c:445
+#, fuzzy
+msgid ""
+"  -S, --suffix=SUFFIX\n"
+"         override the usual backup suffix\n"
 msgstr ""
-"  -s, --symbolic-link          只建立符號連結而不複製檔案\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
 "  -S, --suffix=後綴            自行指定備份檔案的後綴\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
+"  -S, --suffix=後綴           自行指定備份檔案的後綴\n"
+
+msgid ""
+"  -t, --target-directory=DIRECTORY\n"
+"         copy all SOURCE arguments into DIRECTORY\n"
+msgstr ""
 "  -t,  --target-directory=目錄 將所有引數指定的來源檔案/目錄\n"
 "                                 複製至目標目錄\n"
-"  -T, --no-target-directory    將目標目錄視作一般檔案\n"
+
+msgid ""
+"  -T, --no-target-directory\n"
+"         treat DEST as a normal file\n"
+msgstr "  -T, --no-target-directory    將目標目錄視作一般檔案\n"
 
 #: src/cp.c:226 src/mv.c:291
 msgid ""
-"  --update[=UPDATE]            control which existing files are updated;\n"
+"  --update[=UPDATE]\n"
+"         control which existing files are updated;\n"
 "                                 UPDATE={all,none,older(default)}.  See below\n"
-"  -u                           equivalent to --update[=older]\n"
 msgstr ""
 
 #: src/cp.c:231
@@ -2690,13 +2794,19 @@ msgstr ""
 #: src/csplit.c:1457
 #, c-format
 msgid ""
-"  -b, --suffix-format=FORMAT  use sprintf FORMAT instead of %02d\n"
-"  -f, --prefix=PREFIX        use PREFIX instead of 'xx'\n"
-"  -k, --keep-files           do not remove output files on errors\n"
-msgstr ""
-"  -b, --suffix-format=格式  使用 sprintf 格式字串代替 %02d\n"
-"  -f, --prefix=前綴        使用指定前綴代替 \"xx\"\n"
-"  -k, --keep-files           不移除錯誤的輸出檔案\n"
+"  -b, --suffix-format=FORMAT\n"
+"         use sprintf FORMAT instead of %02d\n"
+msgstr "  -b, --suffix-format=格式  使用 sprintf 格式字串代替 %02d\n"
+
+msgid ""
+"  -f, --prefix=PREFIX\n"
+"         use PREFIX instead of 'xx'\n"
+msgstr "  -f, --prefix=前綴        使用指定前綴代替 \"xx\"\n"
+
+msgid ""
+"  -k, --keep-files\n"
+"         do not remove output files on errors\n"
+msgstr "  -k, --keep-files           不移除錯誤的輸出檔案\n"
 
 #: src/csplit.c:1462
 msgid "      --suppress-matched     suppress the lines matching PATTERN\n"
@@ -2766,24 +2876,34 @@ msgstr "從每個輸入 <檔案> 中輸出指定部分到標準輸出。\n"
 
 #: src/cut.c:142
 msgid ""
-"  -b, --bytes=LIST        select only these bytes\n"
-"  -c, --characters=LIST   select only these characters\n"
-"  -d, --delimiter=DELIM   use DELIM instead of TAB for field delimiter\n"
-msgstr ""
-"  -b, --bytes=列表        只選取指定的這些位元組\n"
-"  -c, --characters=列表   只選取指定的這些字元\n"
-"  -d, --delimiter=分隔符  使用指定分隔符號代替定位符號作為欄位分界\n"
+"  -b, --bytes=LIST\n"
+"         select only these bytes\n"
+msgstr "  -b, --bytes=列表        只選取指定的這些位元組\n"
+
+msgid ""
+"  -c, --characters=LIST\n"
+"         select only these characters\n"
+msgstr "  -c, --characters=列表   只選取指定的這些字元\n"
+
+msgid ""
+"  -d, --delimiter=DELIM\n"
+"         use DELIM instead of TAB for field delimiter\n"
+msgstr "  -d, --delimiter=分隔符  使用指定分隔符號代替定位符號作為欄位分界\n"
 
 #: src/cut.c:147
 msgid ""
-"  -f, --fields=LIST       select only these fields;  also print any line\n"
+"  -f, --fields=LIST\n"
+"         select only these fields;  also print any line\n"
 "                            that contains no delimiter character, unless\n"
 "                            the -s option is specified\n"
-"  -n                      (ignored)\n"
 msgstr ""
 "  -f, --fields=列表       只選取指定的這些域；並列印所有不包含分隔符號的\n"
 "                            列，除非-s 選項被指定\n"
-"  -n                      (忽略)\n"
+
+msgid ""
+"  -n\n"
+"         (ignored)\n"
+msgstr "  -n                      (忽略)\n"
 
 #: src/cut.c:153
 msgid ""
@@ -2793,11 +2913,15 @@ msgstr "      --complement        補全選取的位元組、字元或欄位\n"
 
 #: src/cut.c:157
 msgid ""
-"  -s, --only-delimited    do not print lines not containing delimiters\n"
-"      --output-delimiter=STRING  use STRING as the output delimiter\n"
+"  -s, --only-delimited\n"
+"         do not print lines not containing delimiters\n"
+msgstr "  -s, --only-delimited    不列印沒有包含分隔符號的列\n"
+
+msgid ""
+"      --output-delimiter=STRING\n"
+"         use STRING as the output delimiter\n"
 "                            the default is to use the input delimiter\n"
 msgstr ""
-"  -s, --only-delimited    不列印沒有包含分隔符號的列\n"
 "      --output-delimiter=字串    使用指定的字串作為輸出分隔符號，預設採用輸入\n"
 "                             的分隔符號\n"
 
@@ -2877,7 +3001,8 @@ msgstr "  -d, --date=字串          顯示指定 <字串> 描述的時間，而
 
 #: src/date.c:145
 msgid ""
-"      --debug                annotate the parsed date,\n"
+"      --debug\n"
+"         annotate the parsed date,\n"
 "                              and warn about questionable usage to stderr\n"
 msgstr ""
 "      --debug                對解析的日期新增註釋，\n"
@@ -2916,7 +3041,8 @@ msgstr ""
 
 #: src/date.c:163
 msgid ""
-"  -R, --rfc-email            output date and time in RFC 5322 format.\n"
+"  -R, --rfc-email\n"
+"         output date and time in RFC 5322 format.\n"
 "                               Example: Mon, 14 Aug 2006 02:34:56 -0600\n"
 msgstr ""
 "  -R, --rfc-email            以 RFC 5322 格式輸出日期和時間。\n"
@@ -2924,7 +3050,8 @@ msgstr ""
 
 #: src/date.c:167
 msgid ""
-"      --rfc-3339=FMT         output date/time in RFC 3339 format.\n"
+"      --rfc-3339=FMT\n"
+"         output date/time in RFC 3339 format.\n"
 "                               FMT='date', 'seconds', or 'ns'\n"
 "                               for date and time to the indicated precision.\n"
 "                               Example: 2006-08-14 02:34:56-06:00\n"
@@ -2940,11 +3067,12 @@ msgstr "  -r, --reference=檔案       顯示指定<檔案>的最後修改時間
 
 #: src/date.c:176
 msgid ""
-"  -s, --set=STRING           set time described by STRING\n"
-"  -u, --utc, --universal     print or set Coordinated Universal Time (UTC)\n"
-msgstr ""
-"  -s, --set=字串           按照指定<字串>描述的時間來設定時間\n"
-"  -u, --utc, --universal     按照世界協調時間（UTC）顯示或設定時間\n"
+"  -s, --set=STRING\n"
+"         set time described by STRING\n"
+msgstr "  -s, --set=字串           按照指定<字串>描述的時間來設定時間\n"
+
+msgid "  -u, --utc, --universal     print or set Coordinated Universal Time (UTC)\n"
+msgstr "  -u, --utc, --universal     按照世界協調時間（UTC）顯示或設定時間\n"
 
 #: src/date.c:182
 msgid ""
@@ -3262,21 +3390,28 @@ msgstr ""
 msgid ""
 "Copy a file, converting and formatting according to the operands.\n"
 "\n"
-"  bs=BYTES        read and write up to BYTES bytes at a time (default: 512);\n"
-"                  overrides ibs and obs\n"
-"  cbs=BYTES       convert BYTES bytes at a time\n"
-"  conv=CONVS      convert the file as per the comma separated symbol list\n"
-"  count=N         copy only N input blocks\n"
-"  ibs=BYTES       read up to BYTES bytes at a time (default: 512)\n"
 msgstr ""
 "複製檔案，依照指定運算元轉換並格式化。\n"
 "\n"
+
+msgid ""
+"  bs=BYTES        read and write up to BYTES bytes at a time (default: 512);\n"
+"                  overrides ibs and obs\n"
+msgstr ""
 "  bs=位元組數    一次讀寫的位元數（預設：512）；\n"
 "                 會覆蓋 ibs 和 obs 選項\n"
-"  cbs=位元組數   一次轉換的位元組數\n"
-"  conv=CONVS     依照每個逗號分割的符號列錶轉換檔案\n"
-"  count=塊數     只將複製指定數量的輸入塊\n"
-"  ibs=位元組數   一次讀取的位元組數（預設：512)\n"
+
+msgid "  cbs=BYTES       convert BYTES bytes at a time\n"
+msgstr "  cbs=位元組數   一次轉換的位元組數\n"
+
+msgid "  conv=CONVS      convert the file as per the comma separated symbol list\n"
+msgstr "  conv=CONVS     依照每個逗號分割的符號列錶轉換檔案\n"
+
+msgid "  count=N         copy only N input blocks\n"
+msgstr "  count=塊數     只將複製指定數量的輸入塊\n"
+
+msgid "  ibs=BYTES       read up to BYTES bytes at a time (default: 512)\n"
+msgstr "  ibs=位元組數   一次讀取的位元組數（預設：512)\n"
 
 #: src/dd.c:557
 #, fuzzy
@@ -3764,43 +3899,82 @@ msgstr "顯示每個指定檔案所在的檔案系統的訊息，預設是顯示
 #. adjusted to an appropriate default for your locale.
 #: src/df.c:1539
 msgid ""
-"  -a, --all             include pseudo, duplicate, inaccessible file systems\n"
-"  -B, --block-size=SIZE  scale sizes by SIZE before printing them; e.g.,\n"
+"  -a, --all\n"
+"         include pseudo, duplicate, inaccessible file systems\n"
+msgstr "  -a, --all             包含虛擬、重複和無法存取的檔案系統\n"
+
+#: src/du.c:302
+#, fuzzy
+msgid ""
+"  -B, --block-size=SIZE\n"
+"         scale sizes by SIZE before printing them; e.g.,\n"
 "                           '-BM' prints sizes in units of 1,048,576 bytes;\n"
 "                           see SIZE format below\n"
-"  -h, --human-readable  print sizes in powers of 1024 (e.g., 1023M)\n"
-"  -H, --si              print sizes in powers of 1000 (e.g., 1.1G)\n"
 msgstr ""
-"  -a, --all             包含虛擬、重複和無法存取的檔案系統\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
 "  -B, --block-size=大小  使用指定位元組數的塊。例如，'-BM' 將以\n"
 "                           1,048,576 位元組為單位顯示大小。\n"
 "                           參見 SIZE 格式。\n"
-"  -h, --human-readable  以 1024 為基底顯示大小（例如：1023M）\n"
-"  -H, --si              以 1000 為基底顯示大小（例如，1.1G）\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
+"  -B, --block-size=大小  以指定大小為單位對塊大小進行輸出；例如，\n"
+"                           'BM' 以 1,048,576 位元組為單位輸出大小；\n"
+"                           詳情請參見下方的「SIZE 格式」部分\n"
+
+msgid ""
+"  -h, --human-readable\n"
+"         print sizes in powers of 1024 (e.g., 1023M)\n"
+msgstr "  -h, --human-readable  以 1024 為基底顯示大小（例如：1023M）\n"
+
+msgid ""
+"  -H, --si\n"
+"         print sizes in powers of 1000 (e.g., 1.1G)\n"
+msgstr "  -H, --si              以 1000 為基底顯示大小（例如，1.1G）\n"
 
 #: src/df.c:1547
 msgid ""
-"  -i, --inodes          list inode information instead of block usage\n"
-"  -k                    like --block-size=1K\n"
-"  -l, --local           limit listing to local file systems\n"
-"      --no-sync         do not invoke sync before getting usage info (default)\n"
+"  -i, --inodes\n"
+"         list inode information instead of block usage\n"
+msgstr "  -i, --inodes          顯示 inode 訊息而非區塊使用量\n"
+
+#: src/du.c:324
+#, fuzzy
+msgid ""
+"  -k\n"
+"         like --block-size=1K\n"
 msgstr ""
-"  -i, --inodes          顯示 inode 訊息而非區塊使用量\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
 "  -k                    即 --block-size=1K\n"
-"  -l, --local           只顯示本機的檔案系統\n"
-"      --no-sync         取得使用量資料前不進行同步動作 (預設)\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
+"  -k                    等效於 --block-size=1K\n"
+
+msgid ""
+"  -l, --local\n"
+"         limit listing to local file systems\n"
+msgstr "  -l, --local           只顯示本機的檔案系統\n"
+
+msgid ""
+"      --no-sync\n"
+"         do not invoke sync before getting usage info (default)\n"
+msgstr "      --no-sync         取得使用量資料前不進行同步動作 (預設)\n"
 
 #: src/df.c:1554
 msgid ""
-"      --output[=FIELD_LIST]  use the output format defined by FIELD_LIST,\n"
+"      --output[=FIELD_LIST]\n"
+"         use the output format defined by FIELD_LIST,\n"
 "                               or print all fields if FIELD_LIST is omitted.\n"
-"  -P, --portability     use the POSIX output format\n"
-"      --sync            invoke sync before getting usage info\n"
 msgstr ""
 "      --output[=欄位列表]      使用指定區域列表定義的輸出格式，\n"
 "                               或者在預設情況下輸出所有欄位。\n"
-"  -P, --portability     使用 POSIX 相容的輸出格式\n"
-"      --sync            取得使用量資料前先呼叫同步 (sync) 動作\n"
+
+msgid ""
+"  -P, --portability\n"
+"         use the POSIX output format\n"
+msgstr "  -P, --portability     使用 POSIX 相容的輸出格式\n"
+
+msgid ""
+"      --sync\n"
+"         invoke sync before getting usage info\n"
+msgstr "      --sync            取得使用量資料前先呼叫同步 (sync) 動作\n"
 
 #: src/df.c:1560
 msgid ""
@@ -3810,15 +3984,24 @@ msgstr "      --total           省略所有對可用空間無顯著影響的項
 
 #: src/df.c:1564
 msgid ""
-"  -t, --type=TYPE       limit listing to file systems of type TYPE\n"
-"  -T, --print-type      print file system type\n"
-"  -x, --exclude-type=TYPE   limit listing to file systems not of type TYPE\n"
-"  -v                    (ignored)\n"
-msgstr ""
-"  -t, --type=類型       只顯示指定檔案系統為指定類型的訊息\n"
-"  -T, --print-type      顯示檔案系統類型\n"
-"  -x, --exclude-type=類型   只顯示檔案系統不是指定類型的訊息\n"
-"  -v                    （忽略）\n"
+"  -t, --type=TYPE\n"
+"         limit listing to file systems of type TYPE\n"
+msgstr "  -t, --type=類型       只顯示指定檔案系統為指定類型的訊息\n"
+
+msgid ""
+"  -T, --print-type\n"
+"         print file system type\n"
+msgstr "  -T, --print-type      顯示檔案系統類型\n"
+
+msgid ""
+"  -x, --exclude-type=TYPE\n"
+"         limit listing to file systems not of type TYPE\n"
+msgstr "  -x, --exclude-type=類型   只顯示檔案系統不是指定類型的訊息\n"
+
+msgid ""
+"  -v\n"
+"         (ignored)\n"
+msgstr "  -v                    （忽略）\n"
 
 #: src/df.c:1574
 msgid ""
@@ -4012,26 +4195,29 @@ msgstr ""
 "                          小一些，但有時它會因為稀疏檔案間的「洞」、內部碎\n"
 "                          片、非直接引用的塊等原因顯得更大一些。\n"
 
-#: src/du.c:302
 msgid ""
-"  -B, --block-size=SIZE  scale sizes by SIZE before printing them; e.g.,\n"
-"                           '-BM' prints sizes in units of 1,048,576 bytes;\n"
-"                           see SIZE format below\n"
-"  -b, --bytes           equivalent to '--apparent-size --block-size=1'\n"
-"  -c, --total           produce a grand total\n"
-"  -D, --dereference-args  dereference only symlinks that are listed on the\n"
+"  -b, --bytes\n"
+"         equivalent to '--apparent-size --block-size=1'\n"
+msgstr "  -b, --bytes           等效於 '--apparent-size --block-size=1'\n"
+
+msgid ""
+"  -c, --total\n"
+"         produce a grand total\n"
+msgstr "  -c, --total           顯示總計訊息\n"
+
+msgid ""
+"  -D, --dereference-args\n"
+"         dereference only symlinks that are listed on the\n"
 "                          command line\n"
-"  -d, --max-depth=N     print the total for a directory (or file, with --all)\n"
+msgstr "  -D, --dereference-args  只在符號連結顯式在命令列列出時對其進行解引用\n"
+
+msgid ""
+"  -d, --max-depth=N\n"
+"         print the total for a directory (or file, with --all)\n"
 "                          only if it is N or fewer levels below the command\n"
 "                          line argument;  --max-depth=0 is the same as\n"
 "                          --summarize\n"
 msgstr ""
-"  -B, --block-size=大小  以指定大小為單位對塊大小進行輸出；例如，\n"
-"                           'BM' 以 1,048,576 位元組為單位輸出大小；\n"
-"                           詳情請參見下方的「SIZE 格式」部分\n"
-"  -b, --bytes           等效於 '--apparent-size --block-size=1'\n"
-"  -c, --total           顯示總計訊息\n"
-"  -D, --dereference-args  只在符號連結顯式在命令列列出時對其進行解引用\n"
 "  -d, --max-depth=N     僅當目錄（或在 --all 選項啟用時包括檔案）層級不高於\n"
 "                          命令列引數指定的 N 層時輸出對應目錄或檔案的對應大小；\n"
 "                          --max-depth=0 等效於 --summarize\n"
@@ -4060,60 +4246,90 @@ msgstr ""
 "  -h, --human-readable  以人類可讀的格式輸出大小（例如，1K 234M 2G）\n"
 "      --inodes          列出 inode 使用訊息而非塊使用訊息\n"
 
-#: src/du.c:324
 msgid ""
-"  -k                    like --block-size=1K\n"
-"  -L, --dereference     dereference all symbolic links\n"
-"  -l, --count-links     count sizes many times if hard linked\n"
-"  -m                    like --block-size=1M\n"
-msgstr ""
-"  -k                    等效於 --block-size=1K\n"
-"  -L, --dereference     解引用所有符號連結\n"
-"  -l, --count-links     如果是硬連結，則重複計算其尺寸\n"
-"  -m                    等效於 --block-size=1M\n"
+"  -L, --dereference\n"
+"         dereference all symbolic links\n"
+msgstr "  -L, --dereference     解引用所有符號連結\n"
+
+msgid ""
+"  -l, --count-links\n"
+"         count sizes many times if hard linked\n"
+msgstr "  -l, --count-links     如果是硬連結，則重複計算其尺寸\n"
+
+msgid ""
+"  -m\n"
+"         like --block-size=1M\n"
+msgstr "  -m                    等效於 --block-size=1M\n"
 
 #: src/du.c:330
 msgid ""
-"  -P, --no-dereference  don't follow any symbolic links (this is the default)\n"
-"  -S, --separate-dirs   for directories do not include size of subdirectories\n"
-"      --si              like -h, but use powers of 1000 not 1024\n"
-"  -s, --summarize       display only a total for each argument\n"
-msgstr ""
-"  -P, --no-dereference  不跟隨任何符號連結（預設行為）\n"
-"  -S, --separate-dirs   不包括子目錄的占用量\n"
-"      --si              類似 -h，但使用 1000 的倍數，而非 1024\n"
-"  -s, --summarize       只分別計算命令列中每個引數所占的總用量\n"
+"  -P, --no-dereference\n"
+"         don't follow any symbolic links (this is the default)\n"
+msgstr "  -P, --no-dereference  不跟隨任何符號連結（預設行為）\n"
+
+msgid ""
+"  -S, --separate-dirs\n"
+"         for directories do not include size of subdirectories\n"
+msgstr "  -S, --separate-dirs   不包括子目錄的占用量\n"
+
+msgid ""
+"      --si\n"
+"         like -h, but use powers of 1000 not 1024\n"
+msgstr "      --si              類似 -h，但使用 1000 的倍數，而非 1024\n"
+
+msgid ""
+"  -s, --summarize\n"
+"         display only a total for each argument\n"
+msgstr "  -s, --summarize       只分別計算命令列中每個引數所占的總用量\n"
 
 #: src/du.c:336
 msgid ""
-"  -t, --threshold=SIZE  exclude entries smaller than SIZE if positive,\n"
+"  -t, --threshold=SIZE\n"
+"         exclude entries smaller than SIZE if positive,\n"
 "                          or entries greater than SIZE if negative\n"
-"      --time            show time of the last modification of any file in the\n"
-"                          directory, or any of its subdirectories\n"
-"      --time=WORD       show time as WORD instead of modification time:\n"
-"                          atime, access, use, ctime or status\n"
-"      --time-style=STYLE  show times using STYLE, which can be:\n"
-"                            full-iso, long-iso, iso, or +FORMAT;\n"
-"                            FORMAT is interpreted like in 'date'\n"
 msgstr ""
 "  -t, --threshold=大小  如果指定大小為正值，排除比該值更小的項，\n"
 "                          或者在值為負時排除更大的項\n"
-"      --time            顯示目錄中或其子目錄下所有檔案的最後修改時間\n"
+
+msgid ""
+"      --time\n"
+"         show time of the last modification of any file in the\n"
+"                          directory, or any of its subdirectories\n"
+msgstr "      --time            顯示目錄中或其子目錄下所有檔案的最後修改時間\n"
+
+msgid ""
+"      --time=WORD\n"
+"         show time as WORD instead of modification time:\n"
+"                          atime, access, use, ctime or status\n"
+msgstr ""
 "      --time=關鍵字     顯示指定關鍵字對應的時間而非最後修改時間：\n"
 "                          atime, access, use, ctime 或 status\n"
+
+msgid ""
+"      --time-style=STYLE\n"
+"         show times using STYLE, which can be:\n"
+"                            full-iso, long-iso, iso, or +FORMAT;\n"
+"                            FORMAT is interpreted like in 'date'\n"
+msgstr ""
 "      --time-style=格式   使用指定格式顯示時間，格式可以為：\n"
 "                            full-iso, long-iso, iso 或 +FORMAT；\n"
 "                            FORMAT 字串以與 'date' 工具類似的方式解讀\n"
 
 #: src/du.c:347
 msgid ""
-"  -X, --exclude-from=FILE  exclude files that match any pattern in FILE\n"
-"      --exclude=PATTERN    exclude files that match PATTERN\n"
-"  -x, --one-file-system    skip directories on different file systems\n"
-msgstr ""
-"  -X, --exclude-from=檔案  排除所有與指定<檔案>所指定模式符合的檔案\n"
-"      --exclude=模式       排除所有與所給<模式>符合的檔案\n"
-"  -x, --one-file-system    跳過位於不同檔案系統上的目錄\n"
+"  -X, --exclude-from=FILE\n"
+"         exclude files that match any pattern in FILE\n"
+msgstr "  -X, --exclude-from=檔案  排除所有與指定<檔案>所指定模式符合的檔案\n"
+
+msgid ""
+"      --exclude=PATTERN\n"
+"         exclude files that match PATTERN\n"
+msgstr "      --exclude=模式       排除所有與所給<模式>符合的檔案\n"
+
+msgid ""
+"  -x, --one-file-system\n"
+"         skip directories on different file systems\n"
+msgstr "  -x, --one-file-system    跳過位於不同檔案系統上的目錄\n"
 
 #: src/du.c:694
 #, c-format
@@ -4187,27 +4403,36 @@ msgstr ""
 msgid ""
 "Echo the STRING(s) to standard output.\n"
 "\n"
-"  -n             do not output the trailing newline\n"
 msgstr ""
 "將 STRING 輸出到標準輸出。\n"
 "\n"
-"  -n             不在末尾輸出換列符\n"
+
+msgid ""
+"  -n\n"
+"         do not output the trailing newline\n"
+msgstr "  -n             不在末尾輸出換列符\n"
 
 #: src/echo.c:52
 msgid ""
-"  -e             enable interpretation of backslash escapes (default)\n"
-"  -E             disable interpretation of backslash escapes\n"
-msgstr ""
-"  -e             啟用解譯反斜線的跳脫功能 (預設)\n"
-"  -E             停用解譯反斜線的跳脫功能\n"
+"  -e\n"
+"         enable interpretation of backslash escapes (default)\n"
+msgstr "  -e             啟用解譯反斜線的跳脫功能 (預設)\n"
+
+msgid ""
+"  -E\n"
+"         disable interpretation of backslash escapes\n"
+msgstr "  -E             停用解譯反斜線的跳脫功能\n"
 
 #: src/echo.c:55
 msgid ""
-"  -e             enable interpretation of backslash escapes\n"
-"  -E             disable interpretation of backslash escapes (default)\n"
-msgstr ""
-"  -e             啟用解譯反斜線的跳脫功能\n"
-"  -E             停用解譯反斜線的跳脫功能 (預設)\n"
+"  -e\n"
+"         enable interpretation of backslash escapes\n"
+msgstr "  -e             啟用解譯反斜線的跳脫功能\n"
+
+msgid ""
+"  -E\n"
+"         disable interpretation of backslash escapes (default)\n"
+msgstr "  -E             停用解譯反斜線的跳脫功能 (預設)\n"
 
 #: src/echo.c:61
 msgid ""
@@ -4274,13 +4499,19 @@ msgstr "在環境中設定每個指定變數 <名稱> 的值為指定 <值>，�
 
 #: src/env.c:121
 msgid ""
-"  -i, --ignore-environment  start with an empty environment\n"
-"  -0, --null           end each output line with NUL, not newline\n"
-"  -u, --unset=NAME     remove variable from the environment\n"
-msgstr ""
-"  -i, --ignore-environment  以空環境啟動\n"
-"  -0, --null           以 NUL 空字元而非換列符結束每一輸出列\n"
-"  -u,  --unset=名稱     從目前環境中移除一個變數\n"
+"  -i, --ignore-environment\n"
+"         start with an empty environment\n"
+msgstr "  -i, --ignore-environment  以空環境啟動\n"
+
+msgid ""
+"  -0, --null\n"
+"         end each output line with NUL, not newline\n"
+msgstr "  -0, --null           以 NUL 空字元而非換列符結束每一輸出列\n"
+
+msgid ""
+"  -u, --unset=NAME\n"
+"         remove variable from the environment\n"
+msgstr "  -u,  --unset=名稱     從目前環境中移除一個變數\n"
 
 #: src/env.c:126
 msgid "  -C, --chdir=DIR      change working directory to DIR\n"
@@ -4288,7 +4519,8 @@ msgstr "  -C, --chdir=目錄     將工作目錄變更為指定目錄\n"
 
 #: src/env.c:129
 msgid ""
-"  -S, --split-string=S  process and split S into separate arguments;\n"
+"  -S, --split-string=S\n"
+"         process and split S into separate arguments;\n"
 "                        used to pass multiple arguments on shebang lines\n"
 msgstr ""
 "  -S, --split-string=S  處理並將 S 字串分割為多個引數；\n"
@@ -4502,11 +4734,14 @@ msgstr "將每個指定檔案中的定位符號轉換為空格，寫到標準輸
 
 #: src/expand.c:77
 msgid ""
-"  -i, --initial    do not convert tabs after non blanks\n"
-"  -t, --tabs=N     have tabs N characters apart, not 8\n"
-msgstr ""
-"  -i, --initial    不轉換非空白字元後的定位符號\n"
-"  -t, --tabs=數字  設定每個定位符號為指定數字的寬度，而不是預設的 8\n"
+"  -i, --initial\n"
+"         do not convert tabs after non blanks\n"
+msgstr "  -i, --initial    不轉換非空白字元後的定位符號\n"
+
+msgid ""
+"  -t, --tabs=N\n"
+"         have tabs N characters apart, not 8\n"
+msgstr "  -t, --tabs=數字  設定每個定位符號為指定數字的寬度，而不是預設的 8\n"
 
 #: src/expand.c:143 src/expand.c:162 src/unexpand.c:178 src/unexpand.c:223
 #, c-format
@@ -4764,27 +4999,44 @@ msgstr ""
 
 #: src/fmt.c:277
 msgid ""
-"  -c, --crown-margin        preserve indentation of first two lines\n"
-"  -p, --prefix=STRING       reformat only lines beginning with STRING,\n"
+"  -c, --crown-margin\n"
+"         preserve indentation of first two lines\n"
+msgstr "  -c, --crown-margin        保持前兩列的縮排\n"
+
+msgid ""
+"  -p, --prefix=STRING\n"
+"         reformat only lines beginning with STRING,\n"
 "                              reattaching the prefix to reformatted lines\n"
-"  -s, --split-only          split long lines, but do not refill\n"
 msgstr ""
-"  -c, --crown-margin        保持前兩列的縮排\n"
 "  -p, --prefix=字串       只對以指定字串開頭的列重新格式化，\n"
 "                              將前綴重新附著到被重新格式化的列上\n"
-"  -s, --split-only          分割過長的列，但不自動補足\n"
+
+msgid ""
+"  -s, --split-only\n"
+"         split long lines, but do not refill\n"
+msgstr "  -s, --split-only          分割過長的列，但不自動補足\n"
 
 #: src/fmt.c:286
 #, no-c-format
 msgid ""
-"  -t, --tagged-paragraph    indentation of first line different from second\n"
-"  -u, --uniform-spacing     one space between words, two after sentences\n"
-"  -w, --width=WIDTH         maximum line width (default of 75 columns)\n"
-"  -g, --goal=WIDTH          goal width (default of 93% of width)\n"
+"  -t, --tagged-paragraph\n"
+"         indentation of first line different from second\n"
+msgstr "  -t, --tagged-paragraph    對第一列進行縮排以和第二列區分\n"
+
+msgid ""
+"  -u, --uniform-spacing\n"
+"         one space between words, two after sentences\n"
+msgstr "  -u, --uniform-spacing     單詞間保留一個空格，每句之後保留兩個空格\n"
+
+msgid ""
+"  -w, --width=WIDTH\n"
+"         maximum line width (default of 75 columns)\n"
+msgstr "  -w, --width=寬度          最大行寬（預設為 75 欄）\n"
+
+msgid ""
+"  -g, --goal=WIDTH\n"
+"         goal width (default of 93% of width)\n"
 msgstr ""
-"  -t, --tagged-paragraph    對第一列進行縮排以和第二列區分\n"
-"  -u, --uniform-spacing     單詞間保留一個空格，每句之後保留兩個空格\n"
-"  -w, --width=寬度          最大行寬（預設為 75 欄）\n"
 "  -g, --goal=目標寬度       目標寬度（預設為上述最大行寬的 93%）\n"
 "\n"
 
@@ -4805,13 +5057,19 @@ msgstr "對每個指定的檔案設定自動折列，並將重新排版後的結
 
 #: src/fold.c:75
 msgid ""
-"  -b, --bytes         count bytes rather than columns\n"
-"  -s, --spaces        break at spaces\n"
-"  -w, --width=WIDTH   use WIDTH columns instead of 80\n"
-msgstr ""
-"  -b, --bytes\t\t計算位元組數而不是欄數\n"
-"  -s,  --spaces\t\t在空格處斷列\n"
-"  -w, --width=寬度\t使用指定的列寬度代替預設的80\n"
+"  -b, --bytes\n"
+"         count bytes rather than columns\n"
+msgstr "  -b, --bytes\t\t計算位元組數而不是欄數\n"
+
+msgid ""
+"  -s, --spaces\n"
+"         break at spaces\n"
+msgstr "  -s,  --spaces\t\t在空格處斷列\n"
+
+msgid ""
+"  -w, --width=WIDTH\n"
+"         use WIDTH columns instead of 80\n"
+msgstr "  -w, --width=寬度\t使用指定的列寬度代替預設的80\n"
 
 #: src/fold.c:282 src/pr.c:841
 msgid "invalid number of columns"
@@ -4903,27 +5161,33 @@ msgstr ""
 #: src/head.c:121
 #, c-format
 msgid ""
-"  -c, --bytes=[-]NUM       print the first NUM bytes of each file;\n"
+"  -c, --bytes=[-]NUM\n"
+"         print the first NUM bytes of each file;\n"
 "                             with the leading '-', print all but the last\n"
 "                             NUM bytes of each file\n"
-"  -n, --lines=[-]NUM       print the first NUM lines instead of the first %d;\n"
-"                             with the leading '-', print all but the last\n"
-"                             NUM lines of each file\n"
 msgstr ""
 "  -c, --bytes=[-]K         顯示每個檔案的前 K 位元組內容；\n"
 "                             如果數字前附加「-」字元，則除了每個檔案的\n"
 "                             最後 K 位元組資料外顯示其餘全部內容\n"
+
+msgid ""
+"  -n, --lines=[-]NUM\n"
+"         print the first NUM lines instead of the first %d;\n"
+"                             with the leading '-', print all but the last\n"
+"                             NUM lines of each file\n"
+msgstr ""
 "  -n, --lines=[-]K         顯示每個檔案的前 K 列內容而非前 %d 列內容；\n"
 "                             如果數字前附加「-」字元，則除了每個檔案的\n"
 "                             最後 K 列資料外顯示其餘全部內容\n"
 
 #: src/head.c:129
+msgid "  -q, --quiet, --silent    never print headers giving file names\n"
+msgstr "  -q, --quiet, --silent\t不顯示包含指定檔名的檔案頭\n"
+
 msgid ""
-"  -q, --quiet, --silent    never print headers giving file names\n"
-"  -v, --verbose            always print headers giving file names\n"
-msgstr ""
-"  -q, --quiet, --silent\t不顯示包含指定檔名的檔案頭\n"
-"  -v, --verbose\t\t總是顯示包含指定檔名的檔案頭\n"
+"  -v, --verbose\n"
+"         always print headers giving file names\n"
+msgstr "  -v, --verbose\t\t總是顯示包含指定檔名的檔案頭\n"
 
 #: src/head.c:133 src/numfmt.c:958 src/paste.c:439 src/tail.c:312
 msgid "  -z, --zero-terminated    line delimiter is NUL, not newline\n"
@@ -5044,22 +5308,39 @@ msgstr ""
 
 #: src/id.c:100
 msgid ""
-"  -a             ignore, for compatibility with other versions\n"
-"  -Z, --context  print only the security context of the process\n"
-"  -g, --group    print only the effective group ID\n"
-"  -G, --groups   print all group IDs\n"
-"  -n, --name     print a name instead of a number, for -ugG\n"
-"  -r, --real     print the real ID instead of the effective ID, with -ugG\n"
-"  -u, --user     print only the effective user ID\n"
-"  -z, --zero     delimit entries with NUL characters, not whitespace;\n"
-"                   not permitted in default format\n"
+"  -a\n"
+"         ignore, for compatibility with other versions\n"
+msgstr "  -a             忽略，僅為與其他版本相相容而設計\n"
+
+msgid ""
+"  -Z, --context\n"
+"         print only the security context of the process\n"
+msgstr "  -Z, --context  僅顯示程序的安全情境\n"
+
+msgid ""
+"  -g, --group\n"
+"         print only the effective group ID\n"
+msgstr "  -g, --group    僅顯示有效用的群組ID\n"
+
+msgid ""
+"  -G, --groups\n"
+"         print all group IDs\n"
+msgstr "  -G, --groups   顯示所有ID群組\n"
+
+msgid ""
+"  -n, --name\n"
+"         print a name instead of a number, for -ugG\n"
+msgstr "  -n, --name     顯示群組名稱而非數字，與 -ugG 一起使用\n"
+
+msgid ""
+"  -r, --real\n"
+"         print the real ID instead of the effective ID, with -ugG\n"
+msgstr "  -r, --real     顯示真實ID 而非有效ID，與 -ugG 一起使用\n"
+
+msgid ""
+"  -u, --user\n"
+"         print only the effective user ID\n"
 msgstr ""
-"  -a             忽略，僅為與其他版本相相容而設計\n"
-"  -Z, --context  僅顯示程序的安全情境\n"
-"  -g, --group    僅顯示有效用的群組ID\n"
-"  -G, --groups   顯示所有ID群組\n"
-"  -n, --name     顯示群組名稱而非數字，與 -ugG 一起使用\n"
-"  -r, --real     顯示真實ID 而非有效ID，與 -ugG 一起使用\n"
 "  -u, --user     僅顯示有效用的使用者ID\n"
 "   -z, --zero     使用 NUL 字元而非空格來分隔各個條目，在預設格式下不可使用\n"
 "\n"
@@ -5355,15 +5636,23 @@ msgstr ""
 
 #: src/install.c:633
 msgid ""
-"      --preserve-context  preserve SELinux security context\n"
-"  -Z                      set SELinux security context of destination\n"
+"      --preserve-context\n"
+"         preserve SELinux security context\n"
+msgstr "      --preserve-context  保持 SELinux 安全情境\n"
+
+msgid ""
+"  -Z\n"
+"         set SELinux security context of destination\n"
 "                            file and each created directory to default type\n"
-"      --context[=CTX]     like -Z, or if CTX is specified then set the\n"
-"                            SELinux or SMACK security context to CTX\n"
 msgstr ""
-"      --preserve-context  保持 SELinux 安全情境\n"
 "  -Z                      設定每個建立的目錄和目標檔案的 SELinux 安全情境\n"
 "                            為預設格式\n"
+
+msgid ""
+"      --context[=CTX]\n"
+"         like -Z, or if CTX is specified then set the\n"
+"                            SELinux or SMACK security context to CTX\n"
+msgstr ""
 "      --context[=情境]  類似 -Z，或者如果指定了情境，則將 SELinux 或\n"
 "                            SMACK 安全情境設定為指定的值\n"
 
@@ -5606,13 +5895,19 @@ msgstr "向處理程序發送訊號，或是列出可用訊號。\n"
 msgid ""
 "  -s, --signal=SIGNAL, -SIGNAL\n"
 "                   specify the name or number of the signal to be sent\n"
-"  -l, --list       list signal names, or convert signal names to/from numbers\n"
-"  -t, --table      print a table of signal information\n"
 msgstr ""
 "  -s, --signal=訊號，-訊號\n"
 "                   \t指定要發送的訊號名或訊號程式碼。\n"
-"  -l, --list    \t列出可用的訊號名稱，同時指定訊號名與訊號程式碼的對照\n"
-"  -t, --table    \t顯示一個有關訊號具體訊息的表格。\n"
+
+msgid ""
+"  -l, --list\n"
+"         list signal names, or convert signal names to/from numbers\n"
+msgstr "  -l, --list    \t列出可用的訊號名稱，同時指定訊號名與訊號程式碼的對照\n"
+
+msgid ""
+"  -t, --table\n"
+"         print a table of signal information\n"
+msgstr "  -t, --table    \t顯示一個有關訊號具體訊息的表格。\n"
 
 #: src/kill.c:97
 msgid ""
@@ -5770,20 +6065,18 @@ msgstr ""
 "建立實際連結 (hardlink) 時，每個指定的<目標>都必須存在。符號連結可以指向任意的位置；\n"
 "當連結解析正常時，將其解析為一個相對於其父目錄的相對連結。\n"
 
-#: src/ln.c:428
 msgid ""
-"      --backup[=CONTROL]      make a backup of each existing destination file\n"
-"  -b                          like --backup but does not accept an argument\n"
 "  -d, -F, --directory         allow the superuser to attempt to hard link\n"
 "                                directories (note: will probably fail due to\n"
 "                                system restrictions, even for the superuser)\n"
-"  -f, --force                 remove existing destination files\n"
 msgstr ""
-"      --backup[=CONTROL]      為每個已存在的目標檔案建立備份檔案\n"
-"  -b                          類似--backup，但不接受任何引數\n"
 "  -d, -F, --directory         允許超級使用者嘗試建立指向目錄的實際連結 (hardlink) \n"
 "                              （注意：此操作可能因系統限制而失敗)\n"
-"  -f, --force                 強行刪除任何已存在的目標檔案\n"
+
+msgid ""
+"  -f, --force\n"
+"         remove existing destination files\n"
+msgstr "  -f, --force                 強行刪除任何已存在的目標檔案\n"
 
 #: src/ln.c:436
 #, fuzzy
@@ -5812,18 +6105,21 @@ msgstr ""
 "  -r, --relative              建立相對於連結位置的符號連結\n"
 "  -s, --symbolic              建立符號連結而非實際連結 (hardlink) \n"
 
-#: src/ln.c:445
 msgid ""
-"  -S, --suffix=SUFFIX         override the usual backup suffix\n"
-"  -t, --target-directory=DIRECTORY  specify the DIRECTORY in which to create\n"
+"  -t, --target-directory=DIRECTORY\n"
+"         specify the DIRECTORY in which to create\n"
 "                                the links\n"
-"  -T, --no-target-directory   treat LINK_NAME as a normal file always\n"
-"  -v, --verbose               print name of each linked file\n"
-msgstr ""
-"  -S, --suffix=後綴           自行指定備份檔案的後綴\n"
-"  -t, --target-directory=目錄  在指定 <目錄> 中建立連結\n"
-"  -T, --no-target-directory   總是將指定的 <連結名> 當作一般檔案\n"
-"  -v, --verbose               列出每個連結的檔案名稱\n"
+msgstr "  -t, --target-directory=目錄  在指定 <目錄> 中建立連結\n"
+
+msgid ""
+"  -T, --no-target-directory\n"
+"         treat LINK_NAME as a normal file always\n"
+msgstr "  -T, --no-target-directory   總是將指定的 <連結名> 當作一般檔案\n"
+
+msgid ""
+"  -v, --verbose\n"
+"         print name of each linked file\n"
+msgstr "  -v, --verbose               列出每個連結的檔案名稱\n"
 
 #: src/ln.c:455
 #, c-format
@@ -5987,15 +6283,24 @@ msgstr ""
 
 #: src/ls.c:5430
 msgid ""
-"  -a, --all                  do not ignore entries starting with .\n"
-"  -A, --almost-all           do not list implied . and ..\n"
-"      --author               with -l, print the author of each file\n"
-"  -b, --escape               print C-style escapes for nongraphic characters\n"
-msgstr ""
-"  -a, --all                  不隱藏任何以 . 開始的項目\n"
-"  -A, --almost-all           列出除 . 及 .. 以外的任何項目\n"
-"      --author               與 -l 同時使用時，列出每個檔案的作者\n"
-"  -b, --escape               以 C 風格的跳脫序列表示不可列印的字元\n"
+"  -a, --all\n"
+"         do not ignore entries starting with .\n"
+msgstr "  -a, --all                  不隱藏任何以 . 開始的項目\n"
+
+msgid ""
+"  -A, --almost-all\n"
+"         do not list implied . and ..\n"
+msgstr "  -A, --almost-all           列出除 . 及 .. 以外的任何項目\n"
+
+msgid ""
+"      --author\n"
+"         with -l, print the author of each file\n"
+msgstr "      --author               與 -l 同時使用時，列出每個檔案的作者\n"
+
+msgid ""
+"  -b, --escape\n"
+"         print C-style escapes for nongraphic characters\n"
+msgstr "  -b, --escape               以 C 風格的跳脫序列表示不可列印的字元\n"
 
 #: src/ls.c:5436
 #, fuzzy
@@ -6059,14 +6364,14 @@ msgstr ""
 
 #: src/ls.c:5457
 msgid ""
-"  -f                         list all entries in directory order\n"
-"  -F, --classify[=WHEN]      append indicator (one of */=>@|) to entries WHEN\n"
-"      --file-type            likewise, except do not append '*'\n"
+"  -f\n"
+"         list all entries in directory order\n"
 msgstr ""
 
 #: src/ls.c:5462
 msgid ""
-"      --format=WORD          across -x, commas -m, horizontal -x, long -l,\n"
+"      --format=WORD\n"
+"         across -x, commas -m, horizontal -x, long -l,\n"
 "                             single-column -1, verbose -l, vertical -C\n"
 "\n"
 msgstr ""
@@ -6104,12 +6409,16 @@ msgstr "  -G, --no-group             以一個長列表的形式，不輸出組�
 
 #: src/ls.c:5483
 msgid ""
-"  -h, --human-readable       with -l and -s, print sizes like 1K 234M 2G etc.\n"
-"      --si                   likewise, but use powers of 1000 not 1024\n"
+"  -h, --human-readable\n"
+"         with -l and -s, print sizes like 1K 234M 2G etc.\n"
 msgstr ""
 "  -h, --human-readable       與 -l 和 -s 一起，以易於閱讀的格式輸出檔案\n"
 "                             大小（例如 1K 234M 2G等）\n"
-"      --si                   同上面類似，但是使用 1000 為基底而非 1024\n"
+
+msgid ""
+"      --si\n"
+"         likewise, but use powers of 1000 not 1024\n"
+msgstr "      --si                   同上面類似，但是使用 1000 為基底而非 1024\n"
 
 #: src/ls.c:5487
 msgid ""
@@ -6127,7 +6436,8 @@ msgstr ""
 
 #: src/ls.c:5497
 msgid ""
-"      --hide=PATTERN         do not list implied entries matching shell PATTERN\n"
+"      --hide=PATTERN\n"
+"         do not list implied entries matching shell PATTERN\n"
 "                             (overridden by -a or -A)\n"
 "\n"
 msgstr ""
@@ -6159,8 +6469,8 @@ msgstr ""
 
 #: src/ls.c:5513
 msgid ""
-"  -i, --inode                print the index number of each file\n"
-"  -I, --ignore=PATTERN       do not list implied entries matching shell PATTERN\n"
+"  -i, --inode\n"
+"         print the index number of each file\n"
 msgstr ""
 
 #: src/ls.c:5518
@@ -6227,7 +6537,8 @@ msgstr ""
 
 #: src/ls.c:5547
 msgid ""
-"      --show-control-chars   show nongraphic characters as-is (the default,\n"
+"      --show-control-chars\n"
+"         show nongraphic characters as-is (the default,\n"
 "                             unless program is 'ls' and output is a terminal)\n"
 "\n"
 msgstr ""
@@ -6265,13 +6576,19 @@ msgstr ""
 
 #: src/ls.c:5563
 msgid ""
-"  -r, --reverse              reverse order while sorting\n"
-"  -R, --recursive            list subdirectories recursively\n"
-"  -s, --size                 print the allocated size of each file, in blocks\n"
-msgstr ""
-"  -r, --reverse\t\t\t逆序排列\n"
-"  -R, --recursive\t\t遞迴顯示子目錄\n"
-"  -s, --size\t\t\t以塊數形式顯示每個檔案分配的尺寸\n"
+"  -r, --reverse\n"
+"         reverse order while sorting\n"
+msgstr "  -r, --reverse\t\t\t逆序排列\n"
+
+msgid ""
+"  -R, --recursive\n"
+"         list subdirectories recursively\n"
+msgstr "  -R, --recursive\t\t遞迴顯示子目錄\n"
+
+msgid ""
+"  -s, --size\n"
+"         print the allocated size of each file, in blocks\n"
+msgstr "  -s, --size\t\t\t以塊數形式顯示每個檔案分配的尺寸\n"
 
 #: src/ls.c:5568
 #, fuzzy
@@ -6336,11 +6653,14 @@ msgstr ""
 
 #: src/ls.c:5591
 msgid ""
-"  -t                         sort by time, newest first; see --time\n"
-"  -T, --tabsize=COLS         assume tab stops at each COLS instead of 8\n"
-msgstr ""
-"  -t                         依時間排序，由新到舊；請參閱 --time\n"
-"  -T, --tabsize=COLS         指定定位符號（Tab）的寬度，而非預設的 8 字元\n"
+"  -t\n"
+"         sort by time, newest first; see --time\n"
+msgstr "  -t                         依時間排序，由新到舊；請參閱 --time\n"
+
+msgid ""
+"  -T, --tabsize=COLS\n"
+"         assume tab stops at each COLS instead of 8\n"
+msgstr "  -T, --tabsize=COLS         指定定位符號（Tab）的寬度，而非預設的 8 字元\n"
 
 #: src/ls.c:5595
 #, fuzzy
@@ -6873,14 +7193,23 @@ msgstr ""
 
 #: src/mkdir.c:70
 msgid ""
-"  -Z                   set SELinux security context of each created directory\n"
+"  -Z\n"
+"         set SELinux security context of each created directory\n"
 "                         to the default type\n"
-"      --context[=CTX]  like -Z, or if CTX is specified then set the SELinux\n"
+msgstr "  -Z                   設定每個建立的目錄的 SELinux 安全情境為預設類型\n"
+
+#, fuzzy
+msgid ""
+"      --context[=CTX]\n"
+"         like -Z, or if CTX is specified then set the SELinux\n"
 "                         or SMACK security context to CTX\n"
 msgstr ""
-"  -Z                   設定每個建立的目錄的 SELinux 安全情境為預設類型\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
 "      --context[=CTX]  類似 -Z，或如果指定了 CTX，則將 SELinux 或 SMACK 安全\n"
 "                         情境設定為 CTX 對應的值\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
+"      --context[=CTX]  類似 -Z，或者如果指定了 CTX 則設定 SELinux 或\n"
+"                         SMACK 安全情境為指定的 CTX 值\n"
 
 #: src/mkdir.c:223
 #, c-format
@@ -6907,13 +7236,9 @@ msgstr "  -m, --mode=模式    設定權限模式(類似 chmod)，而不是 rwxr
 
 #: src/mkfifo.c:62 src/mknod.c:64
 msgid ""
-"  -Z                   set the SELinux security context to default type\n"
-"      --context[=CTX]  like -Z, or if CTX is specified then set the SELinux\n"
-"                         or SMACK security context to CTX\n"
-msgstr ""
-"  -Z                   設定 SELinux 安全情境為預設類型\n"
-"      --context[=CTX]  類似 -Z，或者如果指定了 CTX 則設定 SELinux 或\n"
-"                         SMACK 安全情境為指定的 CTX 值\n"
+"  -Z\n"
+"         set the SELinux security context to default type\n"
+msgstr "  -Z                   設定 SELinux 安全情境為預設類型\n"
 
 #: src/mkfifo.c:157 src/mknod.c:154
 #, c-format
@@ -7029,17 +7354,24 @@ msgstr "檔案建立時採用 u+rw 權限，對目錄則使用 u+rwx；同時會
 
 #: src/mktemp.c:75
 msgid ""
-"  -d, --directory     create a directory, not a file\n"
-"  -u, --dry-run       do not create anything; merely print a name (unsafe)\n"
-"  -q, --quiet         suppress diagnostics about file/dir-creation failure\n"
-msgstr ""
-"  -d, --directory     建立一個目錄而非檔案\n"
-"  -u, --dry-run       不建立任何東西，僅列印出名字。（不安全）\n"
-"  -q, --quiet         不顯示任何有關檔案或目錄建立錯誤訊息\n"
+"  -d, --directory\n"
+"         create a directory, not a file\n"
+msgstr "  -d, --directory     建立一個目錄而非檔案\n"
+
+msgid ""
+"  -u, --dry-run\n"
+"         do not create anything; merely print a name (unsafe)\n"
+msgstr "  -u, --dry-run       不建立任何東西，僅列印出名字。（不安全）\n"
+
+msgid ""
+"  -q, --quiet\n"
+"         suppress diagnostics about file/dir-creation failure\n"
+msgstr "  -q, --quiet         不顯示任何有關檔案或目錄建立錯誤訊息\n"
 
 #: src/mktemp.c:80
 msgid ""
-"      --suffix=SUFF   append SUFF to TEMPLATE; SUFF must not contain a slash.\n"
+"      --suffix=SUFF\n"
+"         append SUFF to TEMPLATE; SUFF must not contain a slash.\n"
 "                        This option is implied if TEMPLATE does not end in X\n"
 msgstr ""
 "      --suffix=後綴   將指定的<後綴>新增至<模板>字串之後。後綴字串中不能帶斜槓。\n"
@@ -7061,7 +7393,8 @@ msgstr ""
 
 #: src/mktemp.c:91
 msgid ""
-"  -t                  interpret TEMPLATE as a single file name component,\n"
+"  -t\n"
+"         interpret TEMPLATE as a single file name component,\n"
 "                        relative to a directory: $TMPDIR, if set; else the\n"
 "                        directory specified via -p; else /tmp [deprecated]\n"
 msgstr ""
@@ -7112,12 +7445,6 @@ msgstr "無法透過模板 %s 建立檔案"
 #: src/mv.c:261
 msgid "Rename SOURCE to DEST, or move SOURCE(s) to DIRECTORY.\n"
 msgstr "將<來源檔案>重新命名為<目標檔案>，或將<來源檔案>移動至指定<目錄>。\n"
-
-#: src/mv.c:267
-msgid ""
-"      --backup[=CONTROL]       make a backup of each existing destination file\n"
-"  -b                           like --backup but does not accept an argument\n"
-msgstr ""
 
 #: src/mv.c:275
 #, fuzzy
@@ -7173,12 +7500,10 @@ msgstr ""
 "                                 複製至目標目錄\n"
 "  -T, --no-target-directory    將目標目錄視作一般檔案\n"
 
-#: src/mv.c:296
 msgid ""
-"  -v, --verbose                explain what is being done\n"
-"  -Z, --context                set SELinux security context of destination\n"
-"                                 file to default type\n"
-msgstr ""
+"  -v, --verbose\n"
+"         explain what is being done\n"
+msgstr "  -v, --verbose         詳細顯示進行的步驟\n"
 
 #: src/nice.c:71
 #, c-format
@@ -7230,38 +7555,40 @@ msgid "Write each FILE to standard output, with line numbers added.\n"
 msgstr "將指定的各個 <檔案> 新增列號標註後寫到標準輸出。\n"
 
 #: src/nl.c:189
-msgid ""
-"  -b, --body-numbering=STYLE      use STYLE for numbering body lines\n"
-"  -d, --section-delimiter=CC      use CC for logical page delimiters\n"
-"  -f, --footer-numbering=STYLE    use STYLE for numbering footer lines\n"
-msgstr ""
-"  -b, --body-numbering=樣式\t使用指定樣式編號檔案的正文列目\n"
-"  -d, --section-delimiter=CC\t使用指定的 CC 作為邏輯頁數的分割符號\n"
-"  -f, --footer-numbering=樣式\t使用指定樣式編號檔案的頁尾列目\n"
+msgid "  -b, --body-numbering=STYLE      use STYLE for numbering body lines\n"
+msgstr "  -b, --body-numbering=樣式\t使用指定樣式編號檔案的正文列目\n"
+
+msgid "  -d, --section-delimiter=CC      use CC for logical page delimiters\n"
+msgstr "  -d, --section-delimiter=CC\t使用指定的 CC 作為邏輯頁數的分割符號\n"
+
+msgid "  -f, --footer-numbering=STYLE    use STYLE for numbering footer lines\n"
+msgstr "  -f, --footer-numbering=樣式\t使用指定樣式編號檔案的頁尾列目\n"
 
 #: src/nl.c:194
-msgid ""
-"  -h, --header-numbering=STYLE    use STYLE for numbering header lines\n"
-"  -i, --line-increment=NUMBER     line number increment at each line\n"
-"  -l, --join-blank-lines=NUMBER   group of NUMBER empty lines counted as one\n"
-"  -n, --number-format=FORMAT      insert line numbers according to FORMAT\n"
-"  -p, --no-renumber               do not reset line numbers for each section\n"
-"  -s, --number-separator=STRING   add STRING after (possible) line number\n"
-msgstr ""
-"  -h, --header-numbering=樣式\t使用指定樣式編號檔案的頁首列目\n"
-"  -i, --page-increment=數值\t設定每一列遍歷後的自動遞增值\n"
-"  -l, --join-blank-lines=數值\t設定數值為多少的若干空列被視作一列\n"
-"  -n, --number-format=格式\t根據指定格式插入列號\n"
-"  -p, --no-renumber\t\t不重設每個部份的列號\n"
-"  -s, --number-separator=字串\t可能的話在列號後新增字串\n"
+msgid "  -h, --header-numbering=STYLE    use STYLE for numbering header lines\n"
+msgstr "  -h, --header-numbering=樣式\t使用指定樣式編號檔案的頁首列目\n"
+
+msgid "  -i, --line-increment=NUMBER     line number increment at each line\n"
+msgstr "  -i, --page-increment=數值\t設定每一列遍歷後的自動遞增值\n"
+
+msgid "  -l, --join-blank-lines=NUMBER   group of NUMBER empty lines counted as one\n"
+msgstr "  -l, --join-blank-lines=數值\t設定數值為多少的若干空列被視作一列\n"
+
+msgid "  -n, --number-format=FORMAT      insert line numbers according to FORMAT\n"
+msgstr "  -n, --number-format=格式\t根據指定格式插入列號\n"
+
+msgid "  -p, --no-renumber               do not reset line numbers for each section\n"
+msgstr "  -p, --no-renumber\t\t不重設每個部份的列號\n"
+
+msgid "  -s, --number-separator=STRING   add STRING after (possible) line number\n"
+msgstr "  -s, --number-separator=字串\t可能的話在列號後新增字串\n"
 
 #: src/nl.c:202
-msgid ""
-"  -v, --starting-line-number=NUMBER  first line number for each section\n"
-"  -w, --number-width=NUMBER       use NUMBER columns for line numbers\n"
-msgstr ""
-"  -v, --starting-line-number=數字\t每個部份的第一列號\n"
-"  -w, --number-width=數字\t為列號使用指定的欄數\n"
+msgid "  -v, --starting-line-number=NUMBER  first line number for each section\n"
+msgstr "  -v, --starting-line-number=數字\t每個部份的第一列號\n"
+
+msgid "  -w, --number-width=NUMBER       use NUMBER columns for line numbers\n"
+msgstr "  -w, --number-width=數字\t為列號使用指定的欄數\n"
 
 #: src/nl.c:208
 #, fuzzy
@@ -7458,11 +7785,14 @@ msgstr ""
 
 #: src/nproc.c:62
 msgid ""
-"      --all      print the number of installed processors\n"
-"      --ignore=N  if possible, exclude N processing units\n"
-msgstr ""
-"      --all      列印所擁有的處理器數目\n"
-"      --ignore=N  可能的話，排除 N 個處理單元\n"
+"      --all\n"
+"         print the number of installed processors\n"
+msgstr "      --all      列印所擁有的處理器數目\n"
+
+msgid ""
+"      --ignore=N\n"
+"         if possible, exclude N processing units\n"
+msgstr "      --ignore=N  可能的話，排除 N 個處理單元\n"
 
 #: src/numfmt.c:706
 #, c-format
@@ -7530,7 +7860,8 @@ msgstr ""
 
 #: src/numfmt.c:914
 msgid ""
-"      --format=FORMAT  use printf style floating-point FORMAT;\n"
+"      --format=FORMAT\n"
+"         use printf style floating-point FORMAT;\n"
 "                         see FORMAT below for details\n"
 msgstr ""
 "      --format=格式    使用 printf 風格的浮點格式；參見下文的「格式」\n"
@@ -7538,7 +7869,8 @@ msgstr ""
 
 #: src/numfmt.c:918
 msgid ""
-"      --from=UNIT      auto-scale input numbers to UNITs; default is 'none';\n"
+"      --from=UNIT\n"
+"         auto-scale input numbers to UNITs; default is 'none';\n"
 "                         see UNIT below\n"
 msgstr ""
 "      --from=單位      自動將輸入的數字進位成 <單位>；預設為「none」\n"
@@ -7550,7 +7882,8 @@ msgstr "      --from-unit=N    指定輸入單位大小 (而非預設值 1)\n"
 
 #: src/numfmt.c:925
 msgid ""
-"      --grouping       use locale-defined grouping of digits, e.g. 1,000,000\n"
+"      --grouping\n"
+"         use locale-defined grouping of digits, e.g. 1,000,000\n"
 "                         (which means it has no effect in the C/POSIX locale)\n"
 msgstr ""
 "      --grouping       使用區域語言定義的位數分組方式，例如 1,000,000\n"
@@ -7558,7 +7891,8 @@ msgstr ""
 
 #: src/numfmt.c:929
 msgid ""
-"      --header[=N]     print (without converting) the first N header lines;\n"
+"      --header[=N]\n"
+"         print (without converting) the first N header lines;\n"
 "                         N defaults to 1 if not specified\n"
 msgstr ""
 "      --header[=N]     輸出 (而不轉換) 前 N 開頭列；\n"
@@ -7566,7 +7900,8 @@ msgstr ""
 
 #: src/numfmt.c:933
 msgid ""
-"      --invalid=MODE   failure mode for invalid numbers: MODE can be:\n"
+"      --invalid=MODE\n"
+"         failure mode for invalid numbers: MODE can be:\n"
 "                         abort (default), fail, warn, ignore\n"
 msgstr ""
 "      --invalid=模式   遇到無效數字時的處理模式：指定的模式可以是：\n"
@@ -7574,7 +7909,8 @@ msgstr ""
 
 #: src/numfmt.c:937
 msgid ""
-"      --padding=N      pad the output to N characters; positive N will\n"
+"      --padding=N\n"
+"         pad the output to N characters; positive N will\n"
 "                         right-align; negative N will left-align;\n"
 "                         padding is ignored if the output is wider than N;\n"
 "                         the default is to automatically pad if a whitespace\n"
@@ -7586,7 +7922,8 @@ msgstr ""
 
 #: src/numfmt.c:944
 msgid ""
-"      --round=METHOD   use METHOD for rounding when scaling; METHOD can be:\n"
+"      --round=METHOD\n"
+"         use METHOD for rounding when scaling; METHOD can be:\n"
 "                         up, down, from-zero (default), towards-zero, nearest\n"
 msgstr ""
 "      --round=方式     設定進位時的捨去 <方式>；方式可為：\n"
@@ -7594,7 +7931,8 @@ msgstr ""
 
 #: src/numfmt.c:948
 msgid ""
-"      --suffix=SUFFIX  add SUFFIX to output numbers, and accept optional\n"
+"      --suffix=SUFFIX\n"
+"         add SUFFIX to output numbers, and accept optional\n"
 "                         SUFFIX in input numbers\n"
 msgstr ""
 "      --suffix=後綴    對輸出數字新增 <後綴>，並接受輸入數字可以有\n"
@@ -7923,14 +8261,20 @@ msgstr ""
 
 #: src/od.c:350
 msgid ""
-"  -A, --address-radix=RADIX   output format for file offsets; RADIX is one\n"
+"  -A, --address-radix=RADIX\n"
+"         output format for file offsets; RADIX is one\n"
 "                                of [doxn], for Decimal, Octal, Hex or None\n"
-"      --endian={big|little}   swap input bytes according the specified order\n"
-"  -j, --skip-bytes=BYTES      skip BYTES input bytes first\n"
-msgstr ""
-"  -A, --address-radix=RADIX   輸出檔案位移的格式；RADIX 是 [doxn]                              (10 進位、8 進位、16 進位或無) 中任一\n"
-"      --endian={big|little}   根據指定順序交換輸入位元組\n"
-"  -j, --skip-bytes=BYTES      跳過開頭 BYTES 個輸入位元組\n"
+msgstr "  -A, --address-radix=RADIX   輸出檔案位移的格式；RADIX 是 [doxn]                              (10 進位、8 進位、16 進位或無) 中任一\n"
+
+msgid ""
+"      --endian={big|little}\n"
+"         swap input bytes according the specified order\n"
+msgstr "      --endian={big|little}   根據指定順序交換輸入位元組\n"
+
+msgid ""
+"  -j, --skip-bytes=BYTES\n"
+"         skip BYTES input bytes first\n"
+msgstr "  -j, --skip-bytes=BYTES      跳過開頭 BYTES 個輸入位元組\n"
 
 #: src/od.c:356
 #, fuzzy
@@ -7967,34 +8311,61 @@ msgid ""
 "\n"
 "\n"
 "Traditional format specifications may be intermixed; they accumulate:\n"
-"  -a   same as -t a,  select named characters, ignoring high-order bit\n"
-"  -b   same as -t o1, select octal bytes\n"
-"  -c   same as -t c,  select printable characters or backslash escapes\n"
-"  -d   same as -t u2, select unsigned decimal 2-byte units\n"
 msgstr ""
 "\n"
 "\n"
 "傳統格式規格可混合使用，不同的格式可疊加：\n"
-"  -a   即 -t a， 選擇命名字元，忽略高階位\n"
-"  -b   即 -t o1，選擇八進位位元組\n"
-"  -t   即 -t c， 選擇可輸出字元或反斜線跳脫字元\n"
-"  -d   即 -t u2，選擇無號十進位雙位元組單位\n"
+
+msgid ""
+"  -a\n"
+"         same as -t a,  select named characters, ignoring high-order bit\n"
+msgstr "  -a   即 -t a， 選擇命名字元，忽略高階位\n"
+
+msgid ""
+"  -b\n"
+"         same as -t o1, select octal bytes\n"
+msgstr "  -b   即 -t o1，選擇八進位位元組\n"
+
+msgid ""
+"  -c\n"
+"         same as -t c,  select printable characters or backslash escapes\n"
+msgstr "  -t   即 -t c， 選擇可輸出字元或反斜線跳脫字元\n"
+
+msgid ""
+"  -d\n"
+"         same as -t u2, select unsigned decimal 2-byte units\n"
+msgstr "  -d   即 -t u2，選擇無號十進位雙位元組單位\n"
 
 #: src/od.c:377
 msgid ""
-"  -f   same as -t fF, select floats\n"
-"  -i   same as -t dI, select decimal ints\n"
-"  -l   same as -t dL, select decimal longs\n"
-"  -o   same as -t o2, select octal 2-byte units\n"
-"  -s   same as -t d2, select decimal 2-byte units\n"
-"  -x   same as -t x2, select hexadecimal 2-byte units\n"
-msgstr ""
-"  -f   即 -t fF，選擇浮點數\n"
-"  -i   即 -t dl，選擇十進位整數\n"
-"  -l   即 -t dL，選擇十進位長整數\n"
-"  -o   即 -t o2，選擇八進位雙位元組單位\n"
-"  -s   即 -t d2，選擇十進位雙位元組單位\n"
-"  -x   即 -t x2，選擇十六進位雙位元組單位\n"
+"  -f\n"
+"         same as -t fF, select floats\n"
+msgstr "  -f   即 -t fF，選擇浮點數\n"
+
+msgid ""
+"  -i\n"
+"         same as -t dI, select decimal ints\n"
+msgstr "  -i   即 -t dl，選擇十進位整數\n"
+
+msgid ""
+"  -l\n"
+"         same as -t dL, select decimal longs\n"
+msgstr "  -l   即 -t dL，選擇十進位長整數\n"
+
+msgid ""
+"  -o\n"
+"         same as -t o2, select octal 2-byte units\n"
+msgstr "  -o   即 -t o2，選擇八進位雙位元組單位\n"
+
+msgid ""
+"  -s\n"
+"         same as -t d2, select decimal 2-byte units\n"
+msgstr "  -s   即 -t d2，選擇十進位雙位元組單位\n"
+
+msgid ""
+"  -x\n"
+"         same as -t x2, select hexadecimal 2-byte units\n"
+msgstr "  -x   即 -t x2，選擇十六進位雙位元組單位\n"
 
 #: src/od.c:385
 msgid ""
@@ -8167,11 +8538,14 @@ msgstr "將每個指定檔案裡的每一列整合到對應一列裡寫到標準
 
 #: src/paste.c:435
 msgid ""
-"  -d, --delimiters=LIST   reuse characters from LIST instead of TABs\n"
-"  -s, --serial            paste one file at a time instead of in parallel\n"
-msgstr ""
-"  -d, --delimiters=列表\t改用指定列表裡的字元替代製表分隔符\n"
-"  -s, --serial\t\t不使用平行的列目輸出模式，而是每個檔案占用一列\n"
+"  -d, --delimiters=LIST\n"
+"         reuse characters from LIST instead of TABs\n"
+msgstr "  -d, --delimiters=列表\t改用指定列表裡的字元替代製表分隔符\n"
+
+msgid ""
+"  -s, --serial\n"
+"         paste one file at a time instead of in parallel\n"
+msgstr "  -s, --serial\t\t不使用平行的列目輸出模式，而是每個檔案占用一列\n"
 
 #: src/paste.c:505
 #, c-format
@@ -8182,15 +8556,24 @@ msgstr "分割符列表以一個未跳過的反斜線結束：%s"
 msgid ""
 "Diagnose invalid or unportable file names.\n"
 "\n"
-"  -p                  check for most POSIX systems\n"
-"  -P                  check for empty names and leading \"-\"\n"
-"      --portability   check for all POSIX systems (equivalent to -p -P)\n"
 msgstr ""
 "判斷無效或未移植的檔名。\n"
 "\n"
-"  -p                  \t為類POSIX 相容系統檢查\n"
-"  -P                  \t檢查空檔名和前置\"-\"檔名\n"
-"      --portability   \t為完整POSIX 相容系統檢查(等於-p -P)\n"
+
+msgid ""
+"  -p\n"
+"         check for most POSIX systems\n"
+msgstr "  -p                  \t為類POSIX 相容系統檢查\n"
+
+msgid ""
+"  -P\n"
+"         check for empty names and leading \"-\"\n"
+msgstr "  -P                  \t檢查空檔名和前置\"-\"檔名\n"
+
+msgid ""
+"      --portability\n"
+"         check for all POSIX systems (equivalent to -p -P)\n"
+msgstr "      --portability   \t為完整POSIX 相容系統檢查(等於-p -P)\n"
 
 #: src/pathchk.c:168
 #, c-format
@@ -8321,16 +8704,25 @@ msgstr ""
 
 #: src/pinky.c:499
 msgid ""
-"  -f              omit the line of column headings in short format\n"
-"  -w              omit the user's full name in short format\n"
-"  -i              omit the user's full name and remote host in short format\n"
-"  -q              omit the user's full name, remote host and idle time\n"
+"  -f\n"
+"         omit the line of column headings in short format\n"
+msgstr "  -f\t在短格式中省略欄標題列\n"
+
+msgid ""
+"  -w\n"
+"         omit the user's full name in short format\n"
+msgstr "  -w\t在短格式中省略使用者全名\n"
+
+msgid ""
+"  -i\n"
+"         omit the user's full name and remote host in short format\n"
+msgstr "  -i\t在短格式中省略使用者全名以及遠端主機\n"
+
+msgid ""
+"  -q\n"
+"         omit the user's full name, remote host and idle time\n"
 "                  in short format\n"
-msgstr ""
-"  -f\t在短格式中省略欄標題列\n"
-"  -w\t在短格式中省略使用者全名\n"
-"  -i\t在短格式中省略使用者全名以及遠端主機\n"
-"  -q\t在短格式中省略使用者全名、遠端主機以及閒置時間\n"
+msgstr "  -q\t在短格式中省略使用者全名、遠端主機以及閒置時間\n"
 
 #: src/pinky.c:508
 #, c-format
@@ -8455,17 +8847,24 @@ msgstr ""
 
 #: src/pr.c:2776
 msgid ""
-"  -a, --across      print columns across rather than down, used together\n"
+"  -a, --across\n"
+"         print columns across rather than down, used together\n"
 "                    with -COLUMN\n"
-"  -c, --show-control-chars\n"
-"                    use hat notation (^G) and octal backslash notation\n"
-"  -d, --double-space\n"
-"                    double space the output\n"
 msgstr ""
 "  -a, --across      印出內容時會先橫跨所有欄 (橫向列印)，並非印完一欄才\n"
 "                    跳至第二欄繼續列印；此選項需要配合 -欄數 使用\n"
+
+msgid ""
+"  -c, --show-control-chars\n"
+"                    use hat notation (^G) and octal backslash notation\n"
+msgstr ""
 "  -c, --show-control-chars\n"
 "                     使用開頭 (^) 符號 (^G) 和八進位反斜線標記\n"
+
+msgid ""
+"  -d, --double-space\n"
+"                    double space the output\n"
+msgstr ""
 "  -d, --double-space\n"
 "                     隔列顯示結果\n"
 
@@ -8473,17 +8872,23 @@ msgstr ""
 msgid ""
 "  -D, --date-format=FORMAT\n"
 "                    use FORMAT for the header date\n"
+msgstr ""
+"  -D, --date-format=格式\n"
+"\t\t\t使用遵循指定格式的頁首日期\n"
+
+msgid ""
 "  -e[CHAR[WIDTH]], --expand-tabs[=CHAR[WIDTH]]\n"
 "                    expand input CHARs (TABs) to tab WIDTH (8)\n"
+msgstr ""
+"  -e[字元[寬度]], --expand-tabs[=字元[寬度]]\n"
+"\t\t\t擴充輸入的 <字元> (定位符號) 到定位符號寬度 (8)\n"
+
+msgid ""
 "  -F, -f, --form-feed\n"
 "                    use form feeds instead of newlines to separate pages\n"
 "                    (by a 3-line page header with -F or a 5-line header\n"
 "                    and trailer without -F)\n"
 msgstr ""
-"  -D, --date-format=格式\n"
-"\t\t\t使用遵循指定格式的頁首日期\n"
-"  -e[字元[寬度]], --expand-tabs[=字元[寬度]]\n"
-"\t\t\t擴充輸入的 <字元> (定位符號) 到定位符號寬度 (8)\n"
 "  -F, -f, --form-feed\t使用出紙頁頁標代替換列作為頁面間的分隔符\n"
 "\t\t\t(使用 -F 選項時標頭為 3 列，不使用時為 5 列)\n"
 
@@ -8492,16 +8897,23 @@ msgid ""
 "  -h, --header=HEADER\n"
 "                    use a centered HEADER instead of filename in page header,\n"
 "                    -h \"\" prints a blank line, don't use -h\"\"\n"
-"  -i[CHAR[WIDTH]], --output-tabs[=CHAR[WIDTH]]\n"
-"                    replace spaces with CHARs (TABs) to tab WIDTH (8)\n"
-"  -J, --join-lines  merge full lines, turns off -W line truncation, no column\n"
-"                    alignment, --sep-string[=STRING] sets separators\n"
 msgstr ""
 "  -h, --header=頁首\n"
 "                   在頁首中使用居中的指定字元代替檔名\n"
 "                   -h \"\" 輸出一個空列，不要使用 -h\"\"\n"
+
+msgid ""
+"  -i[CHAR[WIDTH]], --output-tabs[=CHAR[WIDTH]]\n"
+"                    replace spaces with CHARs (TABs) to tab WIDTH (8)\n"
+msgstr ""
 "  -i[字元[寬度]], --output-tabs[=字元[寬度]]\n"
 "                   使用指定字元(或定位符號)代替空格不足到指定定位符號寬度(預設 8)\n"
+
+msgid ""
+"  -J, --join-lines\n"
+"         merge full lines, turns off -W line truncation, no column\n"
+"                    alignment, --sep-string[=STRING] sets separators\n"
+msgstr ""
 "  -J, --join-lines 合併整列，關閉 -W 選項的列截斷，不使用欄調整，使用\n"
 "                   --sep-string[=字串] 設定分隔符\n"
 
@@ -8519,7 +8931,8 @@ msgstr ""
 
 #: src/pr.c:2809
 msgid ""
-"  -m, --merge       print all files in parallel, one in each column,\n"
+"  -m, --merge\n"
+"         print all files in parallel, one in each column,\n"
 "                    truncate lines, but join lines of full length with -J\n"
 msgstr ""
 "  -m, --merge       平行輸出所有檔案，每個檔案都在各自的欄，\n"
@@ -8530,13 +8943,16 @@ msgid ""
 "  -n[SEP[DIGITS]], --number-lines[=SEP[DIGITS]]\n"
 "                    number lines, use DIGITS (5) digits, then SEP (TAB),\n"
 "                    default counting starts with 1st line of input file\n"
-"  -N, --first-line-number=NUMBER\n"
-"                    start counting with NUMBER at 1st line of first\n"
-"                    page printed (see +FIRST_PAGE)\n"
 msgstr ""
 "  -n[分隔符[位數]], --number-lines[=分隔符[位數]]\n"
 "\t\t\t顯示列號，使用指定(預設5) 位數，後接分隔符(預設TAB)\n"
 "\t\t\t預設從輸入檔案的第一列開始計數\n"
+
+msgid ""
+"  -N, --first-line-number=NUMBER\n"
+"                    start counting with NUMBER at 1st line of first\n"
+"                    page printed (see +FIRST_PAGE)\n"
+msgstr ""
 "  -N, --first-line-number=數字\n"
 "\t\t\t從首頁的首列以指定數字開始計數(參看\"+首頁\")\n"
 
@@ -8545,12 +8961,15 @@ msgid ""
 "  -o, --indent=MARGIN\n"
 "                    offset each line with MARGIN (zero) spaces, do not\n"
 "                    affect -w or -W, MARGIN will be added to PAGE_WIDTH\n"
-"  -r, --no-file-warnings\n"
-"                    omit warning when a file cannot be opened\n"
 msgstr ""
 "  -o, --indent=縮排量\n"
 "\t\t\t將每列縮排(預設0)個空格，不影響-w 或-W 引數，\n"
 "\t\t\t縮排亮的值將被加入頁面寬度\n"
+
+msgid ""
+"  -r, --no-file-warnings\n"
+"                    omit warning when a file cannot be opened\n"
+msgstr ""
 "  -r, --no-file-warnings\n"
 "\t\t\t當檔案無法開啟時忽略警告\n"
 
@@ -8582,7 +9001,8 @@ msgstr ""
 
 #: src/pr.c:2842
 msgid ""
-"  -t, --omit-header  omit page headers and trailers;\n"
+"  -t, --omit-header\n"
+"         omit page headers and trailers;\n"
 "                     implied if PAGE_LENGTH <= 10\n"
 msgstr ""
 "  -t, --omit-header  省略頁面開頭及結尾；\n"
@@ -8594,16 +9014,22 @@ msgid ""
 "  -T, --omit-pagination\n"
 "                    omit page headers and trailers, eliminate any pagination\n"
 "                    by form feeds set in input files\n"
+msgstr ""
+"  -T, --omit-pagination\n"
+"\t\t\t按照輸入檔案中的設定忽略頁首和頁尾並除去所有分頁記號\n"
+
+msgid ""
 "  -v, --show-nonprinting\n"
 "                    use octal backslash notation\n"
+msgstr ""
+"  -v, --show-nonprinting\n"
+"\t\t\t使用八進位反斜線標記\n"
+
+msgid ""
 "  -w, --width=PAGE_WIDTH\n"
 "                    set page width to PAGE_WIDTH (72) characters for\n"
 "                    multiple text-column output only, -s[char] turns off (72)\n"
 msgstr ""
-"  -T, --omit-pagination\n"
-"\t\t\t按照輸入檔案中的設定忽略頁首和頁尾並除去所有分頁記號\n"
-"  -v, --show-nonprinting\n"
-"\t\t\t使用八進位反斜線標記\n"
 "  -w, --width=頁面寬度\n"
 "\t\t\t為多欄頁面輸出將設定為指定的字元數(預設72)，\n"
 "\t\t\t僅當-s[char] 選項不啟用時有效(即保持預設值 72)。\n"
@@ -8780,12 +9206,11 @@ msgid "Output a permuted index, including context, of the words in the input fil
 msgstr "輸出一串預排的檔案索引訊息，包括輸入檔案中各單詞的環境。\n"
 
 #: src/ptx.c:1718
-msgid ""
-"  -A, --auto-reference           output automatically generated references\n"
-"  -G, --traditional              behave more like System V 'ptx'\n"
-msgstr ""
-"  -A, --auto-reference           輸出自動產生的引用\n"
-"  -G, --traditional              行為類似 System V 的「ptx」\n"
+msgid "  -A, --auto-reference           output automatically generated references\n"
+msgstr "  -A, --auto-reference           輸出自動產生的引用\n"
+
+msgid "  -G, --traditional              behave more like System V 'ptx'\n"
+msgstr "  -G, --traditional              行為類似 System V 的「ptx」\n"
 
 #: src/ptx.c:1722
 msgid ""
@@ -8796,44 +9221,49 @@ msgstr ""
 "                                 預設值為 '/'\n"
 
 #: src/ptx.c:1726
-msgid ""
-"  -M, --macro-name=STRING        macro name to use instead of 'xx'\n"
-"  -O, --format=roff              generate output as roff directives\n"
-"  -R, --right-side-refs          put references at right, not counted in -w\n"
-"  -S, --sentence-regexp=REGEXP   for end of lines or end of sentences\n"
-"  -T, --format=tex               generate output as TeX directives\n"
-msgstr ""
-"  -M, --macro-name=字串        指定代替「xx」的巨集名稱\n"
-"  -O, --format=roff            產生 roff 格式輸出\n"
-"  -R, --right-side-refs        將參照引用放置在右側，不能和 -w 選項疊加\n"
-"  -S, --sentence-regexp=正規表示式 用於符合列末或句末\n"
-"  -T, --format=tex             產生 TeX 格式輸出\n"
+msgid "  -M, --macro-name=STRING        macro name to use instead of 'xx'\n"
+msgstr "  -M, --macro-name=字串        指定代替「xx」的巨集名稱\n"
+
+msgid "  -O, --format=roff              generate output as roff directives\n"
+msgstr "  -O, --format=roff            產生 roff 格式輸出\n"
+
+msgid "  -R, --right-side-refs          put references at right, not counted in -w\n"
+msgstr "  -R, --right-side-refs        將參照引用放置在右側，不能和 -w 選項疊加\n"
+
+msgid "  -S, --sentence-regexp=REGEXP   for end of lines or end of sentences\n"
+msgstr "  -S, --sentence-regexp=正規表示式 用於符合列末或句末\n"
+
+msgid "  -T, --format=tex               generate output as TeX directives\n"
+msgstr "  -T, --format=tex             產生 TeX 格式輸出\n"
 
 #: src/ptx.c:1733
-msgid ""
-"  -W, --word-regexp=REGEXP       use REGEXP to match each keyword\n"
-"  -b, --break-file=FILE          word break characters in this FILE\n"
-"  -f, --ignore-case              fold lower case to upper case for sorting\n"
-"  -g, --gap-size=NUMBER          gap size in columns between output fields\n"
-"  -i, --ignore-file=FILE         read ignore word list from FILE\n"
-"  -o, --only-file=FILE           read only word list from this FILE\n"
-msgstr ""
-"  -W, --word-regexp=正規表示式\t使用正規表示式符合每個關鍵字\n"
-"  -b, --break-file=檔案\t\t以檔案中包含的單詞為分隔字元\n"
-"  -f, --ignore-case\t\t排序時合併小寫字母和大寫字母\n"
-"  -g, --gap-size=數值\t\t指定多個輸出欄位間的欄間隙大小\n"
-"  -i, --ignore-file=檔案\t從指定檔案中讀取忽略單詞的列表\n"
-"  -o, --only-file=檔案\t\t只從指定檔案中讀取單詞列表\n"
+msgid "  -W, --word-regexp=REGEXP       use REGEXP to match each keyword\n"
+msgstr "  -W, --word-regexp=正規表示式\t使用正規表示式符合每個關鍵字\n"
+
+msgid "  -b, --break-file=FILE          word break characters in this FILE\n"
+msgstr "  -b, --break-file=檔案\t\t以檔案中包含的單詞為分隔字元\n"
+
+msgid "  -f, --ignore-case              fold lower case to upper case for sorting\n"
+msgstr "  -f, --ignore-case\t\t排序時合併小寫字母和大寫字母\n"
+
+msgid "  -g, --gap-size=NUMBER          gap size in columns between output fields\n"
+msgstr "  -g, --gap-size=數值\t\t指定多個輸出欄位間的欄間隙大小\n"
+
+msgid "  -i, --ignore-file=FILE         read ignore word list from FILE\n"
+msgstr "  -i, --ignore-file=檔案\t從指定檔案中讀取忽略單詞的列表\n"
+
+msgid "  -o, --only-file=FILE           read only word list from this FILE\n"
+msgstr "  -o, --only-file=檔案\t\t只從指定檔案中讀取單詞列表\n"
 
 #: src/ptx.c:1741
-msgid ""
-"  -r, --references               first field of each line is a reference\n"
-"  -t, --typeset-mode               - not implemented -\n"
-"  -w, --width=NUMBER             output width in columns, reference excluded\n"
-msgstr ""
-"  -r, --references\t\t設定每列的第一個欄位為參照引用\n"
-"  -t, --typeset-mode\t\t -- 此功能尚未實現 --\n"
-"  -w, --width=數值\t\t每欄的輸出寬度，不計參照引用\n"
+msgid "  -r, --references               first field of each line is a reference\n"
+msgstr "  -r, --references\t\t設定每列的第一個欄位為參照引用\n"
+
+msgid "  -t, --typeset-mode               - not implemented -\n"
+msgstr "  -t, --typeset-mode\t\t -- 此功能尚未實現 --\n"
+
+msgid "  -w, --width=NUMBER             output width in columns, reference excluded\n"
+msgstr "  -w, --width=數值\t\t每欄的輸出寬度，不計參照引用\n"
 
 #: src/ptx.c:1838
 #, c-format
@@ -8855,11 +9285,14 @@ msgstr ""
 
 #: src/pwd.c:60
 msgid ""
-"  -L, --logical   use PWD from environment, even if it contains symlinks\n"
-"  -P, --physical  avoid all symlinks\n"
-msgstr ""
-"  -L, --logical\t\t使用環境變數中的PWD，即使其中包含符號連結\n"
-"  -P, --physical\t避免所有符號連結\n"
+"  -L, --logical\n"
+"         use PWD from environment, even if it contains symlinks\n"
+msgstr "  -L, --logical\t\t使用環境變數中的PWD，即使其中包含符號連結\n"
+
+msgid ""
+"  -P, --physical\n"
+"         avoid all symlinks\n"
+msgstr "  -P, --physical\t避免所有符號連結\n"
 
 #: src/pwd.c:66
 msgid ""
@@ -8910,15 +9343,20 @@ msgstr ""
 
 #: src/readlink.c:64
 msgid ""
-"  -f, --canonicalize            canonicalize by following every symlink in\n"
+"  -f, --canonicalize\n"
+"         canonicalize by following every symlink in\n"
 "                                every component of the given name recursively;\n"
 "                                all but the last component must exist\n"
-"  -e, --canonicalize-existing   canonicalize by following every symlink in\n"
-"                                every component of the given name recursively,\n"
-"                                all components must exist\n"
 msgstr ""
 "  -f, --canonicalize\t\t遞迴跟隨給出檔名的所有符號連結以標準化，\n"
 "\t\t\t\t除最後一個外所有元件必須存在\n"
+
+msgid ""
+"  -e, --canonicalize-existing\n"
+"         canonicalize by following every symlink in\n"
+"                                every component of the given name recursively,\n"
+"                                all components must exist\n"
+msgstr ""
 "  -e, --canonicalize-existing\t遞迴跟隨給出檔名的所有符號連結以標準化，\n"
 "\t\t\t\t所有元件都必須存在\n"
 
@@ -9084,30 +9522,42 @@ msgstr "嘗試使用\"%s ./%s\"刪除檔案 %s。\n"
 msgid ""
 "Remove (unlink) the FILE(s).\n"
 "\n"
-"  -f, --force           ignore nonexistent files and arguments, never prompt\n"
-"  -i                    prompt before every removal\n"
 msgstr ""
 "刪除（unlink）指定<檔案>。\n"
 "\n"
-"  -f, --force          強制刪除。忽略不存在的檔案，不提示確認\n"
-"  -i                    每次刪除前提示確認\n"
+
+msgid ""
+"  -f, --force\n"
+"         ignore nonexistent files and arguments, never prompt\n"
+msgstr "  -f, --force          強制刪除。忽略不存在的檔案，不提示確認\n"
+
+msgid ""
+"  -i\n"
+"         prompt before every removal\n"
+msgstr "  -i                    每次刪除前提示確認\n"
 
 #: src/rm.c:138
 msgid ""
-"  -I                    prompt once before removing more than three files, or\n"
+"  -I\n"
+"         prompt once before removing more than three files, or\n"
 "                          when removing recursively; less intrusive than -i,\n"
 "                          while still giving protection against most mistakes\n"
-"      --interactive[=WHEN]  prompt according to WHEN: never, once (-I), or\n"
-"                          always (-i); without WHEN, prompt always\n"
 msgstr ""
 "  -I                    當在遞迴移除多於 3 個檔案前提示一次；\n"
 "                          不會和 -i 一樣如此煩人，但仍能保護大部分的失誤行為\n"
+
+msgid ""
+"      --interactive[=WHEN]\n"
+"         prompt according to WHEN: never, once (-I), or\n"
+"                          always (-i); without WHEN, prompt always\n"
+msgstr ""
 "      --interactive[=WHEN]  根據 WHEN 提示：never, once (-I) 或 always (-i)；\n"
 "                          如果沒指定 WHEN，則使用 always\n"
 
 #: src/rm.c:145
 msgid ""
-"      --one-file-system  when removing a hierarchy recursively, skip any\n"
+"      --one-file-system\n"
+"         when removing a hierarchy recursively, skip any\n"
 "                          directory that is on a file system different from\n"
 "                          that of the corresponding command line argument\n"
 msgstr ""
@@ -9116,25 +9566,28 @@ msgstr ""
 
 #: src/rm.c:150
 msgid ""
-"      --no-preserve-root  do not treat '/' specially\n"
-"      --preserve-root[=all]  do not remove '/' (default);\n"
+"      --no-preserve-root\n"
+"         do not treat '/' specially\n"
+msgstr "      --no-preserve-root  不特別針對 '/'\n"
+
+msgid ""
+"      --preserve-root[=all]\n"
+"         do not remove '/' (default);\n"
 "                              with 'all', reject any command line argument\n"
 "                              on a separate device from its parent\n"
 msgstr ""
-"      --no-preserve-root  不特別針對 '/'\n"
 "      --preserve-root[=all]  不移除 '/' (預設值)；\n"
 "                              如配上 'all'，則會拒絕指令列引數中跟\n"
 "                              父裝置不同的裝置\n"
 
 #: src/rm.c:156
+msgid "  -r, -R, --recursive   remove directories and their contents recursively\n"
+msgstr "  -r, -R, --recursive   遞迴刪除目錄及其內容\n"
+
 msgid ""
-"  -r, -R, --recursive   remove directories and their contents recursively\n"
-"  -d, --dir             remove empty directories\n"
-"  -v, --verbose         explain what is being done\n"
-msgstr ""
-"  -r, -R, --recursive   遞迴刪除目錄及其內容\n"
-"  -d, --dir             刪除空目錄\n"
-"  -v, --verbose         詳細顯示進行的步驟\n"
+"  -d, --dir\n"
+"         remove empty directories\n"
+msgstr "  -d, --dir             刪除空目錄\n"
 
 #: src/rm.c:163
 msgid ""
@@ -9399,13 +9852,19 @@ msgstr "從指定首數到尾數依次進行列印，每兩個數字之間的增
 
 #: src/seq.c:89
 msgid ""
-"  -f, --format=FORMAT      use printf style floating-point FORMAT\n"
-"  -s, --separator=STRING   use STRING to separate numbers (default: \\n)\n"
-"  -w, --equal-width        equalize width by padding with leading zeroes\n"
-msgstr ""
-"  -f, --format=格式        使用 printf 樣式的浮點格式\n"
-"  -s, --separator=字串   使用指定<字串>分隔數位（預設使用：\\n）\n"
-"  -w, --equal-width        在列前新增 0 使得寬度相同\n"
+"  -f, --format=FORMAT\n"
+"         use printf style floating-point FORMAT\n"
+msgstr "  -f, --format=格式        使用 printf 樣式的浮點格式\n"
+
+msgid ""
+"  -s, --separator=STRING\n"
+"         use STRING to separate numbers (default: \\n)\n"
+msgstr "  -s, --separator=字串   使用指定<字串>分隔數位（預設使用：\\n）\n"
+
+msgid ""
+"  -w, --equal-width\n"
+"         equalize width by padding with leading zeroes\n"
+msgstr "  -w, --equal-width        在列前新增 0 使得寬度相同\n"
 
 #: src/seq.c:96
 msgid ""
@@ -9535,31 +9994,58 @@ msgstr ""
 #: src/shred.c:181
 #, c-format
 msgid ""
-"  -f, --force    change permissions to allow writing if necessary\n"
-"  -n, --iterations=N  overwrite N times instead of the default (%d)\n"
-"      --random-source=FILE  get random bytes from FILE\n"
-"  -s, --size=N   shred this many bytes (suffixes like K, M, G accepted)\n"
+"  -f, --force\n"
+"         change permissions to allow writing if necessary\n"
+msgstr "  -f, --force    必要時變更權限以允許寫入\n"
+
+msgid ""
+"  -n, --iterations=N\n"
+"         overwrite N times instead of the default (%d)\n"
+msgstr "  -n, --iterations=N  覆寫 N 次而非預設次數 (%d)\n"
+
+#, fuzzy
+msgid ""
+"      --random-source=FILE\n"
+"         get random bytes from FILE\n"
 msgstr ""
-"  -f, --force    必要時變更權限以允許寫入\n"
-"  -n, --iterations=N  覆寫 N 次而非預設次數 (%d)\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
 "      --random-source=檔案  取得 <檔案> 中的隨機位元組\n"
-"  -s, --size=N   將資料粉碎成指定位元組多個碎片 (接受例如 K、M、G 的後綴)\n"
+"#-#-#-#-#  - (coreutils 9.4-pre1)  #-#-#-#-#\n"
+"      --random-source=檔案    從 <檔案> 取得隨機位元組\n"
+
+msgid ""
+"  -s, --size=N\n"
+"         shred this many bytes (suffixes like K, M, G accepted)\n"
+msgstr "  -s, --size=N   將資料粉碎成指定位元組多個碎片 (接受例如 K、M、G 的後綴)\n"
 
 #: src/shred.c:187
 msgid ""
-"  -u             deallocate and remove file after overwriting\n"
-"      --remove[=HOW]  like -u but give control on HOW to delete;  See below\n"
-"  -v, --verbose  show progress\n"
-"  -x, --exact    do not round file sizes up to the next full block;\n"
+"  -u\n"
+"         deallocate and remove file after overwriting\n"
+msgstr "  -u             覆寫後取消配置並移除檔案\n"
+
+msgid ""
+"      --remove[=HOW]\n"
+"         like -u but give control on HOW to delete;  See below\n"
+msgstr "      --remove[=方式] 類似 -u 但能控制刪除 <方式>；請參閱下方\n"
+
+msgid ""
+"  -v, --verbose\n"
+"         show progress\n"
+msgstr "  -v, --verbose  顯示進度\n"
+
+msgid ""
+"  -x, --exact\n"
+"         do not round file sizes up to the next full block;\n"
 "                   this is the default for non-regular files\n"
-"  -z, --zero     add a final overwrite with zeros to hide shredding\n"
 msgstr ""
-"  -u             覆寫後取消配置並移除檔案\n"
-"      --remove[=方式] 類似 -u 但能控制刪除 <方式>；請參閱下方\n"
-"  -v, --verbose  顯示進度\n"
 "  -x, --exact    不要將檔案大小取捨到下個完整區塊；\n"
 "                   這是對非一般檔案的預設值\n"
-"  -z, --zero     最後一次使用 0 覆寫以抹除粉碎痕跡\n"
+
+msgid ""
+"  -z, --zero\n"
+"         add a final overwrite with zeros to hide shredding\n"
+msgstr "  -z, --zero     最後一次使用 0 覆寫以抹除粉碎痕跡\n"
 
 #: src/shred.c:197
 msgid ""
@@ -9731,19 +10217,23 @@ msgid "Write a random permutation of the input lines to standard output.\n"
 msgstr "把輸入列按隨機順序輸出到標準輸出。\n"
 
 #: src/shuf.c:72
-msgid ""
-"  -e, --echo                treat each ARG as an input line\n"
-"  -i, --input-range=LO-HI   treat each number LO through HI as an input line\n"
-"  -n, --head-count=COUNT    output at most COUNT lines\n"
-"  -o, --output=FILE         write result to FILE instead of standard output\n"
-"      --random-source=FILE  get random bytes from FILE\n"
-"  -r, --repeat              output lines can be repeated\n"
+msgid "  -e, --echo                treat each ARG as an input line\n"
+msgstr "  -e, --echo                將每個引數視為輸入列\n"
+
+msgid "  -i, --input-range=LO-HI   treat each number LO through HI as an input line\n"
+msgstr "  -i, --input-range=LO-HI   將 LO 到 HI 的每個數字視為輸入列\n"
+
+msgid "  -n, --head-count=COUNT    output at most COUNT lines\n"
+msgstr "  -n, --head-count=列數     最多輸出指定的列數\n"
+
+msgid "  -o, --output=FILE         write result to FILE instead of standard output\n"
+msgstr "  -o, --output=檔案         將結果輸出到指定檔案而非標準輸出\n"
+
+msgid "      --random-source=FILE  get random bytes from FILE\n"
+msgstr "      --random-source=檔案  從指定檔案獲得隨機位元組\n"
+
+msgid "  -r, --repeat              output lines can be repeated\n"
 msgstr ""
-"  -e, --echo                將每個引數視為輸入列\n"
-"  -i, --input-range=LO-HI   將 LO 到 HI 的每個數字視為輸入列\n"
-"  -n, --head-count=列數     最多輸出指定的列數\n"
-"  -o, --output=檔案         將結果輸出到指定檔案而非標準輸出\n"
-"      --random-source=檔案  從指定檔案獲得隨機位元組\n"
 "  -r, --repeat              輸出列可以重複\n"
 "\n"
 
@@ -9827,23 +10317,35 @@ msgstr ""
 
 #: src/sort.c:432
 msgid ""
-"  -b, --ignore-leading-blanks  ignore leading blanks\n"
-"  -d, --dictionary-order      consider only blanks and alphanumeric characters\n"
-"  -f, --ignore-case           fold lower case to upper case characters\n"
-msgstr ""
-"  -b, --ignore-leading-blanks  忽略前置空白\n"
-"  -d, --dictionary-order       只考慮空白區域和字母字元\n"
-"  -f, --ignore-case            忽略字母大小寫\n"
+"  -b, --ignore-leading-blanks\n"
+"         ignore leading blanks\n"
+msgstr "  -b, --ignore-leading-blanks  忽略前置空白\n"
+
+msgid ""
+"  -d, --dictionary-order\n"
+"         consider only blanks and alphanumeric characters\n"
+msgstr "  -d, --dictionary-order       只考慮空白區域和字母字元\n"
+
+msgid ""
+"  -f, --ignore-case\n"
+"         fold lower case to upper case characters\n"
+msgstr "  -f, --ignore-case            忽略字母大小寫\n"
 
 #: src/sort.c:438
 msgid ""
-"  -g, --general-numeric-sort  compare according to general numerical value\n"
-"  -i, --ignore-nonprinting    consider only printable characters\n"
-"  -M, --month-sort            compare (unknown) < 'JAN' < ... < 'DEC'\n"
-msgstr ""
-"  -g, --general-numeric-sort  根據一般數字值比較\n"
-"  -i, --ignore-nonprinting    僅考慮能輸出的字元\n"
-"  -M, --month-sort            依 (未知) < 'JAN' < ... < 'DEC' 比較\n"
+"  -g, --general-numeric-sort\n"
+"         compare according to general numerical value\n"
+msgstr "  -g, --general-numeric-sort  根據一般數字值比較\n"
+
+msgid ""
+"  -i, --ignore-nonprinting\n"
+"         consider only printable characters\n"
+msgstr "  -i, --ignore-nonprinting    僅考慮能輸出的字元\n"
+
+msgid ""
+"  -M, --month-sort\n"
+"         compare (unknown) < 'JAN' < ... < 'DEC'\n"
+msgstr "  -M, --month-sort            依 (未知) < 'JAN' < ... < 'DEC' 比較\n"
 
 #: src/sort.c:443
 msgid "  -h, --human-numeric-sort    compare human readable numbers (e.g., 2K 1G)\n"
@@ -9851,27 +10353,36 @@ msgstr "  -h, --human-numeric-sort    比較人類看得懂的數字 (例如：2
 
 #: src/sort.c:446
 msgid ""
-"  -n, --numeric-sort          compare according to string numerical value\n"
-"  -R, --random-sort           shuffle, but group identical keys.  See shuf(1)\n"
-"      --random-source=FILE    get random bytes from FILE\n"
-"  -r, --reverse               reverse the result of comparisons\n"
-msgstr ""
-"  -n, --numeric-sort          根據字串的數字值比較\n"
-"  -R, --random-sort           隨機排序，但對相同的鍵分組。請參閱 shuf(1)\n"
-"      --random-source=檔案    從 <檔案> 取得隨機位元組\n"
-"  -r, --reverse               反轉比較結果的順序\n"
+"  -n, --numeric-sort\n"
+"         compare according to string numerical value\n"
+msgstr "  -n, --numeric-sort          根據字串的數字值比較\n"
+
+msgid ""
+"  -R, --random-sort\n"
+"         shuffle, but group identical keys.  See shuf(1)\n"
+msgstr "  -R, --random-sort           隨機排序，但對相同的鍵分組。請參閱 shuf(1)\n"
+
+msgid ""
+"  -r, --reverse\n"
+"         reverse the result of comparisons\n"
+msgstr "  -r, --reverse               反轉比較結果的順序\n"
 
 #: src/sort.c:452
 msgid ""
-"      --sort=WORD             sort according to WORD:\n"
+"      --sort=WORD\n"
+"         sort according to WORD:\n"
 "                                general-numeric -g, human-numeric -h, month -M,\n"
 "                                numeric -n, random -R, version -V\n"
-"  -V, --version-sort          natural sort of (version) numbers within text\n"
-"\n"
 msgstr ""
 "      --sort=WORD             根據 WORD 排序：\n"
 "                                一般數字 -g、人類易懂數字 -h、月份 -M、\n"
 "                                數字 -n、隨機 -R、版本號碼 -V\n"
+
+msgid ""
+"  -V, --version-sort\n"
+"         natural sort of (version) numbers within text\n"
+"\n"
+msgstr ""
 "  -V, --version-sort          自然排序文字內的（版本）號碼\n"
 "\n"
 
@@ -9885,69 +10396,98 @@ msgstr ""
 
 #: src/sort.c:464
 msgid ""
-"      --batch-size=NMERGE   merge at most NMERGE inputs at once;\n"
+"      --batch-size=NMERGE\n"
+"         merge at most NMERGE inputs at once;\n"
 "                            for more use temp files\n"
 msgstr ""
 "      --batch-size=NMERGE   一次最多合併 NMERGE 個輸入；\n"
 "                            如更多則使用暫存檔\n"
 
 #: src/sort.c:468
+msgid "  -c, --check, --check=diagnose-first  check for sorted input; do not sort\n"
+msgstr "  -c, --check, --check=diagnose-first  檢查輸入是否已經排序；如否則不排序\n"
+
+msgid "  -C, --check=quiet, --check=silent  like -c, but do not report first bad line\n"
+msgstr "  -C, --check=quiet, --check=silent  類似 -c，但不回報第一個未排序的列\n"
+
 msgid ""
-"  -c, --check, --check=diagnose-first  check for sorted input; do not sort\n"
-"  -C, --check=quiet, --check=silent  like -c, but do not report first bad line\n"
-"      --compress-program=PROG  compress temporaries with PROG;\n"
+"      --compress-program=PROG\n"
+"         compress temporaries with PROG;\n"
 "                              decompress them with PROG -d\n"
 msgstr ""
-"  -c, --check, --check=diagnose-first  檢查輸入是否已經排序；如否則不排序\n"
-"  -C, --check=quiet, --check=silent  類似 -c，但不回報第一個未排序的列\n"
 "      --compress-program=程式  使用 <程式> 壓縮暫存檔；用\n"
 "                               <程式> -d 解壓縮。\n"
 
 #: src/sort.c:475
 msgid ""
-"      --debug               annotate the part of the line used to sort,\n"
+"      --debug\n"
+"         annotate the part of the line used to sort,\n"
 "                              and warn about questionable usage to stderr\n"
-"      --files0-from=F       read input from the files specified by\n"
-"                            NUL-terminated names in file F;\n"
-"                            If F is - then read names from standard input\n"
 msgstr ""
 "      --debug               附註要排序列的組成部份，\n"
 "                              並警告有問題的使用方式至 stderr\n"
+
+msgid ""
+"      --files0-from=F\n"
+"         read input from the files specified by\n"
+"                            NUL-terminated names in file F;\n"
+"                            If F is - then read names from standard input\n"
+msgstr ""
 "      --files0-from=F       從檔案 F 中以 NUL 結束的檔名中讀取輸入；\n"
 "                            如果 F 是 - 則從標準輸入讀取名稱\n"
 
 #: src/sort.c:482
 msgid ""
-"  -k, --key=KEYDEF          sort via a key; KEYDEF gives location and type\n"
-"  -m, --merge               merge already sorted files; do not sort\n"
-msgstr ""
-"  -k, --key=KEYDEF          依鍵排序；KEYDEF 會提供位置及類型\n"
-"  -m, --merge               合併已排序的檔案；不會排序\n"
+"  -k, --key=KEYDEF\n"
+"         sort via a key; KEYDEF gives location and type\n"
+msgstr "  -k, --key=KEYDEF          依鍵排序；KEYDEF 會提供位置及類型\n"
+
+msgid ""
+"  -m, --merge\n"
+"         merge already sorted files; do not sort\n"
+msgstr "  -m, --merge               合併已排序的檔案；不會排序\n"
 
 #: src/sort.c:486
 msgid ""
-"  -o, --output=FILE         write result to FILE instead of standard output\n"
-"  -s, --stable              stabilize sort by disabling last-resort comparison\n"
-"  -S, --buffer-size=SIZE    use SIZE for main memory buffer\n"
-msgstr ""
-"  -o, --output=檔案         寫入結果至 <檔案>，而非標準輸出\n"
-"  -s, --stable              停用 last-resort 比較以穩定化排序\n"
-"  -S, --buffer-size=大小    指定主要記憶體緩衝區為 <大小>\n"
+"  -o, --output=FILE\n"
+"         write result to FILE instead of standard output\n"
+msgstr "  -o, --output=檔案         寫入結果至 <檔案>，而非標準輸出\n"
+
+msgid ""
+"  -s, --stable\n"
+"         stabilize sort by disabling last-resort comparison\n"
+msgstr "  -s, --stable              停用 last-resort 比較以穩定化排序\n"
+
+msgid ""
+"  -S, --buffer-size=SIZE\n"
+"         use SIZE for main memory buffer\n"
+msgstr "  -S, --buffer-size=大小    指定主要記憶體緩衝區為 <大小>\n"
 
 #: src/sort.c:492
 #, c-format
 msgid ""
-"  -t, --field-separator=SEP  use SEP instead of non-blank to blank transition\n"
-"  -T, --temporary-directory=DIR  use DIR for temporaries, not $TMPDIR or %s;\n"
+"  -t, --field-separator=SEP\n"
+"         use SEP instead of non-blank to blank transition\n"
+msgstr "  -t, --field-separator=SEP  使用 SEP 取代非空白至空白的轉換\n"
+
+msgid ""
+"  -T, --temporary-directory=DIR\n"
+"         use DIR for temporaries, not $TMPDIR or %s;\n"
 "                              multiple options specify multiple directories\n"
-"      --parallel=N          change the number of sorts run concurrently to N\n"
-"  -u, --unique              with -c, check for strict ordering;\n"
-"                              without -c, output only the first of an equal run\n"
 msgstr ""
-"  -t, --field-separator=SEP  使用 SEP 取代非空白至空白的轉換\n"
 "  -T, --temporary-directory=DIR  將 DIR 作為暫存目錄，而非 $TMPDIR 或 %s；\n"
 "                              可以用多個選項指定多個目錄\n"
-"      --parallel=N          將同時進行排序數變更成 N\n"
+
+msgid ""
+"      --parallel=N\n"
+"         change the number of sorts run concurrently to N\n"
+msgstr "      --parallel=N          將同時進行排序數變更成 N\n"
+
+msgid ""
+"  -u, --unique\n"
+"         with -c, check for strict ordering;\n"
+"                              without -c, output only the first of an equal run\n"
+msgstr ""
 "  -u, --unique              加上 -c 則檢查是否為嚴格順序 (strict ordering)；\n"
 "                              反之就只輸出一次結果\n"
 
@@ -10265,37 +10805,77 @@ msgstr ""
 #: src/split.c:237
 #, c-format
 msgid ""
-"  -a, --suffix-length=N   generate suffixes of length N (default %d)\n"
-"      --additional-suffix=SUFFIX  append an additional SUFFIX to file names\n"
-"  -b, --bytes=SIZE        put SIZE bytes per output file\n"
-"  -C, --line-bytes=SIZE   put at most SIZE bytes of records per output file\n"
-"  -d                      use numeric suffixes starting at 0, not alphabetic\n"
-"      --numeric-suffixes[=FROM]  same as -d, but allow setting the start value\n"
-"  -x                      use hex suffixes starting at 0, not alphabetic\n"
-"      --hex-suffixes[=FROM]  same as -x, but allow setting the start value\n"
-"  -e, --elide-empty-files  do not generate empty output files with '-n'\n"
-"      --filter=COMMAND    write to shell COMMAND; file name is $FILE\n"
-"  -l, --lines=NUMBER      put NUMBER lines/records per output file\n"
-"  -n, --number=CHUNKS     generate CHUNKS output files; see explanation below\n"
-"  -t, --separator=SEP     use SEP instead of newline as the record separator;\n"
+"  -a, --suffix-length=N\n"
+"         generate suffixes of length N (default %d)\n"
+msgstr "  -a, --suffix-length=N   產生長度 N 的後綴 (預設值 %d)\n"
+
+msgid ""
+"      --additional-suffix=SUFFIX\n"
+"         append an additional SUFFIX to file names\n"
+msgstr "      --additional-suffix=後綴    將額外的 <後綴> 加到檔名末尾\n"
+
+msgid ""
+"  -b, --bytes=SIZE\n"
+"         put SIZE bytes per output file\n"
+msgstr "  -b, --bytes=SIZE        給每個輸出檔放入 SIZE 位元組\n"
+
+msgid ""
+"  -C, --line-bytes=SIZE\n"
+"         put at most SIZE bytes of records per output file\n"
+msgstr "  -C, --line-bytes=SIZE   每個輸出檔最多只能放入 SIZE 位元組記錄\n"
+
+msgid ""
+"  -d\n"
+"         use numeric suffixes starting at 0, not alphabetic\n"
+msgstr "  -d                      使用開始值是 0 的數字後綴，而非字母後綴\n"
+
+msgid ""
+"      --numeric-suffixes[=FROM]\n"
+"         same as -d, but allow setting the start value\n"
+msgstr "      --numeric-suffixes[=FROM]  跟 -d 相同，但能設定開始值\n"
+
+msgid ""
+"  -x\n"
+"         use hex suffixes starting at 0, not alphabetic\n"
+msgstr "  -x                      使用開始值是 0 的十六進位後綴，而非字母後綴\n"
+
+msgid ""
+"      --hex-suffixes[=FROM]\n"
+"         same as -x, but allow setting the start value\n"
+msgstr "      --hex-suffixes[=FROM]  跟 -x 相同，但能設定開始值\n"
+
+msgid ""
+"  -e, --elide-empty-files\n"
+"         do not generate empty output files with '-n'\n"
+msgstr "  -e, --elide-empty-files  不使用 '-n' 產生空的輸出檔\n"
+
+msgid ""
+"      --filter=COMMAND\n"
+"         write to shell COMMAND; file name is $FILE\n"
+msgstr "      --filter=指令       寫入 shell <指令>，檔名是 $FILE\n"
+
+msgid ""
+"  -l, --lines=NUMBER\n"
+"         put NUMBER lines/records per output file\n"
+msgstr "  -l, --lines=NUMBER      給每個輸出檔放入 NUMBER 列 / 條紀錄\n"
+
+msgid ""
+"  -n, --number=CHUNKS\n"
+"         generate CHUNKS output files; see explanation below\n"
+msgstr "  -n, --number=CHUNKS     產生 CHUNKS 個輸出檔；請參閱下方的解釋。\n"
+
+msgid ""
+"  -t, --separator=SEP\n"
+"         use SEP instead of newline as the record separator;\n"
 "                            '\\0' (zero) specifies the NUL character\n"
-"  -u, --unbuffered        immediately copy input to output with '-n r/...'\n"
 msgstr ""
-"  -a, --suffix-length=N   產生長度 N 的後綴 (預設值 %d)\n"
-"      --additional-suffix=後綴    將額外的 <後綴> 加到檔名末尾\n"
-"  -b, --bytes=SIZE        給每個輸出檔放入 SIZE 位元組\n"
-"  -C, --line-bytes=SIZE   每個輸出檔最多只能放入 SIZE 位元組記錄\n"
-"  -d                      使用開始值是 0 的數字後綴，而非字母後綴\n"
-"      --numeric-suffixes[=FROM]  跟 -d 相同，但能設定開始值\n"
-"  -x                      使用開始值是 0 的十六進位後綴，而非字母後綴\n"
-"      --hex-suffixes[=FROM]  跟 -x 相同，但能設定開始值\n"
-"  -e, --elide-empty-files  不使用 '-n' 產生空的輸出檔\n"
-"      --filter=指令       寫入 shell <指令>，檔名是 $FILE\n"
-"  -l, --lines=NUMBER      給每個輸出檔放入 NUMBER 列 / 條紀錄\n"
-"  -n, --number=CHUNKS     產生 CHUNKS 個輸出檔；請參閱下方的解釋。\n"
 "  -t, --separator=分隔符  使用 <分隔符> 作為記錄分隔符而非換列符號；\n"
 "                            '\\0' (零) 會指定 NUL 字元\n"
-"  -u, --unbuffered        使用 '-n r/...' 立即複製輸入至輸出\n"
+
+msgid ""
+"  -u, --unbuffered\n"
+"         immediately copy input to output with '-n r/...'\n"
+msgstr "  -u, --unbuffered        使用 '-n r/...' 立即複製輸入至輸出\n"
 
 #: src/split.c:255
 msgid ""
@@ -10585,15 +11165,19 @@ msgstr "顯示檔案或檔案系統的狀態。\n"
 
 #: src/stat.c:1762
 msgid ""
-"  -L, --dereference     follow links\n"
-"  -f, --file-system     display file system status instead of file status\n"
-msgstr ""
-"  -L, --dereference     追蹤連結\n"
-"  -f, --file-system     顯示檔案系統狀態而非檔案狀態\n"
+"  -L, --dereference\n"
+"         follow links\n"
+msgstr "  -L, --dereference     追蹤連結\n"
+
+msgid ""
+"  -f, --file-system\n"
+"         display file system status instead of file status\n"
+msgstr "  -f, --file-system     顯示檔案系統狀態而非檔案狀態\n"
 
 #: src/stat.c:1766
 msgid ""
-"      --cached=MODE     specify how to use cached attributes;\n"
+"      --cached=MODE\n"
+"         specify how to use cached attributes;\n"
 "                          useful on remote file systems. See MODE below\n"
 msgstr ""
 "      --cached=MODE     指定使用快取屬性的方式；\n"
@@ -10601,19 +11185,27 @@ msgstr ""
 
 #: src/stat.c:1770
 msgid ""
-"  -c  --format=FORMAT   use the specified FORMAT instead of the default;\n"
+"  -c\n"
+"         --format=FORMAT   use the specified FORMAT instead of the default;\n"
 "                          output a newline after each use of FORMAT\n"
-"      --printf=FORMAT   like --format, but interpret backslash escapes,\n"
-"                          and do not output a mandatory trailing newline;\n"
-"                          if you want a newline, include \\n in FORMAT\n"
-"  -t, --terse           print the information in terse form\n"
 msgstr ""
 "  -c  --format=格式     使用指定的 <格式> 而非預設值；\n"
 "                          在每次使用 <格式> 後輸出換列\n"
+
+msgid ""
+"      --printf=FORMAT\n"
+"         like --format, but interpret backslash escapes,\n"
+"                          and do not output a mandatory trailing newline;\n"
+"                          if you want a newline, include \\n in FORMAT\n"
+msgstr ""
 "      --printf=格式       類似 --format，但會解譯反斜線，\n"
 "                          且不輸出強制性的末尾換列；\n"
 "                          若要換列，請在 <格式> 中加上 \\n \n"
-"  -t, --terse           輸出簡潔格式的資訊\n"
+
+msgid ""
+"  -t, --terse\n"
+"         print the information in terse form\n"
+msgstr "  -t, --terse           輸出簡潔格式的資訊\n"
 
 #: src/stat.c:1781
 msgid ""
@@ -10792,14 +11384,14 @@ msgid "Run COMMAND, with modified buffering operations for its standard streams.
 msgstr "執行指定的指令，同時改變該指令對應標準輸入輸出流的緩衝操作設定。\n"
 
 #: src/stdbuf.c:97
-msgid ""
-"  -i, --input=MODE   adjust standard input stream buffering\n"
-"  -o, --output=MODE  adjust standard output stream buffering\n"
-"  -e, --error=MODE   adjust standard error stream buffering\n"
-msgstr ""
-"  -i, --input=MODE   調整標準輸入流緩衝區\n"
-"  -o, --output=MODE  調整標準輸出流緩衝區\n"
-"  -e, --error=MODE   調整標準錯誤流緩衝區\n"
+msgid "  -i, --input=MODE   adjust standard input stream buffering\n"
+msgstr "  -i, --input=MODE   調整標準輸入流緩衝區\n"
+
+msgid "  -o, --output=MODE  adjust standard output stream buffering\n"
+msgstr "  -o, --output=MODE  調整標準輸出流緩衝區\n"
+
+msgid "  -e, --error=MODE   adjust standard error stream buffering\n"
+msgstr "  -e, --error=MODE   調整標準錯誤流緩衝區\n"
 
 #: src/stdbuf.c:104
 msgid ""
@@ -10885,14 +11477,14 @@ msgid "Print or change terminal characteristics.\n"
 msgstr "輸出或變更終端特性。\n"
 
 #: src/stty.c:556
-msgid ""
-"  -a, --all          print all current settings in human-readable form\n"
-"  -g, --save         print all current settings in a stty-readable form\n"
-"  -F, --file=DEVICE  open and use the specified DEVICE instead of stdin\n"
-msgstr ""
-"  -a, --all          以可讀性較好的格式輸出全部目前設定\n"
-"  -g, --save         以 stty 可讀取的格式輸出目前全部設定\n"
-"  -F, --file=裝置    開啟並使用指定<裝置>代替標準輸入\n"
+msgid "  -a, --all          print all current settings in human-readable form\n"
+msgstr "  -a, --all          以可讀性較好的格式輸出全部目前設定\n"
+
+msgid "  -g, --save         print all current settings in a stty-readable form\n"
+msgstr "  -g, --save         以 stty 可讀取的格式輸出目前全部設定\n"
+
+msgid "  -F, --file=DEVICE  open and use the specified DEVICE instead of stdin\n"
+msgstr "  -F, --file=裝置    開啟並使用指定<裝置>代替標準輸入\n"
 
 #: src/stty.c:563
 msgid ""
@@ -11800,14 +12392,14 @@ msgid "Write each FILE to standard output, last line first.\n"
 msgstr "將每個指定檔案按列倒置並寫到標準輸出。\n"
 
 #: src/tac.c:130
-msgid ""
-"  -b, --before             attach the separator before instead of after\n"
-"  -r, --regex              interpret the separator as a regular expression\n"
-"  -s, --separator=STRING   use STRING as the separator instead of newline\n"
-msgstr ""
-"  -b, --before\t\t\t在列前而非列尾新增分隔標誌\n"
-"  -r, --regex\t\t\t將分隔標誌視作正規表示式來解析\n"
-"  -s, --separator=字串\t使用指定字串代取代列作為分隔標誌\n"
+msgid "  -b, --before             attach the separator before instead of after\n"
+msgstr "  -b, --before\t\t\t在列前而非列尾新增分隔標誌\n"
+
+msgid "  -r, --regex              interpret the separator as a regular expression\n"
+msgstr "  -r, --regex\t\t\t將分隔標誌視作正規表示式來解析\n"
+
+msgid "  -s, --separator=STRING   use STRING as the separator instead of newline\n"
+msgstr "  -s, --separator=字串\t使用指定字串代取代列作為分隔標誌\n"
 
 #: src/tac.c:210 src/tac.c:220 src/tac.c:328
 #, c-format
@@ -11850,7 +12442,8 @@ msgstr ""
 
 #: src/tail.c:274
 msgid ""
-"  -c, --bytes=[+]NUM       output the last NUM bytes; or use -c +NUM to\n"
+"  -c, --bytes=[+]NUM\n"
+"         output the last NUM bytes; or use -c +NUM to\n"
 "                             output starting with byte NUM of each file\n"
 msgstr ""
 "  -c, --bytes=[+]NUM       輸出最後 NUM 位元組；或者使用 -c +NUM 以輸出\n"
@@ -11861,17 +12454,21 @@ msgid ""
 "  -f, --follow[={name|descriptor}]\n"
 "                           output appended data as the file grows;\n"
 "                             an absent option argument means 'descriptor'\n"
-"  -F                       same as --follow=name --retry\n"
 msgstr ""
 "  -f, --follow[={name|descriptor}]\n"
 "                           隨檔案增長即時輸出新增資料；\n"
 "                             若未指定選項引數，則預設使用 'descriptor'\n"
-"  -F                       和 --follow=name --retry 相同\n"
+
+msgid ""
+"  -F\n"
+"         same as --follow=name --retry\n"
+msgstr "  -F                       和 --follow=name --retry 相同\n"
 
 #: src/tail.c:284
 #, c-format
 msgid ""
-"  -n, --lines=[+]NUM       output the last NUM lines, instead of the last %d;\n"
+"  -n, --lines=[+]NUM\n"
+"         output the last NUM lines, instead of the last %d;\n"
 "                             or use -n +NUM to skip NUM-1 lines at the start\n"
 msgstr ""
 "  -n, --lines=[+]NUM       輸出最後 NUM 列（而非最後 %d 列），\n"
@@ -11896,26 +12493,34 @@ msgstr ""
 
 #: src/tail.c:300
 msgid ""
-"      --pid=PID            with -f, terminate after process ID, PID dies\n"
-"  -q, --quiet, --silent    never output headers giving file names\n"
-"      --retry              keep trying to open a file if it is inaccessible\n"
-msgstr ""
-"      --pid=PID            同 -f 一起使用，當所指定 PID 對應的處理程序死去後終止\n"
-"  -q, --quiet, --silent    不輸出內容是檔名的開頭\n"
-"      --retry              即使目標檔案不可存取依然重複試圖開啟\n"
+"      --pid=PID\n"
+"         with -f, terminate after process ID, PID dies\n"
+msgstr "      --pid=PID            同 -f 一起使用，當所指定 PID 對應的處理程序死去後終止\n"
+
+msgid "  -q, --quiet, --silent    never output headers giving file names\n"
+msgstr "  -q, --quiet, --silent    不輸出內容是檔名的開頭\n"
+
+msgid ""
+"      --retry\n"
+"         keep trying to open a file if it is inaccessible\n"
+msgstr "      --retry              即使目標檔案不可存取依然重複試圖開啟\n"
 
 #: src/tail.c:305
 msgid ""
-"  -s, --sleep-interval=N   with -f, sleep for approximately N seconds\n"
+"  -s, --sleep-interval=N\n"
+"         with -f, sleep for approximately N seconds\n"
 "                             (default 1.0) between iterations;\n"
 "                             with inotify and --pid=P, check process P at\n"
 "                             least once every N seconds\n"
-"  -v, --verbose            always output headers giving file names\n"
 msgstr ""
 "  -s, --sleep-interval=N   傳入 -f 則在迭代間暫停約 N 秒 (預設 1.0)；\n"
 "                             使用 inotify 及 --pid=P 的話，\n"
 "                             每 N 秒檢查處理程序 P 至少一次\n"
-"  -v, --verbose            永遠輸出內容是檔名的開頭\n"
+
+msgid ""
+"  -v, --verbose\n"
+"         always output headers giving file names\n"
+msgstr "  -v, --verbose            永遠輸出內容是檔名的開頭\n"
 
 #: src/tail.c:317
 msgid ""
@@ -12112,13 +12717,19 @@ msgstr "無法使用 inotify 機制，回退為輪詢（polling）機制"
 msgid ""
 "Copy standard input to each FILE, and also to standard output.\n"
 "\n"
-"  -a, --append              append to the given FILEs, do not overwrite\n"
-"  -i, --ignore-interrupts   ignore interrupt signals\n"
 msgstr ""
 "將標準輸入複製到每個指定檔案，並顯示到標準輸出。\n"
 "\n"
-"  -a, --append\t\t內容追加到指定的檔案而非覆蓋\n"
-"  -i, --ignore-interrupts\t忽略中斷訊號\n"
+
+msgid ""
+"  -a, --append\n"
+"         append to the given FILEs, do not overwrite\n"
+msgstr "  -a, --append\t\t內容追加到指定的檔案而非覆蓋\n"
+
+msgid ""
+"  -i, --ignore-interrupts\n"
+"         ignore interrupt signals\n"
+msgstr "  -i, --ignore-interrupts\t忽略中斷訊號\n"
 
 #: src/tee.c:94
 #, fuzzy
@@ -12291,31 +12902,24 @@ msgstr ""
 
 #: src/test.c:711
 msgid ""
-"\n"
 "  -n STRING            the length of STRING is nonzero\n"
 "  STRING               equivalent to -n STRING\n"
+msgstr ""
+"  -n 字串\t\t字串的長度非零\n"
+"  字串\t\t等於\"-n 字串\"\n"
+
+msgid ""
 "  -z STRING            the length of STRING is zero\n"
 "  STRING1 = STRING2    the strings are equal\n"
 "  STRING1 != STRING2   the strings are not equal\n"
 msgstr ""
-"\n"
-"  -n 字串\t\t字串的長度非零\n"
-"  字串\t\t等於\"-n 字串\"\n"
 "  -z 字串\t\t字串的長度為零\n"
 "  字串1 = 字串2\t兩個字串相等\n"
 "  字串1 != 字串2\t兩個字串不等\n"
 
 #: src/test.c:719
-msgid ""
-"\n"
-"  INTEGER1 -eq INTEGER2   INTEGER1 is equal to INTEGER2\n"
-"  INTEGER1 -ge INTEGER2   INTEGER1 is greater than or equal to INTEGER2\n"
-"  INTEGER1 -gt INTEGER2   INTEGER1 is greater than INTEGER2\n"
-"  INTEGER1 -le INTEGER2   INTEGER1 is less than or equal to INTEGER2\n"
-"  INTEGER1 -lt INTEGER2   INTEGER1 is less than INTEGER2\n"
-"  INTEGER1 -ne INTEGER2   INTEGER1 is not equal to INTEGER2\n"
+msgid "  INTEGER1 -eq INTEGER2   INTEGER1 is equal to INTEGER2\n"
 msgstr ""
-"\n"
 "  整數1 -eq 整數2\t整數1 等於整數2\n"
 "  整數1 -ge 整數2\t整數1 大於等於整數2\n"
 "  整數1 -gt 整數2\t整數1 大於 整數2\n"
@@ -12324,44 +12928,40 @@ msgstr ""
 "  整數1 -ne 整數2\t整數1 不等於整數2\n"
 
 #: src/test.c:728
-msgid ""
-"\n"
-"  FILE1 -ef FILE2   FILE1 and FILE2 have the same device and inode numbers\n"
-"  FILE1 -nt FILE2   FILE1 is newer (modification date) than FILE2\n"
-"  FILE1 -ot FILE2   FILE1 is older than FILE2\n"
+msgid "  FILE1 -ef FILE2   FILE1 and FILE2 have the same device and inode numbers\n"
 msgstr ""
-"\n"
 "  檔案1 -ef  檔案2\t檔案1 與檔案2 的裝置和節點號相等\n"
 "  檔案1 -nt  檔案2\t檔案1 的上次修改時間新於檔案2\n"
 "  檔案1 -ot  檔案2\t檔案1 的上次修改時間舊於檔案2\n"
 
 #: src/test.c:734
-msgid ""
-"\n"
-"  -b FILE     FILE exists and is block special\n"
-"  -c FILE     FILE exists and is character special\n"
-"  -d FILE     FILE exists and is a directory\n"
-"  -e FILE     FILE exists\n"
-msgstr ""
-"\n"
-"  -b 檔案\t\t指定檔案存在且為塊裝置檔案\n"
-"  -c 檔案\t\t指定檔案存在且為字元裝置檔案\n"
-"  -d 檔案\t\t指定檔案存在且為目錄\n"
-"  -e 檔案\t\t指定檔案存在\n"
+msgid "  -b FILE     FILE exists and is block special\n"
+msgstr "  -b 檔案\t\t指定檔案存在且為塊裝置檔案\n"
+
+msgid "  -c FILE     FILE exists and is character special\n"
+msgstr "  -c 檔案\t\t指定檔案存在且為字元裝置檔案\n"
+
+msgid "  -d FILE     FILE exists and is a directory\n"
+msgstr "  -d 檔案\t\t指定檔案存在且為目錄\n"
+
+msgid "  -e FILE     FILE exists\n"
+msgstr "  -e 檔案\t\t指定檔案存在\n"
 
 #: src/test.c:741
-msgid ""
-"  -f FILE     FILE exists and is a regular file\n"
-"  -g FILE     FILE exists and is set-group-ID\n"
-"  -G FILE     FILE exists and is owned by the effective group ID\n"
-"  -h FILE     FILE exists and is a symbolic link (same as -L)\n"
-"  -k FILE     FILE exists and has its sticky bit set\n"
-msgstr ""
-"  -f 檔案\t\t指定檔案存在且為一般檔案\n"
-"  -g 檔案\t\t指定檔案存在且設定了setgid 位\n"
-"  -G 檔案\t\t指定檔案存在且屬有效用群組ID擁有\n"
-"  -h 檔案\t\t指定檔案存在且為符號連結 (等價於 -L)\n"
-"  -k 檔案\t\t指定檔案存在且設定了黏附位\n"
+msgid "  -f FILE     FILE exists and is a regular file\n"
+msgstr "  -f 檔案\t\t指定檔案存在且為一般檔案\n"
+
+msgid "  -g FILE     FILE exists and is set-group-ID\n"
+msgstr "  -g 檔案\t\t指定檔案存在且設定了setgid 位\n"
+
+msgid "  -G FILE     FILE exists and is owned by the effective group ID\n"
+msgstr "  -G 檔案\t\t指定檔案存在且屬有效用群組ID擁有\n"
+
+msgid "  -h FILE     FILE exists and is a symbolic link (same as -L)\n"
+msgstr "  -h 檔案\t\t指定檔案存在且為符號連結 (等價於 -L)\n"
+
+msgid "  -k FILE     FILE exists and has its sticky bit set\n"
+msgstr "  -k 檔案\t\t指定檔案存在且設定了黏附位\n"
 
 #: src/test.c:748
 #, fuzzy
@@ -12503,28 +13103,37 @@ msgid ""
 "      --preserve-status\n"
 "                 exit with the same status as COMMAND, even when the\n"
 "                   command times out\n"
+msgstr ""
+"      --preserve-status\n"
+"                 退出時返回值與所執行指令的返回值保持相同，即使指令超時也\n"
+"                   這樣設定\n"
+
+msgid ""
 "      --foreground\n"
 "                 when not running timeout directly from a shell prompt,\n"
 "                   allow COMMAND to read from the TTY and get TTY signals;\n"
 "                   in this mode, children of COMMAND will not be timed out\n"
+msgstr ""
+"      --foreground\n"
+"                 當 timeout 不是直接從 shell 命令列開始執行時，允許所執行的\n"
+"                   指令從 TTY 讀取輸入並取得 TTY 訊號；在此模式下，所執行的\n"
+"                   指令的子處理程序不會受超時的影響\n"
+
+msgid ""
 "  -k, --kill-after=DURATION\n"
 "                 also send a KILL signal if COMMAND is still running\n"
 "                   this long after the initial signal was sent\n"
+msgstr ""
+"  -k, --kill-after=持續時間\n"
+"                 如果所執行指令在初始訊號發出後再經過所指定持續時間以後仍然\n"
+"                   在執行，則對其發送 KILL 訊號\n"
+
+msgid ""
 "  -s, --signal=SIGNAL\n"
 "                 specify the signal to be sent on timeout;\n"
 "                   SIGNAL may be a name like 'HUP' or a number;\n"
 "                   see 'kill -l' for a list of signals\n"
 msgstr ""
-"      --preserve-status\n"
-"                 退出時返回值與所執行指令的返回值保持相同，即使指令超時也\n"
-"                   這樣設定\n"
-"      --foreground\n"
-"                 當 timeout 不是直接從 shell 命令列開始執行時，允許所執行的\n"
-"                   指令從 TTY 讀取輸入並取得 TTY 訊號；在此模式下，所執行的\n"
-"                   指令的子處理程序不會受超時的影響\n"
-"  -k, --kill-after=持續時間\n"
-"                 如果所執行指令在初始訊號發出後再經過所指定持續時間以後仍然\n"
-"                   在執行，則對其發送 KILL 訊號\n"
 "  -s, --signal=訊號\n"
 "                 指定超時發生時要發送的訊號；\n"
 "                   所指定的訊號可以是如「HUP」這樣的名稱，或是一個數字；\n"
@@ -12651,37 +13260,55 @@ msgstr ""
 
 #: src/touch.c:228
 msgid ""
-"  -a                     change only the access time\n"
-"  -c, --no-create        do not create any files\n"
-"  -d, --date=STRING      parse STRING and use it instead of current time\n"
-"  -f                     (ignored)\n"
-msgstr ""
-"  -a\t\t\t只變更存取時間\n"
-"  -c, --no-create\t不建立任何檔案\n"
-"  -d, --date=字串\t使用指定字串表示時間而非目前時間\n"
-"  -f\t\t\t(忽略)\n"
+"  -a\n"
+"         change only the access time\n"
+msgstr "  -a\t\t\t只變更存取時間\n"
+
+msgid ""
+"  -c, --no-create\n"
+"         do not create any files\n"
+msgstr "  -c, --no-create\t不建立任何檔案\n"
+
+msgid ""
+"  -d, --date=STRING\n"
+"         parse STRING and use it instead of current time\n"
+msgstr "  -d, --date=字串\t使用指定字串表示時間而非目前時間\n"
+
+msgid ""
+"  -f\n"
+"         (ignored)\n"
+msgstr "  -f\t\t\t(忽略)\n"
 
 #: src/touch.c:234
 msgid ""
-"  -h, --no-dereference   affect each symbolic link instead of any referenced\n"
+"  -h, --no-dereference\n"
+"         affect each symbolic link instead of any referenced\n"
 "                         file (useful only on systems that can change the\n"
 "                         timestamps of a symlink)\n"
-"  -m                     change only the modification time\n"
 msgstr ""
 "  -h, --no-dereference\t\t會影響符號連結本身，而非符號連結所指示的目的地\n"
 "\t\t\t\t(當系統支援變更符號連結的所有者時，此選項才有用)\n"
-"  -m\t\t\t只變更修改時間\n"
+
+msgid ""
+"  -m\n"
+"         change only the modification time\n"
+msgstr "  -m\t\t\t只變更修改時間\n"
 
 #: src/touch.c:240
 msgid ""
-"  -r, --reference=FILE   use this file's times instead of current time\n"
-"  -t STAMP               use [[CC]YY]MMDDhhmm[.ss] instead of current time\n"
-"      --time=WORD        change the specified time:\n"
+"  -r, --reference=FILE\n"
+"         use this file's times instead of current time\n"
+msgstr "  -r, --reference=檔案   使用指定檔案的時間屬性而非目前時間\n"
+
+msgid "  -t STAMP               use [[CC]YY]MMDDhhmm[.ss] instead of current time\n"
+msgstr "  -t 時間戳              使用指定 [[CC]YY]MMDDhhmm[.ss] 的時間戳而非目前時間\n"
+
+msgid ""
+"      --time=WORD\n"
+"         change the specified time:\n"
 "                           WORD is access, atime, or use: equivalent to -a\n"
 "                           WORD is modify or mtime: equivalent to -m\n"
 msgstr ""
-"  -r, --reference=檔案   使用指定檔案的時間屬性而非目前時間\n"
-"  -t 時間戳              使用指定 [[CC]YY]MMDDhhmm[.ss] 的時間戳而非目前時間\n"
 "      --time=類型        修改指定類型的時間：\n"
 "                           若所指定類型是 access、atime 或 use：與 -a 等效\n"
 "                           若所指定類型是 modify 或 mtime：與 -m 等效\n"
@@ -13034,12 +13661,11 @@ msgid "  -o, --io-blocks        treat SIZE as number of IO blocks instead of byt
 msgstr "  -o, --io-blocks\t將SIZE 視為IO 塊數而不使用位元組數\n"
 
 #: src/truncate.c:88
-msgid ""
-"  -r, --reference=RFILE  base size on RFILE\n"
-"  -s, --size=SIZE        set or adjust the file size by SIZE bytes\n"
-msgstr ""
-"  -r, --reference=檔案   <檔案> 的基礎大小\n"
-"  -s, --size=大小        依 <大小> 位元組設定或調整檔案大小\n"
+msgid "  -r, --reference=RFILE  base size on RFILE\n"
+msgstr "  -r, --reference=檔案   <檔案> 的基礎大小\n"
+
+msgid "  -s, --size=SIZE        set or adjust the file size by SIZE bytes\n"
+msgstr "  -s, --size=大小        依 <大小> 位元組設定或調整檔案大小\n"
 
 #: src/truncate.c:94
 msgid ""
@@ -13143,11 +13769,12 @@ msgstr "%s：輸入內容中含有循環段落："
 msgid ""
 "Print the file name of the terminal connected to standard input.\n"
 "\n"
-"  -s, --silent, --quiet   print nothing, only return an exit status\n"
 msgstr ""
 "顯示出連結到目前標準輸入的終端裝置檔名。\n"
 "\n"
-"  -s, --silent, --quiet\t什麼也不顯示，只返回退出狀態值\n"
+
+msgid "  -s, --silent, --quiet   print nothing, only return an exit status\n"
+msgstr "  -s, --silent, --quiet\t什麼也不顯示，只返回退出狀態值\n"
 
 #: src/tty.c:126
 msgid "not a tty"
@@ -13157,33 +13784,41 @@ msgstr "不是一個 tty"
 msgid ""
 "Print certain system information.  With no OPTION, same as -s.\n"
 "\n"
-"  -a, --all                print all information, in the following order,\n"
-"                             except omit -p and -i if unknown:\n"
-"  -s, --kernel-name        print the kernel name\n"
-"  -n, --nodename           print the network node hostname\n"
-"  -r, --kernel-release     print the kernel release\n"
 msgstr ""
 "輸出一組系統訊息。如果不跟隨選項，則視為只附加 -s 選項。\n"
 "\n"
+
+msgid ""
+"  -a, --all                print all information, in the following order,\n"
+"                             except omit -p and -i if unknown:\n"
+msgstr ""
 "  -a, --all                以如下次序輸出所有訊息。其中若 -p 和\n"
 "                             -i 的探測結果不可知則被省略：\n"
-"  -s, --kernel-name        輸出核心名稱\n"
-"  -n, --nodename           輸出網路節點上的主機名稱\n"
-"  -r, --kernel-release     輸出核心發行版號\n"
+
+msgid "  -s, --kernel-name        print the kernel name\n"
+msgstr "  -s, --kernel-name        輸出核心名稱\n"
+
+msgid "  -n, --nodename           print the network node hostname\n"
+msgstr "  -n, --nodename           輸出網路節點上的主機名稱\n"
+
+msgid "  -r, --kernel-release     print the kernel release\n"
+msgstr "  -r, --kernel-release     輸出核心發行版號\n"
 
 #: src/uname.c:127
-msgid ""
-"  -v, --kernel-version     print the kernel version\n"
-"  -m, --machine            print the machine hardware name\n"
-"  -p, --processor          print the processor type (non-portable)\n"
-"  -i, --hardware-platform  print the hardware platform (non-portable)\n"
-"  -o, --operating-system   print the operating system\n"
-msgstr ""
-"  -v, --kernel-version     輸出核心版本\n"
-"  -m, --machine            輸出主機的硬體架構名稱\n"
-"  -p, --processor          輸出處理器類型（無法移植）\n"
-"  -i, --hardware-platform  輸出硬體平台  （無法移植）\n"
-"  -o, --operating-system   輸出作業系統名稱\n"
+msgid "  -v, --kernel-version     print the kernel version\n"
+msgstr "  -v, --kernel-version     輸出核心版本\n"
+
+msgid "  -m, --machine            print the machine hardware name\n"
+msgstr "  -m, --machine            輸出主機的硬體架構名稱\n"
+
+msgid "  -p, --processor          print the processor type (non-portable)\n"
+msgstr "  -p, --processor          輸出處理器類型（無法移植）\n"
+
+msgid "  -i, --hardware-platform  print the hardware platform (non-portable)\n"
+msgstr "  -i, --hardware-platform  輸出硬體平台  （無法移植）\n"
+
+msgid "  -o, --operating-system   print the operating system\n"
+msgstr "  -o, --operating-system   輸出作業系統名稱\n"
 
 #: src/uname.c:137
 msgid ""
@@ -13204,13 +13839,19 @@ msgstr "將每個指定檔案中的空白字元轉換為定位符號並寫到標
 
 #: src/unexpand.c:86
 msgid ""
-"  -a, --all        convert all blanks, instead of just initial blanks\n"
-"      --first-only  convert only leading sequences of blanks (overrides -a)\n"
-"  -t, --tabs=N     have tabs N characters apart instead of 8 (enables -a)\n"
-msgstr ""
-"  -a, --all        轉換所有空格，包括但不只是起始空格\n"
-"      --first-only  僅轉換起始空格（覆蓋-a 選項）\n"
-"  -t, --tabs=N     設定定位符號寬度為 N 字元而非預設的 8（啟用 -a 選項）\n"
+"  -a, --all\n"
+"         convert all blanks, instead of just initial blanks\n"
+msgstr "  -a, --all        轉換所有空格，包括但不只是起始空格\n"
+
+msgid ""
+"      --first-only\n"
+"         convert only leading sequences of blanks (overrides -a)\n"
+msgstr "      --first-only  僅轉換起始空格（覆蓋-a 選項）\n"
+
+msgid ""
+"  -t, --tabs=N\n"
+"         have tabs N characters apart instead of 8 (enables -a)\n"
+msgstr "  -t, --tabs=N     設定定位符號寬度為 N 字元而非預設的 8（啟用 -a 選項）\n"
 
 #: src/unexpand.c:303
 #, c-format
@@ -13247,10 +13888,8 @@ msgstr ""
 
 #: src/uniq.c:181
 msgid ""
-"  -D                    print all duplicate lines\n"
-"      --all-repeated[=METHOD]  like -D, but allow separating groups\n"
-"                                 with an empty line;\n"
-"                                 METHOD={none(default),prepend,separate}\n"
+"  -D\n"
+"         print all duplicate lines\n"
 msgstr ""
 
 #: src/uniq.c:187
@@ -13259,19 +13898,26 @@ msgstr "  -f, --skip-fields=N   不要比較前 N 個欄位\n"
 
 #: src/uniq.c:190
 msgid ""
-"      --group[=METHOD]  show all items, separating groups with an empty line;\n"
+"      --group[=METHOD]\n"
+"         show all items, separating groups with an empty line;\n"
 "                          METHOD={separate(default),prepend,append,both}\n"
 msgstr ""
 
 #: src/uniq.c:194
 msgid ""
-"  -i, --ignore-case     ignore differences in case when comparing\n"
-"  -s, --skip-chars=N    avoid comparing the first N characters\n"
-"  -u, --unique          only print unique lines\n"
-msgstr ""
-"  -i, --ignore-case     比較時忽略大小寫差異\n"
-"  -s, --skip-chars=N    不要比較起始 N 個字元\n"
-"  -u, --unique          只輸出不重複（內容唯一）的列\n"
+"  -i, --ignore-case\n"
+"         ignore differences in case when comparing\n"
+msgstr "  -i, --ignore-case     比較時忽略大小寫差異\n"
+
+msgid ""
+"  -s, --skip-chars=N\n"
+"         avoid comparing the first N characters\n"
+msgstr "  -s, --skip-chars=N    不要比較起始 N 個字元\n"
+
+msgid ""
+"  -u, --unique\n"
+"         only print unique lines\n"
+msgstr "  -u, --unique          只輸出不重複（內容唯一）的列\n"
 
 #: src/uniq.c:202
 msgid "  -w, --check-chars=N   compare no more than N characters in lines\n"
@@ -13457,29 +14103,45 @@ msgid ""
 "\n"
 "The options below may be used to select which counts are printed, always in\n"
 "the following order: newline, word, character, byte, maximum line length.\n"
-"  -c, --bytes            print the byte counts\n"
-"  -m, --chars            print the character counts\n"
-"  -l, --lines            print the newline counts\n"
 msgstr ""
 "\n"
 "下述選項可能會用來選擇要輸出哪個項目的數量，順序永遠如下：\n"
 "換列、單字、字元、位元組、最大列長度。\n"
-"  -c, --bytes            輸出位元組數量\n"
-"  -m, --chars            輸出字元數\n"
-"  -l, --lines            輸出換列數\n"
+
+msgid ""
+"  -c, --bytes\n"
+"         print the byte counts\n"
+msgstr "  -c, --bytes            輸出位元組數量\n"
+
+msgid ""
+"  -m, --chars\n"
+"         print the character counts\n"
+msgstr "  -m, --chars            輸出字元數\n"
+
+msgid ""
+"  -l, --lines\n"
+"         print the newline counts\n"
+msgstr "  -l, --lines            輸出換列數\n"
 
 #: src/wc.c:189
 msgid ""
-"      --files0-from=F    read input from the files specified by\n"
+"      --files0-from=F\n"
+"         read input from the files specified by\n"
 "                           NUL-terminated names in file F;\n"
 "                           If F is - then read names from standard input\n"
-"  -L, --max-line-length  print the maximum display width\n"
-"  -w, --words            print the word counts\n"
 msgstr ""
 "      --files0-from=F    從檔案 F 中以 NUL 結束的檔名中讀取輸入；\n"
 "                         如果 F 是 - 則從標準輸入讀取名稱\n"
-"  -L, --max-line-length  輸出最長顯示寬度\n"
-"  -w, --words            輸出單字數\n"
+
+msgid ""
+"  -L, --max-line-length\n"
+"         print the maximum display width\n"
+msgstr "  -L, --max-line-length  輸出最長顯示寬度\n"
+
+msgid ""
+"  -w, --words\n"
+"         print the word counts\n"
+msgstr "  -w, --words            輸出單字數\n"
 
 #: src/wc.c:196
 #, fuzzy
@@ -13605,55 +14267,54 @@ msgid "Print information about users who are currently logged in.\n"
 msgstr "顯示目前已登入的使用者訊息。\n"
 
 #: src/who.c:646
-msgid ""
-"\n"
-"  -a, --all         same as -b -d --login -p -r -t -T -u\n"
-"  -b, --boot        time of last system boot\n"
-"  -d, --dead        print dead processes\n"
-"  -H, --heading     print line of column headings\n"
-msgstr ""
-"\n"
-"  -a, --all\t\t等於-b -d --login -p -r -t -T -u 選項的組合\n"
-"  -b, --boot\t\t上次系統啟動時間\n"
-"  -d, --dead\t\t顯示已死的處理程序\n"
-"  -H, --heading\t輸出頭部的欄標題列\n"
+msgid "  -a, --all         same as -b -d --login -p -r -t -T -u\n"
+msgstr "  -a, --all\t\t等於-b -d --login -p -r -t -T -u 選項的組合\n"
+
+msgid "  -b, --boot        time of last system boot\n"
+msgstr "  -b, --boot\t\t上次系統啟動時間\n"
+
+msgid "  -d, --dead        print dead processes\n"
+msgstr "  -d, --dead\t\t顯示已死的處理程序\n"
+
+msgid "  -H, --heading     print line of column headings\n"
+msgstr "  -H, --heading\t輸出頭部的欄標題列\n"
 
 #: src/who.c:653
 msgid "  -l, --login       print system login processes\n"
 msgstr "  -l，--login\t\t顯示系統登入處理程序\n"
 
 #: src/who.c:656
-msgid ""
-"      --lookup      attempt to canonicalize hostnames via DNS\n"
-"  -m                only hostname and user associated with stdin\n"
-"  -p, --process     print active processes spawned by init\n"
-msgstr ""
-"      --lookup\t\t嘗試通過 DNS 查驗主機名稱\n"
-"  -m\t\t\t只面對和標準輸入有直接互動的主機和使用者\n"
-"  -p, --process\t顯示由 init 處理程序衍生的活動處理程序\n"
+msgid "      --lookup      attempt to canonicalize hostnames via DNS\n"
+msgstr "      --lookup\t\t嘗試通過 DNS 查驗主機名稱\n"
+
+msgid "  -m                only hostname and user associated with stdin\n"
+msgstr "  -m\t\t\t只面對和標準輸入有直接互動的主機和使用者\n"
+
+msgid "  -p, --process     print active processes spawned by init\n"
+msgstr "  -p, --process\t顯示由 init 處理程序衍生的活動處理程序\n"
 
 #: src/who.c:661
-msgid ""
-"  -q, --count       all login names and number of users logged on\n"
-"  -r, --runlevel    print current runlevel\n"
-"  -s, --short       print only name, line, and time (default)\n"
-"  -t, --time        print last system clock change\n"
-msgstr ""
-"  -q, --count\t\t列出所有已登入使用者的登入名與使用者數量\n"
-"  -r, --runlevel\t顯示目前的執行級別\n"
-"  -s, --short\t\t只顯示名稱、線路和時間(預設)\n"
+msgid "  -q, --count       all login names and number of users logged on\n"
+msgstr "  -q, --count\t\t列出所有已登入使用者的登入名與使用者數量\n"
+
+msgid "  -r, --runlevel    print current runlevel\n"
+msgstr "  -r, --runlevel\t顯示目前的執行級別\n"
+
+msgid "  -s, --short       print only name, line, and time (default)\n"
+msgstr "  -s, --short\t\t只顯示名稱、線路和時間(預設)\n"
 
 #: src/who.c:667
-msgid ""
-"  -T, -w, --mesg    add user's message status as +, - or ?\n"
-"  -u, --users       list users logged in\n"
-"      --message     same as -T\n"
-"      --writable    same as -T\n"
-msgstr ""
-"  -T, -w, --mesg\t用+，- 或 ? 標註使用者訊息狀態\n"
-"  -u, --users\t\t列出已登入的使用者\n"
-"      --message\t等於-T\n"
-"      --writable\t等於-T\n"
+msgid "  -T, -w, --mesg    add user's message status as +, - or ?\n"
+msgstr "  -T, -w, --mesg\t用+，- 或 ? 標註使用者訊息狀態\n"
+
+msgid "  -u, --users       list users logged in\n"
+msgstr "  -u, --users\t\t列出已登入的使用者\n"
+
+msgid "      --message     same as -T\n"
+msgstr "      --message\t等於-T\n"
+
+msgid "      --writable    same as -T\n"
+msgstr "      --writable\t等於-T\n"
 
 #: src/who.c:675
 #, c-format
