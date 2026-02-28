@@ -2,16 +2,16 @@
 # Copyright (C) 1998 Free Software Foundation, Inc.
 # This file is distributed under the same license as the m4 package.
 # Jiří Pavlovský <pavlovsk@ff.cuni.cz>, 1998-2001.
-# Petr Písař <petr.pisar@atlas.cz>, 2025.
+# Petr Písař <petr.pisar@atlas.cz>, 2025, 2026.
 #
 # diversion → odložený výstup
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: m4 1.4.19.60\n"
+"Project-Id-Version: m4 1.4.21\n"
 "Report-Msgid-Bugs-To: bug-m4@gnu.org\n"
-"POT-Creation-Date: 2025-04-13 06:35-0500\n"
-"PO-Revision-Date: 2025-05-19 07:36+02:00\n"
+"POT-Creation-Date: 2026-02-06 13:55-0600\n"
+"PO-Revision-Date: 2026-02-07 15:36+01:00\n"
 "Last-Translator: Petr Pisar <petr.pisar@atlas.cz>\n"
 "Language-Team: Czech <translation-team-cs@lists.sourceforge.net>\n"
 "Language: cs\n"
@@ -20,17 +20,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 
-#: lib/clean-temp.c:234
+#: lib/clean-temp.c:230
 #, c-format
 msgid "cannot find a temporary directory, try setting $TMPDIR"
 msgstr "dočasný adresář nelze vytvořit, zkuste nastavit proměnou TMPDIR"
 
-#: lib/clean-temp.c:249
+#: lib/clean-temp.c:245
 #, c-format
 msgid "cannot create a temporary directory using template \"%s\""
 msgstr "dočasný adresář nelze vytvořit za pomocí šablony „%s“"
 
-#: lib/clean-temp.c:370
+#: lib/clean-temp.c:364
 #, c-format
 msgid "cannot remove temporary directory %s"
 msgstr "dočasný adresář %s nelze odstranit"
@@ -51,7 +51,7 @@ msgstr "chyba programu"
 msgid "stack overflow"
 msgstr "přetečení zásobníku"
 
-#: lib/clean-temp-simple.c:297
+#: lib/clean-temp-simple.c:266
 #, c-format
 msgid "cannot remove temporary file %s"
 msgstr "dočasný soubor %s nelze odstranit"
@@ -60,33 +60,33 @@ msgstr "dočasný soubor %s nelze odstranit"
 msgid "Unknown system error"
 msgstr "Neznámá systémová chyba"
 
-#: lib/execute.c:377 lib/spawn-pipe.c:599 lib/wait-process.c:326
-#: lib/wait-process.c:400
+#: lib/execute.c:378 lib/spawn-pipe.c:597 lib/wait-process.c:325
+#: lib/wait-process.c:396
 #, c-format
 msgid "%s subprocess failed"
 msgstr "podproces %s selhal"
 
-#: lib/getopt.c:282
+#: lib/getopt.c:283
 #, c-format
 msgid "%s: option '%s%s' is ambiguous\n"
 msgstr "%s: přepínač „%s%s“ není jednoznačný\n"
 
-#: lib/getopt.c:288
+#: lib/getopt.c:289
 #, c-format
 msgid "%s: option '%s%s' is ambiguous; possibilities:"
 msgstr "%s: přepínač „%s%s“ není jednoznačný: možnosti:"
 
-#: lib/getopt.c:322
+#: lib/getopt.c:323
 #, c-format
 msgid "%s: unrecognized option '%s%s'\n"
 msgstr "%s: nerozpoznaný přepínač „%s%s“\n"
 
-#: lib/getopt.c:348
+#: lib/getopt.c:349
 #, c-format
 msgid "%s: option '%s%s' doesn't allow an argument\n"
 msgstr "%s: přepínač „%s%s“ musí být zadán bez argumentu\n"
 
-#: lib/getopt.c:363
+#: lib/getopt.c:364
 #, c-format
 msgid "%s: option '%s%s' requires an argument\n"
 msgstr "%s: přepínač „%s%s“ vyžaduje argument\n"
@@ -101,15 +101,17 @@ msgstr "%s: neznámý přepínač – „%c“\n"
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: přepínač vyžaduje argument – „%c“\n"
 
-#: lib/obstack.c:320 lib/obstack.c:322 lib/xalloc-die.c:34
+#: lib/obstack.c:351 lib/obstack.c:353 lib/xalloc-die.c:34
 msgid "memory exhausted"
 msgstr "paměť vyčerpána"
 
 #: lib/openat-die.c:38
+#, c-format
 msgid "unable to record current working directory"
 msgstr "nelze zaznamenat aktuální pracovní adresář"
 
 #: lib/openat-die.c:57
+#, c-format
 msgid "failed to return to initial working directory"
 msgstr "návrat do prvotního pracovního adresáře se nezdařil"
 
@@ -144,11 +146,11 @@ msgstr "deskriptor souboru %d nelze obnovit: volání dup2 selhalo"
 #. If you don't know what to put here, please see
 #. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:354
+#: lib/quotearg.c:357
 msgid "`"
 msgstr "„"
 
-#: lib/quotearg.c:355
+#: lib/quotearg.c:358
 msgid "'"
 msgstr "“"
 
@@ -522,39 +524,40 @@ msgstr ""
 #. for this package.  Please add _another line_ saying
 #. "Report translation bugs to <...>\n" with the address for translation
 #. bugs (typically your translation team's web or email address).
-#: lib/version-etc.c:249
+#: lib/version-etc.c:248
 #, c-format
 msgid "Report bugs to: %s\n"
 msgstr ""
 "Chyby v programu oznamujte (anglicky) na adresu: <%s>\n"
 "Připomínky k překladu na adresu: <translation-team-cs@lists.sourceforge.net>\n"
 
-#: lib/version-etc.c:251
+#: lib/version-etc.c:250
 #, c-format
 msgid "Report %s bugs to: %s\n"
 msgstr "Chyby distributora %s oznamujte (anglicky) na adresu: <%s>\n"
 
-#: lib/version-etc.c:255 lib/version-etc.c:257
+#: lib/version-etc.c:254 lib/version-etc.c:256
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "Domovská stránka programu %s: <%s>\n"
 
-#: lib/version-etc.c:260
+#: lib/version-etc.c:259
 #, c-format
 msgid "General help using GNU software: <%s>\n"
 msgstr "Obecná pomoc s používáním GNU softwaru: <%s>\n"
 
-#: lib/wait-process.c:267 lib/wait-process.c:299 lib/wait-process.c:361
+#: lib/wait-process.c:266 lib/wait-process.c:298 lib/wait-process.c:357
 #, c-format
 msgid "%s subprocess"
 msgstr "podproces %s"
 
-#: lib/wait-process.c:318 lib/wait-process.c:390
+#: lib/wait-process.c:317 lib/wait-process.c:386
 #, c-format
 msgid "%s subprocess got fatal signal %d"
 msgstr "podproces %s byl ukončen signálem %d"
 
-#: lib/xprintf.c:48 lib/xprintf.c:70
+#: lib/xprintf.c:47 lib/xprintf.c:68
+#, c-format
 msgid "cannot perform formatted output"
 msgstr "výstup nelze naformátovat"
 
@@ -589,12 +592,12 @@ msgstr "Pozor: příliš málo argumentů pro vestavěné makro „%s“"
 msgid "Warning: excess arguments to builtin `%s' ignored"
 msgstr "Pozor: přebytečné argumenty pro vestavěné makro „%s“ byly ignorovány"
 
-#: src/builtin.c:428 src/builtin.c:1153
+#: src/builtin.c:428 src/builtin.c:1155
 #, c-format
 msgid "empty string treated as 0 in builtin `%s'"
 msgstr "vestavěné makro „%s“ zpracovalo prázdný řetězec jako 0"
 
-#: src/builtin.c:438 src/builtin.c:1282
+#: src/builtin.c:438 src/builtin.c:1285
 #, c-format
 msgid "non-numeric argument to builtin `%s'"
 msgstr "nečíselný argument pro vestavěné makro „%s“"
@@ -624,7 +627,7 @@ msgstr "nedefinované makro „%s“"
 msgid "undefined builtin `%s'"
 msgstr "nedefinované vestavěné makro „%s“"
 
-#: src/builtin.c:928 src/builtin.c:2255
+#: src/builtin.c:928 src/builtin.c:2260
 #, c-format
 msgid "builtin `%s' requested by frozen file is not supported"
 msgstr "vestavěné makro „%s“ požadované zmrazeným souborem není podporováno"
@@ -644,79 +647,79 @@ msgstr "příkaz „%s“ nelze spustit"
 msgid "cannot read pipe"
 msgstr "z roury nelze číst"
 
-#: src/builtin.c:1138
+#: src/builtin.c:1140
 #, c-format
 msgid "radix %d in builtin `%s' out of range"
 msgstr "číselný základ %d ve vestavěném příkazu „%s“ je mimo meze"
 
-#: src/builtin.c:1147
+#: src/builtin.c:1149
 #, c-format
 msgid "negative width to builtin `%s'"
 msgstr "záporná šířka ve vestavěném makru „%s“"
 
-#: src/builtin.c:1291
+#: src/builtin.c:1294
 #, c-format
 msgid "error undiverting `%s'"
 msgstr "chyba při návratu odklonění (undivert) „%s“"
 
-#: src/builtin.c:1295
+#: src/builtin.c:1298
 #, c-format
 msgid "cannot undivert `%s'"
 msgstr "odklonění „%s“ nelze navrátit (undivert)"
 
-#: src/builtin.c:1404 src/freeze.c:115 src/m4.c:382
+#: src/builtin.c:1408 src/freeze.c:115 src/m4.c:382
 #, c-format
 msgid "cannot open `%s'"
 msgstr "„%s“ nelze otevřít"
 
-#: src/builtin.c:1467
+#: src/builtin.c:1471
 #, c-format
 msgid "%s: cannot create tempfile `%s'"
 msgstr "%s: dočasný soubor „%s“ nelze vytvořit"
 
-#: src/builtin.c:1503
+#: src/builtin.c:1507
 msgid "recommend using mkstemp instead"
 msgstr "doporučuje se raději použít mkstemp"
 
-#: src/builtin.c:1596
+#: src/builtin.c:1600
 #, c-format
 msgid "exit status out of range: `%d'"
 msgstr "návratový kód je mimo meze: „%d“"
 
-#: src/builtin.c:1721
+#: src/builtin.c:1726
 #, c-format
 msgid "Debugmode: bad debug flags: `%s'"
 msgstr "Ladící režim: špatné ladicí volby: „%s“"
 
-#: src/builtin.c:1762 src/m4.c:633 src/m4.c:700
+#: src/builtin.c:1767 src/m4.c:633 src/m4.c:700
 #, c-format
 msgid "cannot set debug file `%s'"
 msgstr "ladicí soubor „%s“ nelze nastavit"
 
-#: src/builtin.c:2029
+#: src/builtin.c:2034
 msgid "Warning: \\0 will disappear, use \\& instead in replacements"
 msgstr "Pozor: \\0 zmizí, při nahrazování použijte \\&"
 
-#: src/builtin.c:2052
+#: src/builtin.c:2057
 #, c-format
 msgid "Warning: sub-expression %d not present"
 msgstr "Pozor: podvýraz %d není přítomen"
 
-#: src/builtin.c:2061
+#: src/builtin.c:2066
 msgid "Warning: trailing \\ ignored in replacement"
 msgstr "Pozor: závěrečné \\ s v nahrazeních ignoruje"
 
-#: src/builtin.c:2127
+#: src/builtin.c:2132
 #, c-format
 msgid "bad regular expression: `%s': %s"
 msgstr "špatný regulární výraz: „%s“: %s"
 
-#: src/builtin.c:2139 src/builtin.c:2209
+#: src/builtin.c:2144 src/builtin.c:2214
 #, c-format
 msgid "error matching regular expression `%s'"
 msgstr "chyba při porovnávání regulárního výrazu „%s“"
 
-#: src/builtin.c:2187 src/input.c:795
+#: src/builtin.c:2192 src/input.c:795
 #, c-format
 msgid "bad regular expression `%s': %s"
 msgstr "špatný regulární výraz „%s“: %s"
@@ -725,46 +728,51 @@ msgstr "špatný regulární výraz „%s“: %s"
 msgid "error writing to debug stream"
 msgstr "chyba při psaní na ladicí výstup"
 
-#: src/eval.c:466
+#: src/eval.c:485
 msgid "Warning: recommend ==, not =, for equality operator"
 msgstr "Pozor: pro operátor rovnosti se doporučuje ==, nikoliv ="
 
-#: src/eval.c:547
+#: src/eval.c:569
 #, c-format
 msgid "bad expression in eval (missing right parenthesis): %s"
 msgstr "špatný výraz v makru eval (chybí pravá závorka): %s"
 
-#: src/eval.c:552
+#: src/eval.c:574
 #, c-format
 msgid "bad expression in eval: %s"
 msgstr "Špatný výraz v makru eval: %s"
 
-#: src/eval.c:557
+#: src/eval.c:579
 #, c-format
 msgid "bad expression in eval (bad input): %s"
 msgstr "špatný výraz v makru eval (špatný vstup): %s"
 
-#: src/eval.c:562
+#: src/eval.c:584
 #, c-format
 msgid "bad expression in eval (excess input): %s"
 msgstr "špatný výraz v makru eval (nadbytečný vstup): %s"
 
-#: src/eval.c:566
+#: src/eval.c:588
+#, c-format
+msgid "invalid number in eval: %s"
+msgstr "neplatné číslo v makru eval: %s"
+
+#: src/eval.c:592
 #, c-format
 msgid "invalid operator in eval: %s"
 msgstr "neplatný operátor v makru eval: %s"
 
-#: src/eval.c:571
+#: src/eval.c:597
 #, c-format
 msgid "divide by zero in eval: %s"
 msgstr "dělení nulou v makru eval: %s"
 
-#: src/eval.c:575
+#: src/eval.c:601
 #, c-format
 msgid "modulo by zero in eval: %s"
 msgstr "modulo nulou v makru eval: %s"
 
-#: src/eval.c:579
+#: src/eval.c:605
 #, c-format
 msgid "negative exponent in eval: %s"
 msgstr "záporný mocnitel v makru eval: %s"
@@ -1069,11 +1077,16 @@ msgstr "pozor: volání „m4 -e'“ je zastaralé, použijte „-i“"
 msgid "stderr"
 msgstr "standardní chybový výstup"
 
-#: src/macro.c:199
+# , c-format
+#: src/macro.c:178 src/macro.c:225
+msgid "Warning: cannot concatenate builtin tokens"
+msgstr "Pozor: vestavěné tokeny nelze zřetězit"
+
+#: src/macro.c:205
 msgid "ERROR: end of file in argument list"
 msgstr "CHYBA: konec souboru v seznamu argumentů"
 
-#: src/macro.c:338
+#: src/macro.c:348
 #, c-format
 msgid "recursion limit of %d exceeded, use -L<N> to change it"
 msgstr "překročen limit pro rekurzi %d, změňte jej pomocí -L<N>"
