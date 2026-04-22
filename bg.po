@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: sed 4.8.44\n"
+"Project-Id-Version: sed 4.9.87\n"
 "Report-Msgid-Bugs-To: bug-gnu-utils@gnu.org\n"
-"POT-Creation-Date: 2022-10-16 22:21-0700\n"
-"PO-Revision-Date: 2026-01-26 22:13+0100\n"
+"POT-Creation-Date: 2026-04-20 16:59-0700\n"
+"PO-Revision-Date: 2026-04-21 17:51+0200\n"
 "Last-Translator: Alexander Shopov <ash@kambanaria.org>\n"
 "Language-Team: Bulgarian <dict@ludost.net>\n"
 "Language: bg\n"
@@ -18,89 +18,120 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/closeout.c:121
-msgid "write error"
-msgstr "грешка при запис"
-
-#: lib/copy-acl.c:54
+#: lib/copy-acl.c:55
 #, c-format
 msgid "preserving permissions for %s"
 msgstr "запазване на правата за „%s“"
 
-#: lib/dfa.c:894
+#: lib/dfa.c:905
 msgid "unbalanced ["
 msgstr "„[“ без еш"
 
-#: lib/dfa.c:1015
+#: lib/dfa.c:1026
 msgid "invalid character class"
 msgstr "неправилен клас знаци"
 
-#: lib/dfa.c:1143
+#: lib/dfa.c:1154
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "клас знаци се указва чрез „[[:ИМЕ:]]“, а не „[:ИМЕ:]“"
 
-#: lib/dfa.c:1209
+#: lib/dfa.c:1229
 msgid "unfinished \\ escape"
 msgstr "незавършена екранираща последователност чрез „\\“"
 
-#: lib/dfa.c:1319
+#: lib/dfa.c:1339
 msgid "? at start of expression"
 msgstr "„?“ в началото на израз"
 
-#: lib/dfa.c:1331
+#: lib/dfa.c:1351
 msgid "* at start of expression"
 msgstr "„*“ в началото на израз"
 
-#: lib/dfa.c:1345
+#: lib/dfa.c:1365
 msgid "+ at start of expression"
 msgstr "„+“ в началото на израз"
 
-#: lib/dfa.c:1400
+#: lib/dfa.c:1420
 msgid "{...} at start of expression"
 msgstr "„{…}“ в началото на израз"
 
-#: lib/dfa.c:1403
+#: lib/dfa.c:1423
 msgid "invalid content of \\{\\}"
 msgstr "неправилно съдържание в „\\{\\}“"
 
-#: lib/dfa.c:1405
+#: lib/dfa.c:1425
 msgid "regular expression too big"
 msgstr "прекалено голям регулярен израз"
 
-#: lib/dfa.c:1555
+#: lib/dfa.c:1575
 msgid "stray \\ before unprintable character"
 msgstr "излишен знак „\\“ пред непечатим знак"
 
-#: lib/dfa.c:1557
+#: lib/dfa.c:1577
 msgid "stray \\ before white space"
 msgstr "излишен знак „\\“ пред интервал"
 
-#: lib/dfa.c:1561
+#: lib/dfa.c:1588
 #, c-format
-msgid "stray \\ before %lc"
-msgstr "излишен знак „\\“ пред „%lc“"
+msgid "stray \\ before %s"
+msgstr "излишен знак „\\“ пред „%s“"
 
-#: lib/dfa.c:1562
+#: lib/dfa.c:1589 lib/dfa.c:1592
 msgid "stray \\"
 msgstr "излишен знак „\\“"
 
-#: lib/dfa.c:1917
+#: lib/dfa.c:1943
 msgid "unbalanced ("
 msgstr "„(“ без еш"
 
-#: lib/dfa.c:2034
+#: lib/dfa.c:2062
 msgid "no syntax specified"
 msgstr "не е зададен синтаксис"
 
-#: lib/dfa.c:2045
+#: lib/dfa.c:2073
 msgid "unbalanced )"
 msgstr "„)“ без еш"
 
-#: lib/error.c:195
+#: lib/error.c:208
 msgid "Unknown system error"
 msgstr "Неизвестна системна грешка"
 
-#: lib/obstack.c:337 lib/obstack.c:339 lib/xalloc-die.c:34
+#: lib/getopt.c:283
+#, c-format
+msgid "%s: option '%s%s' is ambiguous\n"
+msgstr "%s: опцията „%s%s“ не е еднозначна\n"
+
+#: lib/getopt.c:289
+#, c-format
+msgid "%s: option '%s%s' is ambiguous; possibilities:"
+msgstr "%s: опцията „%s%s“ не е еднозначна, възможности:"
+
+#: lib/getopt.c:323
+#, c-format
+msgid "%s: unrecognized option '%s%s'\n"
+msgstr "%s: непозната опция „%s%s“\n"
+
+#: lib/getopt.c:349
+#, c-format
+msgid "%s: option '%s%s' doesn't allow an argument\n"
+msgstr "%s: опцията „%s%s“ не приема аргумент\n"
+
+#: lib/getopt.c:364
+#, c-format
+msgid "%s: option '%s%s' requires an argument\n"
+msgstr "%s: опцията „%s%s“ изисква аргумент\n"
+
+#: lib/getopt.c:624
+#, c-format
+msgid "%s: invalid option -- '%c'\n"
+msgstr "%s: неправилна опция — „%c“\n"
+
+#: lib/getopt.c:639 lib/getopt.c:685
+#, c-format
+msgid "%s: option requires an argument -- '%c'\n"
+msgstr "%s: опцията „%c“ изисква аргумент\n"
+
+#: lib/obstack.c:351 lib/obstack.c:353 lib/xalloc-die.c:34
 msgid "memory exhausted"
 msgstr "паметта е изчерпана"
 
@@ -125,11 +156,11 @@ msgstr "паметта е изчерпана"
 #. If you don't know what to put here, please see
 #. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:354
+#: lib/quotearg.c:357
 msgid "`"
 msgstr "„"
 
-#: lib/quotearg.c:355
+#: lib/quotearg.c:358
 msgid "'"
 msgstr "“"
 
@@ -351,249 +382,298 @@ msgstr ""
 #. for this package.  Please add _another line_ saying
 #. "Report translation bugs to <...>\n" with the address for translation
 #. bugs (typically your translation team's web or email address).
-#: lib/version-etc.c:249
+#: lib/version-etc.c:248
 #, c-format
 msgid "Report bugs to: %s\n"
 msgstr ""
 "Докладвайте грешки в програмата на адрес: %s\n"
 "Докладвайте грешки в превода на адрес: <dict@ludost.net>\n"
 
-#: lib/version-etc.c:251
+#: lib/version-etc.c:250
 #, c-format
 msgid "Report %s bugs to: %s\n"
 msgstr "Докладвайте грешки в „%s“ на адрес: %s\n"
 
-#: lib/version-etc.c:255 lib/version-etc.c:257
+#: lib/version-etc.c:254 lib/version-etc.c:256
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "Уеб страница на „%s“: <%s>\n"
 
-#: lib/version-etc.c:260
+#: lib/version-etc.c:259
 #, c-format
 msgid "General help using GNU software: <%s>\n"
 msgstr "Обща помощ за програмите на GNU: <%s>\n"
 
-#: sed/compile.c:146
-msgid "multiple `!'s"
-msgstr "множество „!“"
+#: sed/compile.c:121
+#, c-format
+msgid "%s: file %s line %jd: "
+msgstr "%s: файл „%s“, ред %jd: "
 
-#: sed/compile.c:147
-msgid "unexpected `,'"
-msgstr "неочаквана „,“"
+#: sed/compile.c:124
+#, c-format
+msgid "%s: -e expression #%d, char %td: "
+msgstr "%s: -e израз №%d, знак %td: "
 
-#: sed/compile.c:149
-msgid "invalid usage of +N or ~N as first address"
-msgstr "неправилна употреба на „+`ЧИСЛО“ или „~ЧИСЛО“ като първи адрес"
-
-#: sed/compile.c:150
-msgid "unmatched `{'"
-msgstr "„{“ без еш"
-
-#: sed/compile.c:151
-msgid "unexpected `}'"
-msgstr "„}“ без еш"
-
-#: sed/compile.c:153
+#: sed/compile.c:215
+#, c-format
 msgid "extra characters after command"
 msgstr "излишни знаци след командата"
 
-#: sed/compile.c:155
-msgid "expected \\ after `a', `c' or `i'"
-msgstr "след „a“, „c“ и „i“ трябва да има „\\“"
-
-#: sed/compile.c:157
-msgid "`}' doesn't want any addresses"
-msgstr "„}“ не приема адреси"
-
-#: sed/compile.c:159
-msgid ": doesn't want any addresses"
-msgstr "„:“ не приема адреси"
-
-#: sed/compile.c:161
-msgid "comments don't accept any addresses"
-msgstr "коментарите не приемат адреси"
-
-#: sed/compile.c:162
-msgid "missing command"
-msgstr "липсва команда"
-
-#: sed/compile.c:163
-msgid "command only uses one address"
-msgstr "командата приема само един адрес"
-
-#: sed/compile.c:165
-msgid "unterminated address regex"
-msgstr "незавършен регулярен израз за адрес"
-
-#: sed/compile.c:166
-msgid "unterminated `s' command"
-msgstr "незавършена команда „s“"
-
-#: sed/compile.c:167
-msgid "unterminated `y' command"
-msgstr "незавършена команда „y“"
-
-#: sed/compile.c:168
-msgid "unknown option to `s'"
-msgstr "непозната опция за командата „s“"
-
-#: sed/compile.c:170
-msgid "multiple `p' options to `s' command"
-msgstr "множество опции „p“ за командата „s“"
-
-#: sed/compile.c:172
-msgid "multiple `g' options to `s' command"
-msgstr "множество опции „g“ за командата „s“"
-
-#: sed/compile.c:174
-msgid "multiple number options to `s' command"
-msgstr "множество числови опции за командата „s“"
-
-#: sed/compile.c:176
-msgid "number option to `s' command may not be zero"
-msgstr "числовата опция за командата „s“ не може да е 0"
-
-#: sed/compile.c:178
-msgid "strings for `y' command are different lengths"
-msgstr "низовете за командата „y“ не трябва да са с различни дължини"
-
-#: sed/compile.c:180
-msgid "delimiter character is not a single-byte character"
-msgstr "знакът за разделител трябва да е еднобайтов"
-
-#: sed/compile.c:182
-msgid "expected newer version of sed"
-msgstr "нужна е по-нова версия на sed"
-
-#: sed/compile.c:184
-msgid "invalid usage of line address 0"
-msgstr "адресът 0 е употребен неправилно"
-
-#: sed/compile.c:185
+#: sed/compile.c:290 sed/compile.c:1034 sed/compile.c:1179
 #, c-format
-msgid "unknown command: `%c'"
-msgstr "непозната команда: „%c“"
-
-#: sed/compile.c:187
-msgid "incomplete command"
-msgstr "непълна команда"
-
-#: sed/compile.c:189
-msgid "\":\" lacks a label"
-msgstr "„:“ без етикет"
-
-#: sed/compile.c:191
-msgid "recursive escaping after \\c not allowed"
-msgstr "рекурсивното екраниране след „\\c“ е забранено"
-
-#: sed/compile.c:193
 msgid "e/r/w commands disabled in sandbox mode"
 msgstr "в безопасен режим командите „e“/„r“/„w“ са изключени"
 
-#: sed/compile.c:218
+#: sed/compile.c:320 sed/compile.c:1128
 #, c-format
-msgid "%s: file %s line %lu: %s\n"
-msgstr "%s: файл „%s“, ред %lu: %s\n"
+msgid "missing filename in r/R/w/W commands"
+msgstr "липсва име на файл към командите „r“/„R“/„w“/„/W“"
 
-#: sed/compile.c:221
+#: sed/compile.c:457
 #, c-format
-msgid "%s: -e expression #%lu, char %lu: %s\n"
-msgstr "%s: -e израз №%lu, знак %lu: %s\n"
+msgid "delimiter character is not a single-byte character"
+msgstr "знакът за разделител трябва да е еднобайтов"
 
-#: sed/compile.c:1625
+#: sed/compile.c:491
 #, c-format
-msgid "can't find label for jump to `%s'"
+msgid "%s: warning: using \"\\%c\" in the 's' command is not portable\n"
+msgstr "%s: ползването на „\\%c“ в командата „s“ не е преносимо\n"
+
+#: sed/compile.c:531 sed/compile.c:538 sed/compile.c:544 sed/compile.c:588
+#, c-format
+msgid "unknown option to 's'"
+msgstr "непозната опция за командата „s“"
+
+#: sed/compile.c:550
+#, c-format
+msgid "multiple 'p' options to 's' command"
+msgstr "множество опции „p“ за командата „s“"
+
+#: sed/compile.c:556
+#, c-format
+msgid "multiple 'g' options to 's' command"
+msgstr "множество опции „g“ за командата „s“"
+
+#: sed/compile.c:567
+#, c-format
+msgid "multiple number options to 's' command"
+msgstr "множество числови опции за командата „s“"
+
+#: sed/compile.c:570
+#, c-format
+msgid "number option to 's' command may not be zero"
+msgstr "числовата опция за командата „s“ не може да е 0"
+
+#: sed/compile.c:839
+#, c-format
+msgid "unterminated address regex"
+msgstr "незавършен регулярен израз за адрес"
+
+#: sed/compile.c:939
+#, c-format
+msgid "invalid usage of +N or ~N as first address"
+msgstr "неправилна употреба на „+`ЧИСЛО“ или „~ЧИСЛО“ като първи адрес"
+
+#: sed/compile.c:946
+#, c-format
+msgid "unexpected ','"
+msgstr "неочаквана „,“"
+
+#: sed/compile.c:957
+#, c-format
+msgid "invalid usage of line address 0"
+msgstr "адресът 0 е употребен неправилно"
+
+#: sed/compile.c:964
+#, c-format
+msgid "multiple '!'s"
+msgstr "множество „!“"
+
+#: sed/compile.c:974 sed/compile.c:1293
+#, c-format
+msgid "unknown command: '%c'"
+msgstr "непозната команда: „%c“"
+
+#: sed/compile.c:980 sed/compile.c:1090
+#, c-format
+msgid "command only uses one address"
+msgstr "командата приема само един адрес"
+
+#: sed/compile.c:988
+#, c-format
+msgid "comments don't accept any addresses"
+msgstr "коментарите не приемат адреси"
+
+#: sed/compile.c:1008
+#, c-format
+msgid "expected newer version of sed"
+msgstr "нужна е по-нова версия на sed"
+
+#: sed/compile.c:1022
+#, c-format
+msgid "unexpected '}'"
+msgstr "„}“ без еш"
+
+#: sed/compile.c:1024
+#, c-format
+msgid "'}' doesn't want any addresses"
+msgstr "„}“ не приема адреси"
+
+#: sed/compile.c:1052 sed/compile.c:1059
+#, c-format
+msgid "expected \\ after 'a', 'c' or 'i'"
+msgstr "след „a“, „c“ и „i“ трябва да има „\\“"
+
+#: sed/compile.c:1069
+#, c-format
+msgid ": doesn't want any addresses"
+msgstr "„:“ не приема адреси"
+
+#: sed/compile.c:1073
+#, c-format
+msgid "\":\" lacks a label"
+msgstr "„:“ без етикет"
+
+#: sed/compile.c:1164 sed/compile.c:1166
+#, c-format
+msgid "unterminated 's' command"
+msgstr "незавършена команда „s“"
+
+#: sed/compile.c:1192 sed/compile.c:1197
+#, c-format
+msgid "unterminated 'y' command"
+msgstr "незавършена команда „y“"
+
+#: sed/compile.c:1235 sed/compile.c:1259 sed/compile.c:1270
+#, c-format
+msgid "'y' command strings have different lengths"
+msgstr "низовете за командата „y“ не трябва да са с различни дължини"
+
+#: sed/compile.c:1289
+#, c-format
+msgid "missing command"
+msgstr "липсва команда"
+
+#: sed/compile.c:1301
+#, c-format
+msgid "incomplete command"
+msgstr "непълна команда"
+
+#: sed/compile.c:1381
+#, c-format
+msgid "recursive escaping after \\c not allowed"
+msgstr "рекурсивното екраниране след „\\c“ е забранено"
+
+#: sed/compile.c:1524
+#, c-format
+msgid "unmatched '{'"
+msgstr "„{“ без еш"
+
+#: sed/compile.c:1550
+#, c-format
+msgid "can't find label for jump to '%s'"
 msgstr "етикетът „%s“, към който трябва да се премине, липсва"
 
-#: sed/execute.c:253 sed/execute.c:270
+#: sed/execute.c:252 sed/execute.c:269
 #, c-format
 msgid "case conversion produced an invalid character"
 msgstr "смяната на регистъра доведе до неправилен знак"
 
-#: sed/execute.c:565
+#: sed/execute.c:568
 #, c-format
 msgid "%s: can't read %s: %s\n"
 msgstr "%s: не може да се чете от „%s“: %s\n"
 
-#: sed/execute.c:591
+#: sed/execute.c:594
 #, c-format
 msgid "couldn't edit %s: is a terminal"
 msgstr "„%s“ не може да се редактира, защото е терминал"
 
-#: sed/execute.c:596
+#: sed/execute.c:599
 #, c-format
 msgid "couldn't edit %s: not a regular file"
 msgstr "„%s“ не може да се редактира, защото не е нормален файл"
 
-#: sed/execute.c:607
+#: sed/execute.c:610
 #, c-format
 msgid "%s: warning: failed to set default file creation context to %s: %s"
 msgstr "%s: ПРЕДУПРЕЖДЕНИЕ: на „%s“ не може да се зададе стандартният контекст при създаване на файлове: %s"
 
-#: sed/execute.c:615
+#: sed/execute.c:618
 #, c-format
 msgid "%s: warning: failed to get security context of %s: %s"
 msgstr "%s: ПРЕДУПРЕЖДЕНИЕ: контекстът за сигурност на „%s“ не може да се получи: %s"
 
-#: sed/execute.c:633 sed/utils.c:215
+#: sed/execute.c:636 sed/utils.c:220
 #, c-format
 msgid "couldn't open temporary file %s: %s"
 msgstr "временният файл „%s“ не може да се отвори: %s"
 
-#: sed/execute.c:1170 sed/execute.c:1369
+#: sed/execute.c:752
+#, c-format
+msgid "line number overflow"
+msgstr "препълване на номер на ред"
+
+#: sed/execute.c:1177 sed/execute.c:1371
 msgid "error in subprocess"
 msgstr "грешка в подпроцеса"
 
-#: sed/execute.c:1172
-msgid "option `e' not supported"
+#: sed/execute.c:1179
+msgid "option 'e' not supported"
 msgstr "опцията „e“ не се поддържа"
 
-#: sed/execute.c:1350
-msgid "`e' command not supported"
+#: sed/execute.c:1352
+msgid "'e' command not supported"
 msgstr "командата „e“ не се поддържа"
 
-#: sed/execute.c:1672
+#: sed/execute.c:1673
 msgid "no input files"
 msgstr "не са зададени входни файлове"
 
-#: sed/regexp.c:40
+#: sed/regexp.c:115
+#, c-format
+msgid "invalid reference \\%d on 's' command's RHS"
+msgstr "неправилен указател „\\%d“ в дясната страна на командата „s“"
+
+#: sed/regexp.c:145
+#, c-format
+msgid "cannot specify modifiers on empty regexp"
+msgstr "празен регулярен израз не приема модификатори"
+
+#: sed/regexp.c:174
+#, c-format
 msgid "no previous regular expression"
 msgstr "няма предишен регулярен израз"
 
-#: sed/regexp.c:125
-#, c-format
-msgid "invalid reference \\%d on `s' command's RHS"
-msgstr "неправилен указател „\\%d“ в дясната страна на командата „s“"
+#: sed/regexp.c:181
+msgid "regex input buffer length overflow"
+msgstr "препълване на дължината на входния буфер за регулярния израз"
 
-#: sed/regexp.c:196
-msgid "regex input buffer length larger than INT_MAX"
-msgstr "дължината на входния буфер за регулярния израз е повече от INT_MAX"
-
-#: sed/sed.c:37
+#: sed/sed.c:38
 msgid "Jay Fenlason"
 msgstr "Jay Fenlason"
 
-#: sed/sed.c:38
+#: sed/sed.c:39
 msgid "Tom Lord"
 msgstr "Tom Lord"
 
-#: sed/sed.c:39
+#: sed/sed.c:40
 msgid "Ken Pizzini"
 msgstr "Ken Pizzini"
 
-#: sed/sed.c:40
+#: sed/sed.c:41
 msgid "Paolo Bonzini"
 msgstr "Paolo Bonzini"
 
-#: sed/sed.c:41
+#: sed/sed.c:42
 msgid "Jim Meyering"
 msgstr "Jim Meyering"
 
-#: sed/sed.c:42
+#: sed/sed.c:43
 msgid "Assaf Gordon"
 msgstr "Assaf Gordon"
 
-#: sed/sed.c:103
+#: sed/sed.c:104
 #, c-format
 msgid ""
 "GNU sed home page: <https://www.gnu.org/software/sed/>.\n"
@@ -602,28 +682,28 @@ msgstr ""
 "Уеб страница на GNU sed: <https://www.gnu.org/software/sed/>.\n"
 "Обща помощ за използването на софтуера от GNU: <http://www.gnu.org/gethelp/>.\n"
 
-#: sed/sed.c:109
+#: sed/sed.c:110
 #, c-format
 msgid "E-mail bug reports to: <%s>.\n"
 msgstr "Докладвайте грешки в програмата на адрес: %s\n"
 
-#: sed/sed.c:117
+#: sed/sed.c:118
 msgid "This sed program was built with SELinux support."
 msgstr "Този вариант на програмата „sed“ е компилиран с поддръжка на SELinux."
 
-#: sed/sed.c:119
+#: sed/sed.c:120
 msgid "SELinux is enabled on this system."
 msgstr "SELinux е включен на тази система."
 
-#: sed/sed.c:121
+#: sed/sed.c:122
 msgid "SELinux is disabled on this system."
 msgstr "SELinux е изключен на тази система."
 
-#: sed/sed.c:123
+#: sed/sed.c:124
 msgid "This sed program was built without SELinux support."
 msgstr "Този вариант на програмата „sed“ е компилиран без поддръжка на SELinux."
 
-#: sed/sed.c:133
+#: sed/sed.c:134
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... {script-only-if-no-other-script} [input-file]...\n"
@@ -632,7 +712,7 @@ msgstr ""
 "Употреба: %s [ОПЦИЯ]… {СКРИПТ_АКО_НЕ_E_ЗАДАДЕН_ИНАЧЕ} [ВХОДЕН_ФАЙЛ]…\n"
 "\n"
 
-#: sed/sed.c:137
+#: sed/sed.c:138
 #, c-format
 msgid ""
 "  -n, --quiet, --silent\n"
@@ -641,7 +721,7 @@ msgstr ""
 "  -n, --quiet, --silent\n"
 "                 без автоматичното отпечатване на буфера за напасване на шаблони\n"
 
-#: sed/sed.c:139
+#: sed/sed.c:140
 #, c-format
 msgid ""
 "      --debug\n"
@@ -650,7 +730,7 @@ msgstr ""
 "      --debug\n"
 "                 подробна информация за изпълнението\n"
 
-#: sed/sed.c:141
+#: sed/sed.c:142
 #, c-format
 msgid ""
 "  -e script, --expression=script\n"
@@ -659,7 +739,7 @@ msgstr ""
 "  -e СКРИПТ, --expression=СКРИПТ\n"
 "                 добавяне на СКРИПТа към командите за изпълнение\n"
 
-#: sed/sed.c:143
+#: sed/sed.c:144
 #, c-format
 msgid ""
 "  -f script-file, --file=script-file\n"
@@ -669,7 +749,7 @@ msgstr ""
 "                 добавяне на съдържанието на ФАЙЛа_СЪС_СКРИПТОВЕ към командите\n"
 "                 за изпълнение\n"
 
-#: sed/sed.c:147
+#: sed/sed.c:148
 #, c-format
 msgid ""
 "  --follow-symlinks\n"
@@ -678,7 +758,7 @@ msgstr ""
 "  --follow-symlinks\n"
 "                 следване на символните връзки при обработката на място\n"
 
-#: sed/sed.c:150
+#: sed/sed.c:151
 #, c-format
 msgid ""
 "  -i[SUFFIX], --in-place[=SUFFIX]\n"
@@ -688,7 +768,7 @@ msgstr ""
 "                 редактиране на файловете на място (като се прави резервно копие\n"
 "                 с това РАЗШИРЕНИЕ, ако е зададено)\n"
 
-#: sed/sed.c:153
+#: sed/sed.c:154
 #, c-format
 msgid ""
 "  -b, --binary\n"
@@ -698,16 +778,16 @@ msgstr ""
 "                 отваряне на файловете в двоичен режим (CR+LF няма специално\n"
 "                 значение)\n"
 
-#: sed/sed.c:157
+#: sed/sed.c:158
 #, c-format
 msgid ""
 "  -l N, --line-length=N\n"
-"                 specify the desired line-wrap length for the `l' command\n"
+"                 specify the desired line-wrap length for the 'l' command\n"
 msgstr ""
 "  -l N, --line-length=N\n"
 "                 желана дължина на реда, след която командата „l“ го пренася\n"
 
-#: sed/sed.c:159
+#: sed/sed.c:160
 #, c-format
 msgid ""
 "  --posix\n"
@@ -716,7 +796,7 @@ msgstr ""
 "  --posix\n"
 "                 изключване на всички разширения на GNU\n"
 
-#: sed/sed.c:161
+#: sed/sed.c:162
 #, c-format
 msgid ""
 "  -E, -r, --regexp-extended\n"
@@ -727,7 +807,7 @@ msgstr ""
 "                 използване на разширени регулярни изрази в скриптовете\n"
 "                 (за съвместимост с POSIX ползвайте „-E“)\n"
 
-#: sed/sed.c:164
+#: sed/sed.c:165
 #, c-format
 msgid ""
 "  -s, --separate\n"
@@ -737,7 +817,7 @@ msgstr ""
 "  -s, --separate\n"
 "                 обработка на файловете поотделно, а не като един обединен поток\n"
 
-#: sed/sed.c:167
+#: sed/sed.c:168
 #, c-format
 msgid ""
 "      --sandbox\n"
@@ -746,7 +826,7 @@ msgstr ""
 "  --sandbox\n"
 "                 безопасен режим (без командите „e“/„r“/„w“).\n"
 
-#: sed/sed.c:169
+#: sed/sed.c:170
 #, c-format
 msgid ""
 "  -u, --unbuffered\n"
@@ -757,7 +837,7 @@ msgstr ""
 "                 зареждане на минимално количество входни данни и често\n"
 "                 изчистване на буферите\n"
 
-#: sed/sed.c:172
+#: sed/sed.c:173
 #, c-format
 msgid ""
 "  -z, --null-data\n"
@@ -766,17 +846,17 @@ msgstr ""
 "  -z, --null-data\n"
 "                 отделяне на редовете със знака NUL\n"
 
-#: sed/sed.c:174
+#: sed/sed.c:175
 #, c-format
 msgid "      --help     display this help and exit\n"
 msgstr "      --help     извеждане на тази помощ и изход\n"
 
-#: sed/sed.c:175
+#: sed/sed.c:176
 #, c-format
 msgid "      --version  output version information and exit\n"
 msgstr "      --version  извеждане на версията и изход\n"
 
-#: sed/sed.c:176
+#: sed/sed.c:177
 #, c-format
 msgid ""
 "\n"
@@ -792,11 +872,11 @@ msgstr ""
 "останали аргументи се третират като имена на входни файлове.  Ако не са\n"
 "зададени такива, се чете от стандартния вход.\n"
 
-#: sed/sed.c:369
+#: sed/sed.c:371
 msgid "failed to set binary mode on STDIN"
 msgstr "неуспешно задаване на двоичен режим за стандартния вход (STDIN)"
 
-#: sed/sed.c:371
+#: sed/sed.c:373
 msgid "failed to set binary mode on STDOUT"
 msgstr "неуспешно задаване на двоичен режим за стандартния изход (STDOUT)"
 
@@ -810,34 +890,39 @@ msgstr "файлът „%s“ не може да се отвори: %s"
 msgid "couldn't attach to %s: %s"
 msgstr "неуспешно свързване към „%s“: %s"
 
-#: sed/utils.c:207
+#: sed/utils.c:212
 #, c-format
 msgid "failed to set binary mode on '%s'"
 msgstr "неуспешно задаване на двоичен режим за „%s“"
 
-#: sed/utils.c:228
+#: sed/utils.c:233
 #, c-format
-msgid "couldn't write %llu item to %s: %s"
-msgid_plural "couldn't write %llu items to %s: %s"
-msgstr[0] "%llu елемент не може да се запише в „%s“: %s"
-msgstr[1] "%llu елемента не може да се запишат в „%s“: %s"
+msgid "couldn't write %jd item to %s: %s"
+msgid_plural "couldn't write %jd items to %s: %s"
+msgstr[0] "%jd елемент не може да се запише в „%s“: %s"
+msgstr[1] "%jd елемента не може да се запишат в „%s“: %s"
 
-#: sed/utils.c:240 sed/utils.c:259
+#: sed/utils.c:245 sed/utils.c:258
 #, c-format
 msgid "read error on %s: %s"
 msgstr "грешка при четене на „%s“: %s"
 
-#: sed/utils.c:358
+#: sed/utils.c:254
+#, c-format
+msgid "read error on %s"
+msgstr "грешка при четене на „%s“"
+
+#: sed/utils.c:357
 #, c-format
 msgid "couldn't readlink %s: %s"
 msgstr "символната връзка „%s“ не може да се прочете с „readlink“: %s"
 
-#: sed/utils.c:361
+#: sed/utils.c:360
 #, c-format
 msgid "couldn't follow symlink %s: %s"
 msgstr "символната връзка „%s“ не може да се проследи: %s"
 
-#: sed/utils.c:408
+#: sed/utils.c:407
 #, c-format
-msgid "cannot rename %s: %s"
-msgstr "„%s“ не може да се преименува: %s"
+msgid "cannot rename %s to %s: %s"
+msgstr "„%s“ не може да се преименува на „%s“: %s"
