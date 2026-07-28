@@ -1,16 +1,18 @@
 # Translation of GNU findutils messages to Croatian.
-# Copyright (C) 2002, 2012 Free Software Foundation, Inc.
+# Copyright (C) 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the findutils package.
 #
 # Hrvoje Niksic <hniksic@xemacs.org>, 2002.
 # Tomislav Krznar <tomislav.krznar@gmail.com>, 2012.
-# Božidar Putanec <bozidarp@yahoo.com>, 2019-2025.
+# Božidar Putanec <bozidarp@yahoo.com>, 2022, 2025, 2026.
+#
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: findutils 4.9.0\n"
+"Project-Id-Version: GNU findutils 4.10.0.164\n"
 "Report-Msgid-Bugs-To: bug-findutils@gnu.org\n"
-"POT-Creation-Date: 2022-02-02 01:18+0100\n"
-"PO-Revision-Date: 2025-03-26 20:56-0700\n"
+"POT-Creation-Date: 2026-06-28 18:33+0100\n"
+"PO-Revision-Date: 2026-06-30 09:43-0700\n"
 "Last-Translator: Božidar Putanec <bozidarp@yahoo.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
 "Language: hr\n"
@@ -19,561 +21,571 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.2\n"
+"X-Bugs: Prijavite pogreške, primjedbe, i sugestije u prijevodu na Last-Translator adresu.\n"
+"X-Generator: Vim9.2\n"
 
-#: find/exec.c:123
+#: find/exec.c:121
 #, c-format
 msgid "Failed to save working directory in order to run a command on %s"
-msgstr "Nije uspjelo spremiti radni direktorij da bi se izvršila naredba na %s"
+msgstr "Nije uspjelo spremiti radni direktorij kako bi se izvršila naredba na %s"
 
-#: find/exec.c:243
+#: find/exec.c:241
 #, c-format
 msgid "Cannot close standard input"
 msgstr "Nije moguće zatvoriti standardni ulaz"
 
-#: find/exec.c:272
+#: find/exec.c:273
 #, c-format
-msgid "Failed to change directory%s%s"
-msgstr "Promjena direktorija nije uspjela%s%s"
+msgid "Failed to change directory to %s"
+msgstr "Nije uspjela promjena direktorija u %s"
 
-#: find/exec.c:317 xargs/xargs.c:1322
+#: find/exec.c:277
+#, c-format
+msgid "Failed to change directory"
+msgstr "Nije uspjela promjena direktorija"
+
+#. TRANSLATORS: fork is the name of a system call, and so it
+#. * doesn't necessarily require a translation.  But to make the
+#. * error message more easily understandable you might translate
+#. * this message as something like "cannot create a new process
+#. * because the system call 'fork' failed".
+#.
+#: find/exec.c:328 xargs/xargs.c:1370
+#, c-format
 msgid "cannot fork"
-msgstr "nije moguće započeti novi proces (fork)"
+msgstr "nije moguće pokrenuti novi proces jer sustavni pooziv 'fork' nije uspio"
 
-#: find/exec.c:348
+#: find/exec.c:360
 #, c-format
-msgid "error waiting for %s"
-msgstr "greška pri čekanju na %s"
+msgid "error waiting for the command we executed for %s"
+msgstr "pogreška pri čekanju naredbe izvršene za %s"
 
-#: find/exec.c:357
+#: find/exec.c:369
 #, c-format
 msgid "%s terminated by signal %d"
-msgstr "%s je okončan sa signalom %d"
+msgstr "%s je okončan signalom %d"
 
-#: find/fstype.c:240
+#: find/fstype.c:236
+#, c-format
 msgid "Cannot read mounted file system list"
-msgstr "Nije moguće čitati popis montiranih datotečnih sustava"
+msgstr "Nije moguće pročitati popis montiranih datotečnih sustava"
 
-#: find/fstype.c:270
+#. TRANSLATORS: The "unknown" here is a placeholder for the type of
+#. * a file system which we were not able to identify.  File system
+#. * names are typically short, so something like "file system of
+#. * unknown type" would be longer than ideal.
+#.
+#: find/fstype.c:271
 msgid "unknown"
 msgstr "nepoznat"
 
-#: find/ftsfind.c:231
+#: find/ftsfind.c:208
 #, c-format
 msgid "Symbolic link %s is part of a loop in the directory hierarchy; we have already visited the directory to which it points."
-msgstr ""
-"Simbolični link %s je dio (beskonačne) petlje u hijerarhiji direktorija;\n"
-"ciljani direktorij bio je već posjećen."
+msgstr "Simbolička poveznica %s dio je petlje u hijerarhiji direktorija; direktorij na koji pokazuje već je posjećen."
 
-#: find/ftsfind.c:245
+#: find/ftsfind.c:222
 #, c-format
-msgid "File system loop detected; %s is part of the same file system loop as %s."
-msgstr ""
-"Otkrivena je beskonačna petlja u datotečnom sustavu:\n"
-"%s je dio iste petlje datotečnog sustava kao %s."
+msgid "File system loop detected; the following directory is part of the cycle: %s"
+msgstr "Otkrivena je petlja datotečnog sustava: sljedeći direktorij je dio te petlje: %s"
 
-#: find/ftsfind.c:394 find/util.c:259
+#: find/ftsfind.c:374 find/util.c:261
 #, c-format
 msgid "WARNING: file %s appears to have mode 0000"
-msgstr "UPOZORENJE: čini se da datoteka %s ima prava pristupa (mode) 0000"
+msgstr "UPOZORENJE: čini se da datoteka %s ima mod 0000"
 
-#: find/ftsfind.c:509
+#: find/ftsfind.c:492
 #, c-format
 msgid "cannot search %s"
-msgstr "nije moguće tražiti %s"
+msgstr "nije moguće pretražiti %s"
 
-#: find/ftsfind.c:555
+#: find/ftsfind.c:538
 #, c-format
 msgid "failed to restore working directory after searching %s"
-msgstr "nije uspjelo povratiti radni direktorij nakon pretraživanja %s"
+msgstr "nije uspjelo vratiti radni direktorij nakon pretraživanja %s"
 
-#: find/ftsfind.c:582
+#: find/ftsfind.c:565
 #, c-format
 msgid "extra operand %s"
-msgstr "suvišni operand %s"
+msgstr "suvišan operand %s"
 
-#: find/ftsfind.c:584
+#: find/ftsfind.c:567
+#, c-format
 msgid "file operands cannot be combined with -files0-from"
-msgstr "operandi datoteke ne mogu se kombinirati s -files0-from"
+msgstr "operandi datoteka ne mogu se kombinirati s '-files0-from'"
 
-#: find/ftsfind.c:595
-msgid "option -files0-from reading from standard input cannot be combined with -ok, -okdir"
-msgstr ""
-"čitanje opcije -files0-from iz standardnog ulaza (stdin)\n"
-"ne može se kombinirati s -ok, -okdir"
+#: find/ftsfind.c:578
+#, c-format
+msgid "when -ok or -okdir is in use, the option -files0-from cannot also read from standard input"
+msgstr "pri upotrebi opcije '-ok' ili '-okdir', opcija '-files0-from' ne može istovremeno čitati sa standardnog ulaza"
 
-#: find/ftsfind.c:598
+#: find/ftsfind.c:580
 msgid "(standard input)"
 msgstr "(standardni ulaz)"
 
-#: find/ftsfind.c:606
+#: find/ftsfind.c:589
 #, c-format
 msgid "cannot open %s for reading"
-msgstr "nije uspjelo otvoriti %s za čitanje"
+msgstr "nije moguće otvoriti %s za čitanje"
 
-#: find/ftsfind.c:625
-msgid "option -files0-from: standard input must not refer to the same file when combined with -ok, -okdir"
-msgstr ""
-"opcija -files0-from: standardni ulaz ne smije referirati na istu datoteku\n"
-"kad se kombinira s -ok, -okdir"
+#: find/ftsfind.c:609
+#, c-format
+msgid "when -ok or -okdir is in use, the option -files0-from cannot also read from standard input, but the file (%s) used for -files0-from appears to refer to the same file as the standard input"
+msgstr "pri upotrebi opcije '-ok' ili '-okdir', opcija '-files0-from' ne može istovremeno čitati sa standardnog ulaza, ali datoteka (%s) koja se koristi za '-files0-from' naizgled se odnosi na istu datoteku kao i standardni ulaz"
 
-#: find/ftsfind.c:668
+#: find/ftsfind.c:651
 #, c-format
 msgid "%s: read error"
-msgstr "%s: greška čitanja"
+msgstr "%s: greška pri čitanju"
 
-#: find/ftsfind.c:695
+#: find/ftsfind.c:678
 msgid "invalid zero-length file name"
-msgstr "nevaljano ime datoteke dužine nula (zero-length)"
+msgstr "neispravno ime datoteke (duljine nula)"
 
-#: find/ftsfind.c:719
+#: find/ftsfind.c:702
 #, c-format
 msgid "error reading %s"
-msgstr "greška u čitanju %s"
+msgstr "greška pri čitanju %s"
 
-#: find/ftsfind.c:754
+#: find/ftsfind.c:737
+#, c-format
 msgid "Failed to initialize shared-file hash table"
-msgstr "Nije uspjelo inicijalizirati hash-tablicu zajedničke (dijeljene) datoteke"
+msgstr "Nije uspjelo inicijalizirati hash tablicu dijeljene datoteke"
 
-#: find/ftsfind.c:770 locate/frcode.c:222 locate/locate.c:1568
-#: xargs/xargs.c:434
+#: find/ftsfind.c:752 locate/frcode.c:218 locate/locate.c:1564
+#: xargs/xargs.c:433
+#, c-format
 msgid "The atexit library function failed"
-msgstr "Bibliotečna funkcija atexit() nije uspjela"
+msgstr "Sustavna funkcija atexit() nije uspjela"
 
-#: find/parser.c:451
+#: find/parser.c:440
+#, c-format
 msgid "The -delete action automatically turns on -depth, but -prune does nothing when -depth is in effect.  If you want to carry on anyway, just explicitly use the -depth option."
-msgstr ""
-"Opcija -delete automatski aktivira -depth,\n"
-"ali kad je -depth aktiviran, onda -prune nema efekta .\n"
-"Ako to i dalje želite, navedite eksplicitno opciju -depth."
+msgstr "Radnja '-delete' automatski uključuje '-depth', ali '-prune' nema učinka dok je opcija '-depth' na snazi. Ako želite nastaviti, potrebno je izričito upotrijebiti opciju '-depth'."
 
-#: find/parser.c:609
+#: find/parser.c:598
 #, c-format
 msgid "warning: you have specified the global option %s after the argument %s, but global options are not positional, i.e., %s affects tests specified before it as well as those specified after it.  Please specify global options before other arguments."
-msgstr ""
-"upozorenje: specificirali ste opciju %s nakon argumenta %s, ali globalne opcije\n"
-"nisu pozicijske, tj., %s utječe i na prethodne i na naknadne testove.\n"
-"Specificirajte globalne opcije prije ostalih argumenata."
+msgstr "upozorenje: naveli ste globalnu opciju '%s' nakon argumenta '%s', ali globalne opcije nisu pozicijske, tj. '%s' utječe na testove navedene prije nje kao i na one nakon nje. Globalne opcije treba navesti prije ostalih argumenata."
 
-#: find/parser.c:912
+#: find/parser.c:658
+#, c-format
+msgid "warning: operator '%s' (with leading dash '-') will no longer be accepted in future findutils releases!"
+msgstr "upozorenje: operator '%s' (s vodećom crticom '-') više neće biti prihvaćen u budućim izdanjima findutilsa!"
+
+#: find/parser.c:915
 #, c-format
 msgid "warning: the -d option is deprecated; please use -depth instead, because the latter is a POSIX-compliant feature."
-msgstr ""
-"upozorenje: opcija -d je zastarjela;\n"
-"radije koristite -depth jer je u skladu s POSIX-om."
+msgstr "upozorenje: opcija '-d' je zastarjela; umjesto nje treba koristiti '-depth' jer je potonja usklađena s normom POSIX."
 
-#: find/parser.c:1167
+#: find/parser.c:1159
 #, c-format
-msgid "%s is not the name of an existing group and it does not look like a numeric group ID because it has the unexpected suffix %s"
-msgstr ""
-"%s nije ime postojeće grupe i ne izgleda kao numerički grupni ID\n"
-"zato što ima neočekivani sufiks %s"
+msgid "invalid group name or GID argument to -group: %s"
+msgstr "neispravan naziv grupe ili GID argument za '-group'': %s"
 
-#: find/parser.c:1182
+#: find/parser.c:1232
 #, c-format
-msgid "%s is not the name of an existing group"
-msgstr "%s nije ime postojeće grupe"
+msgid "basic correctness check of the fnmatch() library function failed."
+msgstr "osnovna provjera ispravnosti bibliotečne funkcije fnmatch() nije uspjela."
 
-#: find/parser.c:1188
-msgid "argument to -group is empty, but should be a group name"
-msgstr "argument opcije -group je prazan, a morao bi biti ime grupe"
-
-#: find/parser.c:1261
-msgid "sanity check of the fnmatch() library function failed."
-msgstr "provjera vjerodostojnosti bibliotečne funkcije fnmatch() nije uspjela."
-
-#: find/parser.c:1276
+#: find/parser.c:1247
 #, c-format
 msgid "warning: %s matches against basenames only, but the given pattern contains a directory separator (%s), thus the expression will evaluate to false all the time.  Did you mean %s?"
-msgstr ""
-"upozorenje: %s podudara se samo s osnovnim imenima, ali dani uzorak sadrži\n"
-"separator direktorija (%s), stoga će se izraz neprestano procjenjivati\n"
-"kao lažan. Jeste li mislili %s?"
+msgstr "upozorenje: %s se podudara samo s osnovnim nazivima, ali zadan uzorak sadrži razdjelnik direktorija (%s), pa će izraz uvijek biti neistinit. Jeste li mislili %s?"
 
-#: find/parser.c:1399
+#: find/parser.c:1361
 #, c-format
 msgid "Expected a positive decimal integer argument to %s, but got %s"
-msgstr "Za argument od %s očekuje se dekadski prirodni broj, ali dobiven je %s"
+msgstr "Kao argument za %s očekuje se pozitivan dekadski cijeli broj, ali naveden je %s"
 
-#: find/parser.c:1564
+#: find/parser.c:1520
 #, c-format
 msgid "This system does not provide a way to find the birth time of a file."
-msgstr "Na ovom sustavu ne može se odrediti trenutak (vrijeme) stvaranja datoteke."
+msgstr "Ovaj sustav ne pruža način za određivanje vremena nastanka datoteke."
 
-#: find/parser.c:1585
+#: find/parser.c:1541
 #, c-format
-msgid "The %s test needs an argument"
-msgstr "Test %s zahtijeva argument"
+msgid "The %s test needs to be followed by an argument"
+msgstr "Iza testa %s mora slijediti argument"
 
-#: find/parser.c:1622
+#: find/parser.c:1578
 #, c-format
 msgid "I cannot figure out how to interpret %s as a date or time"
-msgstr "Nije moguće interpretirati %s ni kao datum ni kao vrijeme"
+msgstr "Nije moguće protumačiti %s kao datum ili vrijeme"
 
-#: find/parser.c:1639
+#: find/parser.c:1595
 #, c-format
 msgid "Cannot obtain birth time of file %s"
-msgstr "Nije moguće odrediti trenutak (vrijeme) stvaranja datoteke %s"
+msgstr "Nije moguće dohvatiti vrijeme nastanka datoteke %s"
 
-#: find/parser.c:1783
+#. TRANSLATORS: the first argument here (-%s) expands to the a test
+#. * which the user specified on the command line. The second is the
+#. * argument they gave for it.   These might be, for example:
+#. *
+#. * warning: -ipath foo/ will not match anything...
+#. * warning: -path z/q/ will not match anything...
+#.
+#: find/parser.c:1746
 #, c-format
 msgid "warning: -%s %s will not match anything because it ends with /."
 msgstr "upozorenje: -%s %s neće pronaći ništa jer završava s /."
 
-#: find/parser.c:1878
+#. TRANSLATORS: "mode" here is used in the same sense as we use
+#. * for the "chmod" program.
+#.
+#: find/parser.c:1845
 #, c-format
-msgid "invalid mode %s"
-msgstr "nevaljani način %s"
+msgid "invalid file mode %s"
+msgstr "neispravan mod datoteke %s"
 
-#: find/parser.c:1896
+#: find/parser.c:1864
 #, c-format
-msgid "warning: you have specified a mode pattern %s (which is equivalent to /000). The meaning of -perm /000 has now been changed to be consistent with -perm -000; that is, while it used to match no files, it now matches all files."
-msgstr ""
-"upozorenje: specificirani obrazac za prava pristupa %s je ekvivalentan /000.\n"
-"Značenje -perm /000 je sada promijenjeno tako da bude u skladu s -perm -000;\n"
-"odnosno, umjesto da ne nađe nijednu datoteku, sad nalazi sve datoteke."
+msgid "warning: you have specified a mode pattern %s (which is equivalent to /000). The meaning of -perm /000 was changed in 2007 to be consistent with -perm -000; that is, while it used to match no files, it now matches all files. This warning message will be removed in a future findutils release."
+msgstr "upozorenje: naveli ste obrazac moda %s (koji je ekvivalentan /000). Značenje opcije '-perm /000' promijenjeno je 2007. godine radi usklađivanja s '-perm -000'; to jest, dok je prije pronalazila samo jednu datoteku, sada pronalazi sve datoteke. Ova poruka upozorenja bit će uklonjena u budućem izdanju findutilsa."
+
+#: find/parser.c:2039
+#, c-format
+msgid "failed to compile regular expression '%s': %s"
+msgstr "nije uspjelo kompilirati regularni izraz '%s': %s"
 
 #: find/parser.c:2069
 #, c-format
-msgid "failed to compile regular expression '%s': %s"
-msgstr "nije uspjelo kompilirati regularni izraz „%s”: %s"
-
-#: find/parser.c:2098
 msgid "invalid null argument to -size"
-msgstr "nevaljani prazni (null) argument za -size"
+msgstr "neispravan prazan argument za '-size'"
 
-#: find/parser.c:2148
+#: find/parser.c:2119
 #, c-format
 msgid "invalid -size type `%c'"
-msgstr "nevaljani tip „%c” za -size"
+msgstr "neispravna vrsta '%c' za '-size'"
 
-#: find/parser.c:2158
+#: find/parser.c:2129
 #, c-format
 msgid "Invalid argument `%s%s' to -size"
-msgstr "Nevaljani argument „%s%s” za -size"
+msgstr "Neispravan argument '%s%s' za '-size'"
 
-#: find/parser.c:2340
-msgid "The -show-control-chars option takes a single argument which must be 'literal' or 'safe'"
-msgstr ""
-"Opciji -show-control-chars potreban je jedinstveni argument\n"
-"koji mora biti ili „literal” (doslovan) ili „safe” (siguran)"
-
-#: find/parser.c:2454
+#: find/parser.c:2378
 #, c-format
 msgid "Invalid argument %s to -used"
-msgstr "Nevaljani argument %s za -used"
+msgstr "Neispravan argument '%s' za '-used'"
 
-#: find/parser.c:2495
+#: find/parser.c:2411
 #, c-format
-msgid "%s is not the name of a known user"
-msgstr "%s nije ime poznatog korisnika"
+msgid "invalid user name or UID argument to -user: %s"
+msgstr "neispravno ime korisnika ili UID argument za '-user': %s"
 
-#: find/parser.c:2502
-msgid "The argument to -user should not be empty"
-msgstr "Argument opcije -user ne smije biti prazan"
-
-#: find/parser.c:2527
+#: find/parser.c:2433
 #, c-format
 msgid "Features enabled: "
-msgstr "Uključene značajke: "
+msgstr "Omogućene značajke: "
 
-#: find/parser.c:2588
+#: find/parser.c:2479
+#, c-format
 msgid "invalid predicate -context: SELinux is not enabled."
-msgstr "nevaljani predikat -context: SELinux nije omogućen."
+msgstr "neispravan predikat '-context': SELinux nije omogućen."
+
+#: find/parser.c:2547
+#, c-format
+msgid "Arguments to %s should contain at least one letter"
+msgstr "Argumenti za '%s' trebaju sadržavati barem jedno slovo"
+
+#: find/parser.c:2612
+#, c-format
+msgid "%s %c is not supported because symbolic links are not supported on the platform find was compiled on."
+msgstr "'%s %c' nije podržano jer simboličke poveznice nisu podržane na platformi na kojoj je kompiliran 'find'."
+
+#: find/parser.c:2624
+#, c-format
+msgid "%s %c is not supported because FIFOs are not supported on the platform find was compiled on."
+msgstr "'%s %c' nije podržano jer FIFO-ovi nisu podržani na platformi na kojoj je kompiliran 'find'."
+
+#: find/parser.c:2636
+#, c-format
+msgid "%s %c is not supported because named sockets are not supported on the platform find was compiled on."
+msgstr "'%s %c' nije podržano jer imenovani 'socket'-i nisu podržani na platformi na kojoj je 'find' kompiliran."
 
 #: find/parser.c:2652
 #, c-format
-msgid "Arguments to %s should contain at least one letter"
-msgstr "Argument za %s mora sadržati barem jedno slovo"
-
-#: find/parser.c:2717
-#, c-format
-msgid "%s %c is not supported because symbolic links are not supported on the platform find was compiled on."
-msgstr ""
-"%s %c nije podržano jer simbolični linkovi nisu podržani na platformi na kojoj je\n"
-"‘find’ kompiliran."
-
-#: find/parser.c:2729
-#, c-format
-msgid "%s %c is not supported because FIFOs are not supported on the platform find was compiled on."
-msgstr ""
-"%s %c nije podržano jer FIFO-ovi nisu podržani na platformi na kojoj je\n"
-"‘find’ kompiliran."
-
-#: find/parser.c:2741
-#, c-format
-msgid "%s %c is not supported because named sockets are not supported on the platform find was compiled on."
-msgstr ""
-"%s %c nije podržano jer imenovane utičnice nisu podržane na platformi na kojoj\n"
-"je ‘find’ kompiliran."
-
-#: find/parser.c:2757
-#, c-format
 msgid "%s %c is not supported because Solaris doors are not supported on the platform find was compiled on."
-msgstr ""
-"%s %c nije podržano jer Solaris vrata nisu podržana na platformi na kojoj je\n"
-"‘find’ kompiliran."
+msgstr "'%s %c' nije podržano jer Solaris 'port'-ovi nisu podržani na platformi na kojoj je 'find' kompiliran."
 
-#: find/parser.c:2765
+#: find/parser.c:2660
 #, c-format
 msgid "Unknown argument to %s: %c"
-msgstr "Nepoznati argument za %s: %c"
+msgstr "Nepoznat argument za '%s': %c"
 
-#: find/parser.c:2773
+#: find/parser.c:2668
 #, c-format
 msgid "Duplicate file type '%c' in the argument list to %s."
-msgstr "Duplikat datoteke tipa „%c” na popisu argumenata za %s."
+msgstr "Duplicirana vrsta datoteke '%c' na popisu argumenata za %s."
 
-#: find/parser.c:2789
+#: find/parser.c:2684
 #, c-format
 msgid "Must separate multiple arguments to %s using: ','"
-msgstr "Višestruki argumenti za %s moraju se odvojiti s: ','"
+msgstr "Višestruke argumente za %s treba odvojiti znakom: ','"
 
-#: find/parser.c:2798
+#: find/parser.c:2693
 #, c-format
 msgid "Last file type in list argument to %s is missing, i.e., list is ending on: ','"
-msgstr "Nema zadnjeg tipa datoteke u popisu argumenata za %s, tj. popis završava s: ','"
+msgstr "Nedostaje vrsta datoteke u argumentu za %s, tj. popis završava znakom: ','"
 
-#: find/parser.c:2857
+#: find/parser.c:2752
 #, c-format
 msgid "The current directory is included in the PATH environment variable, which is insecure in combination with the %s action of find.  Please remove the current directory from your $PATH (that is, remove \".\", doubled colons, or leading or trailing colons)"
-msgstr ""
-"Varijabla okruženja PATH sadrži trenutni direktorij;\n"
-"to nije sigurno u kombinaciji s akcijom %s od find.\n"
-"Zbog toga valja ukloniti trenutni direktorij iz $PATH (odnosno, uklonite\n"
-"„.”, duple dvotočke, ili dvotočke na početku (leading) ili na kraju (trailing)."
+msgstr "Trenutačni direktorij uključen je u varijablu okruženja PATH, što nije sigurno u kombinaciji s radnjom '%s' alata 'find'. Treba ukloniti trenutni direktorij iz varijable $PATH (odnosno ukloniti \".\", dvostruke dvotočke ili dvotočke na samom početku ili kraju)"
 
-#: find/parser.c:2869
+#: find/parser.c:2764
 #, c-format
 msgid "The relative path %s is included in the PATH environment variable, which is insecure in combination with the %s action of find.  Please remove that entry from $PATH"
-msgstr ""
-"Varijabla okruženja PATH sadrži relativnu stazu %s;\n"
-"to nije sigurno u kombinaciji s akcijom %s od find.\n"
-"Zbog toga valja uklonite tu relativnu stazu iz $PATH"
+msgstr "Relativna staza %s uključena je u varijablu okruženja PATH, što nije sigurno u kombinaciji s akcijom '%s' alata 'find'. Potrebno je ukloniti tu relativnu stazu iz varijable $PATH"
 
-# ‘-execdir’ does not allow ‘{}’ to appear in the name of the command to be run.
-#: find/parser.c:2980
+#: find/parser.c:2883
+#, c-format
 msgid "You may not use {} within the utility name for -execdir and -okdir, because this is a potential security problem."
-msgstr ""
-"Iz sigurnosnih razloga, akcije -execdir i -okdir ne dopuštaju\n"
-"da se unutar imena naredbe koja se pokreće pojavi {}."
+msgstr "Znakovi {} ne smiju se koristiti unutar naziva alata za '-execdir' i '-okdir' jer to predstavlja potencijalan sigurnosni problem."
 
-#: find/parser.c:3006
+#: find/parser.c:2909
 #, c-format
 msgid "Only one instance of {} is supported with -exec%s ... +"
-msgstr "Samo jedna instanca od {} je podržana s -exec%s ... +"
+msgstr "Podržana je samo jedna pojava znakova {} uz '-exec%s ... +'"
 
-#: find/parser.c:3016
+#: find/parser.c:2919
 #, c-format
 msgid "In %s the %s must appear by itself, but you specified %s"
-msgstr "U %s mora se %s pojaviti samostalno, ali vi ste naveli %s"
+msgstr "U %s se %s mora pojaviti samostalno, ali naveden je %s"
 
-#: find/parser.c:3035
+#: find/parser.c:2938
+#, c-format
 msgid "The environment is too large for exec()."
-msgstr "Okolina je preveliko za exec()."
+msgstr "Okruženje je preveliko za exec()."
 
-#: find/parser.c:3204
+#: find/parser.c:3048
+#, c-format
+msgid "invalid not-a-number argument: `%s'"
+msgstr "neispravan argument koji nije broj: '%s'"
+
+#: find/parser.c:3113
 #, c-format
 msgid "arithmetic overflow while converting %s days to a number of seconds"
 msgstr "aritmetičko prekoračenje pri pretvaranju %s dana u sekunde"
 
-#: find/parser.c:3228
+#: find/parser.c:3137
+#, c-format
 msgid "arithmetic overflow when trying to calculate the end of today"
 msgstr "aritmetičko prekoračenje pri pokušaju računanja kraja današnjeg dana"
 
-#: find/parser.c:3387
-msgid "standard error"
-msgstr "standardni izlaz za greške"
+#: find/parser.c:3287
+#, c-format
+msgid "non-numeric argument to %s: %s"
+msgstr "nenumerički argument za '%s': %s"
 
-#: find/parser.c:3392
+#: find/parser.c:3306
+msgid "standard error"
+msgstr "standardna greška"
+
+#: find/parser.c:3311
 msgid "standard output"
 msgstr "standardni izlaz"
 
-#: find/pred.c:260
+#: find/pred.c:233
 #, c-format
 msgid "cannot delete %s"
 msgstr "nije moguće izbrisati %s"
 
-#: find/pred.c:650
+#: find/pred.c:605
 #, c-format
 msgid "WARNING: cannot determine birth time of file %s"
-msgstr "UPOZORENJE: nije moguće odrediti trenutak (vrijeme) stvaranja datoteke %s"
+msgstr "UPOZORENJE: nije moguće odrediti vrijeme nastanka datoteke %s"
 
-#: find/pred.c:698
+#: find/pred.c:653
 #, c-format
 msgid "< %s ... %s > ? "
 msgstr "< %s ... %s > ? "
 
-#: find/pred.c:700
+#: find/pred.c:655
+#, c-format
 msgid "Failed to write prompt for -ok"
-msgstr "Nije uspjelo napisati prompt za -ok"
+msgstr "Nije uspjelo ispisati prompt za '-ok'"
 
-#: find/pred.c:1173 find/print.c:1238
+#: find/pred.c:1131 find/print.c:1236
 #, c-format
 msgid "getfilecon failed: %s"
-msgstr "getfilecon() nije uspjela: %s"
+msgstr "getfilecon() nije uspio: %s"
 
-#: find/print.c:335
+#: find/print.c:333
 #, c-format
 msgid "warning: escape `\\' followed by nothing at all"
-msgstr "upozorenje: nakon maske (kontrolnog znaka escape) „\\” nema ničega"
+msgstr "upozorenje: nakon escape znaka '\\' nema ničega"
 
-#: find/print.c:354
+#: find/print.c:352
 #, c-format
 msgid "warning: unrecognized escape `\\%c'"
-msgstr "upozorenje: neprepoznata maska (kontrolni znak escape) „\\%c”"
+msgstr "upozorenje: neprepoznat escape znak '\\%c'"
 
-#: find/print.c:374 find/print.c:1260
+#: find/print.c:372 find/print.c:1258
 #, c-format
 msgid "error: %s at end of format string"
-msgstr "greška: %s na kraju stringa formata"
+msgstr "greška: '%s' na kraju formatnog stringa"
 
-#: find/print.c:398
+#: find/print.c:396
 #, c-format
 msgid "error: the format directive `%%%c' is reserved for future use"
-msgstr "greška: format direktive „%%%c” je rezerviran za buduću uporabu"
+msgstr "greška: formatna direktiva '%%%c' rezervirana je za buduću upotrebu"
 
-#: find/print.c:406
+#: find/print.c:404
 #, c-format
 msgid "warning: format directive `%%%c' should be followed by another character"
-msgstr "upozorenje: nakon formata direktive „%%%c” mora slijediti jedan dodatni znak"
+msgstr "upozorenje: nakon formatne direktive '%%%c' treba slijediti još jedan znak"
 
-#: find/print.c:414
+#: find/print.c:412
 #, c-format
 msgid "warning: unrecognized format directive `%%%c'"
-msgstr "upozorenje: neprepoznat format direktive „%%%c”"
+msgstr "upozorenje: neprepoznata formatna direktiva '%%%c'"
 
-#: find/tree.c:115 find/tree.c:120 find/tree.c:226 find/tree.c:265
+#: find/tree.c:113 find/tree.c:118 find/tree.c:224 find/tree.c:263
+#, c-format
 msgid "invalid expression"
-msgstr "izraz nije valjan"
+msgstr "neispravan izraz"
 
-#: find/tree.c:126
+#: find/tree.c:124
 #, c-format
 msgid "invalid expression; you have used a binary operator '%s' with nothing before it."
-msgstr "izraz nije valjan: nema ništa ispred binarnog operator „%s”."
+msgstr "neispravan izraz; upotreba binarnog operatora '%s' ispred kojeg nema ničega"
 
-#: find/tree.c:135 find/tree.c:194
+#: find/tree.c:133 find/tree.c:192
 #, c-format
 msgid "invalid expression: expected expression before closing parentheses '%s'."
-msgstr "nevaljani izraz: očekivan je izraz prije zatvaranja zagrada „%s”."
+msgstr "neispravan izraz: očekuje se izraz prije zatvaranja zagrade '%s'."
 
-#: find/tree.c:145
+#: find/tree.c:143
 #, c-format
 msgid "expected an expression between '%s' and ')'"
-msgstr "očekivao se izraz između „%s” i „)”"
+msgstr "očekuje se izraz između '%s' i ')'"
 
-#: find/tree.c:155
+#: find/tree.c:153
 #, c-format
 msgid "expected an expression after '%s'"
-msgstr "očekivao se izraz nakon „%s”"
+msgstr "očekuje se izraz nakon '%s'"
 
-#: find/tree.c:160
+#: find/tree.c:158
+#, c-format
 msgid "invalid expression; you have too many ')'"
-msgstr "izraz nije valjan: ima previše „)”"
+msgstr "neispravan izraz; ima previše ')'"
 
-#: find/tree.c:183
+#: find/tree.c:181
 #, c-format
 msgid "invalid expression; expected to find a ')' but didn't see one. Perhaps you need an extra predicate after '%s'"
-msgstr ""
-"nevaljani izraz; očekivana je „)”, ali je nema.\n"
-"Možda vam treba dodatni predikat nakon „%s”"
+msgstr "neispravan izraz; očekuje se ')' --  ili nešto (predikat?) nedostaje nakon '%s'"
 
-#: find/tree.c:198
-msgid "invalid expression; empty parentheses are not allowed."
-msgstr "izraz nije valjan: prazne zagrade nisu dopuštene."
-
-#: find/tree.c:204
-msgid "invalid expression; I was expecting to find a ')' somewhere but did not see one."
-msgstr "izraz nije valjan: nema očekivane „)”."
-
-#: find/tree.c:211 find/tree.c:835
-msgid "oops -- invalid expression type!"
-msgstr "uh -- nevaljani tip izraza!"
-
-#: find/tree.c:283
+#: find/tree.c:196
 #, c-format
-msgid "oops -- invalid expression type (%d)!"
-msgstr "uh -- nevaljani tip izraza (%d)!"
+msgid "invalid expression; empty parentheses are not allowed."
+msgstr "neispravan izraz; prazne zagrade nisu dopuštene."
 
-#: find/tree.c:1112
+#: find/tree.c:202
+#, c-format
+msgid "invalid expression; I was expecting to find a ')' somewhere but did not see one."
+msgstr "neispravan izraz; očekuje se ')', ali nije pronađena."
+
+#: find/tree.c:209
+#, c-format
+msgid "oops -- invalid expression type! This is probably a bug."
+msgstr "ups -- neispravna vrsta izraza! Ovo je vjerojatno pogreška."
+
+#: find/tree.c:281
+#, c-format
+msgid "oops -- invalid expression type (%d)!  This is probably a bug."
+msgstr "ups -- neispravna vrsta izraza (%d)! Ovo je vjerojatno pogreška."
+
+#: find/tree.c:837
+#, c-format
+msgid "oops -- invalid expression type!  This is probably a bug."
+msgstr "ups -- neispravna vrsta izraza! Ovo je vjerojatno pogreška."
+
+#: find/tree.c:1092
+#, c-format
+msgid "failed to sort the costlookup array"
+msgstr "razvrstavanje niza 'costlookup' nije uspjelo"
+
+#: find/tree.c:1114
 #, c-format
 msgid "warning: there is no entry in the predicate evaluation cost table for predicate %s; please report this as a bug"
-msgstr ""
-"**interna greška**: nema stavki u „predicate evaluation cost table”\n"
-"za predikat %s; prijavite ovaj bug"
-
-#: find/tree.c:1286
-#, c-format
-msgid "paths must precede expression: `%s'"
-msgstr "staze moraju biti ispred izraza: „%s”"
+msgstr "upozorenje: nema unosa u tablici troškova procjene predikata za predikat %s; ovu grešku treba prijaviti"
 
 #: find/tree.c:1288
 #, c-format
-msgid "possible unquoted pattern after predicate `%s'?"
-msgstr "mogući uzorak bez navodnika nakon predikata „%s”?"
+msgid "paths must precede expression: `%s'"
+msgstr "staze moraju prethoditi izrazu: '%s'"
 
-#: find/tree.c:1298
+#: find/tree.c:1290
+#, c-format
+msgid "possible unquoted pattern after predicate `%s'?"
+msgstr "moguć uzorak bez navodnika nakon predikata '%s'?"
+
+#: find/tree.c:1300
 #, c-format
 msgid "unknown predicate `%s'"
-msgstr "nepoznati predikat „%s”"
+msgstr "nepoznat predikat '%s'"
 
-#: find/tree.c:1318
+#: find/tree.c:1320
 #, c-format
 msgid "invalid predicate `%s'"
-msgstr "nevaljani predikat „%s”"
+msgstr "neispravan predikat '%s'"
 
-#: find/tree.c:1322
+#: find/tree.c:1324
 #, c-format
 msgid "invalid argument `%s' to `%s'"
-msgstr "nevaljani argument „%s” za „%s”"
+msgstr "neispravan argument '%s' za '%s'"
 
-#: find/tree.c:1329
+#: find/tree.c:1331
 #, c-format
 msgid "missing argument to `%s'"
-msgstr "nema argumenta za „%s”"
+msgstr "nedostaje argument za '%s'"
 
-#: find/tree.c:1405
-msgid "you have too many ')'"
-msgstr "ima previše „)”"
-
-#: find/tree.c:1411
+#: find/tree.c:1407
 #, c-format
-msgid "unexpected extra predicate '%s'"
-msgstr "neočekivani suvišni predikat „%s”"
+msgid "you have too many ')'"
+msgstr "ima previše ')'"
 
 #: find/tree.c:1413
+#, c-format
+msgid "unexpected extra predicate '%s'"
+msgstr "neočekivan suvišan predikat '%s'"
+
+#: find/tree.c:1415
+#, c-format
 msgid "unexpected extra predicate"
-msgstr "neočekivani suvišni predikat"
+msgstr "neočekivan suvišan predikat"
 
-#: find/tree.c:1534
-msgid "oops -- invalid default insertion of and!"
-msgstr "uh -- nevaljano zadano umetanje operacije and!"
+#: find/tree.c:1538
+#, c-format
+msgid "oops -- invalid default insertion of and!  This is probably a bug."
+msgstr "ups -- neispravno zadano umetanje operacije 'and'! Ovo je vjerojatno pogreška."
 
-#: find/util.c:139
+#: find/util.c:137
 msgid "Valid arguments for -D:\n"
-msgstr "Valjani argumenti za -D:\n"
+msgstr "Ispravni argumenti za '-D':\n"
 
-#: find/util.c:163 locate/frcode.c:142 locate/locate.c:1365 xargs/xargs.c:1702
+#: find/util.c:161 locate/frcode.c:138 locate/locate.c:1361 xargs/xargs.c:1767
 #, c-format
 msgid "Try '%s --help' for more information.\n"
-msgstr "Pokušajte s „%s --help” za pomoć i više informacija.\n"
+msgstr "Pokušajte s '%s --help' za više informacija.\n"
 
-#: find/util.c:169
+#: find/util.c:167
 #, c-format
 msgid "Usage: %s [-H] [-L] [-P] [-Olevel] [-D debugopts] [path...] [expression]\n"
 msgstr "Uporaba: %s [-H] [-L] [-P] [-Orazina] [-D debug_opcije] [staza...] [izraz]\n"
 
-#: find/util.c:173
+#: find/util.c:171
 msgid ""
 "\n"
 "Default path is the current directory; default expression is -print.\n"
 "Expression may consist of: operators, options, tests, and actions.\n"
 msgstr ""
 "\n"
-"Zadana staza je trenutni direktorij; zadani izraz je -print.\n"
-"Izraz može sadržavati operatore, opcije, testove i akcije.\n"
+"Zadana staza je trenutačni direktorij; zadan izraz je '-print'.\n"
+"Izraz se može sastojati od: operatora, opcija, testova i radnji.\n"
 
-#: find/util.c:176
+#: find/util.c:174
 msgid ""
 "\n"
 "Operators (decreasing precedence; -and is implicit where no others are given):\n"
@@ -581,11 +593,11 @@ msgid ""
 "      EXPR1 -o EXPR2   EXPR1 -or EXPR2   EXPR1 , EXPR2\n"
 msgstr ""
 "\n"
-"Operatori (padajući prioritet; -and je impliciran ako ništa drugo nije dano:\n"
-"      (EXPR)   ! EXPR   -not EXPR   EXPR1 -a EXPR2   EXPR1 -and EXPR2\n"
+"Operatori (padajući prioritet; '-and' je impliciran ako drugi nisu navedeni):\n"
+"      ( EXPR )   ! EXPR   -not EXPR   EXPR1 -a EXPR2   EXPR1 -and EXPR2\n"
 "      EXPR1 -o EXPR2   EXPR1 -or EXPR2   EXPR1 , EXPR2\n"
 
-#: find/util.c:180
+#: find/util.c:178
 msgid ""
 "\n"
 "Positional options (always true):\n"
@@ -593,21 +605,21 @@ msgid ""
 msgstr ""
 "\n"
 "Pozicijske opcije (uvijek istinite):\n"
-"      -daystart -follow -nowarn -regextype -warn\n"
+"      -daystart  -follow  -nowarn  -regextype  -warn\n"
 
-#: find/util.c:183
+#: find/util.c:181
 msgid ""
 "\n"
 "Normal options (always true, specified before other expressions):\n"
 "      -depth -files0-from FILE -maxdepth LEVELS -mindepth LEVELS\n"
-"       -mount -noleaf -xdev -ignore_readdir_race -noignore_readdir_race\n"
+"      -mount -noleaf -xdev -ignore_readdir_race -noignore_readdir_race\n"
 msgstr ""
 "\n"
-"Normalne opcije (uvijek istinite istinite, specificirane prije ostalih izraza):\n"
-"      -depth -files0-from DATOTEKA -maxdepth RAZINE -mindepth RAZINE\n"
-"      -mount -noleaf -xdev -ignore_readdir_race -noignore_readdir_race\n"
+"Normalne opcije (uvijek istinite, navedene prije ostalih izraza):\n"
+"      -depth  -files0-from DATOTEKA   -maxdepth RAZINE  -mindepth RAZINE\n"
+"      -mount  -noleaf  -xdev  -ignore_readdir_race  -noignore_readdir_race\n"
 
-#: find/util.c:187
+#: find/util.c:185
 msgid ""
 "\n"
 "Tests (N can be +N or -N or N):\n"
@@ -615,24 +627,23 @@ msgid ""
 "      -ctime N -empty -false -fstype TYPE -gid N -group NAME -ilname PATTERN\n"
 "      -iname PATTERN -inum N -iwholename PATTERN -iregex PATTERN\n"
 "      -links N -lname PATTERN -mmin N -mtime N -name PATTERN -newer FILE\n"
-"      -nouser -nogroup -path PATTERN -perm [-/]MODE -regex PATTERN\n"
-"      -readable -writable -executable\n"
+"      -newerXY REFERENCE -nouser -nogroup -path PATTERN -perm [-/]MODE\n"
+"      -regex PATTERN -readable -writable -executable\n"
 "      -wholename PATTERN -size N[bcwkMG] -true -type [bcdpflsD] -uid N\n"
 "      -used N -user NAME -xtype [bcdpfls]\n"
 msgstr ""
 "\n"
 "Testovi (N može biti +N, -N ili N):\n"
-"Tests (N can be +N or -N or N):\n"
-"    -amin N -anewer DATOTEKA -atime N -cmin N -cnewer DATOTEKA -context KONTEKST\n"
-"    -ctime N -empty -false -fstype TIP -gid N -group IME -ilname UZORAK\n"
-"    -iname UZORAK -inum N -iwholename UZORAK -iregex UZORAK\n"
-"    -links N -lname UZORAK -mmin N -mtime N -name UZORAK -newer DATOTEKA\n"
-"    -nouser -nogroup -path UZORAK -perm [-/]MODE -regex UZORAK\n"
-"    -readable -writable -executable\n"
-"    -wholename UZORAK -size N[bcwkMG] -true -type [bcdpflsD] -uid N\n"
-"    -used N -user IME -xtype [bcdpfls]\n"
+"      -amin N  -anewer DATOTEKA  -atime N  -cmin N  -cnewer DATOTEKA  -ctime N\n"
+"      -context KONTEKST  -empty  -false  -fstype VRSTA  -gid N  -group NAZIV\n"
+"      -ilname UZORAK  -iname UZORAK  -iregex UZORAK  -iwholename UZORAK\n"
+"      -inum N  -links N  -lname UZORAK  -mmin N  -mtime N  -name UZORAK\n"
+"      -newer DATOTEKA  -nouser  -nogroup  -path UZORAK  -perm [-/]MOD\n"
+"      -regex UZORAK  -readable  -writable  -executable  -wholename UZORAK\n"
+"      -size N[bcwkMG] -true  -type [bcdpflsD]  -uid N  -used N  -user IME\n"
+"      -xtype [bcdpfls]\n"
 
-#: find/util.c:197
+#: find/util.c:195
 msgid ""
 "\n"
 "Actions:\n"
@@ -642,13 +653,14 @@ msgid ""
 "      -execdir COMMAND ; -execdir COMMAND {} + -okdir COMMAND ;\n"
 msgstr ""
 "\n"
-"Akcije:\n"
-"      -delete -print0 -printf OBLIK -fprintf DATOTEKA OBLIK -print\n"
-"      -fprint0 DATOTEKA -fprint DATOTEKA -ls -fls DATOTEKA -prune -quit\n"
-"      -exec NAREDBA ; -exec NAREDBA {} + -ok NAREDBA ;\n"
-"      -execdir NAREDBA ; -execdir NAREDBA {} + -okdir NAREDBA ;\n"
+"Radnje:\n"
+"      -print  -print0  -printf FORMAT\n"
+"      -fprint DATOTEKA  -fprint0 DATOTEKA  -fprintf DATOTEKA FORMAT\n"
+"      -ls  -fls DATOTEKA  -delete  -prune  -quit\n"
+"      -exec NAREDBA ;  -exec NAREDBA {} +  -ok NAREDBA ;\n"
+"      -execdir NAREDBA ;  -execdir NAREDBA {} +  -okdir NAREDBA ;\n"
 
-#: find/util.c:204
+#: find/util.c:202
 msgid ""
 "\n"
 "Other common options:\n"
@@ -656,78 +668,97 @@ msgstr ""
 "\n"
 "Ostale uobičajene opcije:\n"
 
-#: find/util.c:206 xargs/xargs.c:1751
+#: find/util.c:204 xargs/xargs.c:1816
 msgid "      --help                   display this help and exit\n"
-msgstr "      --help                   pokaže ovu pomoć i iziđe\n"
+msgstr "      --help                   prikazuje ovu pomoć i izlazi\n"
 
-#: find/util.c:207 xargs/xargs.c:1752
+#: find/util.c:205 xargs/xargs.c:1817
 msgid ""
 "      --version                output version information and exit\n"
 "\n"
 msgstr ""
-"      --version                informira o inačici ovog programa i iziđe\n"
+"      --version                ispisuje informacije o verziji i izlazi\n"
 "\n"
 
-#: find/util.c:210
+#: find/util.c:207
 msgid ""
 "\n"
-"Use '-D help' for a description of the options, or see find(1)\n"
+"In -newerXY, XY stands for the combination [aBcm][aBcmt]; see find(1).\n"
 "\n"
 msgstr ""
 "\n"
-"Korisite „-D help” za opis opcije, ili pogledajte find(1)\n"
+"U '-newerXY', XY označava kombinaciju [aBcm][aBcmt]; pogledajte find(1).\n"
 "\n"
 
-#: find/util.c:475
-#, c-format
-msgid "Failed to save initial working directory%s%s"
-msgstr "Nije uspjelo spremanje početnog radnog direktorija:%s%s"
+#: find/util.c:212
+msgid ""
+"\n"
+"Use '-D help' for a description of the options, or see find(1).\n"
+"\n"
+msgstr ""
+"\n"
+"Koristite '-D help' za opis opcija ili pogledajte find(1)\n"
+"\n"
 
-#: find/util.c:494
+#: find/util.c:481
 #, c-format
-msgid "Failed to restore initial working directory%s%s"
-msgstr "Nije uspjelo povratiti/uspostaviti početni radni direktorij%s%s"
+msgid "Failed to save initial working directory %s"
+msgstr "Nije uspjelo spremanje početnog radnog direktorija %s"
 
-#: find/util.c:832
+#: find/util.c:486
+#, c-format
+msgid "Failed to save initial working directory"
+msgstr "Nije uspjelo spremanje početnog radnog direktorija"
+
+#: find/util.c:506
+#, c-format
+msgid "Failed to restore initial working directory %s"
+msgstr "Nije uspjelo vraćanje početnog radnog direktorija %s"
+
+#: find/util.c:510
+#, c-format
+msgid "Failed to restore initial working directory"
+msgstr "Nije uspjelo vraćanje početnog radnog direktorija"
+
+#: find/util.c:848
 #, c-format
 msgid "Ignoring unrecognised debug flag %s"
-msgstr "Zanemaren neprepoznat debug flag %s"
+msgstr "Neprepoznat debug flag '%s' se zanemaruje"
 
-#: find/util.c:839
+#: find/util.c:855
 #, c-format
 msgid "Empty argument to the -D option."
-msgstr "Nema argumenta za opciju -D."
+msgstr "Prazan argument za opciju '-D'."
 
-#: find/util.c:856
+#: find/util.c:872
+#, c-format
 msgid "The -O option must be immediately followed by a decimal integer"
-msgstr "Iza opcije -O mora odmah uslijediti cijeli broj"
+msgstr "Iza opcije '-O' mora odmah uslijediti dekadski cijeli broj"
 
-#: find/util.c:866 find/util.c:877
+#: find/util.c:882 find/util.c:893
+#, c-format
 msgid "Please specify a decimal number immediately after -O"
-msgstr "Navedite broj direktno iza opcije -O"
+msgstr "Treba navesti dekadski broj odmah iza opcije '-O'"
 
-#: find/util.c:882 find/util.c:887
+#: find/util.c:898 find/util.c:903
 #, c-format
 msgid "Invalid optimisation level %s"
-msgstr "Nevaljana razina optimizacije %s"
+msgstr "Neispravna razina optimizacije %s"
 
-#: find/util.c:895
+#: find/util.c:911
 #, c-format
 msgid "Optimisation level %lu is too high.  If you want to find files very quickly, consider using GNU locate."
-msgstr ""
-"Razina optimizacije %lu je previsoka.\n"
-"Ako želite brzo naći datoteke, koristite GNU locate."
+msgstr "Razina optimizacije %lu je previsoka. Za vrlo brzo pronalaženje datoteka preporučuje se korištenje alata GNU 'locate'."
 
-#: find/util.c:941
+#: find/util.c:957
 #, c-format
 msgid "Missing argument after the -D option."
-msgstr "Nema argumenta nakon opciju -D."
+msgstr "Nedostaje argument nakon opcije '-D'."
 
-#: find/util.c:1044
+#: find/util.c:1043
+#, c-format
 msgid "The environment variable FIND_BLOCK_SIZE is not supported, the only thing that affects the block size is the POSIXLY_CORRECT environment variable"
-msgstr ""
-"Varijabla okruženja FIND_BLOCK_SIZE nije podržana.\n"
-"Samo varijabla okruženja POSIXLY_CORRECT utječe na veličinu bloka."
+msgstr "Varijabla okruženja FIND_BLOCK_SIZE nije podržana. Samo varijabla okruženja POSIXLY_CORRECT utječe na veličinu bloka"
 
 #: lib/bugreports.c:28
 #, c-format
@@ -738,162 +769,179 @@ msgid ""
 "%s or, if\n"
 "you have no web access, by sending email to <%s>.\n"
 msgstr ""
-"Također pogledajte dokumentaciju na %s.\n"
-"Možete prijaviti (i pratiti progres ispravljanja) greški u \"%s\"\n"
-"programu preko %s bug-reporting stranice na\n"
-"%s ili, ako\n"
-"nemate pristup preko weba, slanjem maila na <%s>.\n"
-"Pogreške u prijevodu i vaše prijedloge javite na <lokalizacija@linux.hr>.\n"
+"Također treba pogledati dokumentaciju na %s.\n"
+"\n"
+"Prijavite greške u programu '%s' putem stranice za prijavu grešaka\n"
+"za '%s': %s.\n"
+"Ili pošaljite e-poštu na <%s>.\n"
+"Greške u prijevodu i prijedlozi mogu se javiti na <lokalizacija@linux.hr>.\n"
 
-#: lib/buildcmd.c:144
+#: lib/buildcmd.c:143
+#, c-format
 msgid "command too long"
 msgstr "naredba je preduga"
 
-#: lib/buildcmd.c:284
+#: lib/buildcmd.c:283
+#, c-format
 msgid "can't call exec() due to argument size restrictions"
-msgstr "nije moguće pozvati exec() zbog ograničenja dužine argumenta"
+msgstr "nije moguće pozvati exec() zbog ograničenja veličine argumenata"
 
 #: lib/buildcmd.c:349
+#, c-format
 msgid "cannot fit single argument within argument list size limit"
-msgstr "ni jedan argument ne stane unutar granica veličine popisa argumenata"
+msgstr "pojedinačan argument ne stane unutar ograničenja veličine popisa argumenata"
 
-#: lib/buildcmd.c:355
+#: lib/buildcmd.c:357
+#, c-format
 msgid "argument list too long"
-msgstr "predugi popis argumenata"
+msgstr "popis argumenata je predug"
 
-#: lib/buildcmd.c:612
+#: lib/buildcmd.c:615
 #, c-format
 msgid "Environment variable %s is not set to a valid decimal number"
-msgstr "Varijabla okruženja %s nije postavljena na valjani dekadski broj"
+msgstr "Varijabla okruženja %s nije postavljena na ispravan dekadski broj"
 
-#: lib/fdleak.c:391
+#: lib/fdleak.c:390
 #, c-format
 msgid "File descriptor %d will leak; please report this as a bug, remembering to include a detailed description of the simplest way to reproduce this problem."
-msgstr ""
-"Datotečni deskriptor %d će procuriti; prijavite to kao **programsku grešku**,\n"
-"uključujući iscrpan opis i jednostavan način reproduciranja problema."
+msgstr "Doći će do curenja datotečnog deskriptora %d; ovu grešku treba prijaviti uz detaljan opis najjednostavnijeg načina za ponavljanje problema."
 
-#: lib/findutils-version.c:49
+#. TRANSLATORS: This is a proper name.
+#: lib/findutils-version.c:50
 msgid "Eric B. Decker"
 msgstr "Eric B. Decker"
 
-#: lib/findutils-version.c:50
+#. TRANSLATORS: This is a proper name.
+#: lib/findutils-version.c:52
 msgid "James Youngman"
 msgstr "James Youngman"
 
-#: lib/findutils-version.c:51
+#. TRANSLATORS: This is a proper name.
+#: lib/findutils-version.c:54
+msgid "Bernhard Voelker"
+msgstr "Bernhard Voelker"
+
+#. TRANSLATORS: This is a proper name.
+#: lib/findutils-version.c:56
 msgid "Kevin Dalley"
 msgstr "Kevin Dalley"
 
-#: lib/listfile.c:454
+#: lib/listfile.c:452
 #, c-format
 msgid "Failed to write output (at stage %d)"
-msgstr "Nije uspjelo ispisati izlaz (na koraku %d)"
+msgstr "Nije uspjelo ispisivanje izlaza (u fazi %d)"
 
-#: lib/regextype.c:98
+#: lib/regextype.c:97
 #, c-format
 msgid "Unknown regular expression type %s; valid types are %s."
-msgstr "Nepoznati tip regularnog izraza %s; valjani tipovi su %s."
+msgstr "Nepoznata vrsta regularnog izraza (%s); ispravne vrste su %s."
 
-#: lib/safe-atoi.c:68
+#: lib/safe-atoi.c:67
 #, c-format
 msgid "Unexpected suffix %s on %s"
 msgstr "Neočekivan sufiks %s na %s"
 
-#: lib/safe-atoi.c:74
+#. TRANSLATORS: the argument here is the thing we actually got
+#. * instead of the integer we expected.
+#.
+#: lib/safe-atoi.c:76
 #, c-format
 msgid "Expected an integer: %s"
-msgstr "Očekivan je cijeli broj: %s"
+msgstr "Očekuje se cijeli broj: %s"
 
-#: locate/frcode.c:147
+#: locate/frcode.c:143
 #, c-format
 msgid "Usage: %s [-0 | --null] [--version] [--help]\n"
-msgstr "Uporaba: %s [ -0 | --null] [--version] [--help]\n"
+msgstr "Uporaba: %s [-0 | --null] [--version] [--help]\n"
 
-#: locate/frcode.c:169
+#: locate/frcode.c:165
+#, c-format
 msgid "You need to specify a security level as a decimal integer."
-msgstr "Sigurnosna razina mora biti cijeli broj."
+msgstr "Sigurnosnu razinu treba navesti kao dekadski cijeli broj."
 
-#: locate/frcode.c:177
+#: locate/frcode.c:173
 #, c-format
 msgid "Security level %s is outside the convertible range."
-msgstr "Sigurnosna razina %s je izvan konvertibilnog raspona."
+msgstr "Sigurnosna razina %s izvan je raspona pretvorbe."
 
-#: locate/frcode.c:185
+#: locate/frcode.c:181
 #, c-format
 msgid "Security level %s has unexpected suffix %s."
 msgstr "Sigurnosna razina %s ima neočekivan sufiks %s."
 
-#: locate/frcode.c:199
+#: locate/frcode.c:195
+#, c-format
 msgid "write error"
-msgstr "greška pri pisanju"
+msgstr "greška pri zapisivanju"
 
-#: locate/frcode.c:246
+#: locate/frcode.c:242
 #, c-format
 msgid "slocate security level %ld is unsupported."
-msgstr "Za slocate sigurnosna razina %ld nije podržana."
+msgstr "Sigurnosna razina %ld za 'slocate' nije podržana."
 
-#: locate/frcode.c:265
+#: locate/frcode.c:261
 #, c-format
 msgid "no argument expected."
-msgstr "nije očekivan ni jedan argument."
+msgstr "ne očekuje se argument."
 
-#: locate/frcode.c:282
+#: locate/frcode.c:278
+#, c-format
 msgid "Failed to write to standard output"
-msgstr "Nije uspjelo pisati na standardni izlaz"
+msgstr "Nije uspjelo ispisivanje na standardni izlaz"
 
-#: locate/frcode.c:291
+#: locate/frcode.c:287
 #, c-format
 msgid "The input file should end with the delimiter"
-msgstr "Ulazna datoteka treba završiti s odvojnikom"
+msgstr "Ulazna datoteka treba završavati s razdjelnikom"
 
-#: locate/locate.c:112
+#: locate/locate.c:110
 msgid "days"
 msgstr "dana"
 
-#: locate/locate.c:160
+#: locate/locate.c:158
+#, c-format
 msgid "The argument for option --max-database-age must not be empty"
-msgstr "Argument opcije --max-database-age ne smije biti prazan"
+msgstr "Argument opcije '--max-database-age' ne smije biti prazan"
 
-#: locate/locate.c:176 locate/locate.c:183
+#: locate/locate.c:174 locate/locate.c:181
 #, c-format
 msgid "Invalid argument %s for option --max-database-age"
-msgstr "Nevaljani argument %s opcije --max-database-age"
+msgstr "Neispravan argument %s opcije '--max-database-age'"
 
-#: locate/locate.c:433
+#: locate/locate.c:431
 #, c-format
 msgid "locate database %s contains a filename longer than locate can handle"
-msgstr "locate baza podataka %s sadrži datoteku s predugim imenom"
+msgstr "baza podataka locate %s sadrži naziv datoteke dulji nego što locate može obraditi"
 
-#: locate/locate.c:544 locate/locate.c:563
+#: locate/locate.c:542 locate/locate.c:561
 #, c-format
 msgid "locate database %s is corrupt or invalid"
-msgstr "locate baza podataka %s je oštećena ili je nevaljana"
+msgstr "baza podataka locate %s oštećena je ili neispravna"
 
-#: locate/locate.c:848
+#: locate/locate.c:846
 #, c-format
 msgid "Database was last modified at %s.%09ld"
-msgstr "Zadnja izmjena baze podataka bila je u %s.%09ld"
+msgstr "Baza podataka posljednji je put izmijenjena %s.%09ld"
 
-#: locate/locate.c:856
+#: locate/locate.c:854
 #, c-format
 msgid "Locate database size: %s byte\n"
 msgid_plural "Locate database size: %s bytes\n"
-msgstr[0] "Veličina locate baze podataka: %s bajt\n"
-msgstr[1] "Veličina locate baze podataka: %s bajta\n"
-msgstr[2] "Veličina locate baze podataka: %s bajtova\n"
+msgstr[0] "Veličina baze podataka locate: %s bajt\n"
+msgstr[1] "Veličina baze podataka locate: %s bajta\n"
+msgstr[2] "Veličina baze podataka locate: %s bajtova\n"
 
-#: locate/locate.c:862
+#: locate/locate.c:860
 #, c-format
 msgid "Matching Filenames: %s\n"
-msgstr "Podudarajuća imena datoteka: %s\n"
+msgstr "Podudarni nazivi datoteka: %s\n"
 
-#: locate/locate.c:863
+#: locate/locate.c:861
 #, c-format
 msgid "All Filenames: %s\n"
-msgstr "Sva imena datoteka: %s\n"
+msgstr "Svi nazivi datoteka: %s\n"
 
-#: locate/locate.c:869
+#: locate/locate.c:867
 #, c-format
 msgid ""
 "File names have a cumulative length of %s bytes.\n"
@@ -903,81 +951,74 @@ msgid ""
 "\t%s contain newline characters, \n"
 "\tand %s contain characters with the high bit set.\n"
 msgstr ""
-"Imena datoteka imaju ukupnu duljinu %s bajtova.\n"
-"Od tih imena datoteka,\n"
+"Nazivi datoteka imaju ukupnu duljinu od %s bajtova.\n"
+"Od tih naziva datoteka,\n"
 "\n"
 "\t%s sadrži bjeline, \n"
-"\t%s sadrži znak novog retka \n"
+"\t%s sadrži znakove novog retka, \n"
 "\ti %s sadrži znakove s postavljenim visokim bitom.\n"
 
-#: locate/locate.c:883
+#: locate/locate.c:881
 #, c-format
 msgid "Some filenames may have been filtered out, so we cannot compute the compression ratio.\n"
-msgstr ""
-"Neka imena datoteka su možda filtrirana,\n"
-"pa nije moguće izračunati razmjer kompresije.\n"
+msgstr "Neki su nazivi datoteka možda filtrirani, pa se ne može izračunati omjer sažimanja.\n"
 
-#: locate/locate.c:896
+#: locate/locate.c:894
 #, c-format
 msgid "Compression ratio %4.2f%% (higher is better)\n"
-msgstr "Razmjer kompresije je %4.2f%% (više je bolje)\n"
+msgstr "Omjer sažimanja %4.2f%% (veći je bolji)\n"
 
-#: locate/locate.c:903
+#: locate/locate.c:901
 #, c-format
 msgid "Compression ratio is undefined\n"
-msgstr "Razmjer kompresije nije definiran\n"
+msgstr "Omjer sažimanja nije definiran\n"
 
-#: locate/locate.c:958
+#: locate/locate.c:956
 #, c-format
 msgid "locate database %s looks like an slocate database but it seems to have security level %c, which GNU findutils does not currently support"
-msgstr ""
-"Čini se da je baza podataka %s slocate baza podataka\n"
-"ali izgleda da ima sigurnosnu razinu %c.\n"
-"GNU findutils trenutno ne podržava tu razinu."
+msgstr "Baza podataka locate %s izgleda kao 'slocate' baza podataka, ali čini se da ima sigurnosnu razinu %c, što GNU 'findutils' trenutno ne podržava"
 
-#: locate/locate.c:1080
+#: locate/locate.c:1078
 #, c-format
 msgid "%s is an slocate database of unsupported security level %d; skipping it."
 msgstr ""
-"Datoteka %s se preskače jer to je slocate baza podataka\n"
-"s nepodržanom sigurnosnom razinom %d."
+"Datoteka %s se preskače;\n"
+"to je 'slocate' baza podataka s nepoznatom sigurnosnom razinom %d."
 
-#: locate/locate.c:1097
+#: locate/locate.c:1095
 #, c-format
 msgid "You specified the -E option, but that option cannot be used with slocate-format databases with a non-zero security level.  No results will be generated for this database.\n"
-msgstr ""
-"Navedena je opcija -E koja nije moguće koristiti s bazama podataka u\n"
-"slocate-formatu sa sigurnosnom razinom različitom od nule. Za ovu bazu podataka neće biti generirani rezultati.\n"
+msgstr "Navedena je opcija '-E', ali ova se opcija ne može koristiti sa 'slocate' bazom podataka koje imaju razinu sigurnosti različitu od nule. Za ovu bazu podataka neće se generirati nikakvi rezultati.\n"
 
-#: locate/locate.c:1108
+#: locate/locate.c:1106
 #, c-format
 msgid "%s is an slocate database.  Turning on the '-e' option."
-msgstr "%s je slocate baza podataka; aktivira se opcija „-e”."
+msgstr "Datoteka %s je 'slocate' baza podataka; uključuje se opcija '-e'."
 
-#: locate/locate.c:1146
+#: locate/locate.c:1144
 #, c-format
 msgid "Old-format locate database %s is too short to be valid"
-msgstr "Baza podataka %s je u starom locate formatu i premala je da bi bila valjana."
+msgstr "Baza podataka 'locate' %s u starom formatu prekratka je da bi bila ispravna."
 
-#: locate/locate.c:1298
+#: locate/locate.c:1296
 #, c-format
 msgid "Database %s is in the %s format.\n"
-msgstr "Baza podataka %s ima format %s.\n"
+msgstr "Baza podataka '%s' u formatu %s.\n"
+
+#: locate/locate.c:1323
+msgid "The database has little-endian machine-word encoding.\n"
+msgstr "Baza podataka ima little-endian kodiranje strojnih riječi.\n"
 
 #: locate/locate.c:1325
-msgid "The database has little-endian machine-word encoding.\n"
-msgstr "Redoslijed bajtova baze podataka je little-endian.\n"
-
-#: locate/locate.c:1327
 msgid "The database has big-endian machine-word encoding.\n"
-msgstr "Redoslijed bajtova baze podataka je big-endian.\n"
+msgstr "Baza podataka ima big-endian kodiranje strojnih riječi.\n"
 
-#: locate/locate.c:1340
+#: locate/locate.c:1338
 #, c-format
 msgid "The database machine-word encoding order is not obvious.\n"
-msgstr "Nije jasno koji se redoslijed bajtova koristi u bazi podataka.\n"
+msgstr "Poredak kodiranja strojnih riječi baze podataka nije jasan.\n"
 
-#: locate/locate.c:1369
+#: locate/locate.c:1365
 #, c-format
 msgid ""
 "Usage: %s [-d path | --database=path] [-e | -E | --[non-]existing]\n"
@@ -988,455 +1029,467 @@ msgid ""
 "      [--max-database-age D] [--version] [--help]\n"
 "      pattern...\n"
 msgstr ""
-"Uporaba: %s [-d staza | --database=staza] [-e | -E | --[non-]existing]\n"
-"      [-i | --ignore-case] [-w | --wholename] [-b | --basename] \n"
-"      [--limit=N | -l N] [-S | --statistics] [-0 | --null] [-c | --count]\n"
-"      [-P | -H | --nofollow] [-L | --follow] [-m | --mmap] [-s | --stdio]\n"
-"      [-A | --all] [-p | --print] [-r | --regex] [--regextype=TIP]\n"
-"      [--max-database-age D] [--version] [--help] UZORAK...\n"
+"Uporaba: %s [-d STAZA | --database=STAZA]  [-e | -E | --[non-]existing]\n"
+"         [-i | --ignore-case]  [-w | --wholename]  [-b | --basename]\n"
+"         [--limit=N | -l N]  [-S | --statistics]  [-0 | --null]\n"
+"         [-c | --count]  [-P | -H | --nofollow]  [-L | --follow]\n"
+"         [-m | --mmap]  [-s | --stdio]  [-A | --all]  [-p | --print]\n"
+"         [-r | --regex]  [--regextype=VRSTA]  [--max-database-age D]\n"
+"         [--version]  [--help] UZORAK...\n"
 
-#: locate/locate.c:1435
+#: locate/locate.c:1431
 msgid "failed to drop group privileges"
-msgstr "nije uspjelo ukloniti grupne povlastice"
+msgstr "nije uspjelo odbacivanje grupnih povlastica"
 
-#: locate/locate.c:1453
+#: locate/locate.c:1449
 msgid "failed to drop setuid privileges"
-msgstr "nije uspjelo ukloniti setuid povlastice"
+msgstr "nije uspjelo odbacivanje SETUID povlastica"
 
-#: locate/locate.c:1467
+#: locate/locate.c:1463
 msgid "Failed to fully drop privileges"
-msgstr "Nije uspjelo u potpunosti ukloniti povlastice"
+msgstr "Nije uspjelo potpuno odbacivanje povlastica"
 
-#: locate/locate.c:1485
+#: locate/locate.c:1481
 msgid "failed to drop setgid privileges"
-msgstr "nije uspjelo ukloniti setgid povlastice"
+msgstr "nije uspjelo odbacivanje SETGID povlastica"
 
-#: locate/locate.c:1722
+#: locate/locate.c:1718
 #, c-format
 msgid "pattern argument expected"
-msgstr "očekivan je argument uzorka"
+msgstr "očekuje se argument uzorka"
 
-#: locate/locate.c:1763
+#: locate/locate.c:1759
 #, c-format
-msgid "warning: the locate database can only be read from stdin once."
-msgstr "upozorenje: samo jedanput je moguće pročitati locate bazu podataka iz standardnog ulaza."
+msgid "warning: the locate database can only be read from standard input once."
+msgstr "upozorenje: baza podataka 'locate' može se pročitati sa standardnog ulaza samo jednom."
 
-#: locate/locate.c:1836
+#: locate/locate.c:1832
 #, c-format
 msgid "time system call failed"
-msgstr "poziv funkciji sustava time() nije uspio"
+msgstr "sustavni poziv time() nije uspio"
 
-#: locate/locate.c:1847
+#: locate/locate.c:1843
 #, c-format
 msgid "warning: database %s is more than %u %s old (actual age is %.1f %s)"
-msgstr "upozorenje: baza podataka %s je starija od %u %s godina (stvarna dob je %.1f %s)"
+msgstr "upozorenje: baza podataka %s starija je od %u %s (stvarna starost je %.1f %s)"
 
-#: locate/word_io.c:77
+#: locate/word_io.c:75
 #, c-format
 msgid "WARNING: locate database %s was built with a different byte order"
-msgstr "UPOZORENJE: baza podataka locate %s je izgrađena s različitim redoslijedom bajtova"
+msgstr "UPOZORENJE: 'locate' baza podataka %s izgrađena je s drugačijim poretkom bajtova"
 
-#: locate/word_io.c:123
+#: locate/word_io.c:121
 #, c-format
-msgid "unexpected EOF in %s"
-msgstr "neočekivani EOF (kraj datoteke) u %s"
+msgid "unexpected end-of-file in %s"
+msgstr "neočekivani kraj datoteke u %s"
 
-#: locate/word_io.c:126
+#: locate/word_io.c:124
 #, c-format
 msgid "error reading a word from %s"
-msgstr "greška pri čitanju riječi iz %s"
+msgstr "pogreška pri čitanju riječi iz %s"
 
-#: xargs/xargs.c:254
+#: xargs/xargs.c:253
 #, c-format
 msgid "Invalid escape sequence %s in input delimiter specification."
-msgstr "Nevaljani kontrolni kȏd %s u specifikaciji ulaznog graničnika."
+msgstr "Neispravan escape slijed %s u specifikaciji ulaznog razdjelnika"
 
-#: xargs/xargs.c:272
+#: xargs/xargs.c:271
 #, c-format
 msgid "Invalid escape sequence %s in input delimiter specification; character values must not exceed %lx."
-msgstr ""
-"Nevaljani kontrolni kȏd %s u specifikaciji ulaznog graničnika;\n"
-"vrijednosti znakova ne smije biti veća od %lx."
+msgstr "Neispravan escape slijed %s u specifikaciji ulaznog razdjelnika; vrijednosti znakova ne smiju biti veće od %lx."
 
-#: xargs/xargs.c:279
+#: xargs/xargs.c:278
 #, c-format
 msgid "Invalid escape sequence %s in input delimiter specification; character values must not exceed %lo."
-msgstr ""
-"Nevaljani kontrolni kȏd %s u specifikaciji ulaznog graničnika;\n"
-"vrijednosti znakova ne smije biti veća od %lo."
+msgstr "Neispravan escape slijed %s u specifikaciji ulaznog razdjelnika; vrijednosti znakova ne smiju biti veće od %lo."
 
-#: xargs/xargs.c:289
+#: xargs/xargs.c:288
 #, c-format
 msgid "Invalid escape sequence %s in input delimiter specification; trailing characters %s not recognised."
-msgstr ""
-"Nevaljani kontrolni kȏd %s u specifikaciji ulaznog graničnika;\n"
-"zaostali znakovi %s nisu prepoznati."
+msgstr "Neispravan escape slijed %s u specifikaciji ulaznog razdjelnika; prateći znakovi '%s' nisu prepoznati."
 
-#: xargs/xargs.c:335
+#: xargs/xargs.c:334
 #, c-format
 msgid "Invalid input delimiter specification %s: the delimiter must be either a single character or an escape sequence starting with \\."
-msgstr ""
-"Nevaljana specifikacija ulaznog graničnika %s: graničnik mora biti\n"
-"ili (samo) jedan znak ili kontrolni kȏd koji počinje s \\."
+msgstr "Neispravna specifikacija ulaznog razdjelnika '%s'; razdjelnik mora biti ili jedan znak ili escape sekvenca koja počinje s \\."
 
-#: xargs/xargs.c:354
+#: xargs/xargs.c:353
+#, c-format
 msgid "environment is too large for exec"
-msgstr "okolina je preveliko za exec()"
+msgstr "okruženje je preveliko za exec()"
 
-#: xargs/xargs.c:391
+#: xargs/xargs.c:390
 #, c-format
 msgid "warning: options %s and %s are mutually exclusive, ignoring previous %s value"
-msgstr ""
-"upozorenje: opcije %s i %s se međusobno isključuju,\n"
-"ignoriramo prethodnu vrijednost %s"
+msgstr "upozorenje: opcije '%s' i '%s' međusobno se isključuju; zanemaruje se prethodna vrijednost %s"
 
-#: xargs/xargs.c:636
+#: xargs/xargs.c:635
 #, c-format
 msgid "warning: value %ld for -s option is too large, using %ld instead"
-msgstr "upozorenje: vrijednost %ld za opciju -s je prevelika, umjesto te, koristimo %ld"
+msgstr "upozorenje: vrijednost %ld za opciju '-s' prevelika je; umjesto nje koristi se %ld"
 
-#: xargs/xargs.c:687
+#: xargs/xargs.c:675
+#, c-format
+msgid "SIGUSR1 and SIGUSR2 are not both defined, so the -P option does nothing."
+msgstr "SIGUSR1 i SIGUSR2 nisu oba definirani, pa opcija '-P' nema učinka."
+
+#: xargs/xargs.c:692
 #, c-format
 msgid "option --%s may not be set to a value which includes `='"
-msgstr "vrijednost za opciju --%s ne smije sadržavati „=”"
+msgstr "opcija '--%s' ne smije se postaviti na vrijednost koja sadrži '='"
 
-#: xargs/xargs.c:699
+#: xargs/xargs.c:704
 #, c-format
 msgid "failed to unset environment variable %s"
-msgstr "nije uspjelo ukloniti varijablu okruženja %s"
+msgstr "nije uspjelo poništavanje varijable okruženja %s"
 
-#: xargs/xargs.c:712
+#: xargs/xargs.c:718
 #, c-format
 msgid "warning: the -E option has no effect if -0 or -d is used.\n"
-msgstr "upozorenje: opcija -E nema učinka ako je dana uz -0 ili -d.\n"
+msgstr "upozorenje: opcija '-E' nema učinka ako se koristi '-0' ili '-d'.\n"
 
-#: xargs/xargs.c:734
+#: xargs/xargs.c:744
 #, c-format
 msgid "Cannot set SIGUSR1 signal handler"
-msgstr "Nije moguće uspostaviti obrađivača signala za SIGUSR1"
+msgstr "Nije moguće postaviti rukovatelja signalom za SIGUSR1"
 
-#: xargs/xargs.c:740
+#: xargs/xargs.c:750
 #, c-format
 msgid "Cannot set SIGUSR2 signal handler"
-msgstr "Nije moguće uspostaviti obrađivača signala za SIGUSR2"
+msgstr "Nije moguće postaviti rukovatelja signalom za SIGUSR2"
 
-#: xargs/xargs.c:756
+#: xargs/xargs.c:766
 #, c-format
 msgid "Cannot open input file %s"
 msgstr "Nije moguće otvoriti ulaznu datoteku %s"
 
-#: xargs/xargs.c:775
+#: xargs/xargs.c:785
 #, c-format
 msgid "Your environment variables take up %<PRIuMAX> bytes\n"
 msgstr "Varijable okruženja zauzimaju %<PRIuMAX> bajtova\n"
 
-#: xargs/xargs.c:778
+#: xargs/xargs.c:788
 #, c-format
 msgid "POSIX upper limit on argument length (this system): %<PRIuMAX>\n"
-msgstr "Maksimalna POSIX gornja granica duljine argumenta (za ovaj sustav): %<PRIuMAX>\n"
+msgstr "POSIX gornja granica duljine argumenta (na ovom sustavu): %<PRIuMAX>\n"
 
-#: xargs/xargs.c:781
+#: xargs/xargs.c:791
 #, c-format
 msgid "POSIX smallest allowable upper limit on argument length (all systems): %<PRIuMAX>\n"
-msgstr "Minimalna POSIX gornja granica duljine argumenta (za sve sustave): %<PRIuMAX>\n"
+msgstr "Najmanja dopuštena POSIX gornja granica duljine argumenta (svi sustavi): %<PRIuMAX>\n"
 
-#: xargs/xargs.c:784
+#: xargs/xargs.c:794
 #, c-format
 msgid "Maximum length of command we could actually use: %<PRIuMAX>\n"
-msgstr "Maksimalna duljina upotrebljive naredbe: %<PRIuMAX>\n"
+msgstr "Najveća duljina naredbe koja se zapravo može upotrijebiti: %<PRIuMAX>\n"
 
-#: xargs/xargs.c:787
+#: xargs/xargs.c:797
 #, c-format
 msgid "Size of command buffer we are actually using: %<PRIuMAX>\n"
-msgstr "Veličina upotrijebljenog međuspremnika naredbi: %<PRIuMAX>\n"
+msgstr "Veličina međuspremnika naredbi koji se zapravo koristi: %<PRIuMAX>\n"
 
-#: xargs/xargs.c:790
+#: xargs/xargs.c:800
 #, c-format
 msgid "Maximum parallelism (--max-procs must be no greater): %<PRIuMAX>\n"
-msgstr ""
-"Maksimalni parallelism (maksimalni broj istovremenih poslova)\n"
-"      (--max-procs ne smije biti veći od): %<PRIuMAX>\n"
+msgstr "Najveći stupanj paralelizma (--max-procs ne smije biti veći): %<PRIuMAX>\n"
 
-#: xargs/xargs.c:796
+#: xargs/xargs.c:806
 #, c-format
 msgid ""
 "\n"
 "Execution of xargs will continue now, and it will try to read its input and run commands; if this is not what you wanted to happen, please type the end-of-file keystroke.\n"
 msgstr ""
 "\n"
-"xargs će sada nastaviti izvršavanje; pročitati će ulaz i pokrenuti naredbe;\n"
-"ako to nije ono što želite, pritisnite kombinaciju tipki za prekid,\n"
-"to je obično Ctrl-C.\n"
+"Izvršavanje 'xargs' će se sada nastaviti; čitat će ulaz i izvršavati naredbe. Ako vam to nije bila namjera, pritisnite tipku za prekid (obično Ctrl-C).\n"
 
-#: xargs/xargs.c:804
+#: xargs/xargs.c:814
 #, c-format
 msgid "Warning: %s will be run at least once.  If you do not want that to happen, then press the interrupt keystroke.\n"
-msgstr ""
-"Upozorenje: %s će se izvršiti barem jedanput.\n"
-"ako to nije ono što želite, pritisnite kombinaciju tipki za prekid,\n"
-"to je obično Ctrl-C.\n"
+msgstr "Upozorenje: '%s' će se izvršiti barem jednom. Ako to ne želite, pritisnite tipku za prekid (obično Ctrl-C).\n"
 
-#: xargs/xargs.c:933 xargs/xargs.c:1028
+#: xargs/xargs.c:946 xargs/xargs.c:1042
 #, c-format
 msgid "unmatched %s quote; by default quotes are special to xargs unless you use the -0 option"
-msgstr ""
-"nespareni %s navodnik; xargs ima (zadano) specijalne navodnike,\n"
-"osim ako ne koristite opciju -0"
+msgstr "Neusklađeni %s navodnik; navodnici se tretiraju posebno od strane 'xargs' osim ako ne koristi opcija '-0'"
 
-#: xargs/xargs.c:935 xargs/xargs.c:1030
+#: xargs/xargs.c:948 xargs/xargs.c:1044
 msgid "double"
 msgstr "dvostruk"
 
-#: xargs/xargs.c:935 xargs/xargs.c:1030
+#: xargs/xargs.c:948 xargs/xargs.c:1044
 msgid "single"
 msgstr "jednostruk"
 
-#: xargs/xargs.c:1049
+#: xargs/xargs.c:1063
 #, c-format
 msgid "WARNING: a NUL character occurred in the input.  It cannot be passed through in the argument list.  Did you mean to use the --null option?"
-msgstr ""
-"UPOZORENJE: na ulazu se pojavio znak NUL;\n"
-"To nije moguće proslijediti na popis argumenata.\n"
-"Možda ste mislili koristiti opciju --null?"
+msgstr "UPOZORENJE: u ulazu se pojavio znak NULL. Ne može se proslijediti na popis argumenata. Jeste li možda htjeli upotrijebiti opciju '--null'?"
 
-#: xargs/xargs.c:1059 xargs/xargs.c:1124
+#: xargs/xargs.c:1073 xargs/xargs.c:1140
+#, c-format
 msgid "argument line too long"
-msgstr "predugi redak s argumentima"
+msgstr "predug redak s argumentima"
 
-#: xargs/xargs.c:1146 xargs/xargs.c:1163
-msgid "Failed to write to stderr"
-msgstr "Nije uspjelo pisati na standardni izlaz za greške (stderr)"
+#: xargs/xargs.c:1168 xargs/xargs.c:1192
+#, c-format
+msgid "Failed to write to standard error"
+msgstr "Nije uspjelo ispisivanje na standardne greške"
 
-#: xargs/xargs.c:1159
+#: xargs/xargs.c:1182
+#, c-format
 msgid "failed to open /dev/tty for reading"
-msgstr "nije uspjelo otvoriti /dev/tty za čitanje"
+msgstr "nije uspjelo otvaranje /dev/tty za čitanje"
 
-#: xargs/xargs.c:1169
-msgid "Failed to read from stdin"
-msgstr "Nije uspjelo čitati iz standardnog izlaza"
+#: xargs/xargs.c:1199
+#, c-format
+msgid "Failed to read from standard input"
+msgstr "Nije uspjelo čitanje iz standardnog ulaza"
 
-#: xargs/xargs.c:1205
+#: xargs/xargs.c:1235
 #, c-format
 msgid "failed to set environment variable %s"
-msgstr "nije uspjelo postaviti varijablu okruženja %s"
+msgstr "nije uspjelo postavljanje varijable okruženja %s"
 
-#: xargs/xargs.c:1259
-msgid "failed to redirect standard input of the child process"
-msgstr "nije uspjelo preusmjeriti standardni ulaz potomka (child process)"
-
-#: xargs/xargs.c:1311
-msgid "could not create pipe before fork"
-msgstr "nije moguće napraviti cijev prije pokretanja potomka (novog procesa)"
-
-#: xargs/xargs.c:1382
+#: xargs/xargs.c:1289
 #, c-format
-msgid "errno-buffer safe_read failed in xargs_do_exec (this is probably a bug, please report it)"
-msgstr ""
-"nije uspjelo safe_read u errno-buffer u xargs_do_exec;\n"
-"(prijavite to jer se vjerojatno radi o pogrešci u programu)"
+msgid "failed to redirect standard input of the child process"
+msgstr "preusmjeravanje standardnog ulaza podređenog procesa nije uspjelo"
+
+#. TRANSLATORS: The pipe being referred to is an
+#. * operating-system object for communicating between
+#. * processes (created by the "pipe" system call), not a
+#. * piece of plumbing.  These just happen to have the same
+#. * name in English.  Similarly, fork is also the name of a
+#. * specific system call (named by analogy to English idioms
+#. * such as "fork in the road") not a thing you might eat
+#. * with.
+#.
+#: xargs/xargs.c:1351
+#, c-format
+msgid "could not create pipe before fork"
+msgstr "nije se mogla stvoriti cijev prije račvanja"
+
+#: xargs/xargs.c:1405
+#, c-format
+msgid "failed to run command %s"
+msgstr "Nije uspjelo izvršavanje naredbe %s"
 
 #: xargs/xargs.c:1435
 #, c-format
-msgid "read returned unexpected value %<PRIuMAX>; this is probably a bug, please report it"
-msgstr ""
-"čitanje je vratilo neočekivanu vrijednost %<PRIuMAX>;\n"
-"(prijavite to jer se vjerojatno radi o pogrešci u programu)"
+msgid "errno-buffer safe_read failed in xargs_do_exec (this is probably a bug, please report it)"
+msgstr "operacija čitanja međuspremnika u xargs_do_exec() nije uspjela; ovo je vjerojatno programska greška; prijavite je"
 
-#: xargs/xargs.c:1528
+#: xargs/xargs.c:1566
+#, c-format
 msgid "error waiting for child process"
-msgstr "greška u čekanju na potomka (dijete-procesa)"
+msgstr "greška pri čekanju na podređeni proces (dijete-proces)"
 
-#: xargs/xargs.c:1561
+#: xargs/xargs.c:1599
 #, c-format
 msgid "WARNING: Lost track of %lu child processes"
-msgstr "UPOZORENJE: izgubljen je trag od %lu potomka (djece-procesa)"
+msgstr "UPOZORENJE: izgubljen je trag od %lu podređenih procesa (djece-procesa)"
 
-#: xargs/xargs.c:1580
+#: xargs/xargs.c:1627
 #, c-format
 msgid "%s: exited with status 255; aborting"
-msgstr "%s: je završio s izlaznim kȏdom 255; prekid"
+msgstr "%s: je završio s izlaznim kodom 255; prekid"
 
-#: xargs/xargs.c:1583
+#: xargs/xargs.c:1632
 #, c-format
 msgid "%s: stopped by signal %d"
 msgstr "%s: zaustavljen signalom %d"
 
-#: xargs/xargs.c:1586
+#: xargs/xargs.c:1638
 #, c-format
 msgid "%s: terminated by signal %d"
 msgstr "%s: završeno signalom %d"
 
-#: xargs/xargs.c:1671
+#: xargs/xargs.c:1736
 #, c-format
 msgid "%s: invalid number \"%s\" for -%c option\n"
-msgstr "%s: nevaljani broj „%s” for opciju -%c\n"
+msgstr "%s: nevaljani broj \"%s\" for opciju '-%c'\n"
 
-#: xargs/xargs.c:1678
+#: xargs/xargs.c:1743
 #, c-format
 msgid "%s: value %s for -%c option should be >= %ld\n"
-msgstr "%s: vrijednost %s opcije -%c treba biti >= %ld\n"
+msgstr "%s: vrijednost %s opcije '-%c' treba biti >= %ld\n"
 
-#: xargs/xargs.c:1687
+#: xargs/xargs.c:1752
 #, c-format
 msgid "%s: value %s for -%c option should be <= %ld\n"
-msgstr "%s: vrijednost %s opcije -%c treba biti <= %ld\n"
+msgstr "%s: vrijednost %s opcije '-%c' treba biti <= %ld\n"
 
-#: xargs/xargs.c:1707
+#: xargs/xargs.c:1772
 #, c-format
-msgid "Usage: %s [OPTION]... COMMAND [INITIAL-ARGS]...\n"
-msgstr "Uporaba: %s [OPCIJA...] NAREDBA [POČETNI-ARGUMENT...]\n"
+msgid "Usage: %s [OPTION]... [COMMAND [INITIAL-ARGS]...]\n"
+msgstr "Uporaba: %s [OPCIJA]... [NAREDBA [POČETNI-ARGUMENTI]...]\n"
 
-#: xargs/xargs.c:1712
+#: xargs/xargs.c:1777
 msgid ""
 "Run COMMAND with arguments INITIAL-ARGS and more arguments read from input.\n"
 "\n"
 msgstr ""
-"Izvrši NAREDBU s danim POČETNIM-ARGUMENTIMA\n"
-"i nastavi čitati argumente iz standardnog ulaza.\n"
+"Pokreni NAREDBU s POČETNIM-ARGUMENTIMA i dodatnim argumentima s ulaza.\n"
 "\n"
 
-#: xargs/xargs.c:1714
+#: xargs/xargs.c:1779
 msgid ""
 "Mandatory and optional arguments to long options are also\n"
 "mandatory or optional for the corresponding short option.\n"
 msgstr ""
-"Obvezni ili neobvezni argumenti za duge opcije,\n"
-"obvezni su ili neobvezni i za korespondentne kratke opcije.\n"
-"\n"
+"Obvezni i neovbvezni argumenti za duge opcije također su\n"
+"ovbvezni ili neovbvezni za odgovarajuće kratke opcije.\n"
 
-#: xargs/xargs.c:1716
+#: xargs/xargs.c:1781
 msgid ""
 "  -0, --null                   items are separated by a null, not whitespace;\n"
 "                                 disables quote and backslash processing and\n"
 "                                 logical EOF processing\n"
 msgstr ""
-"  -0, --null                   elementi su razdvojeni s null, a ne s bjelinom;\n"
-"                                 onemogućuje obradu navodnika i obratne kose\n"
-"                                 crte i logičkog EOF (kraja datoteke)\n"
+"  -0, --null                   elementi su razdvojeni znakom NUL, a ne bjelinom;\n"
+"                                 onemogućuje obradu navodnika i backslasha te\n"
+"                                 logičku obradu EOF-a\n"
 
-#: xargs/xargs.c:1719
+#: xargs/xargs.c:1784
 msgid "  -a, --arg-file=FILE          read arguments from FILE, not standard input\n"
 msgstr ""
-"  -a, --arg-file=DATOTEKA      argumente čita iz DATOTEKE,\n"
-"                                 a ne iz standardnog ulaza\n"
+"  -a, --arg-file=DATOTEKA      čita argumente iz DATOTEKE,\n"
+"                                 a ne sa standardnog ulaza\n"
 
-#: xargs/xargs.c:1720
+#: xargs/xargs.c:1785
 msgid ""
 "  -d, --delimiter=CHARACTER    items in input stream are separated by CHARACTER,\n"
 "                                 not by whitespace; disables quote and backslash\n"
 "                                 processing and logical EOF processing\n"
 msgstr ""
 "  -d, --delimiter=ZNAK         elementi ulaznog toka razdvojeni su ZNAKOM,\n"
-"                                 a ne s bjelinom; onemogućuje obradu navodnika\n"
-"                                 i obratne kose crte i logičkog EOF\n"
+"                                 a ne bjelinom; onemogućuje obradu navodnika i\n"
+"                                 backslasha te logičku obradu EOF-a\n"
 
-#: xargs/xargs.c:1723
+#: xargs/xargs.c:1788
 msgid ""
 "  -E END                       set logical EOF string; if END occurs as a line\n"
 "                                 of input, the rest of the input is ignored\n"
 "                                 (ignored if -0 or -d was specified)\n"
 msgstr ""
-"  -E END                       koristi string za logički EOF; ako se END pojavi\n"
-"                                 kao redak ulaza, ostatak ulaza se zanemari.\n"
-"                                 (zanemari se i ako su aktivirani -0 ili -d)\n"
+"  -E END                       postavlja string za logički EOF; ako se END pojavi\n"
+"                                 kao redak ulaza, ostatak ulaza se zanemaruje\n"
+"                                 (zanemaruje se ako je zadan -0 ili -d)\n"
 
-#: xargs/xargs.c:1726
+#: xargs/xargs.c:1791
 msgid ""
 "  -e, --eof[=END]              equivalent to -E END if END is specified;\n"
 "                                 otherwise, there is no end-of-file string\n"
 msgstr ""
-"  -e, --eof[=END]              isto kao -E END ako je dan END; inače,\n"
-"                                 opcija nema smisla (nema end-of-file string)\n"
+"  -e, --eof[=END]              jednako je opciji -E END ako je naveden END;\n"
+"                                 u suprotnom nema stringa za kraj datoteke\n"
 
-#: xargs/xargs.c:1728
+#: xargs/xargs.c:1793
 msgid "  -I R                         same as --replace=R\n"
 msgstr "  -I R                         isto kao --replace=R\n"
 
-#: xargs/xargs.c:1729
+#: xargs/xargs.c:1794
 msgid ""
 "  -i, --replace[=R]            replace R in INITIAL-ARGS with names read\n"
 "                                 from standard input, split at newlines;\n"
 "                                 if R is unspecified, assume {}\n"
 msgstr ""
-"  -i, --replace[=R]            zamijeni string R u POČETNIM-ARGUMENTIMA s\n"
-"                                imenima pročitanim na standardnom ulazu,\n"
-"                                odvojenim s znakom novog retka (newlines); ako\n"
-"                                nije specificiran R, pretpostavlja da je {}\n"
+"  -i, --replace[=R]            zamjenjuje R u POČETNIM-ARGUMENTIMA imenima\n"
+"                                 pročitanim sa standardnog ulaza, odvojenim\n"
+"                                 znakovima novog retka; ako R nije naveden,\n"
+"                                 pretpostavlja se {}\n"
 
-#: xargs/xargs.c:1732
+#: xargs/xargs.c:1797
 msgid ""
 "  -L, --max-lines=MAX-LINES    use at most MAX-LINES non-blank input lines per\n"
 "                                 command line\n"
 msgstr ""
-"  -L, --max-lines=BROJ          koristi ne više od BROJ ne-praznih redaka\n"
-"                                 po naredbenom retku\n"
+"  -L, --max-lines=MAKS-REDAKA  koristi najviše MAKS-REDAKA nepraznih ulaznih\n"
+"                                 redaka po naredbenom retku\n"
 
-#: xargs/xargs.c:1734
+#: xargs/xargs.c:1799
 msgid ""
 "  -l[MAX-LINES]                similar to -L but defaults to at most one non-\n"
 "                                 blank input line if MAX-LINES is not specified\n"
 msgstr ""
-"  -l[BROJ]                     slično kao -L, ali ako nije dan BROJ\n"
-"                                 pretpostavi se da je 1\n"
+"  -l[MAKS-REDAKA]              slično je opciji '-L', ali ako MAKS-REDAKA\n"
+"                                 nije naveden, zadana vrijednost je najviše\n"
+"                                 jedan neprazan ulazni redak\n"
 
-#: xargs/xargs.c:1736
+#: xargs/xargs.c:1801
 msgid "  -n, --max-args=MAX-ARGS      use at most MAX-ARGS arguments per command line\n"
 msgstr ""
-"  -n, --max-args=BROJ          koristi ne više od BROJ argumenata\n"
-"                                 po naredbenom retku\n"
+"  -n, --max-args=MAKS-ARGUMENATA  koristi najviše MAKS-ARGUMENATA\n"
+"                                    argumenata po naredbenom retku\n"
 
-#: xargs/xargs.c:1737
+#: xargs/xargs.c:1802
 msgid ""
-"  -o, --open-tty               Reopen stdin as /dev/tty in the child process\n"
-"                                 before executing the command; useful to run an\n"
-"                                 interactive application.\n"
+"  -o, --open-tty               Reopen standard input as /dev/tty in the child\n"
+"                                 process before executing the command; useful to\n"
+"                                 run an interactive application.\n"
 msgstr ""
-"  -o, --open-tty               Prije izvršenja naredbe, ponovno otvori stdin kao\n"
-"                                 /dev/tty za potomka (child process); to je\n"
-"                                 korisno za pokretanje interaktivne aplikacije.\n"
+"  -o, --open-tty               ponovno otvara standardni ulaz kao /dev/tty\n"
+"                                 u podređenom procesu prije izvršavanja naredbe;\n"
+"                                 korisno za pokretanje interaktivne aplikacije\n"
 
-#: xargs/xargs.c:1740
+#: xargs/xargs.c:1805
 msgid "  -P, --max-procs=MAX-PROCS    run at most MAX-PROCS processes at a time\n"
-msgstr "  -P, --max-procs=BROJ         istovremeno ne izvršava više od BROJ procesa\n"
+msgstr "  -P, --max-procs=MAKS-PROCESA pokreće najviše MAKS-PROCESA procesa istovremeno\n"
 
-#: xargs/xargs.c:1741
+#: xargs/xargs.c:1806
 msgid "  -p, --interactive            prompt before running commands\n"
-msgstr "  -p, --interactive            pita prije izvršavanja naredbi\n"
+msgstr "  -p, --interactive            traži potvrdu prije pokretanja naredbi\n"
 
-#: xargs/xargs.c:1742
+#: xargs/xargs.c:1807
 msgid "      --process-slot-var=VAR   set environment variable VAR in child processes\n"
 msgstr ""
-"      --process-slot-var=VAR   postavi varijablu okruženja VAR u potomačkim\n"
-"                                 procesima (djeci-procesima)\n"
+"      --process-slot-var=VAR   postavlja varijablu okruženja VAR u\n"
+"                                 podređenim procesima (djeca procesi)\n"
 
-#: xargs/xargs.c:1743
+#: xargs/xargs.c:1808
 msgid ""
 "  -r, --no-run-if-empty        if there are no arguments, then do not run COMMAND;\n"
 "                                 if this option is not given, COMMAND will be\n"
 "                                 run at least once\n"
 msgstr ""
-"  -r, --no-run-if-empty        ako nema argumenata, ne izvrši NAREDBU;\n"
-"                                 ako ova opcija nije dana,\n"
-"                                 NAREDBA će se izvršiti barem jedanput\n"
+"  -r, --no-run-if-empty        ako nema argumenata, ne pokreće NAREDBU;\n"
+"                                 ako ova opcija nije zadana, NAREDBA će se\n"
+"                                 izvršiti barem jednom\n"
 
-#: xargs/xargs.c:1746
+#: xargs/xargs.c:1811
 msgid "  -s, --max-chars=MAX-CHARS    limit length of command line to MAX-CHARS\n"
 msgstr ""
-"  -s, --max-chars=BROJ         ograniči duljinu naredbenog retka na\n"
-"                                 ne više od BROJ znakova\n"
+"  -s, --max-chars=MAKS-ZNAKOVA ograničava duljinu naredbenog retka\n"
+"                                 na MAKS-ZNAKOVA\n"
 
-#: xargs/xargs.c:1747
+#: xargs/xargs.c:1812
 msgid "      --show-limits            show limits on command-line length\n"
-msgstr "      --show-limits            pokaže ograničenja na dužinu naredbenog retka\n"
+msgstr "      --show-limits            prikazuje ograničenja duljine naredbenog retka\n"
 
-#: xargs/xargs.c:1748
+#: xargs/xargs.c:1813
 msgid "  -t, --verbose                print commands before executing them\n"
+msgstr "  -t, --verbose                ispisuje naredbe prije njihova izvršavanja\n"
+
+#: xargs/xargs.c:1814
+msgid "  -x, --exit                   exit if the size (see -s) is exceeded\n"
+msgstr "  -x, --exit                   izlazi ako se prekorači veličina (vidite '-s')\n"
+
+#: xargs/xargs.c:1818
+msgid ""
+"If COMMAND is omitted, the default is 'echo'.\n"
+"\n"
 msgstr ""
-"  -t, --verbose                prikaže naredbe prije izvršavanja\n"
+"Ako je NAREDBA izostavljena, zadana vrijednost je 'echo'.\n"
 "\n"
 
-#: xargs/xargs.c:1749
-msgid "  -x, --exit                   exit if the size (see -s) is exceeded\n"
-msgstr ""
-"  -x, --exit                   iziđe (završi) ako je veličina prekoračena\n"
-"                                 (pogledajte opciju -s)\n"
+#, c-format
+#~ msgid "error waiting for %s"
+#~ msgstr "greška pri čekanju na %s"
+
+#, c-format
+#~ msgid "option -files0-from reading from standard input cannot be combined with -ok, -okdir"
+#~ msgstr "opcija '-files0-from' koja čita sa standardnog ulaza ne može se kombinirati s '-ok', '-okdir'"
+
+#, c-format
+#~ msgid "option -files0-from: standard input must not refer to the same file when combined with -ok, -okdir: %s"
+#~ msgstr "opcija '-files0-from': standardni ulaz ne smije upućivati na istu datoteku kad se kombinira s '-ok', '-okdir': %s"

@@ -7,10 +7,10 @@
 # Wenbin Lv <wenbin816@gmail.com>, 2022, 2026
 msgid ""
 msgstr ""
-"Project-Id-Version: findutils-4.10.0.136\n"
+"Project-Id-Version: findutils-4.10.0.164\n"
 "Report-Msgid-Bugs-To: bug-findutils@gnu.org\n"
-"POT-Creation-Date: 2026-06-24 17:07+0100\n"
-"PO-Revision-Date: 2026-06-26 00:18+0800\n"
+"POT-Creation-Date: 2026-06-28 18:33+0100\n"
+"PO-Revision-Date: 2026-06-29 18:42+0800\n"
 "Last-Translator: Wenbin Lv <wenbin816@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -31,22 +31,33 @@ msgstr "无法为在 %s 上运行命令而保存工作目录"
 msgid "Cannot close standard input"
 msgstr "无法关闭标准输入"
 
-#: find/exec.c:270
+#: find/exec.c:273
 #, c-format
-msgid "Failed to change directory%s%s"
-msgstr "无法变更目录%s%s"
+msgid "Failed to change directory to %s"
+msgstr "无法变更目录到 %s"
 
-#: find/exec.c:315 xargs/xargs.c:1338
+#: find/exec.c:277
+#, c-format
+msgid "Failed to change directory"
+msgstr "无法变更目录"
+
+#. TRANSLATORS: fork is the name of a system call, and so it
+#. * doesn't necessarily require a translation.  But to make the
+#. * error message more easily understandable you might translate
+#. * this message as something like "cannot create a new process
+#. * because the system call 'fork' failed".
+#.
+#: find/exec.c:328 xargs/xargs.c:1370
 #, c-format
 msgid "cannot fork"
 msgstr "无法 fork"
 
-#: find/exec.c:346
+#: find/exec.c:360
 #, c-format
-msgid "error waiting for %s"
-msgstr "等待 %s 时出错"
+msgid "error waiting for the command we executed for %s"
+msgstr "等待对 %s 执行的命令时出错"
 
-#: find/exec.c:355
+#: find/exec.c:369
 #, c-format
 msgid "%s terminated by signal %d"
 msgstr "%s 由于信号 %d 而终止"
@@ -56,7 +67,12 @@ msgstr "%s 由于信号 %d 而终止"
 msgid "Cannot read mounted file system list"
 msgstr "无法读取已挂载的文件系统列表"
 
-#: find/fstype.c:266
+#. TRANSLATORS: The "unknown" here is a placeholder for the type of
+#. * a file system which we were not able to identify.  File system
+#. * names are typically short, so something like "file system of
+#. * unknown type" would be longer than ideal.
+#.
+#: find/fstype.c:271
 msgid "unknown"
 msgstr "未知"
 
@@ -97,43 +113,43 @@ msgstr "不能同时指定要操作的文件和 -files0-from 选项"
 
 #: find/ftsfind.c:578
 #, c-format
-msgid "option -files0-from reading from standard input cannot be combined with -ok, -okdir"
-msgstr "指定了 -files0-from 选项并从标准输入读取时，不能同时指定 -ok、-okdir 选项"
+msgid "when -ok or -okdir is in use, the option -files0-from cannot also read from standard input"
+msgstr "当使用 -ok 或 -okdir 时，-files0-from 选项不能同时从标准输入读取数据"
 
-#: find/ftsfind.c:581
+#: find/ftsfind.c:580
 msgid "(standard input)"
 msgstr "（标准输入）"
 
-#: find/ftsfind.c:590
+#: find/ftsfind.c:589
 #, c-format
 msgid "cannot open %s for reading"
 msgstr "无法打开 %s 进行读取"
 
-#: find/ftsfind.c:610
+#: find/ftsfind.c:609
 #, c-format
-msgid "option -files0-from: standard input must not refer to the same file when combined with -ok, -okdir: %s"
-msgstr "-files0-from 选项：指定了 -ok、-okdir 时，不能与标准输入指向同一个文件：%s"
+msgid "when -ok or -okdir is in use, the option -files0-from cannot also read from standard input, but the file (%s) used for -files0-from appears to refer to the same file as the standard input"
+msgstr "当使用 -ok 或 -okdir 时，-files0-from 选项不能同时从标准输入读取数据，但 -files0-from 所使用的文件 (%s) 似乎指向和标准输入相同的文件"
 
-#: find/ftsfind.c:654
+#: find/ftsfind.c:651
 #, c-format
 msgid "%s: read error"
 msgstr "%s: 读取错误"
 
-#: find/ftsfind.c:681
+#: find/ftsfind.c:678
 msgid "invalid zero-length file name"
 msgstr "无效的零长度文件名"
 
-#: find/ftsfind.c:705
+#: find/ftsfind.c:702
 #, c-format
 msgid "error reading %s"
 msgstr "读取 %s 时出错"
 
-#: find/ftsfind.c:740
+#: find/ftsfind.c:737
 #, c-format
 msgid "Failed to initialize shared-file hash table"
 msgstr "初始化共享文件哈希表失败"
 
-#: find/ftsfind.c:755 locate/frcode.c:218 locate/locate.c:1564
+#: find/ftsfind.c:752 locate/frcode.c:218 locate/locate.c:1564
 #: xargs/xargs.c:433
 #, c-format
 msgid "The atexit library function failed"
@@ -166,8 +182,8 @@ msgstr "-group 的组名或 GID 参数无效：%s"
 
 #: find/parser.c:1232
 #, c-format
-msgid "sanity check of the fnmatch() library function failed."
-msgstr "fnmatch() 库函数的健全性检测失败。"
+msgid "basic correctness check of the fnmatch() library function failed."
+msgstr "fnmatch() 库函数的基础正确性检查失败。"
 
 #: find/parser.c:1247
 #, c-format
@@ -186,8 +202,8 @@ msgstr "此系统未提供获取文件创建时间的方法。"
 
 #: find/parser.c:1541
 #, c-format
-msgid "The %s test needs an argument"
-msgstr "%s 测试需要参数"
+msgid "The %s test needs to be followed by an argument"
+msgstr "%s 测试后面需要跟一个参数"
 
 #: find/parser.c:1578
 #, c-format
@@ -199,161 +215,171 @@ msgstr "我不知道如何将 %s 解释为日期或时间"
 msgid "Cannot obtain birth time of file %s"
 msgstr "无法获得文件 %s 的创建时间"
 
-#: find/parser.c:1739
+#. TRANSLATORS: the first argument here (-%s) expands to the a test
+#. * which the user specified on the command line. The second is the
+#. * argument they gave for it.   These might be, for example:
+#. *
+#. * warning: -ipath foo/ will not match anything...
+#. * warning: -path z/q/ will not match anything...
+#.
+#: find/parser.c:1746
 #, c-format
 msgid "warning: -%s %s will not match anything because it ends with /."
 msgstr "警告：-%s %s 将无法匹配任何内容，因为它以 / 结尾。"
 
-#: find/parser.c:1835
+#. TRANSLATORS: "mode" here is used in the same sense as we use
+#. * for the "chmod" program.
+#.
+#: find/parser.c:1845
 #, c-format
-msgid "invalid mode %s"
-msgstr "无效的权限模式 %s"
+msgid "invalid file mode %s"
+msgstr "无效的文件模式 %s"
 
-#: find/parser.c:1854
+#: find/parser.c:1864
 #, c-format
-msgid "warning: you have specified a mode pattern %s (which is equivalent to /000). The meaning of -perm /000 has now been changed to be consistent with -perm -000; that is, while it used to match no files, it now matches all files."
-msgstr "警告：您指定了权限模式 %s（它等价于 /000）。-perm /000 的意思现在已经改为和 -perm 000 一样了；也就是说，以前它不匹配任何文件，而现在它匹配所有文件。"
+msgid "warning: you have specified a mode pattern %s (which is equivalent to /000). The meaning of -perm /000 was changed in 2007 to be consistent with -perm -000; that is, while it used to match no files, it now matches all files. This warning message will be removed in a future findutils release."
+msgstr "警告：您指定了权限模式 %s（它等价于 /000）。-perm /000 的意思已经在 2007 年改为和 -perm -000 一样了；也就是说，以前它不匹配任何文件，而现在它匹配所有文件。此警告信息将在未来的 findutils 版本中被移除。"
 
-#: find/parser.c:2028
+#: find/parser.c:2039
 #, c-format
 msgid "failed to compile regular expression '%s': %s"
 msgstr "无法编译正则表达式 \"%s\"：%s"
 
-#: find/parser.c:2058
+#: find/parser.c:2069
 #, c-format
 msgid "invalid null argument to -size"
 msgstr "-size 的空参数无效"
 
-#: find/parser.c:2108
+#: find/parser.c:2119
 #, c-format
 msgid "invalid -size type `%c'"
 msgstr "无效的 -size 类型 \"%c\""
 
-#: find/parser.c:2118
+#: find/parser.c:2129
 #, c-format
 msgid "Invalid argument `%s%s' to -size"
 msgstr "-size 的参数 \"%s%s\" 无效"
 
-#: find/parser.c:2367
+#: find/parser.c:2378
 #, c-format
 msgid "Invalid argument %s to -used"
 msgstr "-used 的参数 %s 无效"
 
-#: find/parser.c:2400
+#: find/parser.c:2411
 #, c-format
 msgid "invalid user name or UID argument to -user: %s"
 msgstr "-user 的用户名或 UID 参数无效：%s"
 
-#: find/parser.c:2422
+#: find/parser.c:2433
 #, c-format
 msgid "Features enabled: "
 msgstr "启用的特性："
 
-#: find/parser.c:2468
+#: find/parser.c:2479
 #, c-format
 msgid "invalid predicate -context: SELinux is not enabled."
 msgstr "无效的谓词 -context：SELinux 未启用。"
 
-#: find/parser.c:2536
+#: find/parser.c:2547
 #, c-format
 msgid "Arguments to %s should contain at least one letter"
 msgstr "%s 的参数应当包含至少一个字母"
 
-#: find/parser.c:2601
+#: find/parser.c:2612
 #, c-format
 msgid "%s %c is not supported because symbolic links are not supported on the platform find was compiled on."
 msgstr "不支持 %s %c，因为 find 编译时所用平台不支持符号链接。"
 
-#: find/parser.c:2613
+#: find/parser.c:2624
 #, c-format
 msgid "%s %c is not supported because FIFOs are not supported on the platform find was compiled on."
 msgstr "不支持 %s %c，因为 find 编译时所用平台不支持 FIFO。"
 
-#: find/parser.c:2625
+#: find/parser.c:2636
 #, c-format
 msgid "%s %c is not supported because named sockets are not supported on the platform find was compiled on."
 msgstr "不支持 %s %c，因为 find 编译时所用平台不支持命名套接字。"
 
-#: find/parser.c:2641
+#: find/parser.c:2652
 #, c-format
 msgid "%s %c is not supported because Solaris doors are not supported on the platform find was compiled on."
 msgstr "不支持 %s %c，因为 find 编译时所用平台不支持 Solaris 门 (door)。"
 
-#: find/parser.c:2649
+#: find/parser.c:2660
 #, c-format
 msgid "Unknown argument to %s: %c"
 msgstr "%s 的参数未知：%c"
 
-#: find/parser.c:2657
+#: find/parser.c:2668
 #, c-format
 msgid "Duplicate file type '%c' in the argument list to %s."
 msgstr "%2$s 的参数列表中存在重复的文件类型 \"%1$c\"。"
 
-#: find/parser.c:2673
+#: find/parser.c:2684
 #, c-format
 msgid "Must separate multiple arguments to %s using: ','"
 msgstr "%s 的多个参数之间必须以 \",\" 隔开"
 
-#: find/parser.c:2682
+#: find/parser.c:2693
 #, c-format
 msgid "Last file type in list argument to %s is missing, i.e., list is ending on: ','"
 msgstr "%s 的参数列表缺少最后一个文件类型，也就是说，列表以 \",\" 结尾"
 
-#: find/parser.c:2741
+#: find/parser.c:2752
 #, c-format
 msgid "The current directory is included in the PATH environment variable, which is insecure in combination with the %s action of find.  Please remove the current directory from your $PATH (that is, remove \".\", doubled colons, or leading or trailing colons)"
 msgstr "PATH 环境变量中含有当前目录，这对于 find 的 %s 动作而言是不安全的。请从您的 $PATH 变量中删除当前目录（即删除 \".\"、双冒号或变量首尾的冒号）"
 
-#: find/parser.c:2753
+#: find/parser.c:2764
 #, c-format
 msgid "The relative path %s is included in the PATH environment variable, which is insecure in combination with the %s action of find.  Please remove that entry from $PATH"
 msgstr "PATH 环境变量中含有相对路径 %s，这对于 find 的 %s 动作而言是不安全的。请从 $PATH 变量中删除那个条目"
 
-#: find/parser.c:2872
+#: find/parser.c:2883
 #, c-format
 msgid "You may not use {} within the utility name for -execdir and -okdir, because this is a potential security problem."
 msgstr "您不可以在 -execdir 和 -okdir 调用的实用工具名称中使用 {}，因为这会带来潜在的安全问题。"
 
-#: find/parser.c:2898
+#: find/parser.c:2909
 #, c-format
 msgid "Only one instance of {} is supported with -exec%s ... +"
 msgstr "-exec%s ... + 仅支持一个 {} 实例"
 
-#: find/parser.c:2908
+#: find/parser.c:2919
 #, c-format
 msgid "In %s the %s must appear by itself, but you specified %s"
 msgstr "%s 中 %s 必须单独使用，但您指定了 %s"
 
-#: find/parser.c:2927
+#: find/parser.c:2938
 #, c-format
 msgid "The environment is too large for exec()."
 msgstr "对 exec() 操作来说执行环境过大。"
 
-#: find/parser.c:3037
+#: find/parser.c:3048
 #, c-format
 msgid "invalid not-a-number argument: `%s'"
 msgstr "无效的非数字参数：\"%s\""
 
-#: find/parser.c:3102
+#: find/parser.c:3113
 #, c-format
 msgid "arithmetic overflow while converting %s days to a number of seconds"
 msgstr "将 %s 天换算为秒数时出现算术溢出"
 
-#: find/parser.c:3126
+#: find/parser.c:3137
 #, c-format
 msgid "arithmetic overflow when trying to calculate the end of today"
 msgstr "尝试计算今日的结束时刻时出现算术溢出"
 
-#: find/parser.c:3276
+#: find/parser.c:3287
 #, c-format
 msgid "non-numeric argument to %s: %s"
 msgstr "%s 的参数不是数字：%s"
 
-#: find/parser.c:3295
+#: find/parser.c:3306
 msgid "standard error"
 msgstr "标准错误"
 
-#: find/parser.c:3300
+#: find/parser.c:3311
 msgid "standard output"
 msgstr "标准输出"
 
@@ -457,15 +483,20 @@ msgstr "无效的表达式；不允许使用空的圆括号。"
 msgid "invalid expression; I was expecting to find a ')' somewhere but did not see one."
 msgstr "无效的表达式；我希望能在某处找到 \")\"，但未找到。"
 
-#: find/tree.c:209 find/tree.c:837
+#: find/tree.c:209
 #, c-format
-msgid "oops -- invalid expression type!"
-msgstr "哎呀 -- 无效的表达式类型！"
+msgid "oops -- invalid expression type! This is probably a bug."
+msgstr "哎呀 -- 无效的表达式类型！这可能是一个 bug。"
 
 #: find/tree.c:281
 #, c-format
-msgid "oops -- invalid expression type (%d)!"
-msgstr "哎呀 -- 无效的表达式类型 (%d)！"
+msgid "oops -- invalid expression type (%d)!  This is probably a bug."
+msgstr "哎呀 -- 无效的表达式类型 (%d)！这可能是一个 bug。"
+
+#: find/tree.c:837
+#, c-format
+msgid "oops -- invalid expression type!  This is probably a bug."
+msgstr "哎呀 -- 无效的表达式类型！这可能是一个 bug。"
 
 #: find/tree.c:1092
 #, c-format
@@ -524,14 +555,14 @@ msgstr "未预期的额外谓词"
 
 #: find/tree.c:1538
 #, c-format
-msgid "oops -- invalid default insertion of and!"
-msgstr "哎呀 -- 默认插入的 and 无效！"
+msgid "oops -- invalid default insertion of and!  This is probably a bug."
+msgstr "哎呀 -- 默认插入的 and 无效！这可能是一个 bug。"
 
 #: find/util.c:137
 msgid "Valid arguments for -D:\n"
 msgstr "-D 选项有效的参数为：\n"
 
-#: find/util.c:161 locate/frcode.c:138 locate/locate.c:1361 xargs/xargs.c:1734
+#: find/util.c:161 locate/frcode.c:138 locate/locate.c:1361 xargs/xargs.c:1767
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "请尝试执行 \"%s --help\" 来获取更多信息。\n"
@@ -634,11 +665,11 @@ msgstr ""
 "\n"
 "其他常用选项：\n"
 
-#: find/util.c:204 xargs/xargs.c:1783
+#: find/util.c:204 xargs/xargs.c:1816
 msgid "      --help                   display this help and exit\n"
 msgstr "      --help                   显示此帮助信息并退出\n"
 
-#: find/util.c:205 xargs/xargs.c:1784
+#: find/util.c:205 xargs/xargs.c:1817
 msgid ""
 "      --version                output version information and exit\n"
 "\n"
@@ -666,52 +697,62 @@ msgstr ""
 "使用 \"-D help\" 以查看选项描述，或阅读 find(1)。\n"
 "\n"
 
-#: find/util.c:478
+#: find/util.c:481
 #, c-format
-msgid "Failed to save initial working directory%s%s"
-msgstr "无法保存初始工作目录%s%s"
+msgid "Failed to save initial working directory %s"
+msgstr "无法保存初始工作目录 %s"
 
-#: find/util.c:497
+#: find/util.c:486
 #, c-format
-msgid "Failed to restore initial working directory%s%s"
-msgstr "无法恢复初始工作目录%s%s"
+msgid "Failed to save initial working directory"
+msgstr "无法保存初始工作目录"
 
-#: find/util.c:835
+#: find/util.c:506
+#, c-format
+msgid "Failed to restore initial working directory %s"
+msgstr "无法恢复初始工作目录 %s"
+
+#: find/util.c:510
+#, c-format
+msgid "Failed to restore initial working directory"
+msgstr "无法恢复初始工作目录"
+
+#: find/util.c:848
 #, c-format
 msgid "Ignoring unrecognised debug flag %s"
 msgstr "忽略无法识别的调试标志 %s"
 
-#: find/util.c:842
+#: find/util.c:855
 #, c-format
 msgid "Empty argument to the -D option."
 msgstr "-D 选项的参数为空。"
 
-#: find/util.c:859
+#: find/util.c:872
 #, c-format
 msgid "The -O option must be immediately followed by a decimal integer"
 msgstr "-O 选项后面必须跟一个十进制整数"
 
-#: find/util.c:869 find/util.c:880
+#: find/util.c:882 find/util.c:893
 #, c-format
 msgid "Please specify a decimal number immediately after -O"
 msgstr "请在 -O 选项后面指定一个十进制数"
 
-#: find/util.c:885 find/util.c:890
+#: find/util.c:898 find/util.c:903
 #, c-format
 msgid "Invalid optimisation level %s"
 msgstr "无效的优化级别 %s"
 
-#: find/util.c:898
+#: find/util.c:911
 #, c-format
 msgid "Optimisation level %lu is too high.  If you want to find files very quickly, consider using GNU locate."
 msgstr "优化级别 %lu 太高了。如果您想很快地找到文件，请考虑使用 GNU locate。"
 
-#: find/util.c:944
+#: find/util.c:957
 #, c-format
 msgid "Missing argument after the -D option."
 msgstr "-D 选项之后缺少参数。"
 
-#: find/util.c:1027
+#: find/util.c:1043
 #, c-format
 msgid "The environment variable FIND_BLOCK_SIZE is not supported, the only thing that affects the block size is the POSIXLY_CORRECT environment variable"
 msgstr "不支持环境变量 FIND_BLOCK_SIZE，仅环境变量 POSIXLY_CORRECT 会影响块大小"
@@ -760,15 +801,23 @@ msgstr "环境变量 %s 未设为一个有效的十进制数"
 msgid "File descriptor %d will leak; please report this as a bug, remembering to include a detailed description of the simplest way to reproduce this problem."
 msgstr "文件描述符 %d 泄漏；请报告错误，记得带上重现这一问题的最简方法的详细说明。"
 
-#: lib/findutils-version.c:49
+#. TRANSLATORS: This is a proper name.
+#: lib/findutils-version.c:50
 msgid "Eric B. Decker"
 msgstr "Eric B. Decker"
 
-#: lib/findutils-version.c:50
+#. TRANSLATORS: This is a proper name.
+#: lib/findutils-version.c:52
 msgid "James Youngman"
 msgstr "James Youngman"
 
-#: lib/findutils-version.c:51
+#. TRANSLATORS: This is a proper name.
+#: lib/findutils-version.c:54
+msgid "Bernhard Voelker"
+msgstr "Bernhard Voelker"
+
+#. TRANSLATORS: This is a proper name.
+#: lib/findutils-version.c:56
 msgid "Kevin Dalley"
 msgstr "Kevin Dalley"
 
@@ -787,7 +836,10 @@ msgstr "未知的正则表达式类型 %s；有效的类型是 %s。"
 msgid "Unexpected suffix %s on %s"
 msgstr "在 %2$s 中有非预期的后缀 %1$s"
 
-#: lib/safe-atoi.c:73
+#. TRANSLATORS: the argument here is the thing we actually got
+#. * instead of the integer we expected.
+#.
+#: lib/safe-atoi.c:76
 #, c-format
 msgid "Expected an integer: %s"
 msgstr "需要一个整数：%s"
@@ -1019,8 +1071,8 @@ msgstr "警告：locate 数据库 %s 以不同的字节序构建"
 
 #: locate/word_io.c:121
 #, c-format
-msgid "unexpected EOF in %s"
-msgstr "在 %s 中有非预期的 EOF"
+msgid "unexpected end-of-file in %s"
+msgstr "在 %s 中有非预期的文件结束符"
 
 #: locate/word_io.c:124
 #, c-format
@@ -1169,104 +1221,113 @@ msgstr "警告：输入中存在 NUL 字符。它不能通过参数列表进行�
 msgid "argument line too long"
 msgstr "参数行过长"
 
-#: xargs/xargs.c:1162 xargs/xargs.c:1179
+#: xargs/xargs.c:1168 xargs/xargs.c:1192
 #, c-format
 msgid "Failed to write to standard error"
 msgstr "无法写入标准错误"
 
-#: xargs/xargs.c:1175
+#: xargs/xargs.c:1182
 #, c-format
 msgid "failed to open /dev/tty for reading"
 msgstr "无法打开 /dev/tty 用于读取"
 
-#: xargs/xargs.c:1185
+#: xargs/xargs.c:1199
 #, c-format
 msgid "Failed to read from standard input"
 msgstr "无法读取标准输入"
 
-#: xargs/xargs.c:1221
+#: xargs/xargs.c:1235
 #, c-format
 msgid "failed to set environment variable %s"
 msgstr "无法设置环境变量 %s"
 
-#: xargs/xargs.c:1275
+#: xargs/xargs.c:1289
 #, c-format
 msgid "failed to redirect standard input of the child process"
 msgstr "无法重定向子进程的标准输入"
 
-#: xargs/xargs.c:1327
+#. TRANSLATORS: The pipe being referred to is an
+#. * operating-system object for communicating between
+#. * processes (created by the "pipe" system call), not a
+#. * piece of plumbing.  These just happen to have the same
+#. * name in English.  Similarly, fork is also the name of a
+#. * specific system call (named by analogy to English idioms
+#. * such as "fork in the road") not a thing you might eat
+#. * with.
+#.
+#: xargs/xargs.c:1351
 #, c-format
 msgid "could not create pipe before fork"
 msgstr "无法在 fork 之前创建管道"
 
-#: xargs/xargs.c:1372
+#: xargs/xargs.c:1405
 #, c-format
 msgid "failed to run command %s"
 msgstr "无法运行命令 %s"
 
-#: xargs/xargs.c:1402
+#: xargs/xargs.c:1435
 #, c-format
 msgid "errno-buffer safe_read failed in xargs_do_exec (this is probably a bug, please report it)"
 msgstr "xargs_do_exec 中的 errno-buffer safe_read 失败（这可能是个错误，请报告给我们）"
 
-#: xargs/xargs.c:1533
+#: xargs/xargs.c:1566
 #, c-format
 msgid "error waiting for child process"
 msgstr "等待子进程时出错"
 
-#: xargs/xargs.c:1566
+#: xargs/xargs.c:1599
 #, c-format
 msgid "WARNING: Lost track of %lu child processes"
 msgstr "警告：已失去对 %lu 个子进程的跟踪"
 
-#: xargs/xargs.c:1594
+#: xargs/xargs.c:1627
 #, c-format
 msgid "%s: exited with status 255; aborting"
 msgstr "%s: 以状态 255 退出；中止"
 
-#: xargs/xargs.c:1599
+#: xargs/xargs.c:1632
 #, c-format
 msgid "%s: stopped by signal %d"
 msgstr "%s: 因信号 %d 而停止"
 
-#: xargs/xargs.c:1605
+#: xargs/xargs.c:1638
 #, c-format
 msgid "%s: terminated by signal %d"
 msgstr "%s: 因信号 %d 而终止"
 
-#: xargs/xargs.c:1703
+#: xargs/xargs.c:1736
 #, c-format
 msgid "%s: invalid number \"%s\" for -%c option\n"
 msgstr "%1$s: 选项 -%3$c 的数值 \"%2$s\" 无效\n"
 
-#: xargs/xargs.c:1710
+#: xargs/xargs.c:1743
 #, c-format
 msgid "%s: value %s for -%c option should be >= %ld\n"
 msgstr "%1$s: 选项 -%3$c 的值 %2$s 应当 >= %4$ld\n"
 
-#: xargs/xargs.c:1719
+#: xargs/xargs.c:1752
 #, c-format
 msgid "%s: value %s for -%c option should be <= %ld\n"
 msgstr "%1$s: 选项 -%3$c 的值 %2$s 应当 <= %4$ld\n"
 
-#: xargs/xargs.c:1739
+#: xargs/xargs.c:1772
 #, c-format
 msgid "Usage: %s [OPTION]... [COMMAND [INITIAL-ARGS]...]\n"
 msgstr "用法：%s [选项]... [命令 [起始参数]...]\n"
 
-#: xargs/xargs.c:1744
+#: xargs/xargs.c:1777
 msgid ""
 "Run COMMAND with arguments INITIAL-ARGS and more arguments read from input.\n"
 "\n"
 msgstr "使用指定的 <起始参数> 加上从输入读取的后续的参数运行指定的 <命令>。\n"
 
-#: xargs/xargs.c:1746
+#: xargs/xargs.c:1779
 msgid ""
 "Mandatory and optional arguments to long options are also\n"
 "mandatory or optional for the corresponding short option.\n"
 msgstr "长选项的必需和可选参数对于相应的短选项同样是必需或可选的。\n"
 
-#: xargs/xargs.c:1748
+#: xargs/xargs.c:1781
 msgid ""
 "  -0, --null                   items are separated by a null, not whitespace;\n"
 "                                 disables quote and backslash processing and\n"
@@ -1276,11 +1337,11 @@ msgstr ""
 "                                 同时禁用对引号和反斜杠的处理，以及对逻辑 EOF\n"
 "                                 的处理\n"
 
-#: xargs/xargs.c:1751
+#: xargs/xargs.c:1784
 msgid "  -a, --arg-file=FILE          read arguments from FILE, not standard input\n"
 msgstr "  -a, --arg-file=文件          从 <文件> 读取参数，而不是标准输入\n"
 
-#: xargs/xargs.c:1752
+#: xargs/xargs.c:1785
 msgid ""
 "  -d, --delimiter=CHARACTER    items in input stream are separated by CHARACTER,\n"
 "                                 not by whitespace; disables quote and backslash\n"
@@ -1290,7 +1351,7 @@ msgstr ""
 "                                 而不是空白字符；同时禁用对引号和反斜杠的\n"
 "                                 处理，以及对逻辑 EOF 的处理\n"
 
-#: xargs/xargs.c:1755
+#: xargs/xargs.c:1788
 msgid ""
 "  -E END                       set logical EOF string; if END occurs as a line\n"
 "                                 of input, the rest of the input is ignored\n"
@@ -1300,7 +1361,7 @@ msgstr ""
 "                                 <终止符>，则忽略剩余的输入内容\n"
 "                                 （若使用了 -0 或 -d 选项，则该选项失效）\n"
 
-#: xargs/xargs.c:1758
+#: xargs/xargs.c:1791
 msgid ""
 "  -e, --eof[=END]              equivalent to -E END if END is specified;\n"
 "                                 otherwise, there is no end-of-file string\n"
@@ -1308,11 +1369,11 @@ msgstr ""
 "  -e, --eof[=终止符]           在指定 <终止符> 的情况下与 \"-E 终止符\" 等价；\n"
 "                                 否则，视为未设置 EOF 字符串\n"
 
-#: xargs/xargs.c:1760
+#: xargs/xargs.c:1793
 msgid "  -I R                         same as --replace=R\n"
 msgstr "  -I R                         等于 --replace=R\n"
 
-#: xargs/xargs.c:1761
+#: xargs/xargs.c:1794
 msgid ""
 "  -i, --replace[=R]            replace R in INITIAL-ARGS with names read\n"
 "                                 from standard input, split at newlines;\n"
@@ -1322,13 +1383,13 @@ msgstr ""
 "                                 读取的名称，以换行隔开；\n"
 "                                 如果未指定 R，则默认值为 {}\n"
 
-#: xargs/xargs.c:1764
+#: xargs/xargs.c:1797
 msgid ""
 "  -L, --max-lines=MAX-LINES    use at most MAX-LINES non-blank input lines per\n"
 "                                 command line\n"
 msgstr "  -L, --max-lines=最大行数     每个命令行使用最多 <最大行数> 行非空输入行\n"
 
-#: xargs/xargs.c:1766
+#: xargs/xargs.c:1799
 msgid ""
 "  -l[MAX-LINES]                similar to -L but defaults to at most one non-\n"
 "                                 blank input line if MAX-LINES is not specified\n"
@@ -1336,11 +1397,11 @@ msgstr ""
 "  -l[最大行数]                 类似 -L，但在没有指定 <最大行数> 时默认为使用\n"
 "                                 最多一行非空输入行\n"
 
-#: xargs/xargs.c:1768
+#: xargs/xargs.c:1801
 msgid "  -n, --max-args=MAX-ARGS      use at most MAX-ARGS arguments per command line\n"
 msgstr "  -n, --max-args=最大参数数量  每个命令行最多使用 <最大参数数量> 个参数\n"
 
-#: xargs/xargs.c:1769
+#: xargs/xargs.c:1802
 msgid ""
 "  -o, --open-tty               Reopen standard input as /dev/tty in the child\n"
 "                                 process before executing the command; useful to\n"
@@ -1349,19 +1410,19 @@ msgstr ""
 "  -o, --open-tty               执行命令之前，在子进程中将标准输入重新打开为\n"
 "                                 /dev/tty；在执行交互式程序时很有用。\n"
 
-#: xargs/xargs.c:1772
+#: xargs/xargs.c:1805
 msgid "  -P, --max-procs=MAX-PROCS    run at most MAX-PROCS processes at a time\n"
 msgstr "  -P, --max-procs=最大进程数   最多同时运行 <最大进程数量> 个进程\n"
 
-#: xargs/xargs.c:1773
+#: xargs/xargs.c:1806
 msgid "  -p, --interactive            prompt before running commands\n"
 msgstr "  -p, --interactive            运行命令前询问\n"
 
-#: xargs/xargs.c:1774
+#: xargs/xargs.c:1807
 msgid "      --process-slot-var=VAR   set environment variable VAR in child processes\n"
 msgstr "      --process-slot-var=变量  在子进程中设置名为 <变量> 的环境变量\n"
 
-#: xargs/xargs.c:1775
+#: xargs/xargs.c:1808
 msgid ""
 "  -r, --no-run-if-empty        if there are no arguments, then do not run COMMAND;\n"
 "                                 if this option is not given, COMMAND will be\n"
@@ -1370,29 +1431,41 @@ msgstr ""
 "  -r, --no-run-if-empty        如果没有指定任何参数，则不运行指定的 <命令>；\n"
 "                                 如果未使用该选项，指定的 <命令> 将至少运行一次\n"
 
-#: xargs/xargs.c:1778
+#: xargs/xargs.c:1811
 msgid "  -s, --max-chars=MAX-CHARS    limit length of command line to MAX-CHARS\n"
 msgstr "  -s, --max-chars=最大字符数   限制命令行的长度最长为 <最大字符数>\n"
 
-#: xargs/xargs.c:1779
+#: xargs/xargs.c:1812
 msgid "      --show-limits            show limits on command-line length\n"
 msgstr "      --show-limits            显示命令行长度的限制\n"
 
-#: xargs/xargs.c:1780
+#: xargs/xargs.c:1813
 msgid "  -t, --verbose                print commands before executing them\n"
 msgstr "  -t, --verbose                执行命令前输出命令内容\n"
 
-#: xargs/xargs.c:1781
+#: xargs/xargs.c:1814
 msgid "  -x, --exit                   exit if the size (see -s) is exceeded\n"
 msgstr "  -x, --exit                   如果大小（见 -s）超出限制则退出\n"
 
-#: xargs/xargs.c:1785
+#: xargs/xargs.c:1818
 msgid ""
 "If COMMAND is omitted, the default is 'echo'.\n"
 "\n"
 msgstr ""
 "如果 <命令> 被省略，则默认值是 \"echo\"。\n"
 "\n"
+
+#, c-format
+#~ msgid "error waiting for %s"
+#~ msgstr "等待 %s 时出错"
+
+#, c-format
+#~ msgid "option -files0-from reading from standard input cannot be combined with -ok, -okdir"
+#~ msgstr "指定了 -files0-from 选项并从标准输入读取时，不能同时指定 -ok、-okdir 选项"
+
+#, c-format
+#~ msgid "option -files0-from: standard input must not refer to the same file when combined with -ok, -okdir: %s"
+#~ msgstr "-files0-from 选项：指定了 -ok、-okdir 时，不能与标准输入指向同一个文件：%s"
 
 #, c-format
 #~ msgid "%s is not the name of an existing group and it does not look like a numeric group ID because it has the unexpected suffix %s"
